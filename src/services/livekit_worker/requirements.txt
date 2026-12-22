@@ -1,0 +1,11 @@
+# Optional worker runtime only. Never include from the default app requirements.
+livekit-agents==1.9.0
+livekit==1.2.1
+livekit-api==1.2.3
+livekit-plugins-silero==1.9.0
+sherpa-onnx==2.0.3
+
+# QA worker telemetry, only when GSM_LIVEKIT_OTEL=1 (same pins as the API; absent packages simply disable it).
+opentelemetry-sdk==1.45.3
+opentelemetry-exporter-otlp-proto-http==1.45.3
+webrtcvad-wheels==2.0.14

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "note": "Khớp bảng service_types (code, display_name, sort_order, vehicle_category, travel_mode). in_current_seed: dịch vụ có từ trước dataset (ECO, BIKE). CAR5 và CAR7 do dataset thêm, bật cùng biểu giá demo gsm-car5-tier-1 / gsm-car7-tier-1 (basis PROJECT_DEMO) trong src/gsm/db.py.",
+  "service_types": [
+    {
+      "code": "ECO",
+      "display_name": "Ô tô 4 chỗ Eco",
+      "vehicle_category": "CAR",
+      "travel_mode": "DRIVE",
+      "sort_order": 0,
+      "model_codes": [
+        "VF_MINIO_GREEN"
+      ],
+      "in_current_seed": true,
+      "pricing_policy_version": "gsm-car-tier-1",
+      "enabled": true
+    },
+    {
+      "code": "CAR5",
+      "display_name": "Ô tô 5 chỗ",
+      "vehicle_category": "CAR",
+      "travel_mode": "DRIVE",
+      "sort_order": 50,
+      "model_codes": [
+        "VF_HERIO_GREEN",
+        "VF_NERIO_GREEN"
+      ],
+      "in_current_seed": false,
+      "pricing_policy_version": "gsm-car5-tier-1",
+      "enabled": true
+    },
+    {
+      "code": "CAR7",
+      "display_name": "Ô tô 7 chỗ",
+      "vehicle_category": "CAR",
+      "travel_mode": "DRIVE",
+      "sort_order": 60,
+      "model_codes": [
+        "VF_LIMO_GREEN"
+      ],
+      "in_current_seed": false,
+      "pricing_policy_version": "gsm-car7-tier-1",
+      "enabled": true
+    },
+    {
+      "code": "BIKE",
+      "display_name": "Xe máy",
+      "vehicle_category": "MOTORBIKE",
+      "travel_mode": "TWO_WHEELER",
+      "sort_order": 200,
+      "model_codes": [
+        "VF_FELIZ_S",
+        "VF_EVO_GRAND"
+      ],
+      "in_current_seed": true,
+      "pricing_policy_version": "gsm-bike-tier-1",
+      "enabled": true
+    }
+  ]
+}

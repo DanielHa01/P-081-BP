@@ -1,0 +1,7 @@
+{
+  "dataset_version": "gsm08-v1",
+  "description": "Mẫu golden đổi điểm đến, chỉ chạy transcript.",
+  "speech_file": "speech.jsonl",
+  "journeys_file": "journeys.jsonl",
+  "fixtures_dir": "fixtures"
+}

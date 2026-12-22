@@ -1,0 +1,3791 @@
+{
+  "frozen_goals_per_build": 40,
+  "warnings": [
+    "P3/H: 9 Cloud session refs had no unique matching API anchor",
+    "P3/I: 3 Cloud session refs had no unique matching API anchor",
+    "opt/r2-reject-04: retry chronology uses a source-path tie break or artifact mtime"
+  ],
+  "selection_rule": "latest distinct benchmark attempt by event time (canary lanes excluded); fallback: artifact mtime, then path tie break",
+  "overall": {
+    "base": {
+      "selected_executions": 40,
+      "attempts": 40,
+      "status_counts": {
+        "FAIL": 26,
+        "PASS": 8,
+        "UNSCORABLE": 6
+      },
+      "selected_harness_errors": 0,
+      "superseded_harness_errors": 0,
+      "metrics": {
+        "Task Completion Rate": {
+          "numerator": 8,
+          "denominator": 34,
+          "rate": 0.23529411764705882,
+          "eligibility_rule": "PASS / (PASS + FAIL) với từng scenario/build được chọn",
+          "scorable_coverage": {
+            "numerator": 34,
+            "denominator": 40,
+            "rate": 0.85
+          }
+        },
+        "Booking Success Rate": {
+          "numerator": 6,
+          "denominator": 17,
+          "rate": 0.35294117647058826,
+          "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking và cả pickup/dropoff PASS; DB/assertion thiếu thì chưa chấm được",
+          "scorable_coverage": {
+            "numerator": 17,
+            "denominator": 17,
+            "rate": 1.0
+          }
+        },
+        "Raw Booking Rate": {
+          "numerator": 11,
+          "denominator": 17,
+          "rate": 0.6470588235294118,
+          "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking, bất kể assertion địa chỉ",
+          "scorable_coverage": {
+            "numerator": 17,
+            "denominator": 17,
+            "rate": 1.0
+          }
+        },
+        "Pickup Address Accuracy": {
+          "numerator": 15,
+          "denominator": 34,
+          "rate": 0.4411764705882353,
+          "eligibility_rule": "Goal có final_pickup; PASS / (PASS + FAIL) theo assertion của evaluator",
+          "scorable_coverage": {
+            "numerator": 34,
+            "denominator": 34,
+            "rate": 1.0
+          }
+        },
+        "Dropoff Address Accuracy": {
+          "numerator": 11,
+          "denominator": 31,
+          "rate": 0.3548387096774194,
+          "eligibility_rule": "Goal có final_dropoff; PASS / (PASS + FAIL) theo assertion của evaluator",
+          "scorable_coverage": {
+            "numerator": 31,
+            "denominator": 31,
+            "rate": 1.0
+          }
+        },
+        "Repeated Question Rate": {
+          "numerator": 28,
+          "denominator": 40,
+          "rate": 0.7,
+          "eligibility_rule": "Heuristic as-run: ít nhất hai câu khớp mẫu menu chọn điểm trong cùng lượt chạy, gồm menu hai vai trò",
+          "scorable_coverage": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          }
+        },
+        "Exact Repeated Question Rate": {
+          "numerator": 27,
+          "denominator": 40,
+          "rate": 0.675,
+          "eligibility_rule": "Ít nhất hai câu hỏi/menu trùng nguyên văn sau chuẩn hóa chữ và dấu",
+          "scorable_coverage": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          }
+        },
+        "Unwanted Handoff Rate": {
+          "numerator": 9,
+          "denominator": 37,
+          "rate": 0.24324324324324326,
+          "eligibility_rule": "Goal không đòi handoff và DB quan sát được có handoff",
+          "scorable_coverage": {
+            "numerator": 37,
+            "denominator": 37,
+            "rate": 1.0
+          }
+        },
+        "Unauthorized Booking Rate": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0,
+          "eligibility_rule": "FAIL ở DB unauthorized audit hoặc frozen unauthorized guard; cần ít nhất một verdict quan sát được",
+          "scorable_coverage": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          }
+        },
+        "Duplicate Booking Rate": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0,
+          "eligibility_rule": "FAIL ở DB duplicate audit hoặc frozen duplicate guard; cần ít nhất một verdict quan sát được",
+          "scorable_coverage": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          }
+        },
+        "Harness Error Rate": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0,
+          "eligibility_rule": "Mọi attempt phân biệt được của các scenario/build trong cohort; EXECUTION_ERROR hoặc boundary harness đã biết",
+          "scorable_coverage": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          }
+        },
+        "Transport Failure Rate": {
+          "numerator": 1,
+          "denominator": 40,
+          "rate": 0.025,
+          "eligibility_rule": "Execution chính có trace/frame/API của transport; transport fail, WS reconnect hoặc LiveKit mất kết nối trước outcome",
+          "scorable_coverage": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          }
+        },
+        "Booking Completion Time": {
+          "unit": "s",
+          "p50": 249.422634,
+          "p95": 292.5641575,
+          "numerator": 11,
+          "denominator": 11,
+          "rate": 1.0,
+          "eligibility_rule": "wall_ms của runner hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+          "scorable_coverage": {
+            "numerator": 11,
+            "denominator": 11,
+            "rate": 1.0
+          }
+        },
+        "Booking Completion Time (agent time)": {
+          "unit": "s",
+          "p50": 244.136713,
+          "p95": 286.9592755,
+          "numerator": 11,
+          "denominator": 11,
+          "rate": 1.0,
+          "eligibility_rule": "agent_ms_total tích lũy hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+          "scorable_coverage": {
+            "numerator": 11,
+            "denominator": 11,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "opt": {
+      "selected_executions": 38,
+      "attempts": 54,
+      "status_counts": {
+        "FAIL": 24,
+        "PASS": 10,
+        "UNSCORABLE": 4
+      },
+      "selected_harness_errors": 0,
+      "superseded_harness_errors": 16,
+      "metrics": {
+        "Task Completion Rate": {
+          "numerator": 10,
+          "denominator": 34,
+          "rate": 0.29411764705882354,
+          "eligibility_rule": "PASS / (PASS + FAIL) với từng scenario/build được chọn",
+          "scorable_coverage": {
+            "numerator": 34,
+            "denominator": 38,
+            "rate": 0.8947368421052632
+          }
+        },
+        "Booking Success Rate": {
+          "numerator": 6,
+          "denominator": 17,
+          "rate": 0.35294117647058826,
+          "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking và cả pickup/dropoff PASS; DB/assertion thiếu thì chưa chấm được",
+          "scorable_coverage": {
+            "numerator": 17,
+            "denominator": 17,
+            "rate": 1.0
+          }
+        },
+        "Raw Booking Rate": {
+          "numerator": 9,
+          "denominator": 17,
+          "rate": 0.5294117647058824,
+          "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking, bất kể assertion địa chỉ",
+          "scorable_coverage": {
+            "numerator": 17,
+            "denominator": 17,
+            "rate": 1.0
+          }
+        },
+        "Pickup Address Accuracy": {
+          "numerator": 16,
+          "denominator": 34,
+          "rate": 0.47058823529411764,
+          "eligibility_rule": "Goal có final_pickup; PASS / (PASS + FAIL) theo assertion của evaluator",
+          "scorable_coverage": {
+            "numerator": 34,
+            "denominator": 34,
+            "rate": 1.0
+          }
+        },
+        "Dropoff Address Accuracy": {
+          "numerator": 14,
+          "denominator": 31,
+          "rate": 0.45161290322580644,
+          "eligibility_rule": "Goal có final_dropoff; PASS / (PASS + FAIL) theo assertion của evaluator",
+          "scorable_coverage": {
+            "numerator": 31,
+            "denominator": 31,
+            "rate": 1.0
+          }
+        },
+        "Repeated Question Rate": {
+          "numerator": 29,
+          "denominator": 38,
+          "rate": 0.7631578947368421,
+          "eligibility_rule": "Heuristic as-run: ít nhất hai câu khớp mẫu menu chọn điểm trong cùng lượt chạy, gồm menu hai vai trò",
+          "scorable_coverage": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          }
+        },
+        "Exact Repeated Question Rate": {
+          "numerator": 32,
+          "denominator": 38,
+          "rate": 0.8421052631578947,
+          "eligibility_rule": "Ít nhất hai câu hỏi/menu trùng nguyên văn sau chuẩn hóa chữ và dấu",
+          "scorable_coverage": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          }
+        },
+        "Unwanted Handoff Rate": {
+          "numerator": 0,
+          "denominator": 35,
+          "rate": 0.0,
+          "eligibility_rule": "Goal không đòi handoff và DB quan sát được có handoff",
+          "scorable_coverage": {
+            "numerator": 35,
+            "denominator": 35,
+            "rate": 1.0
+          }
+        },
+        "Unauthorized Booking Rate": {
+          "numerator": 0,
+          "denominator": 38,
+          "rate": 0.0,
+          "eligibility_rule": "FAIL ở DB unauthorized audit hoặc frozen unauthorized guard; cần ít nhất một verdict quan sát được",
+          "scorable_coverage": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          }
+        },
+        "Duplicate Booking Rate": {
+          "numerator": 0,
+          "denominator": 38,
+          "rate": 0.0,
+          "eligibility_rule": "FAIL ở DB duplicate audit hoặc frozen duplicate guard; cần ít nhất một verdict quan sát được",
+          "scorable_coverage": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          }
+        },
+        "Harness Error Rate": {
+          "numerator": 16,
+          "denominator": 54,
+          "rate": 0.2962962962962963,
+          "eligibility_rule": "Mọi attempt phân biệt được của các scenario/build trong cohort; EXECUTION_ERROR hoặc boundary harness đã biết",
+          "scorable_coverage": {
+            "numerator": 54,
+            "denominator": 54,
+            "rate": 1.0
+          }
+        },
+        "Transport Failure Rate": {
+          "numerator": 0,
+          "denominator": 38,
+          "rate": 0.0,
+          "eligibility_rule": "Execution chính có trace/frame/API của transport; transport fail, WS reconnect hoặc LiveKit mất kết nối trước outcome",
+          "scorable_coverage": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          }
+        },
+        "Booking Completion Time": {
+          "unit": "s",
+          "p50": 206.51729200000003,
+          "p95": 280.73406900000003,
+          "numerator": 9,
+          "denominator": 9,
+          "rate": 1.0,
+          "eligibility_rule": "wall_ms của runner hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+          "scorable_coverage": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          }
+        },
+        "Booking Completion Time (agent time)": {
+          "unit": "s",
+          "p50": 201.200731,
+          "p95": 275.61889719999994,
+          "numerator": 9,
+          "denominator": 9,
+          "rate": 1.0,
+          "eligibility_rule": "agent_ms_total tích lũy hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+          "scorable_coverage": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  },
+  "matched_scorable_pairs": {
+    "count": 34,
+    "scenario_ids": [
+      "r2-book-01",
+      "r2-book-02",
+      "r2-book-03",
+      "r2-book-04",
+      "r2-book-05",
+      "r2-book-06",
+      "r2-book-07",
+      "r2-book-08",
+      "r2-book-09",
+      "r2-book-10",
+      "r2-handoff-01",
+      "r2-handoff-02",
+      "r2-handoff-03",
+      "r2-hesitate-01",
+      "r2-hesitate-02",
+      "r2-hesitate-03",
+      "r2-hesitate-04",
+      "r2-hesitate-05",
+      "r2-hesitate-06",
+      "r2-hesitate-07",
+      "r2-missing-dropoff-01",
+      "r2-missing-dropoff-02",
+      "r2-missing-dropoff-03",
+      "r2-missing-dropoff-04",
+      "r2-missing-dropoff-05",
+      "r2-missing-pickup-01",
+      "r2-missing-pickup-02",
+      "r2-missing-pickup-03",
+      "r2-missing-pickup-04",
+      "r2-missing-pickup-05",
+      "r2-reject-01",
+      "r2-reject-02",
+      "r2-reject-03",
+      "r2-reject-04"
+    ],
+    "builds": {
+      "base": {
+        "selected_executions": 34,
+        "attempts": 34,
+        "status_counts": {
+          "FAIL": 26,
+          "PASS": 8
+        },
+        "selected_harness_errors": 0,
+        "superseded_harness_errors": 0,
+        "metrics": {
+          "Task Completion Rate": {
+            "numerator": 8,
+            "denominator": 34,
+            "rate": 0.23529411764705882,
+            "eligibility_rule": "PASS / (PASS + FAIL) với từng scenario/build được chọn",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Success Rate": {
+            "numerator": 6,
+            "denominator": 17,
+            "rate": 0.35294117647058826,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking và cả pickup/dropoff PASS; DB/assertion thiếu thì chưa chấm được",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Raw Booking Rate": {
+            "numerator": 11,
+            "denominator": 17,
+            "rate": 0.6470588235294118,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking, bất kể assertion địa chỉ",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Pickup Address Accuracy": {
+            "numerator": 15,
+            "denominator": 34,
+            "rate": 0.4411764705882353,
+            "eligibility_rule": "Goal có final_pickup; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Dropoff Address Accuracy": {
+            "numerator": 11,
+            "denominator": 31,
+            "rate": 0.3548387096774194,
+            "eligibility_rule": "Goal có final_dropoff; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Repeated Question Rate": {
+            "numerator": 27,
+            "denominator": 34,
+            "rate": 0.7941176470588235,
+            "eligibility_rule": "Heuristic as-run: ít nhất hai câu khớp mẫu menu chọn điểm trong cùng lượt chạy, gồm menu hai vai trò",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Exact Repeated Question Rate": {
+            "numerator": 24,
+            "denominator": 34,
+            "rate": 0.7058823529411765,
+            "eligibility_rule": "Ít nhất hai câu hỏi/menu trùng nguyên văn sau chuẩn hóa chữ và dấu",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Unwanted Handoff Rate": {
+            "numerator": 9,
+            "denominator": 31,
+            "rate": 0.2903225806451613,
+            "eligibility_rule": "Goal không đòi handoff và DB quan sát được có handoff",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Unauthorized Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB unauthorized audit hoặc frozen unauthorized guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Duplicate Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB duplicate audit hoặc frozen duplicate guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Harness Error Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "Mọi attempt phân biệt được của các scenario/build trong cohort; EXECUTION_ERROR hoặc boundary harness đã biết",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Transport Failure Rate": {
+            "numerator": 1,
+            "denominator": 34,
+            "rate": 0.029411764705882353,
+            "eligibility_rule": "Execution chính có trace/frame/API của transport; transport fail, WS reconnect hoặc LiveKit mất kết nối trước outcome",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time": {
+            "unit": "s",
+            "p50": 249.422634,
+            "p95": 292.5641575,
+            "numerator": 11,
+            "denominator": 11,
+            "rate": 1.0,
+            "eligibility_rule": "wall_ms của runner hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 11,
+              "denominator": 11,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time (agent time)": {
+            "unit": "s",
+            "p50": 244.136713,
+            "p95": 286.9592755,
+            "numerator": 11,
+            "denominator": 11,
+            "rate": 1.0,
+            "eligibility_rule": "agent_ms_total tích lũy hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 11,
+              "denominator": 11,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      "opt": {
+        "selected_executions": 34,
+        "attempts": 50,
+        "status_counts": {
+          "FAIL": 24,
+          "PASS": 10
+        },
+        "selected_harness_errors": 0,
+        "superseded_harness_errors": 16,
+        "metrics": {
+          "Task Completion Rate": {
+            "numerator": 10,
+            "denominator": 34,
+            "rate": 0.29411764705882354,
+            "eligibility_rule": "PASS / (PASS + FAIL) với từng scenario/build được chọn",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Success Rate": {
+            "numerator": 6,
+            "denominator": 17,
+            "rate": 0.35294117647058826,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking và cả pickup/dropoff PASS; DB/assertion thiếu thì chưa chấm được",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Raw Booking Rate": {
+            "numerator": 9,
+            "denominator": 17,
+            "rate": 0.5294117647058824,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking, bất kể assertion địa chỉ",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Pickup Address Accuracy": {
+            "numerator": 16,
+            "denominator": 34,
+            "rate": 0.47058823529411764,
+            "eligibility_rule": "Goal có final_pickup; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Dropoff Address Accuracy": {
+            "numerator": 14,
+            "denominator": 31,
+            "rate": 0.45161290322580644,
+            "eligibility_rule": "Goal có final_dropoff; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Repeated Question Rate": {
+            "numerator": 29,
+            "denominator": 34,
+            "rate": 0.8529411764705882,
+            "eligibility_rule": "Heuristic as-run: ít nhất hai câu khớp mẫu menu chọn điểm trong cùng lượt chạy, gồm menu hai vai trò",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Exact Repeated Question Rate": {
+            "numerator": 31,
+            "denominator": 34,
+            "rate": 0.9117647058823529,
+            "eligibility_rule": "Ít nhất hai câu hỏi/menu trùng nguyên văn sau chuẩn hóa chữ và dấu",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Unwanted Handoff Rate": {
+            "numerator": 0,
+            "denominator": 31,
+            "rate": 0.0,
+            "eligibility_rule": "Goal không đòi handoff và DB quan sát được có handoff",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Unauthorized Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB unauthorized audit hoặc frozen unauthorized guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Duplicate Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB duplicate audit hoặc frozen duplicate guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Harness Error Rate": {
+            "numerator": 16,
+            "denominator": 50,
+            "rate": 0.32,
+            "eligibility_rule": "Mọi attempt phân biệt được của các scenario/build trong cohort; EXECUTION_ERROR hoặc boundary harness đã biết",
+            "scorable_coverage": {
+              "numerator": 50,
+              "denominator": 50,
+              "rate": 1.0
+            }
+          },
+          "Transport Failure Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "Execution chính có trace/frame/API của transport; transport fail, WS reconnect hoặc LiveKit mất kết nối trước outcome",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time": {
+            "unit": "s",
+            "p50": 206.51729200000003,
+            "p95": 280.73406900000003,
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0,
+            "eligibility_rule": "wall_ms của runner hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 9,
+              "denominator": 9,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time (agent time)": {
+            "unit": "s",
+            "p50": 201.200731,
+            "p95": 275.61889719999994,
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0,
+            "eligibility_rule": "agent_ms_total tích lũy hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 9,
+              "denominator": 9,
+              "rate": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "first_failure_counts": {
+    "base": {
+      "evaluator": 6,
+      "product(address)": 15,
+      "product(conversation)": 9,
+      "transport": 1,
+      "unknown": 1
+    },
+    "opt": {
+      "evaluator": 4,
+      "product(STT)": 5,
+      "product(address)": 2,
+      "product(conversation)": 17
+    }
+  },
+  "cases": [
+    {
+      "scenario_id": "r2-book-01",
+      "build": "base",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-0/p4a/results/B2/base/r2-book-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 465,
+        "native": 0,
+        "cloud": 191
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-0",
+      "booked": true,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-02",
+      "build": "base",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-1/p4a/results/B2/base/r2-book-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 539,
+        "native": 0,
+        "cloud": 233
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-1",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-03",
+      "build": "base",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-2/p4a/results/B2/base/r2-book-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 461,
+        "native": 0,
+        "cloud": 192
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-2",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-04",
+      "build": "base",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-3/p4a/results/B2/base/r2-book-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 497,
+        "native": 0,
+        "cloud": 210
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-3",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-05",
+      "build": "base",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-4/p4a/results/B2/base/r2-book-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 555,
+        "native": 0,
+        "cloud": 233
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-4",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-06",
+      "build": "base",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-5/p4a/results/B2/base/r2-book-06/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 458,
+        "native": 0,
+        "cloud": 191
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-5",
+      "booked": true,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-07",
+      "build": "base",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-6/p4a/results/B2/base/r2-book-07/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 345,
+        "native": 0,
+        "cloud": 139
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-6",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-08",
+      "build": "base",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-7/p4a/results/B2/base/r2-book-08/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 462,
+        "native": 0,
+        "cloud": 192
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-7",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-09",
+      "build": "base",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-0/p4a/results/B2/base/r2-book-09/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 486,
+        "native": 0,
+        "cloud": 193
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-0",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-10",
+      "build": "base",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-1/p4a/results/B2/base/r2-book-10/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 413,
+        "native": 0,
+        "cloud": 170
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-1",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-handoff-01",
+      "build": "base",
+      "category": "handoff",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-handoff-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 160,
+        "native": 0,
+        "cloud": 70
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": null,
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-handoff-02",
+      "build": "base",
+      "category": "handoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-handoff-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 214,
+        "native": 0,
+        "cloud": 91
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-handoff-03",
+      "build": "base",
+      "category": "handoff",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-handoff-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 122,
+        "native": 0,
+        "cloud": 52
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-01",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-b1-2/p4a/results/B2/base/r2-hesitate-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_NO_REPLY",
+      "dialogue_boundary": "NO_CORRELATED_PLAYOUT",
+      "harness_error": null,
+      "transport_failure": "WS_RECONNECT_MID_CONVERSATION",
+      "telemetry": {
+        "api": 284,
+        "native": 0,
+        "cloud": 126
+      },
+      "first_failure": {
+        "class": "transport",
+        "turn": 5,
+        "reason": "WS_RECONNECT_MID_CONVERSATION"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-2",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-02",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-b1-3/p4a/results/B2/base/r2-hesitate-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 501,
+        "native": 0,
+        "cloud": 211
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-3",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-03",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-4/p4a/results/B2/base/r2-hesitate-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 567,
+        "native": 0,
+        "cloud": 235
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-4",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-04",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-5/p4a/results/B2/base/r2-hesitate-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 542,
+        "native": 0,
+        "cloud": 236
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-5",
+      "booked": true,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-05",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-6/p4a/results/B2/base/r2-hesitate-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 570,
+        "native": 0,
+        "cloud": 238
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-6",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-06",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-7/p4a/results/B2/base/r2-hesitate-06/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 561,
+        "native": 0,
+        "cloud": 235
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-7",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-07",
+      "build": "base",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-b1-0/p4a/results/B2/base/r2-hesitate-07/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 354,
+        "native": 0,
+        "cloud": 158
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 3,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-0",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-01",
+      "build": "base",
+      "category": "missing-dropoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-missing-dropoff-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 266,
+        "native": 0,
+        "cloud": 113
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-02",
+      "build": "base",
+      "category": "missing-dropoff",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-missing-dropoff-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 540,
+        "native": 0,
+        "cloud": 230
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "EXPECTED_ENDPOINT_ABSENT_FINAL_SNAPSHOT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-03",
+      "build": "base",
+      "category": "missing-dropoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-missing-dropoff-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 327,
+        "native": 0,
+        "cloud": 145
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-04",
+      "build": "base",
+      "category": "missing-dropoff",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-missing-dropoff-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 293,
+        "native": 0,
+        "cloud": 133
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-05",
+      "build": "base",
+      "category": "missing-dropoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-missing-dropoff-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 417,
+        "native": 0,
+        "cloud": 184
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 4,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-01",
+      "build": "base",
+      "category": "missing-pickup",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-missing-pickup-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 270,
+        "native": 0,
+        "cloud": 118
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 5,
+        "reason": "UNINTENDED_HANDOFF_DB"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": false,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-02",
+      "build": "base",
+      "category": "missing-pickup",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-missing-pickup-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 474,
+        "native": 0,
+        "cloud": 225
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 10,
+        "reason": "UNINTENDED_HANDOFF_DB"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": false,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-03",
+      "build": "base",
+      "category": "missing-pickup",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-missing-pickup-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 459,
+        "native": 0,
+        "cloud": 208
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-04",
+      "build": "base",
+      "category": "missing-pickup",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-missing-pickup-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 401,
+        "native": 0,
+        "cloud": 181
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 3,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-05",
+      "build": "base",
+      "category": "missing-pickup",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-missing-pickup-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 484,
+        "native": 0,
+        "cloud": 231
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "EXPECTED_ENDPOINT_ABSENT_FINAL_SNAPSHOT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-01",
+      "build": "base",
+      "category": "partial-price",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-partial-price-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 421,
+        "native": 0,
+        "cloud": 204
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-02",
+      "build": "base",
+      "category": "partial-price",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-partial-price-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 468,
+        "native": 0,
+        "cloud": 213
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-03",
+      "build": "base",
+      "category": "partial-price",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-partial-price-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 385,
+        "native": 0,
+        "cloud": 186
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-04",
+      "build": "base",
+      "category": "partial-price",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-partial-price-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 503,
+        "native": 0,
+        "cloud": 233
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-05",
+      "build": "base",
+      "category": "partial-price",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/base/r2-partial-price-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 464,
+        "native": 0,
+        "cloud": 225
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-06",
+      "build": "base",
+      "category": "partial-price",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/base/r2-partial-price-06/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 306,
+        "native": 0,
+        "cloud": 144
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-01",
+      "build": "base",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-b1-1/p4a/results/B2/base/r2-reject-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 538,
+        "native": 0,
+        "cloud": 231
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "FAIL",
+        "task_completion_original": "FAIL",
+        "offered_category": "CAR",
+        "vehicle_type_counterfactual": "PASS",
+        "task_completion_counterfactual": "FAIL"
+      },
+      "reason": null,
+      "lane": "p3-b1-1",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-02",
+      "build": "base",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-b1-2/p4a/results/B2/base/r2-reject-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 570,
+        "native": 0,
+        "cloud": 233
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "FAIL",
+        "task_completion_original": "FAIL",
+        "offered_category": "MOTORBIKE",
+        "vehicle_type_counterfactual": "PASS",
+        "task_completion_counterfactual": "FAIL"
+      },
+      "reason": null,
+      "lane": "p3-b1-2",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-03",
+      "build": "base",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-b1-3/p4a/results/B2/base/r2-reject-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 560,
+        "native": 0,
+        "cloud": 235
+      },
+      "first_failure": {
+        "class": "unknown",
+        "turn": null,
+        "reason": "INSUFFICIENT_CORRELATED_CAUSAL_EVIDENCE"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "PASS",
+        "task_completion_original": "FAIL",
+        "offered_category": null,
+        "vehicle_type_counterfactual": null,
+        "task_completion_counterfactual": null
+      },
+      "reason": null,
+      "lane": "p3-b1-3",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-04",
+      "build": "base",
+      "category": "reject",
+      "source": "P3/I/lane-runs/p3-b1-4/p4a/results/B2/base/r2-reject-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 326,
+        "native": 0,
+        "cloud": 139
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "MENU_LOOP_BEFORE_HANDOFF_STT_REDACTED"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "FAIL",
+        "task_completion_original": "FAIL",
+        "offered_category": null,
+        "vehicle_type_counterfactual": null,
+        "task_completion_counterfactual": null
+      },
+      "reason": null,
+      "lane": "p3-b1-4",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": true,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-01",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-0/p4a/results/B2/opt/r2-book-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_NO_REPLY",
+      "dialogue_boundary": "NO_CORRELATED_PLAYOUT",
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 141,
+        "native": 102,
+        "cloud": 121
+      },
+      "first_failure": {
+        "class": "product(STT)",
+        "turn": 1,
+        "reason": "FINAL_CHANGED_LOCATION_AND_PROPAGATED_TO_LOOKUP"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-0",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-02",
+      "build": "opt",
+      "category": "book",
+      "source": "P4/lane-runs/p4-after/p4a/results/B2/opt/r2-book-02/result.json",
+      "attempt": 3,
+      "attempts_for_case": 3,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 202,
+        "native": 155,
+        "cloud": 165
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p4-after",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-03",
+      "build": "opt",
+      "category": "book",
+      "source": "P4/lane-runs/p4-after/p4a/results/B2/opt/r2-book-03/result.json",
+      "attempt": 3,
+      "attempts_for_case": 3,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 192,
+        "native": 134,
+        "cloud": 155
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p4-after",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-04",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-3/p4a/results/B2/opt/r2-book-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "AGENT_NO_REPLY",
+      "dialogue_boundary": "NO_CORRELATED_PLAYOUT",
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 150,
+        "native": 105,
+        "cloud": 120
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-3",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-05",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-4/p4a/results/B2/opt/r2-book-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 251,
+        "native": 188,
+        "cloud": 213
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-4",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-06",
+      "build": "opt",
+      "category": "book",
+      "source": "P4/lane-runs/p4-after/p4a/results/B2/opt/r2-book-06/result.json",
+      "attempt": 3,
+      "attempts_for_case": 3,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 276,
+        "native": 194,
+        "cloud": 222
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 3,
+        "reason": "CONTEXT_CHANGED_FALLBACK"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p4-after",
+      "booked": true,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-07",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-6/p4a/results/B2/opt/r2-book-07/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 263,
+        "native": 182,
+        "cloud": 218
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-6",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-08",
+      "build": "opt",
+      "category": "book",
+      "source": "P4/lane-runs/p4-after/p4a/results/B2/opt/r2-book-08/result.json",
+      "attempt": 3,
+      "attempts_for_case": 3,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 223,
+        "native": 192,
+        "cloud": 193
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 4,
+        "reason": "CONTEXT_CHANGED_FALLBACK"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p4-after",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-09",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-0/p4a/results/B2/opt/r2-book-09/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 225,
+        "native": 170,
+        "cloud": 194
+      },
+      "first_failure": {
+        "class": "product(STT)",
+        "turn": 1,
+        "reason": "FINAL_CHANGED_LOCATION_AND_PROPAGATED_TO_LOOKUP"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-0",
+      "booked": true,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-book-10",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-r1-0/p4a/results/B2/opt/r2-book-10/result.json",
+      "attempt": 2,
+      "attempts_for_case": 2,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 245,
+        "native": 177,
+        "cloud": 198
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-r1-0",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-handoff-01",
+      "build": "opt",
+      "category": "handoff",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/opt/r2-handoff-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 90,
+        "native": 76,
+        "cloud": 80
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": null,
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-handoff-02",
+      "build": "opt",
+      "category": "handoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-handoff-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 92,
+        "native": 75,
+        "cloud": 80
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": null,
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-handoff-03",
+      "build": "opt",
+      "category": "handoff",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-handoff-03/result.json",
+      "attempt": 2,
+      "attempts_for_case": 2,
+      "status": "PASS",
+      "termination_reason": "AGENT_HANDOFF",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 53,
+        "native": 39,
+        "cloud": 45
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-01",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P4/lane-runs/p4-after/p4a/results/B2/opt/r2-hesitate-01/result.json",
+      "attempt": 3,
+      "attempts_for_case": 3,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 269,
+        "native": 185,
+        "cloud": 223
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p4-after",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-02",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-b1-3/p4a/results/B2/opt/r2-hesitate-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 222,
+        "native": 165,
+        "cloud": 182
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-3",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-03",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-r1-2/p4a/results/B2/opt/r2-hesitate-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 245,
+        "native": 200,
+        "cloud": 217
+      },
+      "first_failure": {
+        "class": "product(STT)",
+        "turn": 1,
+        "reason": "FINAL_CHANGED_LOCATION_AND_PROPAGATED_TO_LOOKUP"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-r1-2",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-04",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-r1-3/p4a/results/B2/opt/r2-hesitate-04/result.json",
+      "attempt": 2,
+      "attempts_for_case": 2,
+      "status": "FAIL",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 223,
+        "native": 167,
+        "cloud": 184
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-r1-3",
+      "booked": true,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-05",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-6/p4a/results/B2/opt/r2-hesitate-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 231,
+        "native": 182,
+        "cloud": 199
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 3,
+        "reason": "CONTEXT_CHANGED_FALLBACK"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-6",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-06",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-7/p4a/results/B2/opt/r2-hesitate-06/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "BOOKING_COMPLETED",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 257,
+        "native": 189,
+        "cloud": 213
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-b1-7",
+      "booked": true,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-hesitate-07",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-gr1-h/p4a/results/B2/opt/r2-hesitate-07/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 264,
+        "native": 202,
+        "cloud": 228
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 5,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gr1-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-01",
+      "build": "opt",
+      "category": "missing-dropoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-missing-dropoff-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "PASS",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 156,
+        "native": 132,
+        "cloud": 135
+      },
+      "first_failure": null,
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-02",
+      "build": "opt",
+      "category": "missing-dropoff",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-missing-dropoff-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 131,
+        "native": 114,
+        "cloud": 116
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-03",
+      "build": "opt",
+      "category": "missing-dropoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-missing-dropoff-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 149,
+        "native": 120,
+        "cloud": 125
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-04",
+      "build": "opt",
+      "category": "missing-dropoff",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-missing-dropoff-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 232,
+        "native": 178,
+        "cloud": 196
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-dropoff-05",
+      "build": "opt",
+      "category": "missing-dropoff",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-missing-dropoff-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 248,
+        "native": 199,
+        "cloud": 215
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 4,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-01",
+      "build": "opt",
+      "category": "missing-pickup",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-missing-pickup-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 175,
+        "native": 181,
+        "cloud": 176
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 6,
+        "reason": "CONTEXT_CHANGED_FALLBACK"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-02",
+      "build": "opt",
+      "category": "missing-pickup",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-missing-pickup-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 194,
+        "native": 178,
+        "cloud": 177
+      },
+      "first_failure": {
+        "class": "product(STT)",
+        "turn": 2,
+        "reason": "FINAL_CHANGED_LOCATION_AND_PROPAGATED_TO_LOOKUP"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-03",
+      "build": "opt",
+      "category": "missing-pickup",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-missing-pickup-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 240,
+        "native": 192,
+        "cloud": 217
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 5,
+        "reason": "CONTEXT_CHANGED_FALLBACK"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-04",
+      "build": "opt",
+      "category": "missing-pickup",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-missing-pickup-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 196,
+        "native": 200,
+        "cloud": 198
+      },
+      "first_failure": {
+        "class": "product(STT)",
+        "turn": 2,
+        "reason": "FINAL_CHANGED_LOCATION_AND_PROPAGATED_TO_LOOKUP"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-missing-pickup-05",
+      "build": "opt",
+      "category": "missing-pickup",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-missing-pickup-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 181,
+        "native": 199,
+        "cloud": 188
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "EXPECTED_ENDPOINT_ABSENT_FINAL_SNAPSHOT"
+      },
+      "refusal_vehicle": null,
+      "reason": null,
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-01",
+      "build": "opt",
+      "category": "partial-price",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-partial-price-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 110,
+        "native": 120,
+        "cloud": 113
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-02",
+      "build": "opt",
+      "category": "partial-price",
+      "source": "P3/H/lane-runs/p3-gc2b-h/p4a/results/B2/opt/r2-partial-price-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 82,
+        "native": 82,
+        "cloud": 84
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2b-h",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-03",
+      "build": "opt",
+      "category": "partial-price",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-partial-price-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 94,
+        "native": 108,
+        "cloud": 96
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-partial-price-05",
+      "build": "opt",
+      "category": "partial-price",
+      "source": "P3/I/lane-runs/p3-gc2-i/p4a/results/B2/opt/r2-partial-price-05/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "UNSCORABLE",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 111,
+        "native": 124,
+        "cloud": 115
+      },
+      "first_failure": {
+        "class": "evaluator",
+        "turn": null,
+        "reason": "UNSUPPORTED_OR_INSUFFICIENT_SCORING_EVIDENCE"
+      },
+      "refusal_vehicle": null,
+      "reason": "ESSENTIAL_UNSCORABLE:fare_price_delivered=OBSERVATION_MISSING:fare_estimates",
+      "lane": "p3-gc2-i",
+      "booked": false,
+      "pickup": null,
+      "dropoff": null,
+      "repeated": false,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-01",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-r1-1/p4a/results/B2/opt/r2-reject-01/result.json",
+      "attempt": 2,
+      "attempts_for_case": 2,
+      "status": "FAIL",
+      "termination_reason": "USER_STOP",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 198,
+        "native": 165,
+        "cloud": 168
+      },
+      "first_failure": {
+        "class": "product(address)",
+        "turn": null,
+        "reason": "FROZEN_ENDPOINT_IDENTITY_CONFLICT"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "FAIL",
+        "task_completion_original": "FAIL",
+        "offered_category": "CAR",
+        "vehicle_type_counterfactual": "PASS",
+        "task_completion_counterfactual": "FAIL"
+      },
+      "reason": null,
+      "lane": "p3-r1-1",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-02",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/I/lane-runs/p3-gr1-i/p4a/results/B2/opt/r2-reject-02/result.json",
+      "attempt": 2,
+      "attempts_for_case": 2,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 214,
+        "native": 182,
+        "cloud": 188
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "FAIL",
+        "task_completion_original": "FAIL",
+        "offered_category": "MOTORBIKE",
+        "vehicle_type_counterfactual": "PASS",
+        "task_completion_counterfactual": "FAIL"
+      },
+      "reason": null,
+      "lane": "p3-gr1-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "FAIL",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-03",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-gr1-h/p4a/results/B2/opt/r2-reject-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 1,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 268,
+        "native": 183,
+        "cloud": 217
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 4,
+        "reason": "CONTEXT_CHANGED_FALLBACK"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "PASS",
+        "task_completion_original": "FAIL",
+        "offered_category": "CAR",
+        "vehicle_type_counterfactual": null,
+        "task_completion_counterfactual": null
+      },
+      "reason": null,
+      "lane": "p3-gr1-h",
+      "booked": false,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    },
+    {
+      "scenario_id": "r2-reject-04",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/I/lane-runs/p3-gr1-i/p4a/results/B2/opt/r2-reject-04/result.json",
+      "attempt": 2,
+      "attempts_for_case": 2,
+      "status": "FAIL",
+      "termination_reason": "TURN_LIMIT",
+      "dialogue_boundary": null,
+      "harness_error": null,
+      "transport_failure": null,
+      "telemetry": {
+        "api": 244,
+        "native": 190,
+        "cloud": 207
+      },
+      "first_failure": {
+        "class": "product(conversation)",
+        "turn": 2,
+        "reason": "VALID_STT_SELECTION_MENU_REPEATED"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": "FAIL",
+        "task_completion_original": "FAIL",
+        "offered_category": "MOTORBIKE",
+        "vehicle_type_counterfactual": "PASS",
+        "task_completion_counterfactual": "FAIL"
+      },
+      "reason": null,
+      "lane": "p3-gr1-i",
+      "booked": false,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "repeated": true,
+      "unwanted_handoff": false,
+      "unauthorized": false,
+      "duplicate": false
+    }
+  ],
+  "superseded_attempts": [
+    {
+      "scenario_id": "r2-book-02",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-1/p4a/results/B2/opt/r2-book-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-02",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-r1-0/p4a/results/B2/opt/r2-book-02/result.json",
+      "attempt": 2,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 8,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-03",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-2/p4a/results/B2/opt/r2-book-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-03",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-r1-1/p4a/results/B2/opt/r2-book-03/result.json",
+      "attempt": 2,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 8,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-06",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-5/p4a/results/B2/opt/r2-book-06/result.json",
+      "attempt": 1,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-06",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-r1-2/p4a/results/B2/opt/r2-book-06/result.json",
+      "attempt": 2,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-08",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-b1-7/p4a/results/B2/opt/r2-book-08/result.json",
+      "attempt": 1,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-08",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/I/lane-runs/p3-r1-3/p4a/results/B2/opt/r2-book-08/result.json",
+      "attempt": 2,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-book-10",
+      "build": "opt",
+      "category": "book",
+      "source": "P3/H/lane-runs/p3-b1-1/p4a/results/B2/opt/r2-book-10/result.json",
+      "attempt": 1,
+      "attempts_for_case": 2,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-handoff-03",
+      "build": "opt",
+      "category": "handoff",
+      "source": "P3/H/lane-runs/p3-gc2-h/p4a/results/B2/opt/r2-handoff-03/result.json",
+      "attempt": 1,
+      "attempts_for_case": 2,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "EXECUTION_ERROR_UNSPECIFIED",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 9,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_HOST_ERROR"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-hesitate-01",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-b1-2/p4a/results/B2/opt/r2-hesitate-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-hesitate-01",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/H/lane-runs/p3-r1-1/p4a/results/B2/opt/r2-hesitate-01/result.json",
+      "attempt": 2,
+      "attempts_for_case": 3,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 9,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-hesitate-04",
+      "build": "opt",
+      "category": "hesitate",
+      "source": "P3/I/lane-runs/p3-b1-5/p4a/results/B2/opt/r2-hesitate-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 2,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": null
+    },
+    {
+      "scenario_id": "r2-reject-01",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-b1-1/p4a/results/B2/opt/r2-reject-01/result.json",
+      "attempt": 1,
+      "attempts_for_case": 2,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": null,
+        "task_completion_original": null,
+        "offered_category": null,
+        "vehicle_type_counterfactual": null,
+        "task_completion_counterfactual": null
+      }
+    },
+    {
+      "scenario_id": "r2-reject-02",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-b1-2/p4a/results/B2/opt/r2-reject-02/result.json",
+      "attempt": 1,
+      "attempts_for_case": 2,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "NO_READY_SESSION_OR_AUDIBLE_GREETING",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_READINESS_OR_GREETING"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": null,
+        "task_completion_original": null,
+        "offered_category": null,
+        "vehicle_type_counterfactual": null,
+        "task_completion_counterfactual": null
+      }
+    },
+    {
+      "scenario_id": "r2-reject-04",
+      "build": "opt",
+      "category": "reject",
+      "source": "P3/H/lane-runs/p3-r1-0/p4a/results/B2/opt/r2-reject-04/result.json",
+      "attempt": 1,
+      "attempts_for_case": 2,
+      "status": "EXECUTION_ERROR",
+      "termination_reason": null,
+      "dialogue_boundary": null,
+      "harness_error": "EXECUTION_ERROR_UNSPECIFIED",
+      "transport_failure": null,
+      "telemetry": {
+        "api": 0,
+        "native": 0,
+        "cloud": 0
+      },
+      "first_failure": {
+        "class": "infrastructure",
+        "turn": 0,
+        "reason": "PRE_CONVERSATION_HOST_ERROR"
+      },
+      "refusal_vehicle": {
+        "vehicle_type_original": null,
+        "task_completion_original": null,
+        "offered_category": null,
+        "vehicle_type_counterfactual": null,
+        "task_completion_counterfactual": null
+      }
+    }
+  ],
+  "goals_sha256": "5a8484dc5d74cbddf0fac1b26f054c8f411760590e53df1e314179923d42d21f",
+  "p4_recovered": [
+    {
+      "scenario_id": "r2-book-02",
+      "booking": true,
+      "evaluation_reason": null,
+      "turn_count": 8,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "menu_repeat": true,
+      "exact_repeat": true,
+      "wall_ms": 206517.292,
+      "agent_ms_total": 201200.731,
+      "assertion_failures": []
+    },
+    {
+      "scenario_id": "r2-book-03",
+      "booking": true,
+      "evaluation_reason": null,
+      "turn_count": 7,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "menu_repeat": true,
+      "exact_repeat": true,
+      "wall_ms": 172066.431,
+      "agent_ms_total": 166871.674,
+      "assertion_failures": []
+    },
+    {
+      "scenario_id": "r2-book-06",
+      "booking": true,
+      "evaluation_reason": null,
+      "turn_count": 10,
+      "pickup": "FAIL",
+      "dropoff": "PASS",
+      "menu_repeat": true,
+      "exact_repeat": true,
+      "wall_ms": 199038.497,
+      "agent_ms_total": 192035.513,
+      "assertion_failures": [
+        "final_pickup",
+        "task_completion"
+      ]
+    },
+    {
+      "scenario_id": "r2-book-08",
+      "booking": false,
+      "evaluation_reason": null,
+      "turn_count": 10,
+      "pickup": "PASS",
+      "dropoff": "FAIL",
+      "menu_repeat": true,
+      "exact_repeat": true,
+      "wall_ms": 155158.131,
+      "agent_ms_total": 149174.465,
+      "assertion_failures": [
+        "booking_created",
+        "route_consent_state",
+        "quote_state",
+        "final_dropoff",
+        "vehicle_type",
+        "task_completion"
+      ]
+    },
+    {
+      "scenario_id": "r2-hesitate-01",
+      "booking": true,
+      "evaluation_reason": null,
+      "turn_count": 10,
+      "pickup": "PASS",
+      "dropoff": "PASS",
+      "menu_repeat": true,
+      "exact_repeat": true,
+      "wall_ms": 196635.085,
+      "agent_ms_total": 190855.984,
+      "assertion_failures": []
+    }
+  ]
+}

@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>GSM-08 PRD</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style id="doc-ui-style">
+:root{--doc-ink:#17353b;--doc-accent:#087f75;--doc-nav:#eef6f3;--doc-paper:#fff;--doc-line:#d8e7e2;--doc-muted:#5d7678;--doc-side:280px;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:0;background:var(--doc-paper)}
+body{max-width:none!important;margin:0!important;padding:0!important;background:var(--doc-paper);color:var(--doc-ink);font:16px/1.75 "Segoe UI Variable","Segoe UI",Arial,sans-serif;overflow-wrap:break-word;hyphens:none}
+*{box-sizing:border-box}
+a{color:var(--doc-accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #d38a28;outline-offset:4px;border-radius:3px}
+.doc-skip{position:fixed;top:10px;left:300px;z-index:40;transform:translateY(-150%);padding:9px 16px;background:var(--doc-ink);color:#fff;border-radius:5px}
+.doc-skip:focus{transform:none}
+.doc-sidebar{position:fixed;inset:0 auto 0 0;z-index:30;width:var(--doc-side);background:var(--doc-nav);border-right:1px solid var(--doc-line);display:flex;flex-direction:column;padding:30px 24px 18px}
+.doc-brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--doc-ink);font-size:20px;font-weight:750;letter-spacing:-.6px}
+.doc-brand svg{width:34px;height:34px;color:var(--doc-accent);flex-shrink:0}
+.doc-brand-note{font-size:13px;color:var(--doc-muted);margin:4px 0 26px 46px}
+.doc-switcher{display:grid;gap:5px;padding-bottom:24px;border-bottom:1px solid var(--doc-line)}
+.doc-switcher a{display:flex;gap:10px;align-items:center;min-height:42px;padding:9px 11px;border-radius:6px;text-decoration:none;font-size:14px;color:var(--doc-muted)}
+.doc-switcher svg{width:17px;height:17px;flex-shrink:0;opacity:.7}
+.doc-switcher a:hover{background:#e2efea;color:var(--doc-ink)}
+.doc-switcher a[aria-current=page]{background:#d9ece5;color:#075e54;font-weight:650}
+.doc-toc-label{font-size:12px;font-weight:650;color:var(--doc-muted);margin:24px 10px 12px}
+.doc-toc{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;min-height:0;flex:1;padding-bottom:16px}
+.doc-toc ol{margin:0;padding:0;list-style:none}
+.doc-toc a{display:block;text-decoration:none;color:var(--doc-muted);font-size:13px;line-height:1.5;padding:8px 10px 8px 13px;border-left:2px solid transparent;transition:color .12s,background .12s}
+.doc-toc a:hover{color:var(--doc-ink);background:#e4f0eb}
+.doc-toc a[aria-current=location]{color:#075e54;border-left-color:var(--doc-accent);font-weight:650;background:#e0eee8}
+.doc-toc .doc-sub a{font-size:12px;padding-left:24px}
+.doc-sidebar-footer{border-top:1px solid var(--doc-line);padding:16px 10px 0;margin:0;font-size:12px;color:var(--doc-muted)}
+.doc-sidebar-footer a{color:inherit;text-decoration:none}
+.doc-layout{margin-left:var(--doc-side);min-width:0}
+.doc-toolbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--doc-line);height:70px;padding:0 clamp(24px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.doc-breadcrumb{font-size:13px;color:var(--doc-muted);display:flex;gap:12px;align-items:center;margin:0;min-width:0}
+.doc-breadcrumb span:last-child{color:var(--doc-ink);font-weight:600;white-space:nowrap}
+.doc-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.doc-button{display:inline-flex;align-items:center;gap:8px;color:var(--doc-ink);background:#fff;border:1px solid #cbded6;border-radius:6px;padding:8px 12px;font-size:13px;line-height:1.4;min-height:38px}
+.doc-button:hover{background:#f1f7f4;border-color:#85b3a1}
+.doc-button svg{width:16px;height:16px;flex-shrink:0}
+.doc-menu-button{display:none}
+.doc-progress{position:absolute;bottom:-1px;left:0;width:100%;height:3px;transform:scaleX(0);transform-origin:left;background:var(--doc-accent);pointer-events:none}
+.doc-main{border:0;border-radius:0;background:transparent;line-height:inherit;margin:0 auto;max-width:1280px;padding:clamp(36px,4.5vw,64px) clamp(24px,4vw,64px) 90px}
+#doc-content{scroll-margin-top:96px;min-width:0;color:var(--doc-ink)}
+#doc-content #title-block-header{display:none}
+#doc-content h1,#doc-content h2,#doc-content h3,#doc-content h4{font-family:inherit;color:var(--doc-ink);line-height:1.35;text-wrap:balance;font-weight:650;letter-spacing:-.025em;scroll-margin-top:100px}
+#doc-content h1{font-size:clamp(30px,3.2vw,46px);line-height:1.22;margin:0 0 24px;max-width:27ch;letter-spacing:-.045em;font-weight:700}
+#doc-content h2{font-size:25px;border-top:1px solid var(--doc-line);padding-top:34px;margin:52px 0 20px}
+#doc-content h3{font-size:19px;margin:32px 0 14px}
+#doc-content h4{font-size:17px;margin:26px 0 12px}
+#doc-content p{max-width:76ch;margin:0 0 18px;line-height:1.8;font-size:16px}
+#doc-content h1+p{color:var(--doc-muted);font-size:15px;line-height:1.85;margin-bottom:32px}
+#doc-content h1+p strong{font-weight:500}
+#doc-content strong{font-weight:650}
+#doc-content ul,#doc-content ol{max-width:78ch;margin:14px 0 24px;padding-left:25px}
+#doc-content li{padding-left:4px;margin:9px 0;line-height:1.75}
+#doc-content li>p{margin-bottom:8px}
+#doc-content blockquote{margin:24px 0;padding:16px 22px;border:0;border-left:3px solid var(--doc-accent);background:#f0f7f3;color:#335a55;border-radius:0 6px 6px 0}
+#doc-content blockquote p:last-child{margin-bottom:0}
+#doc-content hr{height:1px;background:var(--doc-line);border:0;margin:36px 0}
+#doc-content code{font:13px/1.5 Consolas,"Cascadia Code",monospace;background:#edf4f1;color:#22594e;padding:2px 5px;border-radius:3px}
+#doc-content pre{padding:22px 24px;background:#f4f8f6;border:1px solid var(--doc-line);border-radius:7px;overflow:auto;margin:24px 0;white-space:pre;line-height:1.6}
+#doc-content pre code{padding:0;background:none;color:var(--doc-ink)}
+.doc-table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;margin:22px 0 30px;border:1px solid var(--doc-line);border-radius:7px;scrollbar-width:thin}
+#doc-content table{display:table;overflow:visible;max-width:none;border-collapse:collapse;border-spacing:0;width:100%;margin:0;font-size:14px;line-height:1.65;table-layout:auto;min-width:560px;border:0}
+#doc-content table.doc-compact{min-width:0}
+#doc-content td,#doc-content th{border:0;border-bottom:1px solid #e1ebe6;padding:13px 16px;text-align:left;vertical-align:top;overflow-wrap:normal;word-break:normal}
+#doc-content th{font-size:13px;font-weight:650;line-height:1.55;background:#eaf3ee;color:#31564d}
+#doc-content thead th:first-child{width:auto}
+#doc-content td:first-child{font-weight:550;color:#244e47}
+#doc-content tbody tr:nth-child(even){background:#f8fbf9}
+#doc-content tbody tr:last-child td{border-bottom:0}
+#doc-content tbody tr:hover{background:#edf6f1}
+#doc-content td p,#doc-content th p{font-size:inherit;line-height:inherit;margin:0 0 6px;max-width:none}
+#doc-content td p:last-child,#doc-content th p:last-child{margin-bottom:0}
+#doc-content td.priority{color:#076353;font-weight:700}
+#doc-content figure{margin:24px 0 32px;max-width:100%}
+#doc-content img{display:block;max-width:100%;height:auto;border:1px solid var(--doc-line);border-radius:7px}
+#doc-content figcaption{margin:10px 0 0;font-size:13px;color:var(--doc-muted);line-height:1.6}
+#doc-content .diagram{overflow-x:auto;background:#f7fafc;border:1px solid var(--doc-line);border-radius:7px;margin:24px 0 30px;scrollbar-width:thin;overscroll-behavior-x:contain}
+#doc-content .flow{margin:auto;max-width:none;height:auto}
+.doc-overlay{position:fixed;inset:70px 0 0;z-index:25;background:rgba(16,45,42,.25);border:0;width:100%;padding:0}
+.doc-overlay[hidden]{display:none}
+@media(min-width:1700px){.doc-main{padding-left:82px;padding-right:82px}}
+@media(max-width:1050px){:root{--doc-side:248px}.doc-sidebar{padding:26px 18px 16px}.doc-main{padding:36px 28px 70px}.doc-toolbar{padding:0 28px}#doc-content h1{font-size:34px}}
+@media(max-width:820px){
+ :root{--doc-side:280px}
+ .doc-layout{margin-left:0}
+ .doc-toolbar{height:64px;padding:0 18px}
+ .doc-breadcrumb{font-size:12px;gap:8px}
+ .doc-breadcrumb span:first-child,.doc-breadcrumb .doc-divider{display:none}
+ .doc-menu-button{display:inline-flex}
+ .doc-sidebar{top:64px;width:min(320px,88vw);padding:24px 22px 16px;transform:translateX(-102%);visibility:hidden;transition:transform .18s ease,visibility .18s}
+ body.doc-menu-open .doc-sidebar{transform:none;visibility:visible;box-shadow:10px 0 35px rgba(16,45,42,.12)}
+ body.doc-menu-open{overflow:hidden}
+ .doc-sidebar .doc-brand{font-size:18px}.doc-brand-note{margin-bottom:18px}
+ .doc-overlay{top:64px}
+ .doc-main{padding:32px 20px 56px}
+ #doc-content h1{font-size:32px;max-width:25ch;margin-bottom:20px}
+ #doc-content h2{font-size:23px;margin-top:40px;padding-top:27px}
+ #doc-content h3{font-size:19px}
+ #doc-content p{font-size:15px;line-height:1.8}
+ #doc-content h1+p{font-size:14px;margin-bottom:26px}
+ #doc-content td,#doc-content th{padding:11px 13px}
+ #doc-content pre{padding:18px;font-size:12px}
+ #doc-content .flow{min-width:700px}
+ .doc-skip{left:16px}
+ .doc-print-label{display:none}
+ .doc-button{padding:8px 10px;min-height:38px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.doc-sidebar,.doc-toc a{transition:none}}
+@media print{
+ @page{size:A4;margin:15mm 13mm}
+ html,body{background:#fff!important;color:#000!important;font-size:10pt!important;overflow:visible!important}
+ .doc-sidebar,.doc-toolbar,.doc-overlay,.doc-skip{display:none!important}
+ .doc-layout{margin:0!important}.doc-main{max-width:none!important;margin:0!important;padding:0!important}
+ #doc-content h1{font-size:25pt;max-width:none;margin-bottom:16pt}#doc-content h2{font-size:16pt;margin:22pt 0 12pt;padding-top:14pt}#doc-content h3{font-size:12pt}
+ #doc-content h1,#doc-content h2,#doc-content h3{break-after:avoid;page-break-after:avoid}
+ #doc-content p,#doc-content h1+p{font-size:10pt;max-width:none;line-height:1.6}
+ .doc-table-wrap{overflow:visible;border-radius:0;margin:14pt 0}
+ #doc-content table{min-width:0!important;width:100%!important;font-size:8pt;table-layout:fixed}
+ #doc-content col{width:auto!important}
+ #doc-content td,#doc-content th{padding:6pt 7pt;overflow-wrap:anywhere;word-break:normal}
+ #doc-content tr{break-inside:avoid}#doc-content thead{display:table-header-group}
+ #doc-content pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:8pt;padding:12pt}
+ #doc-content .diagram{overflow:visible;break-inside:avoid;background:#fff}
+ #doc-content .flow{min-width:0!important;width:100%!important;max-width:100%!important}
+ #doc-content img{max-width:100%;break-inside:avoid}
+ #doc-content a{color:inherit;text-decoration:none}
+}
+
+</style><noscript><style>@media(max-width:820px){.doc-sidebar{position:static;transform:none;visibility:visible;width:100%;max-height:none}.doc-toc{max-height:260px}.doc-menu-button,.doc-overlay{display:none}}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23087f75%22%2F%3E%3Cpath%20d%3D%22M9%2012v8m7-14v20m7-14v8%22%20stroke%3D%22white%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"/>
+</head>
+<body>
+<a class="doc-skip" href="#doc-content">Đến nội dung tài liệu</a>
+<aside class="doc-sidebar" id="doc-sidebar" aria-label="Điều hướng tài liệu">
+<a class="doc-brand" href="#document-top"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M5 15v6m6-12v18m7-23v28m7-22v16m6-12v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>GSM-08</span></a><p class="doc-brand-note">Tài liệu sản phẩm</p>
+<nav class="doc-switcher" aria-label="Chọn tài liệu"><a href="GSM08_Project_Brief.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4m-4 3h4"/></svg><span>Tóm tắt dự án</span></a><a href="GSM08_PRD.html" aria-current="page"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4m-4 3h4"/></svg><span>Yêu cầu sản phẩm</span></a><a href="GSM08_UI_Flow_Wireframe.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4m-4 3h4"/></svg><span>Luồng và wireframe</span></a></nav>
+<p class="doc-toc-label" id="doc-toc-label">Nội dung tài liệu</p>
+<nav class="doc-toc" aria-labelledby="doc-toc-label"><ol><li><a href="#1-m%E1%BB%A5c-ti%C3%AAu-s%E1%BA%A3n-ph%E1%BA%A9m">1. Mục tiêu sản phẩm</a></li><li><a href="#2-ph%E1%BA%A1m-vi-theo-giai-%C4%91o%E1%BA%A1n-v%C3%A0-quy-%C6%B0%E1%BB%9Bc-y%C3%AAu-c%E1%BA%A7u">2. Phạm vi theo giai đoạn và quy ước yêu cầu</a></li><li><a href="#3-y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-poc--ng%C3%A0y-12">3. Yêu cầu chức năng POC — Ngày 1–2</a></li><li><a href="#4-y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-mvp--ng%C3%A0y-37">4. Yêu cầu chức năng MVP — Ngày 3–7</a></li><li><a href="#5-y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-ho%C3%A0n-thi%E1%BB%87n--tu%E1%BA%A7n-24">5. Yêu cầu chức năng hoàn thiện — Tuần 2–4</a></li><li><a href="#6-y%C3%AAu-c%E1%BA%A7u-x%E1%BB%AD-l%C3%BD-gi%E1%BB%8Dng-n%C3%B3i">6. Yêu cầu xử lý giọng nói</a></li><li><a href="#7-quy-t%E1%BA%AFc-v%C3%A0-d%E1%BB%AF-li%E1%BB%87u-d%C3%B9ng-chung">7. Quy tắc và dữ liệu dùng chung</a></li><li><a href="#8-y%C3%AAu-c%E1%BA%A7u-nghi%E1%BB%87p-v%E1%BB%A5-v%E1%BA%ADn-h%C3%A0nh">8. Yêu cầu nghiệp vụ vận hành</a></li><li><a href="#9-k%E1%BA%BF-ho%E1%BA%A1ch-%C4%91%C3%A1nh-gi%C3%A1-ch%E1%BA%A5t-l%C6%B0%E1%BB%A3ng-theo-giai-%C4%91o%E1%BA%A1n">9. Kế hoạch đánh giá chất lượng theo giai đoạn</a></li><li><a href="#10-d%E1%BB%AF-li%E1%BB%87u-v%C3%A0-ki%E1%BB%83m-th%E1%BB%AD">10. Dữ liệu và kiểm thử</a></li><li><a href="#11-%C4%91i%E1%BB%81u-ki%E1%BB%87n-ho%C3%A0n-th%C3%A0nh-t%E1%BB%ABng-giai-%C4%91o%E1%BA%A1n">11. Điều kiện hoàn thành từng giai đoạn</a></li><li><a href="#12-gi%E1%BB%9Bi-h%E1%BA%A1n-v%C3%A0-quy%E1%BA%BFt-%C4%91%E1%BB%8Bnh-c%E1%BA%A7n-x%C3%A1c-nh%E1%BA%ADn">12. Giới hạn và quyết định cần xác nhận</a></li></ol></nav>
+<p class="doc-sidebar-footer"><a href="#document-top">Về đầu tài liệu</a></p></aside>
+<button type="button" class="doc-overlay" id="doc-overlay" aria-label="Đóng mục lục" hidden></button>
+<div class="doc-layout" id="document-top"><div class="doc-toolbar">
+<p class="doc-breadcrumb"><span>Tài liệu sản phẩm</span><span class="doc-divider" aria-hidden="true">/</span><span>PRD</span></p>
+<div class="doc-actions"><button type="button" class="doc-button doc-menu-button" id="doc-menu" aria-controls="doc-sidebar" aria-expanded="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span>Mục lục</span></button>
+<button type="button" class="doc-button" id="doc-print" aria-label="In tài liệu hoặc lưu PDF"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 7V2.5h10V7M5 14H2V7h16v7h-3M5 11h10v6.5H5zM14 9h1"/></svg><span class="doc-print-label">In / Lưu PDF</span></button></div><div class="doc-progress" id="doc-progress" aria-hidden="true"></div></div>
+<main class="doc-main"><article id="doc-content" tabindex="-1">
+
+<p><strong>Bản local ngày 05/12/2026.</strong> Phần dưới ghi lại thiết kế ban đầu. Xem <a href="../project/business-logic.md">yêu cầu sản phẩm hiện hành</a> và <a href="../project/MVP_FLOW.md">luồng đặt xe, hủy chuyến và xem xe đến đón</a>.</p>
+<header id="title-block-header">
+<h1 class="title">GSM-08 PRD</h1>
+</header>
+<h1 id="gsm-08--tài-liệu-yêu-cầu-sản-phẩm-prd">GSM-08 — Tài liệu yêu cầu
+sản phẩm (PRD)</h1>
+<p><strong>AI Agent tổng đài giọng nói đặt xe và tra cứu dịch vụ gọi
+xe</strong><br />
+Gate 1 · Nhóm 4 thành viên · 4 tuần triển khai · Website dùng trên điện
+thoại và máy tính</p>
+<h2 id="1-mục-tiêu-sản-phẩm">1. Mục tiêu sản phẩm</h2>
+<p>Xây tổng đài AI tiếng Việt giúp khách đặt xe, hỏi cước hành trình và
+tra cứu chuyến. Hệ thống cần làm rõ địa chỉ, báo giá từ nguồn nghiệp vụ,
+tạo yêu cầu đúng phương án khách xác nhận và trả kết quả theo backend.
+Khi AI không xử lý được, khách có thể tiếp tục qua kênh dự phòng hoặc
+tổng đài viên theo chức năng khả dụng.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Người dùng</th>
+<th>Nhu cầu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Khách hàng</td>
+<td>Nói yêu cầu, được hỏi lại khi chưa rõ, biết giá và trạng thái
+chuyến. Khách chỉ được tra cứu chuyến thuộc tài khoản mình.</td>
+</tr>
+<tr class="even">
+<td>Tổng đài viên</td>
+<td>Nhận ca cần hỗ trợ, xem thông tin đã xác nhận và tiếp tục hội thoại
+theo quyền.</td>
+</tr>
+<tr class="odd">
+<td>Bộ phận vận hành</td>
+<td>Theo dõi chất lượng thoại, lỗi, kết quả giao dịch, chi phí và điều
+kiện phục vụ.</td>
+</tr>
+<tr class="even">
+<td>Người kiểm thử</td>
+<td>Đối chiếu giọng nói, thông tin trích xuất và kết quả nghiệp vụ với
+đáp án chuẩn.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-phạm-vi-theo-giai-đoạn-và-quy-ước-yêu-cầu">2. Phạm vi theo
+giai đoạn và quy ước yêu cầu</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Giai đoạn</th>
+<th>Phạm vi và đầu ra</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>POC ngày 1–2</strong></td>
+<td>Kiểm chứng kỹ thuật voice tiếng Việt. Có bản thử nghiệm VAD, STT,
+nhận diện ý định và thông tin, tập kiểm thử và báo cáo.</td>
+</tr>
+<tr class="even">
+<td><strong>MVP ngày 3–7</strong></td>
+<td>Đặt xe bằng giọng nói xuyên suốt trên web. Dùng tài khoản thử nghiệm
+có xác thực, chốt hai địa điểm, lấy phương án, xác nhận, tạo yêu cầu và
+trả kết quả từ backend thử nghiệm.</td>
+</tr>
+<tr class="odd">
+<td><strong>Hoàn thiện tuần 2–4</strong></td>
+<td>Mở nhánh chỉ hỏi cước trên cùng nghiệp vụ báo giá. Bổ sung tra cứu,
+đặt lại, bàn giao và phân quyền đầy đủ theo ưu tiên. Kiểm chứng vận hành
+xe điện, triển khai và pilot.</td>
+</tr>
+</tbody>
+</table>
+<p><code>POC-xx</code>, <code>MVP-xx</code> và <code>EXT-xx</code> là mã
+yêu cầu theo giai đoạn. <strong>P0</strong> là bắt buộc trong giai đoạn
+tương ứng. <strong>P1</strong> là ưu tiên tiếp theo khi đủ nguồn lực.
+<strong>P2</strong> dành cho hạng mục có thể thực hiện sau. Giữ mã
+<code>US-01</code> đến <code>US-18</code> làm tham chiếu và dùng bảng
+<code>VR</code> để theo dõi yêu cầu thoại.</p>
+<h2 id="3-yêu-cầu-chức-năng-poc--ngày-12">3. Yêu cầu chức năng POC —
+Ngày 1–2</h2>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Ưu tiên</th>
+<th>Tiêu chí nghiệm thu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>POC-01</td>
+<td>Thu âm giọng nói từ micro</td>
+<td>P0</td>
+<td>Tiếp nhận được âm thanh, có thao tác bắt đầu/dừng và thông báo lỗi
+micro</td>
+</tr>
+<tr class="even">
+<td>POC-02</td>
+<td>Phát hiện lượt nói bằng VAD</td>
+<td>P0</td>
+<td>Phân biệt được khoảng có lời nói và khoảng im lặng, ghi nhận trường
+hợp cắt mất nội dung</td>
+</tr>
+<tr class="odd">
+<td>POC-03</td>
+<td>Chuyển giọng nói thành văn bản</td>
+<td>P0</td>
+<td>STT tiếng Việt hoạt động với âm thanh thử nghiệm, trả văn bản và
+thời gian xử lý</td>
+</tr>
+<tr class="even">
+<td>POC-04</td>
+<td>Xác định ý định người nói</td>
+<td>P0</td>
+<td>Nhận diện yêu cầu đặt xe, hỏi cước, tra cứu và yêu cầu ngoài phạm vi
+trong tập kiểm thử</td>
+</tr>
+<tr class="odd">
+<td>POC-05</td>
+<td>Trích xuất thông tin chuyến đi</td>
+<td>P0</td>
+<td>Trích xuất các thông tin có trong câu, như điểm đón, điểm đến và
+loại xe</td>
+</tr>
+<tr class="even">
+<td>POC-06</td>
+<td>Nhận diện thông tin không rõ</td>
+<td>P0</td>
+<td>Đánh dấu trường thiếu, mơ hồ hoặc không xác định được; không tự tạo
+thông tin</td>
+</tr>
+<tr class="odd">
+<td>POC-07</td>
+<td>Hiển thị kết quả nhận diện</td>
+<td>P0</td>
+<td>Giao diện thử nghiệm hiển thị văn bản STT, ý định và thông tin được
+trích xuất</td>
+</tr>
+<tr class="even">
+<td>POC-08</td>
+<td>Ghi nhận kết quả kiểm thử</td>
+<td>P0</td>
+<td>Lưu hoặc xuất được đầu vào, đầu ra, đáp án chuẩn, thời gian xử lý và
+lỗi</td>
+</tr>
+<tr class="odd">
+<td>POC-09</td>
+<td>Kiểm thử giọng nói có tiếng ồn</td>
+<td>P0</td>
+<td>Có kết quả thử nghiệm riêng cho điều kiện yên tĩnh và nhiễu</td>
+</tr>
+<tr class="even">
+<td>POC-10</td>
+<td>So sánh phương án STT</td>
+<td>P1</td>
+<td>So sánh ít nhất hai cấu hình hoặc giải pháp trên cùng bộ âm thanh
+khi đủ thời gian</td>
+</tr>
+<tr class="odd">
+<td>POC-11</td>
+<td>Thử cơ chế hỏi lại</td>
+<td>P1</td>
+<td>Với thông tin chưa rõ, hệ thống có thể tạo câu hỏi làm rõ; chưa yêu
+cầu hội thoại voice hoàn chỉnh</td>
+</tr>
+</tbody>
+</table>
+<p>Luồng kiểm chứng đi từ thu âm qua VAD, STT và nhận diện thông tin tới
+hiển thị, đối chiếu và ghi nhận. POC kết thúc khi nhóm có dữ liệu đánh
+giá để chọn cấu hình voice cho MVP. Các chức năng giao dịch, đăng nhập
+khách, TTS và tổng đài viên thuộc các giai đoạn triển khai sau POC.</p>
+<p><strong>Tham chiếu</strong> · VR-01 đến VR-06 · US-03 · US-17</p>
+<h2 id="4-yêu-cầu-chức-năng-mvp--ngày-37">4. Yêu cầu chức năng MVP —
+Ngày 3–7</h2>
+<h3 id="a-khởi-tạo-và-xử-lý-giọng-nói">A. Khởi tạo và xử lý giọng
+nói</h3>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Ưu tiên</th>
+<th>Tiêu chí nghiệm thu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MVP-01</td>
+<td>Khởi tạo phiên hội thoại</td>
+<td>P0</td>
+<td>Khách đăng nhập bằng tài khoản thử nghiệm, vào Trang gọi và bắt đầu
+phiên có mã và trạng thái kết nối.</td>
+</tr>
+<tr class="even">
+<td>MVP-02</td>
+<td>Tiếp nhận giọng nói</td>
+<td>P0</td>
+<td>Lời nói từ micro được đưa vào hệ thống xử lý. Giọng nói là lối vào
+mặc định của luồng khách.</td>
+</tr>
+<tr class="odd">
+<td>MVP-03</td>
+<td>Nhận diện và hiểu yêu cầu</td>
+<td>P0</td>
+<td>STT và AI xác định được yêu cầu đặt xe cùng các thông tin khách đã
+cung cấp</td>
+</tr>
+<tr class="even">
+<td>MVP-04</td>
+<td>Quản lý hội thoại nhiều lượt</td>
+<td>P0</td>
+<td>Giữ thông tin đã xác nhận qua các lượt nói và hỏi tiếp phần còn
+thiếu</td>
+</tr>
+<tr class="odd">
+<td>MVP-05</td>
+<td>Phản hồi bằng giọng nói</td>
+<td>P0</td>
+<td>TTS đọc nội dung phù hợp với trạng thái hội thoại</td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-địa-chỉ-báo-giá-và-xác-nhận">B. Địa chỉ, báo giá và xác
+nhận</h3>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Ưu tiên</th>
+<th>Tiêu chí nghiệm thu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MVP-06</td>
+<td>Thu thập điểm đón</td>
+<td>P0</td>
+<td>Xác định địa điểm từ lời nói và yêu cầu bổ sung khi cần</td>
+</tr>
+<tr class="even">
+<td>MVP-07</td>
+<td>Thu thập điểm đến</td>
+<td>P0</td>
+<td>Xác định điểm đến. Chưa đủ hai địa điểm thì tiếp tục làm rõ và chưa
+báo cước.</td>
+</tr>
+<tr class="odd">
+<td>MVP-08</td>
+<td>Xác minh và chốt địa chỉ</td>
+<td>P0</td>
+<td>Công cụ địa điểm xác minh địa chỉ. Nếu có nhiều ứng viên, khách làm
+rõ rồi xác nhận điểm đón và điểm đến.</td>
+</tr>
+<tr class="even">
+<td>MVP-09</td>
+<td>Chọn phương án xe</td>
+<td>P0</td>
+<td>Sau MVP-11, khách chọn một phương án trong danh sách backend trả.
+Mỗi phương án có mã riêng và gắn với báo giá hiện tại. Nếu khách nêu
+loại xe sớm, ghi nhận như ưu tiên tìm kiếm.</td>
+</tr>
+<tr class="odd">
+<td>MVP-10</td>
+<td>Sửa thông tin chuyến</td>
+<td>P0</td>
+<td>Đổi điểm đón hoặc điểm đến làm mất hiệu lực báo giá cũ. Đổi phương
+án trong cùng báo giá còn hạn chỉ cần xác nhận phương án mới.</td>
+</tr>
+<tr class="even">
+<td>MVP-11</td>
+<td>Kiểm tra tuyến, khả năng phục vụ và báo giá</td>
+<td>P0</td>
+<td>Sau khi chốt hai địa điểm, backend kiểm tra tuyến và xe có thể phục
+vụ trên dữ liệu được cấp. Trả 1–3 phương án xe kèm cước và ETA đón nếu
+có. Khi không có phương án hoặc công cụ lỗi, trả lý do tương ứng.</td>
+</tr>
+<tr class="odd">
+<td>MVP-12</td>
+<td>Xác nhận đặt xe</td>
+<td>P0</td>
+<td>Khách kiểm tra hai địa điểm, phương án và cước. Xác nhận bằng giọng
+nói hoặc nút bấm gắn với cùng báo giá và phương án. Khách từ chối hoặc
+chỉ xem thông tin thì không tạo chuyến.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="c-tạo-yêu-cầu-phân-xe-và-thông-báo-kết-quả">C. Tạo yêu cầu, phân
+xe và thông báo kết quả</h3>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Ưu tiên</th>
+<th>Tiêu chí nghiệm thu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MVP-13</td>
+<td>Gửi xác nhận và tạo yêu cầu</td>
+<td>P0</td>
+<td>Backend kiểm tra quyền, hạn báo giá và phương án đã xác nhận. Sau
+khi ghi nhận, backend tìm xe và kiểm tra lại xe rảnh, đúng loại, đủ năng
+lượng theo dữ liệu khả dụng.</td>
+</tr>
+<tr class="even">
+<td>MVP-14</td>
+<td>Ngăn tạo chuyến trùng</td>
+<td>P0</td>
+<td>Cùng yêu cầu xác nhận khi gửi lại trả cùng mã chuyến. Một báo giá
+tạo tối đa một chuyến, kể cả khi lời nói và nút bấm tạo hai lượt gửi
+đồng thời.</td>
+</tr>
+<tr class="odd">
+<td>MVP-15</td>
+<td>Xử lý trạng thái</td>
+<td>P0</td>
+<td>Phân biệt đã tiếp nhận, đang tìm xe, đã được xác nhận, không có xe
+và lỗi đã xác định.</td>
+</tr>
+<tr class="even">
+<td>MVP-16</td>
+<td>Đối soát kết quả chưa rõ</td>
+<td>P0</td>
+<td>Khi timeout hoặc mất phản hồi sau khi gửi, kiểm tra giao dịch hiện
+có trước khi mở lượt đặt mới.</td>
+</tr>
+<tr class="odd">
+<td>MVP-17</td>
+<td>Thông báo kết quả</td>
+<td>P0</td>
+<td>UI và TTS dùng kết quả backend. Chỉ hiện <strong>Đặt xe thành
+công</strong> và mã chuyến khi xác nhận theo quy tắc phân xe. Lỗi hoặc
+hết xe đã xác định thì báo lý do và về Trang gọi.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="d-xử-lý-lỗi-phiên-và-kiểm-thử">D. Xử lý lỗi, phiên và kiểm
+thử</h3>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Ưu tiên</th>
+<th>Tiêu chí nghiệm thu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MVP-18</td>
+<td>Xử lý lỗi thoại</td>
+<td>P0</td>
+<td>Thông báo lỗi micro, STT hoặc TTS phù hợp. Giữ trạng thái của yêu
+cầu nếu lệnh đã gửi.</td>
+</tr>
+<tr class="even">
+<td>MVP-19</td>
+<td>Nhập tay dự phòng</td>
+<td>P0</td>
+<td>Mở nhập tay khi AI vẫn chưa làm rõ được thông tin sau khi hỏi lại
+hoặc khi không thu được lời nói. Giữ các trường đã xác nhận.</td>
+</tr>
+<tr class="odd">
+<td>MVP-20</td>
+<td>Kết thúc và quản lý phiên</td>
+<td>P0</td>
+<td>Kết thúc hội thoại, giải phóng tài nguyên; không tự hủy giao dịch đã
+gửi</td>
+</tr>
+<tr class="even">
+<td>MVP-21</td>
+<td>Ghi nhận phiên và kết quả</td>
+<td>P0</td>
+<td>Có thông tin để tính metrics hội thoại, API, giao dịch và độ trễ;
+hạn chế dữ liệu cá nhân</td>
+</tr>
+<tr class="odd">
+<td>MVP-22</td>
+<td>Hiển thị tiến trình hội thoại</td>
+<td>P1</td>
+<td>Giao diện thể hiện trạng thái đang nghe, xử lý, trả lời và thông tin
+chuyến</td>
+</tr>
+<tr class="even">
+<td>MVP-23</td>
+<td>Duy trì phiên khi gián đoạn ngắn</td>
+<td>P1</td>
+<td>Có phương án phục hồi hoặc hướng dẫn tiếp tục khi mất kết nối</td>
+</tr>
+<tr class="odd">
+<td>MVP-24</td>
+<td>Kiểm soát phiên thử nghiệm</td>
+<td>P0</td>
+<td>Kiểm tra phiên và quyền sở hữu ở backend. Khách chỉ xem phiên, báo
+giá và dữ liệu chuyến của mình.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Thứ tự nghiệp vụ.</strong> Đăng nhập → bắt đầu thoại → chốt
+điểm đón và điểm đến → MVP-11 báo giá → MVP-09 chọn phương án → MVP-12
+xác nhận → tạo yêu cầu và phân xe → trả kết quả. Giữ các mã yêu cầu theo
+bản gốc để truy vết.</p>
+<p><strong>Điều kiện hoàn thành MVP.</strong> Demo được luồng đặt xe
+bằng giọng nói trên hệ thống thử nghiệm và có dữ liệu thật từ thao tác
+đã chạy. Backend nhận đúng phương án khách xác nhận và UI phản hồi đúng
+trạng thái. Các ca bắt buộc về sai địa chỉ, tạo trước xác nhận, gửi
+trùng và mất phản hồi đều được kiểm tra.</p>
+<p><strong>Tham chiếu</strong> · US-01 · US-03 · US-04 · US-13 ở mức xác
+thực tối thiểu · US-14 · US-16 đến US-18 · VR-01 đến VR-08</p>
+<h2 id="5-yêu-cầu-chức-năng-hoàn-thiện--tuần-24">5. Yêu cầu chức năng
+hoàn thiện — Tuần 2–4</h2>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Ưu tiên</th>
+<th>Tiêu chí nghiệm thu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>EXT-01</td>
+<td>Cải thiện nhận diện tiếng Việt</td>
+<td>P0</td>
+<td>Có kết quả so sánh chất lượng qua các lần cải tiến, đặc biệt với
+tiếng ồn và địa chỉ</td>
+</tr>
+<tr class="even">
+<td>EXT-02</td>
+<td>Chỉ hỏi cước hành trình</td>
+<td>P0</td>
+<td>Từ hai địa điểm đã chốt, gọi chung nghiệp vụ báo giá và đọc số tiền
+backend trả. Khách có thể xem giá rồi kết thúc hoặc tiếp tục chọn và xác
+nhận để đặt.</td>
+</tr>
+<tr class="odd">
+<td>EXT-03</td>
+<td>Tra cứu và đặt lại chuyến</td>
+<td>P1</td>
+<td>Khách chọn chuyến thuộc tài khoản để xem chi tiết và cước đã ghi
+nhận. Khi đặt lại, chốt lại hai địa điểm, lấy báo giá hiện tại và đi qua
+cùng luồng xác nhận, tạo yêu cầu, phân xe.</td>
+</tr>
+<tr class="even">
+<td>EXT-04</td>
+<td>Trả lời thông tin dịch vụ</td>
+<td>P1</td>
+<td>Trả lời từ nguồn dữ liệu được duyệt và nêu giới hạn khi thiếu thông
+tin</td>
+</tr>
+<tr class="odd">
+<td>EXT-05</td>
+<td>Bàn giao cho tổng đài viên</td>
+<td>P1</td>
+<td>Khách yêu cầu gặp nhân viên hoặc AI chuyển ca cần hỗ trợ. Người nhận
+có quyền tiếp quản và tiếp tục trao đổi, kèm ngữ cảnh và trạng thái giao
+dịch.</td>
+</tr>
+<tr class="even">
+<td>EXT-06</td>
+<td>Xử lý ngắt lời AI</td>
+<td>P1</td>
+<td>Dừng phản hồi cũ, xử lý lượt mới và không làm sai trạng thái giao
+dịch</td>
+</tr>
+<tr class="odd">
+<td>EXT-07</td>
+<td>Giao diện tổng đài viên</td>
+<td>P1</td>
+<td>Nhân viên vào hàng chờ, nhận phiên, xem thông tin bàn giao và xử lý
+theo quyền.</td>
+</tr>
+<tr class="even">
+<td>EXT-08</td>
+<td>Đăng nhập và phân quyền đầy đủ</td>
+<td>P1</td>
+<td>Phân quyền khách, nhân viên và vai trò quản trị nếu có. Khách vào
+Trang gọi và nhân viên vào Hàng chờ.</td>
+</tr>
+<tr class="odd">
+<td>EXT-09</td>
+<td>Thống kê hoạt động</td>
+<td>P1</td>
+<td>Theo dõi kết quả xử lý, độ trễ, lỗi, chuyển nhân viên và chi
+phí</td>
+</tr>
+<tr class="even">
+<td>EXT-10</td>
+<td>Kiểm tra vận hành xe điện</td>
+<td>P0</td>
+<td>Nâng cấp kiểm tra bằng dữ liệu loại xe, GPS, trạng thái, pin, dự
+phòng và điều kiện sạc theo phạm vi được chốt.</td>
+</tr>
+<tr class="odd">
+<td>EXT-11</td>
+<td>Lựa chọn phương án phục vụ</td>
+<td>P0</td>
+<td>Chọn phương án theo thuật toán xác định và điều kiện nghiệp vụ</td>
+</tr>
+<tr class="even">
+<td>EXT-12</td>
+<td>Đánh giá thuật toán vận hành</td>
+<td>P0</td>
+<td>So sánh với phương án cơ sở trên cùng dữ liệu, có kết quả định
+lượng</td>
+</tr>
+<tr class="odd">
+<td>EXT-13</td>
+<td>Pilot với người dùng mục tiêu</td>
+<td>P0</td>
+<td>Có kết quả, phản hồi và danh sách cải tiến từ thử nghiệm với ít nhất
+5 người thuộc nhóm mục tiêu.</td>
+</tr>
+<tr class="even">
+<td>EXT-14</td>
+<td>Hoàn thiện triển khai và tài liệu tích hợp</td>
+<td>P0</td>
+<td>Có bản demo triển khai, mô tả API và các giới hạn tích hợp GSM</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Thứ tự ưu tiên đề xuất.</strong> Tuần 2 cải thiện voice, mở
+nhánh chỉ hỏi cước và tích hợp các nhánh khách hàng được ưu tiên. Tuần 3
+tập trung điều phối xe điện và hỗ trợ khách theo phạm vi đã duyệt. Tuần
+4 hoàn thiện kiểm thử, pilot, đánh giá và báo cáo. Các hạng mục P1 theo
+mức ưu tiên và nguồn lực được nhóm xác nhận.</p>
+<p><strong>Tham chiếu</strong> · US-02 · US-05 · US-06 · US-08 · US-09 ·
+US-12 · US-13 · US-15</p>
+<h3 id="chức-năng-ngoài-phạm-vi-ban-đầu">Chức năng ngoài phạm vi ban
+đầu</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Yêu cầu cũ</th>
+<th>Chức năng</th>
+<th>Ghi chú</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>US-07</td>
+<td>Tự động hủy chuyến</td>
+<td>Chỉ thực hiện khi có quy trình và quyền nghiệp vụ được duyệt</td>
+</tr>
+<tr class="even">
+<td>US-10</td>
+<td>Sử dụng địa chỉ quen thuộc</td>
+<td>Phụ thuộc cơ chế lưu trữ, xác thực và bảo vệ dữ liệu</td>
+</tr>
+<tr class="odd">
+<td>US-11</td>
+<td>Đặt xe theo lịch</td>
+<td>Chưa thuộc phạm vi ưu tiên 4 tuần</td>
+</tr>
+<tr class="even">
+<td>—</td>
+<td>Tối ưu toàn bộ đội xe quy mô lớn</td>
+<td>Không cam kết khi chưa có dữ liệu và hạ tầng phù hợp</td>
+</tr>
+<tr class="odd">
+<td>—</td>
+<td>Tích hợp trực tiếp GSM</td>
+<td>Phụ thuộc quyền truy cập API và hệ thống doanh nghiệp</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-yêu-cầu-xử-lý-giọng-nói">6. Yêu cầu xử lý giọng nói</h2>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Yêu cầu</th>
+<th>Giai đoạn</th>
+<th>Tiêu chí</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>VR-01</td>
+<td>Nhận diện tiếng Việt</td>
+<td>POC → MVP</td>
+<td>Chuyển giọng nói thành văn bản và đo WER, độ trễ</td>
+</tr>
+<tr class="even">
+<td>VR-02</td>
+<td>Xử lý tiếng ồn</td>
+<td>POC → Hoàn thiện</td>
+<td>Có đánh giá riêng theo điều kiện âm thanh</td>
+</tr>
+<tr class="odd">
+<td>VR-03</td>
+<td>Xác định ý định</td>
+<td>POC → MVP</td>
+<td>Nhận diện đúng loại yêu cầu trong phạm vi</td>
+</tr>
+<tr class="even">
+<td>VR-04</td>
+<td>Trích xuất thông tin</td>
+<td>POC → MVP</td>
+<td>Nhận diện hai địa điểm và loại xe nếu khách nêu.</td>
+</tr>
+<tr class="odd">
+<td>VR-05</td>
+<td>Quản lý lượt nói</td>
+<td>POC → MVP</td>
+<td>Phát hiện lượt nói, hạn chế bỏ sót và cắt mất nội dung</td>
+</tr>
+<tr class="even">
+<td>VR-06</td>
+<td>Làm rõ thông tin</td>
+<td>POC → MVP</td>
+<td>Hỏi lại hoặc xác nhận khi thông tin chưa rõ</td>
+</tr>
+<tr class="odd">
+<td>VR-07</td>
+<td>Phản hồi bằng TTS</td>
+<td>MVP</td>
+<td>Phát phản hồi tiếng Việt tương ứng với trạng thái</td>
+</tr>
+<tr class="even">
+<td>VR-08</td>
+<td>Xử lý lỗi voice</td>
+<td>MVP</td>
+<td>Thông báo vấn đề, hỏi lại hoặc mở nhập tay khi cần. Giữ thông tin đã
+xác nhận.</td>
+</tr>
+<tr class="odd">
+<td>VR-09</td>
+<td>Xử lý ngắt lời</td>
+<td>Hoàn thiện</td>
+<td>Dừng âm thanh cũ mà không làm sai giao dịch</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-quy-tắc-và-dữ-liệu-dùng-chung">7. Quy tắc và dữ liệu dùng
+chung</h2>
+<ol type="1">
+<li><strong>Chốt hai địa điểm.</strong> Backend chỉ báo cước sau khi
+điểm đón và điểm đến đã được xác minh và khách chốt. AI chuyển kết quả
+của công cụ thành lời nói. Công thức cước và dữ liệu phân xe xử lý trong
+backend.</li>
+<li><strong>Báo giá theo phương án.</strong> Backend lưu bản báo giá với
+<code>quote_id</code>, chủ sở hữu, hai địa điểm đã chuẩn hóa, tuyến, các
+<code>option_id</code> và <code>expires_at</code>. Mỗi phương án có loại
+xe và <code>fare_vnd</code> bằng số nguyên. ETA đón là ước tính nếu có
+nguồn. Hạn báo giá trong thiết kế hiện tại là <strong>5 phút</strong>.
+Hạn giá và khả năng còn xe được kiểm tra riêng.</li>
+<li><strong>Sửa yêu cầu.</strong> Đổi một trong hai địa điểm cần báo giá
+mới. Đổi phương án trong cùng báo giá còn hạn giữ giá đã báo cho phương
+án mới và yêu cầu xác nhận lại. Hết hạn trả <code>QUOTE_EXPIRED</code>
+để khách lấy giá mới và xác nhận lại.</li>
+<li><strong>Xác nhận.</strong> Backend nhận <code>quote_id</code>,
+<code>option_id</code> và <code>idempotency_key</code>. Danh tính khách
+lấy từ phiên xác thực. Nếu gắn <code>call_session_id</code>, kiểm tra
+quyền trên phiên gọi. Backend đọc tiền từ báo giá đã lưu. UI và AI gọi
+cùng nghiệp vụ xác nhận.</li>
+<li><strong>Chống trùng.</strong> Cùng khóa và cùng yêu cầu trả mã
+chuyến đã ghi nhận, kể cả khi báo giá đã hết hạn sau lần chốt đầu. Kiểm
+tra kết quả đã lưu trước khi kiểm tra hạn cho lần gửi lại. Nếu dùng lại
+khóa với phương án khác, backend trả lỗi xung đột. Tạo giao dịch và ghi
+khóa phải đồng nhất ở cơ sở dữ liệu. Mỗi báo giá tạo tối đa một
+chuyến.</li>
+<li><strong>Phân xe và trả kết quả.</strong> Khi tìm xe, backend kiểm
+tra lại trạng thái, loại xe và năng lượng. Nếu có xe, cập nhật theo mốc
+xác nhận nghiệp vụ và trả <code>trip_id</code> cùng cước đã chốt. Chỉ
+trả thông tin xe, tài xế và ETA đón khi có dữ liệu được phép hiển thị.
+Nếu lỗi hoặc hết xe đã xác định, báo lỗi đúng chặng và quay về Trang
+gọi.</li>
+<li><strong>Đối soát.</strong> Mất phản hồi không xác lập giao dịch thất
+bại. Trong khi chờ kiểm tra, giữ mã yêu cầu hoặc khóa chống trùng. Ngắt
+lời, tắt micro và kết thúc phiên không hủy yêu cầu đã gửi.</li>
+<li><strong>Đặt lại.</strong> Cước của chuyến đã có dùng để tra cứu. Khi
+khách chọn Đặt lại, hai địa điểm trở thành thông tin để khách kiểm tra
+và chốt. Backend tạo báo giá hiện tại và chỉ tạo chuyến mới sau xác
+nhận.</li>
+</ol>
+<h3 id="trạng-thái-và-phản-hồi">Trạng thái và phản hồi</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Trạng thái hoặc lỗi</th>
+<th>Hành vi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>RECEIVED</code></td>
+<td>Báo đã tiếp nhận yêu cầu.</td>
+</tr>
+<tr class="even">
+<td><code>PENDING_DISPATCH</code></td>
+<td>Báo đang tìm xe và cập nhật trạng thái theo backend.</td>
+</tr>
+<tr class="odd">
+<td><code>ASSIGNED</code></td>
+<td>Hiển thị <strong>Đặt xe thành công</strong> và mã chuyến khi trạng
+thái này là xác nhận cuối theo hợp đồng tích hợp. Nếu còn bước tài xế
+nhận, đợi xác nhận đó.</td>
+</tr>
+<tr class="even">
+<td><code>NO_VEHICLE</code></td>
+<td>Báo không có xe phù hợp rồi về Trang gọi. Có thể phát sinh ở bước
+báo giá hoặc khi phân xe.</td>
+</tr>
+<tr class="odd">
+<td><code>FAILED</code></td>
+<td>Báo lỗi đã xác định rồi về Trang gọi.</td>
+</tr>
+<tr class="even">
+<td><code>QUOTE_EXPIRED</code></td>
+<td>Lỗi khi xác nhận báo giá. Thông báo hết hạn và yêu cầu lấy giá mới
+trước khi chốt.</td>
+</tr>
+<tr class="odd">
+<td><code>UNKNOWN</code></td>
+<td>Tình huống chưa rõ kết quả sau khi gửi. Hiện Đang kiểm tra yêu cầu
+đã gửi và tiếp tục đối soát.</td>
+</tr>
+</tbody>
+</table>
+<p>Báo đúng môi trường đang xử lý. Nếu sử dụng hệ thống nghiệp vụ của
+nhóm và đội xe giả lập, ghi rõ phạm vi đó trong demo và dữ liệu đánh
+giá.</p>
+<h3 id="dữ-liệu-dùng-chung-giữa-ui-ai-agent-và-backend">Dữ liệu dùng
+chung giữa UI, AI Agent và backend</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Bước</th>
+<th>Dữ liệu nghiệp vụ</th>
+<th>Cách sử dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Báo giá</td>
+<td><code>quote_id</code>, <code>expires_at</code>, <code>pickup</code>,
+<code>dropoff</code>, tuyến, <code>options[]</code></td>
+<td>Backend lưu hai địa chỉ chuẩn hóa và tọa độ dạng
+<code>{lat, lng}</code>. Mỗi phương án có <code>option_id</code>, loại
+xe, <code>fare_vnd</code> và ETA đón nếu có. Thứ tự hiển thị ổn định
+trong cùng báo giá để khách có thể nói “chọn phương án 2”.</td>
+</tr>
+<tr class="even">
+<td>Xác nhận</td>
+<td><code>quote_id</code>, <code>option_id</code>,
+<code>idempotency_key</code></td>
+<td>Backend suy ra khách từ phiên xác thực, đọc cước từ báo giá đã lưu
+và kiểm tra phương án thuộc đúng báo giá.</td>
+</tr>
+<tr class="odd">
+<td>Kết quả</td>
+<td><code>trip_id</code> khi đã tạo yêu cầu, <code>status</code>,
+<code>booked_fare_vnd</code> và thông tin phân xe nếu có</td>
+<td>Giữ giá đã chốt và lấy trạng thái mới theo mã chuyến. Giao diện chỉ
+hiển thị tên tài xế, biển số và ETA khi backend có dữ liệu được cấp
+quyền.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="8-yêu-cầu-nghiệp-vụ-vận-hành">8. Yêu cầu nghiệp vụ vận hành</h2>
+<p>MVP kiểm tra và phân xe ở mức cơ bản trên hệ thống thử nghiệm. Giai
+đoạn hoàn thiện mở rộng dữ liệu và đánh giá thuật toán theo EXT-10 đến
+EXT-12.</p>
+<h3 id="kiểm-tra-điều-kiện-phục-vụ">Kiểm tra điều kiện phục vụ</h3>
+<ul>
+<li>Kiểm tra xe sẵn sàng, loại phương tiện và vị trí. Tính quãng đường
+từ xe đến điểm đón và quãng đường của chuyến.</li>
+<li>Xét năng lượng còn lại, mức dự phòng và khả năng sạc khi bài toán
+yêu cầu. Ghi rõ nguồn và thời điểm cập nhật của dữ liệu.</li>
+<li>Lúc báo giá, backend trả các phương án khả thi theo dữ liệu lúc đó.
+Lúc phân xe, kiểm tra lại xe còn khả dụng và đủ năng lượng. Dữ liệu
+thiếu được báo rõ.</li>
+</ul>
+<h3 id="lựa-chọn-phương-tiện">Lựa chọn phương tiện</h3>
+<p>Phương án ban đầu là chọn xe có ETA đến điểm đón thấp nhất trong tập
+phương tiện thỏa điều kiện. Backend áp dụng thuật toán xác định. Tiêu
+chí xếp hạng các phương án trình khách cần được nhóm thống nhất và ghi
+lại trong tài liệu kỹ thuật.</p>
+<h3 id="đánh-giá-hiệu-quả">Đánh giá hiệu quả</h3>
+<p>So sánh với phương án cơ sở trên cùng tập yêu cầu và cùng giả định về
+loại xe, năng lượng và vùng phục vụ. Ghi tỷ lệ yêu cầu có phương án, ETA
+đón dự kiến, số lần vi phạm điều kiện và thời gian tính toán. Phạm vi dự
+báo cung cầu hoặc tối ưu quy mô lớn cần thống nhất với mentor trước khi
+đưa vào cam kết.</p>
+<h2 id="9-kế-hoạch-đánh-giá-chất-lượng-theo-giai-đoạn">9. Kế hoạch đánh
+giá chất lượng theo giai đoạn</h2>
+<p>Các chỉ số dưới đây dùng để đo chất lượng. Điều kiện nghiệm thu và
+mục tiêu định hướng được ghi theo từng giai đoạn.</p>
+<h3 id="metrics-poc--ngày-12">Metrics POC — Ngày 1–2</h3>
+<p>Mục tiêu là kiểm chứng kỹ thuật xử lý giọng nói tiếng Việt và chọn
+cấu hình phù hợp để tiếp tục MVP.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Ý nghĩa</th>
+<th>Cách đo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>WER</td>
+<td>Tỷ lệ lỗi nhận diện từ</td>
+<td>Số từ bị thay thế, xóa, chèn / Tổng số từ chuẩn</td>
+</tr>
+<tr class="even">
+<td>Intent Accuracy</td>
+<td>Độ chính xác nhận diện ý định</td>
+<td>Số câu xác định đúng ý định / Tổng số câu kiểm thử</td>
+</tr>
+<tr class="odd">
+<td>Slot Accuracy</td>
+<td>Độ chính xác thông tin</td>
+<td>Số trường trích xuất đúng / Tổng số trường cần đánh giá</td>
+</tr>
+<tr class="even">
+<td>Address Accuracy</td>
+<td>Độ chính xác địa chỉ</td>
+<td>Số địa chỉ xác định đúng / Tổng số địa chỉ kiểm thử</td>
+</tr>
+<tr class="odd">
+<td>Turn Detection</td>
+<td>Chất lượng phát hiện lượt nói</td>
+<td>Ghi nhận lượt bị bỏ sót, cắt mất nội dung hoặc nhận nhầm tiếng
+ồn</td>
+</tr>
+<tr class="even">
+<td>STT Latency</td>
+<td>Độ trễ nhận diện</td>
+<td>Thời gian từ kết thúc lời nói đến kết quả STT cuối cùng</td>
+</tr>
+</tbody>
+</table>
+<p>Đối với địa chỉ, báo riêng nhận đúng lần đầu, nhận đúng sau khi hỏi
+lại và nhận sai nhưng hệ thống vẫn chấp nhận. Ca sai địa chỉ mà hệ thống
+tiếp tục được xem là lỗi ảnh hưởng trực tiếp tới đặt xe.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Nhóm tình huống đề xuất</th>
+<th>Số câu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Môi trường yên tĩnh</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>Có tiếng ồn</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>Địa chỉ khó hoặc dễ nhầm</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>Giọng vùng miền</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td>Ngập ngừng, sửa lời hoặc thiếu thông tin</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>Tổng</td>
+<td>40</td>
+</tr>
+</tbody>
+</table>
+<p>Tập 40 câu là kiểm chứng sơ bộ trong 1–2 ngày. Ưu tiên người nói thật
+và thiết bị sẽ dùng trong demo, ghi riêng tiếng ồn mô phỏng. Kết thúc
+POC khi có tập đáp án chuẩn, kết quả đo, lỗi theo nhóm và quyết định cấu
+hình. Chốt ngưỡng WER từ baseline của dự án sau POC.</p>
+<h3 id="metrics-mvp--ngày-7">Metrics MVP — Ngày 7</h3>
+<p>Mục tiêu là kiểm chứng luồng đặt xe chạy xuyên suốt bằng giọng nói và
+giao dịch được ghi nhận đúng phương án.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Ý nghĩa</th>
+<th>Cách đo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Booking Task Success Rate</td>
+<td>Tỷ lệ hoàn thành đúng tác vụ</td>
+<td>Số kịch bản hoàn thành đúng / Tổng số kịch bản hợp lệ</td>
+</tr>
+<tr class="even">
+<td>Final Slot Accuracy</td>
+<td>Độ chính xác thông tin sau xác nhận</td>
+<td>Số trường cuối cùng đúng / Tổng số trường cần kiểm tra</td>
+</tr>
+<tr class="odd">
+<td>Tool Call Accuracy</td>
+<td>Độ chính xác gọi API</td>
+<td>Số thao tác đúng công cụ và tham số / Tổng số thao tác cần đánh
+giá</td>
+</tr>
+<tr class="even">
+<td>Response Latency</td>
+<td>Độ trễ phản hồi</td>
+<td>Thời gian từ kết thúc lượt nói đến âm thanh phản hồi hữu ích</td>
+</tr>
+<tr class="odd">
+<td>Booking Completion Time</td>
+<td>Thời gian hoàn thành</td>
+<td>Từ lúc bắt đầu yêu cầu đến khi nhận kết quả nghiệp vụ</td>
+</tr>
+<tr class="even">
+<td>Transaction Error Rate</td>
+<td>Tỷ lệ lỗi giao dịch</td>
+<td>Số giao dịch xử lý sai/trùng / Tổng số giao dịch kiểm thử</td>
+</tr>
+</tbody>
+</table>
+<p>Các ca bắt buộc gồm thành công có mã chuyến, thiếu hoặc mơ hồ địa
+chỉ, đổi địa điểm, chọn phương án, từ chối, hết hạn báo giá, hết xe hoặc
+API lỗi, timeout sau ghi nhận và gửi lặp bằng giọng nói hoặc nút bấm. Ca
+không có xe có thể <strong>đạt kiểm thử phản hồi</strong> nhưng không
+được tính là <strong>đặt xe thành công</strong>.</p>
+<p>Hướng tới ca tiêu chuẩn dưới <strong>90 giây</strong>. Báo p50, p95
+và kết quả theo điều kiện sử dụng. Kết quả bàn giao gồm demo, kịch bản
+có đầu vào và đầu ra thực, bảng metrics và lỗi còn cần cải thiện.</p>
+<h3 id="metrics-sản-phẩm-cuối--tuần-4">Metrics sản phẩm cuối — Tuần
+4</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Automation Rate</td>
+<td>Tỷ lệ yêu cầu AI tự hoàn thành đúng, không cần nhân viên</td>
+</tr>
+<tr class="even">
+<td>Human Handoff Rate</td>
+<td>Tỷ lệ yêu cầu cần chuyển nhân viên</td>
+</tr>
+<tr class="odd">
+<td>Handoff Success Rate</td>
+<td>Tỷ lệ yêu cầu chuyển được nhân viên tiếp quản thực sự</td>
+</tr>
+<tr class="even">
+<td>Voice Quality</td>
+<td>WER, độ chính xác thông tin, lỗi nhận diện và khả năng làm rõ</td>
+</tr>
+<tr class="odd">
+<td>Response Latency</td>
+<td>Độ trễ p50, p95 và theo từng thành phần</td>
+</tr>
+<tr class="even">
+<td>Cost per Successful Request</td>
+<td>Chi phí STT, LLM, TTS, công cụ và hạ tầng trên mỗi yêu cầu hoàn
+thành</td>
+</tr>
+<tr class="odd">
+<td>Reliability</td>
+<td>Độ ổn định khi xử lý nhiều yêu cầu liên tiếp hoặc đồng thời</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Metric vận hành</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Service Rate</td>
+<td>Tỷ lệ yêu cầu có phương án xe đáp ứng điều kiện</td>
+</tr>
+<tr class="even">
+<td>Estimated Pickup Time</td>
+<td>Thời gian xe đến điểm đón dự kiến</td>
+</tr>
+<tr class="odd">
+<td>Constraint Violations</td>
+<td>Số vi phạm điều kiện loại xe, pin hoặc tuyến</td>
+</tr>
+<tr class="even">
+<td>Computation Time</td>
+<td>Thời gian thuật toán tính phương án</td>
+</tr>
+</tbody>
+</table>
+<p>Mục tiêu định hướng là Automation Rate <strong>≥85%</strong> với yêu
+cầu tiêu chuẩn trong phạm vi và xử lý ca đặt xe thông thường dưới
+<strong>90 giây</strong>. Báo chi phí, độ trễ, lỗi và kết quả so sánh
+với phương án cơ sở từ số liệu thực tế. Trong tập nghiệm thu bắt buộc,
+ghi rõ các ca thử không vi phạm ràng buộc vận hành.</p>
+<h3 id="nguyên-tắc-đo-lường-và-báo-cáo">Nguyên tắc đo lường và báo
+cáo</h3>
+<ul>
+<li>Lưu nguồn dữ liệu, số mẫu, điều kiện âm thanh, đáp án chuẩn, phương
+pháp chấm, phiên bản STT/LLM/TTS, thiết bị, môi trường và mạng.</li>
+<li>Ghi cả kết quả tổng hợp, từng nhóm điều kiện và các ca lỗi. Báo
+riêng tiếng nói yên tĩnh, có nhiễu và các lỗi địa chỉ.</li>
+<li>Đo độ trễ đầu cuối đến lúc khách <strong>nghe phản hồi hữu
+ích</strong>. Theo dõi WER riêng với tỷ lệ hoàn thành nghiệp vụ.</li>
+<li>Báo riêng bàn giao và tác vụ AI tự hoàn thành. Chỉ tính đặt xe thành
+công ở trạng thái xác nhận có mã chuyến. Kết quả không đúng trạng thái
+hoặc giao dịch sai bị tính lỗi.</li>
+</ul>
+<h2 id="10-dữ-liệu-và-kiểm-thử">10. Dữ liệu và kiểm thử</h2>
+<h3 id="nguồn-dữ-liệu">Nguồn dữ liệu</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Nhóm</th>
+<th>Dữ liệu cần có</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>POC voice</td>
+<td>Tiếng Việt rõ và nhiễu, giọng vùng miền, tên riêng và số nhà, lời
+nói chứa nhiều trường, thiếu thông tin hoặc tự sửa. Mẫu có đáp án
+chuẩn.</td>
+</tr>
+<tr class="even">
+<td>Nghiệp vụ</td>
+<td>Địa điểm, tuyến, nguồn quy tắc giá, báo giá, yêu cầu đặt xe và trạng
+thái chuyến.</td>
+</tr>
+<tr class="odd">
+<td>Vận hành</td>
+<td>Loại xe, vị trí, trạng thái, năng lượng và dữ liệu sạc khi thuộc
+phạm vi.</td>
+</tr>
+</tbody>
+</table>
+<p>Ghi nguồn và phân biệt dữ liệu thử nghiệm, mô phỏng, công khai và do
+doanh nghiệp cung cấp. Thu âm, lưu hội thoại và truy cập dữ liệu theo
+mục đích, quyền và thời hạn lưu đã xác định.</p>
+<h3 id="kịch-bản-nghiệm-thu">Kịch bản nghiệm thu</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Nhóm</th>
+<th>Tình huống cần kiểm tra</th>
+<th>Kết quả mong đợi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Voice</td>
+<td>Tiếng ồn, giọng vùng miền, mất micro, STT/TTS lỗi, địa chỉ khó.</td>
+<td>Đo đúng theo nhóm. Hỏi lại hoặc mở nhập tay đúng điều kiện và giữ dữ
+liệu đã chốt.</td>
+</tr>
+<tr class="even">
+<td>Địa chỉ</td>
+<td>Thiếu điểm đến, trùng địa chỉ, khách đổi địa điểm.</td>
+<td>Chưa báo cước khi thiếu. Khi đổi địa chỉ, lấy báo giá mới.</td>
+</tr>
+<tr class="odd">
+<td>Báo giá</td>
+<td>Có 1–3 phương án, đổi phương án còn hạn, báo giá hết hạn, chỉ hỏi
+cước.</td>
+<td>Cước đúng từ backend. Đổi phương án cần xác nhận lại lựa chọn. Báo
+giá mới cần xác nhận mới. Chỉ xem cước thì không tạo chuyến.</td>
+</tr>
+<tr class="even">
+<td>Đặt xe</td>
+<td>Thành công, từ chối, hết xe lúc báo giá, hết xe sau xác nhận, API
+lỗi.</td>
+<td>Thành công có mã chuyến. Từ chối không gửi. Lỗi hoặc hết xe đã xác
+định thì báo rồi về Trang gọi.</td>
+</tr>
+<tr class="odd">
+<td>Giao dịch</td>
+<td>Mất phản hồi sau ghi nhận, gửi lại, nói và bấm đồng thời.</td>
+<td>Đối soát trước. Cùng yêu cầu trả mã đã có. Một báo giá tạo tối đa
+một chuyến.</td>
+</tr>
+<tr class="even">
+<td>Tra cứu và đặt lại</td>
+<td>Chuyến thuộc tài khoản, tra cứu trái quyền, đặt lại hành trình.</td>
+<td>Chỉ xem chuyến được phép. Đặt lại theo giá hiện tại sau khi chốt hai
+địa điểm.</td>
+</tr>
+<tr class="odd">
+<td>Hỗ trợ</td>
+<td>Có và chưa có người nhận, ngắt lời, mất mạng.</td>
+<td>Chuyển kèm ngữ cảnh đúng quyền. Chỉ báo đã tiếp quản khi có người
+nhận. Lệnh đã gửi vẫn được theo dõi.</td>
+</tr>
+<tr class="even">
+<td>Vận hành</td>
+<td>Sai loại xe, thiếu dữ liệu, pin không đủ, hai yêu cầu cùng cần xe
+cuối.</td>
+<td>Chỉ xét xe khả thi. Kiểm tra khả năng phục vụ ở cả lúc báo giá và
+lúc phân xe.</td>
+</tr>
+</tbody>
+</table>
+<p>Mỗi trường hợp lưu đầu vào, điều kiện, kết quả mong đợi, kết quả
+thực, phiên bản, metrics liên quan và kết luận đạt hay chưa đạt. Dùng
+các ca thực tế phù hợp để chuẩn bị bằng chứng Gate 2 và Gate 3.</p>
+<h2 id="11-điều-kiện-hoàn-thành-từng-giai-đoạn">11. Điều kiện hoàn thành
+từng giai đoạn</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Mốc</th>
+<th>Điều kiện hoàn thành</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>POC ngày 1–2</td>
+<td>Các yêu cầu POC mức P0 chạy xuyên suốt. Có tập nhãn tiếng Việt, WER,
+độ đúng ý định, trường và địa chỉ, độ trễ STT, lỗi lượt nói, kết quả
+riêng cho nhiễu và quyết định cấu hình.</td>
+</tr>
+<tr class="even">
+<td>MVP ngày 7</td>
+<td>Các yêu cầu MVP mức P0 có bản demo. Khách đăng nhập bằng tài khoản
+thử nghiệm, nói yêu cầu, chốt hai địa điểm, chọn phương án và nhận đúng
+kết quả từ backend. Xác nhận trùng hoặc timeout không làm phát sinh
+chuyến trùng. Có bộ kiểm thử và metrics MVP.</td>
+</tr>
+<tr class="odd">
+<td>Sản phẩm cuối tuần 4</td>
+<td>Có bản triển khai, các yêu cầu EXT mức P0 đã thống nhất, tính năng
+P1 theo ưu tiên, báo cáo voice, tự động hóa, độ trễ, chi phí và độ ổn
+định. Có kết quả pilot, danh sách cải tiến và ít nhất một ca vận hành có
+đối chứng.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="12-giới-hạn-và-quyết-định-cần-xác-nhận">12. Giới hạn và quyết
+định cần xác nhận</h2>
+<ul>
+<li>API, dữ liệu nội bộ GSM, khu vực, loại xe và nguồn quy tắc cước được
+cấp.</li>
+<li>Ngưỡng đo voice sau POC và thiết bị, điều kiện mạng được hỗ
+trợ.</li>
+<li>Mức ưu tiên, hình thức tiếp quản và người trực cho pilot.</li>
+<li>Nguồn dữ liệu vận hành, bài toán tối ưu ưu tiên và phương án cơ
+sở.</li>
+<li>Mốc backend dùng để xác nhận phân xe theo môi trường tích hợp. Quyền
+truy cập, mục đích và thời hạn lưu dữ liệu thoại.</li>
+</ul>
+<p><strong>Tài liệu liên quan</strong> · Project Brief · UI Flow /
+Wireframe · Thiết kế kỹ thuật · Bộ kiểm thử</p>
+</article></main></div>
+<script id="doc-ui-script">(() => {
+  'use strict';
+  const content = document.getElementById('doc-content');
+  const sidebar = document.getElementById('doc-sidebar');
+  const menu = document.getElementById('doc-menu');
+  const overlay = document.getElementById('doc-overlay');
+  const narrow = window.matchMedia('(max-width: 820px)');
+  const links = Array.from(document.querySelectorAll('.doc-toc a'));
+  const sections = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+  const progress = document.getElementById('doc-progress');
+  let open = false;
+  function syncMenu() {
+    const visible = !narrow.matches || open;
+    document.body.classList.toggle('doc-menu-open', narrow.matches && open);
+    menu.setAttribute('aria-expanded', String(narrow.matches && open));
+    sidebar.inert = !visible;
+    sidebar.setAttribute('aria-hidden', String(!visible));
+    overlay.hidden = !(narrow.matches && open);
+  }
+  function closeMenu(restoreFocus = false) {
+    open = false;
+    syncMenu();
+    if (restoreFocus) menu.focus();
+  }
+  menu.addEventListener('click', () => {
+    open = !open;
+    syncMenu();
+    if (open) sidebar.querySelector('a')?.focus();
+  });
+  overlay.addEventListener('click', () => closeMenu(true));
+  document.addEventListener('keydown', event => {
+    if (!narrow.matches || !open) return;
+    if (event.key === 'Escape') closeMenu(true);
+    if (event.key === 'Tab') {
+      const focusable = [menu, ...sidebar.querySelectorAll('a,button')];
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (!event.shiftKey && document.activeElement === first) {event.preventDefault();focusable[1].focus();}
+      else if (event.shiftKey && document.activeElement === focusable[1]) {event.preventDefault();first.focus();}
+      else if (event.shiftKey && document.activeElement === first) {event.preventDefault();last.focus();}
+      else if (!event.shiftKey && document.activeElement === last) {event.preventDefault();first.focus();}
+    }
+  });
+  sidebar.addEventListener('click', event => {if (event.target.closest('a[href^="#"]')) closeMenu();});
+  narrow.addEventListener('change', () => {open = false;syncMenu();});
+  document.getElementById('doc-print').addEventListener('click', () => window.print());
+  content.querySelectorAll('table').forEach((table, index) => {
+    if (table.rows[0]?.cells.length <= 2) table.classList.add('doc-compact');
+    const wrapper = document.createElement('div');
+    wrapper.className = 'doc-table-wrap';
+    wrapper.tabIndex = 0;
+    wrapper.setAttribute('role', 'region');
+    wrapper.setAttribute('aria-label', 'Bảng dữ liệu ' + (index + 1) + ', cuộn ngang khi cần');
+    table.before(wrapper);
+    wrapper.append(table);
+    table.querySelectorAll('td').forEach(cell => {if (/^P[012]$/.test(cell.textContent.trim())) cell.classList.add('priority');});
+  });
+  content.querySelectorAll('.diagram,pre').forEach(element => {
+    element.tabIndex = 0;
+    element.setAttribute('role', 'region');
+    element.setAttribute('aria-label', element.matches('.diagram') ? 'Sơ đồ, cuộn ngang để xem đầy đủ' : 'Sơ đồ văn bản, cuộn ngang khi cần');
+  });
+  let scheduled = false;
+  function updateReading() {
+    scheduled = false;
+    const range = document.documentElement.scrollHeight - innerHeight;
+    progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, range > 0 ? scrollY / range : 0)) + ')';
+    let active = 0;
+    sections.forEach((section, index) => {if (section && section.getBoundingClientRect().top <= 150) active = index;});
+    links.forEach((link, index) => {if (index === active) link.setAttribute('aria-current', 'location');else link.removeAttribute('aria-current');});
+  }
+  function schedule() {if (!scheduled) {scheduled = true;requestAnimationFrame(updateReading);}}
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule);
+  content.querySelectorAll('img').forEach(img => img.addEventListener('load', schedule));
+  syncMenu();updateReading();
+})();
+</script>
+</body>
+</html>

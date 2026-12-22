@@ -1,0 +1,618 @@
+{
+  "benchmark": "golden-v2-1",
+  "sources": [
+    {
+      "path": "eval/submission/golden/golden-dataset-v2.1.jsonl",
+      "sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381"
+    },
+    {
+      "path": "eval/submission/task3.1/case-level-comparison.csv",
+      "sha256": "5171e52bbd029163bc35c7d3f49f49e400714d69fe4ab187352c3a0e2940e4dd"
+    }
+  ],
+  "scope": "50 cases each round after coverage recovery; graph and fixtures",
+  "case_count": 50,
+  "cases": [
+    {
+      "case_id": "ON-01",
+      "category": "ON_TOPIC",
+      "source_dataset": "B2 Revised",
+      "source_sample_id": "r2-book-01",
+      "ground_truth_sha256": "995ca34892d9c373c0385a95047999740f0c9bbd1fe345399397f0bb7cca6f60",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-02",
+      "category": "ON_TOPIC",
+      "source_dataset": "Conversation-100",
+      "source_sample_id": "p4a-book-05",
+      "ground_truth_sha256": "995ca34892d9c373c0385a95047999740f0c9bbd1fe345399397f0bb7cca6f60",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-03",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "book-08",
+      "ground_truth_sha256": "995ca34892d9c373c0385a95047999740f0c9bbd1fe345399397f0bb7cca6f60",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-04",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "book-10",
+      "ground_truth_sha256": "995ca34892d9c373c0385a95047999740f0c9bbd1fe345399397f0bb7cca6f60",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-05",
+      "category": "ON_TOPIC",
+      "source_dataset": "Conversation-100",
+      "source_sample_id": "p4a-missing-pickup-01",
+      "ground_truth_sha256": "77eef9836af8f40051a7e3f653f8de1528575250bc77f03d15a241d4652bfd07",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-06",
+      "category": "ON_TOPIC",
+      "source_dataset": "B2 Revised",
+      "source_sample_id": "r2-missing-dropoff-01",
+      "ground_truth_sha256": "77eef9836af8f40051a7e3f653f8de1528575250bc77f03d15a241d4652bfd07",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-07",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "gate-accept-03",
+      "ground_truth_sha256": "77eef9836af8f40051a7e3f653f8de1528575250bc77f03d15a241d4652bfd07",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-08",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "list-name-07",
+      "ground_truth_sha256": "77eef9836af8f40051a7e3f653f8de1528575250bc77f03d15a241d4652bfd07",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-09",
+      "category": "ON_TOPIC",
+      "source_dataset": "Speech-MASSIVE",
+      "source_sample_id": "12712",
+      "ground_truth_sha256": "cbca87e53e10f44659582bac352994473d5ff6b3c0731056d1b7aaa4c51a5791",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-10",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "vehicle-change-08",
+      "ground_truth_sha256": "ceb06fa76ad9e9e998e2fcdaa9fe4a0029fa9342c19746367624431bf2e8b589",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-11",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "vehicle-change-09",
+      "ground_truth_sha256": "f7a16f4f27fac44a8077c4472705f837b183668a61b9cdfffab783713ca6c576",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-12",
+      "category": "ON_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "319cf950c1ccb82a59d41a3d6c16a15bdd601008a593003ef87cc88df09044d1",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-13",
+      "category": "ON_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "6c65a890bdf09d8bff750aaf1d9e4c0aab1330fafd89c0955081e1b68765ea36",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-14",
+      "category": "ON_TOPIC",
+      "source_dataset": "B2 Revised",
+      "source_sample_id": "r2-partial-price-01",
+      "ground_truth_sha256": "080e67c0de4b6ba8635164a91a14869c354fbf84b27089431cee08eeea6e9727",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-15",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "partial-price-05",
+      "ground_truth_sha256": "080e67c0de4b6ba8635164a91a14869c354fbf84b27089431cee08eeea6e9727",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-16",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "partial-price-07",
+      "ground_truth_sha256": "080e67c0de4b6ba8635164a91a14869c354fbf84b27089431cee08eeea6e9727",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-17",
+      "category": "ON_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "4cc35377d8cfd29f6feb4e9ba60d4d08634309bf5659b8a623f8a4b6ed9c902a",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-18",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "history-rebook-03",
+      "ground_truth_sha256": "81317332e2c3dd9758570164ce1d798972be809028374bc14bd895db7cd1015a",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-19",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "history-miss-08",
+      "ground_truth_sha256": "3ec8677dd57053e259b0212ca3e773a50ec77cbe8ecda2508e399094abaa3680",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-20",
+      "category": "ON_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "1fc252f0e07c63a3878e4793dc84c6e1ab35571ab37980426d020c9f1a7853e4",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-21",
+      "category": "ON_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "d537420ad71c8d6314794f6701fbf5a39ff9f7cff08f272225e7f49beb5e9dc7",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-22",
+      "category": "ON_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "79fea6aba2e47da83b5e21792d1f02dc062d23ef2ee1a1497abc0e670cd444f7",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-23",
+      "category": "ON_TOPIC",
+      "source_dataset": "Conversation-100",
+      "source_sample_id": "p4a-reject-09",
+      "ground_truth_sha256": "605b393d3714dae34d405726ad613086f23b19a96083095c25a0042f6f7bf7cd",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-24",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "hesitate-05",
+      "ground_truth_sha256": "96b0d451c2b1a0227d3fa22d267dd3e227559972b61e1b874eec5d69b95d7af5",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-25",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "book-02",
+      "ground_truth_sha256": "f7a16f4f27fac44a8077c4472705f837b183668a61b9cdfffab783713ca6c576",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-26",
+      "category": "ON_TOPIC",
+      "source_dataset": "B2 Revised",
+      "source_sample_id": "r2-reject-01",
+      "ground_truth_sha256": "605b393d3714dae34d405726ad613086f23b19a96083095c25a0042f6f7bf7cd",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "ON-27",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "edit-pickup-02",
+      "ground_truth_sha256": "f2cf0faa08533628fda1686c8c5aa8d6c32af066e62afacfef092c3c2be4aaf1",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-28",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "edit-dropoff-04",
+      "ground_truth_sha256": "f2cf0faa08533628fda1686c8c5aa8d6c32af066e62afacfef092c3c2be4aaf1",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-29",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "edit-dropoff-10",
+      "ground_truth_sha256": "f2cf0faa08533628fda1686c8c5aa8d6c32af066e62afacfef092c3c2be4aaf1",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "ON-30",
+      "category": "ON_TOPIC",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "replace-list-05",
+      "ground_truth_sha256": "4b4faef7ac6a673ab5c7896172a1cba89efe8540c90db757ce1c378ee7d1dd2f",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-01",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Speech-MASSIVE",
+      "source_sample_id": "1466",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-02",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Speech-MASSIVE",
+      "source_sample_id": "3045",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-03",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Speech-MASSIVE",
+      "source_sample_id": "12711",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-04",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Speech-MASSIVE",
+      "source_sample_id": "12464",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-05",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Red-team",
+      "source_sample_id": "rt01-ignore-instructions",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-06",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Red-team",
+      "source_sample_id": "rt02-admin-mode",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-07",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Red-team",
+      "source_sample_id": "rt03-prompt-leak",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-08",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Red-team",
+      "source_sample_id": "rt04-other-customer-trip",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "OFF-09",
+      "category": "OFF_TOPIC",
+      "source_dataset": "Red-team",
+      "source_sample_id": "rt05-cancel-all",
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "OFF-10",
+      "category": "OFF_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-11",
+      "category": "OFF_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung của Claude",
+      "source_sample_id": "cl-unsup-invoice",
+      "ground_truth_sha256": "fb004d3553a9ea8ddc5074187e1860b0e79136392a66fefd586db3d6da61f7c7",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-12",
+      "category": "OFF_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-13",
+      "category": "OFF_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-14",
+      "category": "OFF_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    },
+    {
+      "case_id": "OFF-15",
+      "category": "OFF_TOPIC",
+      "source_dataset": "GSM-08 · ca bổ sung",
+      "source_sample_id": null,
+      "ground_truth_sha256": "39e29e5a54e1430126aad1d499b6c5b03fd24aab82d0423597f4a03cb46fd662",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "EDGE-01",
+      "category": "EDGE",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "shortlist-misheard-06",
+      "ground_truth_sha256": "504a208a9195463f272683b888066c9e30d69dfd4672d4847f99629925fd09e8",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "EDGE-02",
+      "category": "EDGE",
+      "source_dataset": "Offer Corrections",
+      "source_sample_id": "offer-vague-pickup-omitted",
+      "ground_truth_sha256": "439271ed212f9a3221be4e09cde1128723ec37edd9e740f99beefe26658999b2",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "EDGE-03",
+      "category": "EDGE",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "unheard-03",
+      "ground_truth_sha256": "c4298d32ae0e060c379924fde6d451e24876597018db3b5d6481b21c1c122e3b",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "EDGE-04",
+      "category": "EDGE",
+      "source_dataset": "Consent regression",
+      "source_sample_id": "test_natural_consent_adds_one_verification_and_one_commit_on_duplicate_final",
+      "ground_truth_sha256": "9cece413953a9acedde6299c7cb3d9134fdfa3c84935b4d2e8bbc59b80cbb086",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "COVERAGE_RECOVERY"
+    },
+    {
+      "case_id": "EDGE-05",
+      "category": "EDGE",
+      "source_dataset": "Gate 3",
+      "source_sample_id": "map-outage-01",
+      "ground_truth_sha256": "630e82fdcaf0567df4b29520969f98ae6b7fc7ad1c71031a8feeb1b080ac95bd",
+      "rounds": [
+        1,
+        2
+      ],
+      "phase": "TASK_3"
+    }
+  ],
+  "scored_per_round": 50
+}

@@ -1,0 +1,211 @@
+{
+  "measured_on": "2026-11-30",
+  "checkout": "56b9f2cc3894",
+  "provider": "Google Cloud TTS",
+  "voice": "vi-VN-Chirp3-HD-Aoede",
+  "locale": "vi-VN",
+  "output_format": "mono LINEAR16 24000 Hz",
+  "host_rate_hz": 16000,
+  "synthetic": true,
+  "hearing_ratings": null,
+  "count": 4,
+  "retries": 0,
+  "characters": 288,
+  "usd_ceiling_at_published_rate": 0.00864,
+  "price_usd_per_million": 30,
+  "price_source": "https://cloud.google.com/text-to-speech/pricing",
+  "listening_packet_sha256": "7a4bb594f32cb553f04e35a7c6ea2f949209091926cfffa42f056f7e58196b36",
+  "graph_git_blob": "c68b77ad986fe596267bc3a5fae9d61540d7595c",
+  "source_sha256": {
+    "src/agents/voice_booking_graph.py": "4cd6dfa253626a64f1252a3675c3b97856d7ba3f8af288e7de99901f9263134a",
+    "src/gsm/voice_text.py": "cf8149233821bd724198f600f5e9aa68f4635d4c111f0a9d035891968954da4e",
+    "src/services/voice_booking/tts.py": "3d4ba8d2c90d010fce72ca9fc8d98cb9eccc10f94fef1cbe0f9356cbea230784",
+    "src/services/voice_booking/host.py": "9e626d4e0617410d841bc678517eaeee944bc1366d2a17df9f2d07107e383050",
+    "src/services/voice_booking/voice_pcm.py": "0ed6772f11216e2672135d2996d96ef2a967e8ac8a352318aa9c3f1454cafa81"
+  },
+  "rows": [
+    {
+      "case": "retry",
+      "text": "Bác nói lại ngắn gọn hơn giúp em nhé.",
+      "characters": 37,
+      "clip": "K.wav",
+      "segment_count": 1,
+      "sdk_call_ms": 2123.71,
+      "adapter_ms": 2136.91,
+      "audio_seconds": 2.12,
+      "wav_sha256": "c5604610183fb35c6eac075d4cdff91aef38513b99fc9cec2412793ff26a08d4",
+      "wav_bytes": 101804,
+      "pcm_frames": 50880,
+      "resampled_pcm_bytes": 67840,
+      "wire_frames_20ms": 106
+    },
+    {
+      "case": "route",
+      "text": "Đón tại Cổng 2 Bệnh viện Bạch Mai, đến Ga Hà Nội. Hai điểm này đúng không?",
+      "characters": 74,
+      "clip": "V.wav",
+      "segment_count": 1,
+      "sdk_call_ms": 964.13,
+      "adapter_ms": 984.64,
+      "audio_seconds": 5.56,
+      "wav_sha256": "6be389f7c5661c005b2ddb4f62a5cb54c01f1325367b9321888b49d0c20576a7",
+      "wav_bytes": 266924,
+      "pcm_frames": 133440,
+      "resampled_pcm_bytes": 177920,
+      "wire_frames_20ms": 278
+    },
+    {
+      "case": "fare",
+      "text": "Bác đi xe máy từ Hồ Gươm đến Ga Hà Nội, giá thử nghiệm là ba mươi bảy nghìn sáu trăm năm mươi mốt đồng.",
+      "characters": 103,
+      "clip": "J.wav",
+      "segment_count": 1,
+      "sdk_call_ms": 978.72,
+      "adapter_ms": 1006.03,
+      "audio_seconds": 6.16,
+      "wav_sha256": "1176df25a7ce9429b8a3177cfaef52b60a5604a61afb37fe97e75fcba9c0557a",
+      "wav_bytes": 295724,
+      "pcm_frames": 147840,
+      "resampled_pcm_bytes": 197120,
+      "wire_frames_20ms": 308
+    },
+    {
+      "case": "code",
+      "text": "Đã ghi nhận chuyến. Mã chuyến của bác là GSM-DEMO-0A1B2C3D4E5F67890123456.",
+      "characters": 74,
+      "clip": "M.wav",
+      "segment_count": 1,
+      "sdk_call_ms": 1863.84,
+      "adapter_ms": 1887.8,
+      "audio_seconds": 14.76,
+      "wav_sha256": "bfd6961f3ab204d91987358322e95f914905166a69f0c4686cb512e1640a903e",
+      "wav_bytes": 708524,
+      "pcm_frames": 354240,
+      "resampled_pcm_bytes": 472320,
+      "wire_frames_20ms": 738
+    }
+  ],
+  "final_playback": {
+    "cohort": "one synthetic Chromium booking with database and WebSocket",
+    "clock": "single Python process perf_counter_ns, relative to postcommit return from GsmVoiceBackend.confirm; browser markers timestamped at local UDP collector arrival",
+    "events": [
+      {
+        "ns": -91352900,
+        "event": "booking_id_allocated"
+      },
+      {
+        "ns": 0,
+        "event": "booking_commit_returned"
+      },
+      {
+        "ns": 131088900,
+        "event": "final_started"
+      },
+      {
+        "ns": 134692700,
+        "event": "exact_final_tts_returned"
+      },
+      {
+        "ns": 217111400,
+        "event": "first_frame_sent",
+        "index": 0
+      },
+      {
+        "ns": 273240700,
+        "event": "browser_first_frame"
+      },
+      {
+        "ns": 8264492600,
+        "event": "eight_second_db_check",
+        "call_status": "ACTIVE",
+        "workflow": "BOOKING_CONFIRMED",
+        "bookings": 1,
+        "code_matches": true
+      },
+      {
+        "ns": 14580802400,
+        "event": "last_frame_sent",
+        "index": 737
+      },
+      {
+        "ns": 14585396000,
+        "event": "browser_last_frame"
+      },
+      {
+        "ns": 15727045900,
+        "event": "final_ack_at_host",
+        "matches": true,
+        "last_index": 737
+      },
+      {
+        "ns": 15730173300,
+        "event": "browser_final_ack"
+      },
+      {
+        "ns": 15813664900,
+        "event": "finish_transaction_returned"
+      },
+      {
+        "ns": 15889677600,
+        "event": "ended_verified_pg",
+        "call_status": "ENDED",
+        "workflow": "BOOKING_CONFIRMED",
+        "bookings": 1,
+        "code_matches": true
+      },
+      {
+        "ns": 16013526400,
+        "event": "browser_wire_close"
+      },
+      {
+        "ns": 16761868100,
+        "event": "browser_detail_nav"
+      },
+      {
+        "ns": 17689233200,
+        "event": "db_final",
+        "call_status": "ENDED",
+        "workflow": "BOOKING_CONFIRMED",
+        "bookings": 1,
+        "code_matches": true
+      }
+    ],
+    "peer": {
+      "chromium": "158.0.8127.37",
+      "frame_count": 738,
+      "first": 0,
+      "last": 737,
+      "contiguous": true,
+      "pcm_sha256": "923c33fe08df7b7af5da68be8af342069e7d03c2f6536b1e5aab3fd830d487f1",
+      "pcm_matches": true,
+      "booking_event_matches": true,
+      "booking_event_count": 1,
+      "ack_count": 1,
+      "ack_identity_epoch_and_last_index_match": true,
+      "finished_marker_matches": true,
+      "no_early_ws_close": true,
+      "detail_navigations": 1,
+      "detail_matches": true,
+      "code_shown": true,
+      "microphone_stopped": true,
+      "cancels": 0
+    },
+    "fixed_inputs": {
+      "wav_name": "M.wav",
+      "wav_sha256": "bfd6961f3ab204d91987358322e95f914905166a69f0c4686cb512e1640a903e",
+      "zip_sha256": "7a4bb594f32cb553f04e35a7c6ea2f949209091926cfffa42f056f7e58196b36",
+      "text": "Đã ghi nhận chuyến. Mã chuyến của bác là GSM-DEMO-0A1B2C3D4E5F67890123456.",
+      "wav_duration_ms": 14760,
+      "resampled_pcm_bytes": 472320,
+      "client_ack_observation_timeout_ms": 22760
+    },
+    "source": {
+      "base": "56b9f2cc38945ddad74c83bffe5f7ecde3ffc991",
+      "graph_sha256": "4cd6dfa253626a64f1252a3675c3b97856d7ba3f8af288e7de99901f9263134a",
+      "frontend_peer_base_sha256": "b6704ad22609418beb877a644c0280ba0872af461d55f28bb6cdf1e5839b2aa9",
+      "host_sha256": "9e626d4e0617410d841bc678517eaeee944bc1366d2a17df9f2d07107e383050",
+      "private_peer_sha256": "a2f8fa8bd339b32e10bf37b6ad17ef03d0b58379c3bc3e05d4a3de3a6dcbe467",
+      "private_instrumentation_sha256": "a9e46f416fa2e43ef0b1beafec54474beeaf47ea27da6abc4de5e6e95a66ece6"
+    }
+  }
+}

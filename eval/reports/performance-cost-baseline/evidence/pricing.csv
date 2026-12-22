@@ -1,0 +1,9 @@
+provider,component,model,condition,unit,usd_per_unit,source_url
+DeepSeek,cache_hit,deepseek-flash (DeepSeek-V4.1-Flash-1017),off_peak,million_tokens,0.003,https://api-docs.deepseek.com/quick_start/pricing/
+DeepSeek,cache_miss,deepseek-flash (DeepSeek-V4.1-Flash-1017),off_peak,million_tokens,0.15,https://api-docs.deepseek.com/quick_start/pricing/
+DeepSeek,completion,deepseek-flash (DeepSeek-V4.1-Flash-1017),off_peak,million_tokens,0.60,https://api-docs.deepseek.com/quick_start/pricing/
+DeepSeek,cache_hit,deepseek-flash (DeepSeek-V4.1-Flash-1017),peak,million_tokens,0.006,https://api-docs.deepseek.com/quick_start/pricing/
+DeepSeek,cache_miss,deepseek-flash (DeepSeek-V4.1-Flash-1017),peak,million_tokens,0.30,https://api-docs.deepseek.com/quick_start/pricing/
+DeepSeek,completion,deepseek-flash (DeepSeek-V4.1-Flash-1017),peak,million_tokens,1.20,https://api-docs.deepseek.com/quick_start/pricing/
+Google,STT,chirp_2,Speech-to-Text V2 Standard default first 500k min/month,billed_audio_minute,0.016,https://cloud.google.com/speech-to-text/pricing
+Google,TTS,vi-VN-Chirp3-HD-Aoede,Chirp 3 HD marginal before account free allotment adjustment,character,0.00003,https://cloud.google.com/text-to-speech/pricing

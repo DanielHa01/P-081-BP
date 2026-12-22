@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GSM-08 · Bàn thử giọng nói</title>
+<style nonce="__NONCE__">body.booking-mode .workspace{grid-template-columns:1fr}body.booking-mode .capture{border-right:0}#booking-result dl{display:grid;grid-template-columns:minmax(110px,160px) 1fr;gap:8px 16px}#booking-result dd{margin:0;overflow-wrap:anywhere}#booking-result dt{font-weight:600}#booking-player{width:100%;margin-top:12px}#booking-trace{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}#booking-trace summary{cursor:pointer;font-weight:600}#booking-trace article{border-top:1px solid var(--line);margin-top:12px;padding-top:6px}#booking-trace h3{font-size:15px}#booking-trace ol{padding-left:24px}.trace-step{padding:7px 10px;margin:6px 0;border-left:3px solid #a9c2c4;overflow-wrap:anywhere}.trace-success{border-color:var(--teal)}.trace-error{border-color:#b33338;background:#fff0ee}.trace-running{border-color:#c87d00}.trace-step pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;margin:5px 0}
+</style>
+<style nonce="__NONCE__">
+:root{--ink:#18323a;--teal:#006b68;--wash:#e9f4f3;--line:#cbdcde;--muted:#52666d;--amber:#865600;--paper:#fff}*{box-sizing:border-box}body{margin:0;background:#f4f8fa;color:var(--ink);font:16px/1.55 "Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button,select{cursor:pointer}button:disabled{cursor:wait;opacity:.55}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c87d00;outline-offset:3px}header,main,footer{max-width:1180px;margin:auto;padding:24px 32px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:18px;font-weight:700;letter-spacing:-.4px}.brand span{font-weight:400;margin-left:12px;color:var(--muted)}.badge{color:var(--amber);background:#fff4db;border-radius:5px;padding:5px 10px;font-size:13px}.intro{display:flex;justify-content:space-between;align-items:end;margin:12px 0 28px;gap:24px}h1{font-family:Bahnschrift,"Segoe UI",sans-serif;font-size:38px;line-height:1.2;font-weight:600;letter-spacing:-1px;margin:8px 0 12px}h2{font-size:19px;margin:0 0 20px}p{margin:8px 0}.subtle{color:var(--muted);font-size:14px}.intro p{max-width:640px}.engine{min-width:225px}label{display:block;font-size:14px;font-weight:600;margin-bottom:7px}select,textarea,input[type=file]{width:100%;border:1px solid #9eb9bc;border-radius:6px;padding:11px;background:white;color:var(--ink)}.workspace{display:grid;grid-template-columns:1.15fr 1fr;min-height:540px;border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}.capture{padding:28px;border-right:1px solid var(--line)}.result{padding:28px 30px;background:#fcfefe}.tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}.tab{border:0;background:transparent;color:var(--muted);padding:8px 10px;border-radius:5px}.tab[aria-selected=true]{background:var(--wash);color:var(--teal);font-weight:700}.panel{padding-top:24px}.hidden{display:none!important}.mic-zone{text-align:center;min-height:242px;padding:18px 12px}.mic-button{width:96px;height:96px;border-radius:50%;background:var(--teal);color:white;border:9px solid #dff0ee;display:inline-grid;place-items:center;margin-bottom:10px}.mic-button svg{width:30px;height:30px}.mic-button.recording{background:#b33338;border-color:#f8dddd;animation:pulse 1.5s infinite}.wave{height:48px;display:flex;align-items:center;justify-content:center;gap:5px;margin:14px 0}.wave i{width:4px;border-radius:2px;background:#a0c7c5;height:10px}.wave i:nth-child(3n){height:30px}.wave i:nth-child(4n){height:18px}.wave i:nth-child(5n){height:40px}.timer{font-variant-numeric:tabular-nums;font-size:14px;color:var(--muted)}.primary{background:var(--teal);color:white;border:1px solid var(--teal);border-radius:6px;padding:11px 18px;font-weight:600}.secondary{border:1px solid #a9c2c4;background:white;color:var(--teal);border-radius:6px;padding:10px 14px}.actions{display:flex;gap:12px;margin-top:16px;align-items:center}.panel textarea{height:145px;resize:vertical}.hint{font-size:13px;color:var(--muted);margin-top:20px;max-width:64ch}.status{margin-top:22px;padding:12px 14px;border-left:3px solid var(--teal);background:var(--wash);font-size:14px;min-height:48px}.status.error{background:#fff0ef;border-color:#b33338;color:#8a2328}.transcript{border-left:3px solid #a0c7c5;padding:8px 0 8px 16px;margin:14px 0 24px;min-height:74px;font-size:18px;overflow-wrap:anywhere}.intent{display:inline-block;background:var(--wash);color:var(--teal);border-radius:4px;padding:3px 10px;font-size:14px;font-weight:600}.journey{margin:24px 0;padding:0;list-style:none}.journey li{position:relative;padding:0 0 24px 28px;border-left:1px solid #a8c5c6;margin-left:5px}.journey li:last-child{border:0;padding-bottom:0}.journey li:before{position:absolute;content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--teal);background:white;left:-5px;top:7px}.journey li:last-child:before{border-radius:2px}.field-value{font-size:18px;font-weight:600;overflow-wrap:anywhere}.field-label{color:var(--muted);font-size:13px;margin-bottom:3px}.vehicle{border-top:1px solid var(--line);padding-top:15px;display:flex;justify-content:space-between}.notice{margin:20px 0 0;padding:12px 14px;border-radius:6px;background:#fff6e3;color:#765000;font-size:14px}.notice ul{margin:8px 0;padding-left:20px}.metrics{display:flex;flex-wrap:wrap;gap:24px;margin:22px 0;color:var(--muted);font-size:13px}.metrics strong{display:block;color:var(--ink);font-size:20px;font-weight:600}details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;font-size:14px;color:var(--muted)}pre{white-space:pre-wrap;font-size:12px;overflow-wrap:anywhere;max-height:300px;overflow:auto}audio{width:100%;margin-top:16px;height:40px}.reference{font-size:13px;margin-top:14px;color:var(--muted)}footer{font-size:13px;color:var(--muted);padding-top:16px}@keyframes pulse{50%{box-shadow:0 0 0 8px #f8dddd}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media(max-width:760px){header,main,footer{padding:20px}header{gap:12px;align-items:start}.brand span{display:block;margin:0}.intro{display:block}.engine{margin-top:20px}h1{font-size:30px}.workspace{grid-template-columns:1fr}.capture{border-right:0;border-bottom:1px solid var(--line);padding:22px}.result{padding:22px}.badge{max-width:150px;font-size:12px}.tab{padding:8px}.metrics{gap:16px}}
+.diagnostic-controls{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}.diagnostic-controls label{display:flex;gap:9px;align-items:center;font-weight:400}.diagnostic-controls input{width:18px;height:18px}.diagnostic-controls .secondary{margin-top:8px}#audio-diagnostic{font-size:13px;color:var(--muted)}#export-result{margin:12px 0}#cloud-notice{margin:0 0 18px}</style></head>
+<body>
+<header><div class="brand">GSM-08<span>Đặt xe bằng giọng nói</span></div><span class="badge">Demo thử nghiệm</span></header>
+<main><div class="intro"><div><h1>Nói một yêu cầu đặt xe.</h1><p class="subtle" id="engine-description">Google Cloud STT V2 → LLM → workflow → Google Cloud TTS.</p></div><div class="engine"><label for="engine">Nhận diện tiếng Việt</label><select id="engine" disabled><option value="google">Google Cloud STT V2 · vi-VN</option></select></div></div>
+<div class="notice" id="cloud-notice">Audio gửi Google Cloud STT; câu trả lời dùng Google Cloud TTS. LLM hiểu hội thoại. Không tự retry.</div>
+<div class="workspace"><section class="capture" aria-label="Nguồn đầu vào"><div class="tabs" role="tablist" aria-label="Cách thử">
+<button class="tab" role="tab" aria-selected="true" aria-controls="micro" id="tab-micro" data-panel="micro">Micro</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="file" id="tab-file" data-panel="file">File âm thanh</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="text" id="tab-text" data-panel="text">Văn bản</button></div>
+<div class="panel" id="micro" role="tabpanel" aria-labelledby="tab-micro"><div class="mic-zone"><button class="mic-button" id="record" aria-label="Bắt đầu thu âm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></button><div id="mic-label">Bấm để bắt đầu thu</div><div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="timer" id="timer">Tối đa 30 giây mỗi lượt</div></div><p class="hint">Nói điểm đón, điểm đến và xe 4 hoặc 7 chỗ. Bấm lần nữa để dừng và xử lý.</p></div>
+<div class="panel hidden" id="file" role="tabpanel" aria-labelledby="tab-file"><label for="audio-file">File WAV, MP3, FLAC, OGG hoặc WebM</label><input id="audio-file" type="file" accept="audio/*,.webm,.m4a"><div class="actions"><button class="primary" id="run-file">Nhận diện file</button></div><p class="hint">Tối đa 30 giây, 6 MiB. Audio chỉ xử lý tạm trên localhost và không đưa vào tập benchmark.</p></div>
+<div class="panel hidden" id="text" role="tabpanel" aria-labelledby="tab-text"><label for="sentence">Câu thử tiếng Việt</label><textarea id="sentence" maxlength="2000" placeholder="Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm, xe bảy chỗ"></textarea><div class="actions"><button class="primary" id="run-text">Phân tích văn bản</button><button class="secondary" id="example">Điền câu ví dụ</button></div><p class="hint">Thử hội thoại đặt xe với LLM. Chế độ này không chạy STT, không chứng minh chất lượng nhận diện giọng nói.</p></div>
+<div class="status" id="status" role="status" aria-live="polite">Bắt đầu phiên để thử.</div></section></div>
+<details><summary>Chi tiết lượt xử lý</summary><pre id="raw">Chưa có kết quả.</pre></details>
+</main><footer>Yêu cầu thử nghiệm trong danh mục seed, chưa điều phối xe thật.</footer>
+<script nonce="__NONCE__">
+'use strict';
+const $=id=>document.getElementById(id);let config,busy=false,recorder=null,stream=null,ticker=null,started=0,expired=null,permissionPending=false;
+function status(message,error=false){$('status').textContent=message;$('status').classList.toggle('error',error)}
+async function api(path,body,raw=false){const response=await fetch(path,{method:'POST',headers:{'X-Demo-Token':config.token,'Content-Type':raw?'application/octet-stream':'application/json'},body:raw?body:JSON.stringify(body)});const data=await response.json();if(!response.ok){const error=Error(data.error||'Không thể xử lý yêu cầu');error.source='server';error.trace=data.trace||[];error.code=data.code;throw error;}return data;}
+function setBusy(value){busy=value;for(const id of ['record','run-file','run-text'])$(id).disabled=value;$('engine').disabled=true;}
+function transcribe(body){return bookingAudio(body)}
+const tabs=[...document.querySelectorAll('.tab')];
+for(const tab of tabs)tab.addEventListener('click',()=>{for(const item of tabs){item.setAttribute('aria-selected',String(item===tab));item.tabIndex=item===tab?0:-1}for(const panel of document.querySelectorAll('.panel'))panel.classList.toggle('hidden',panel.id!==tab.dataset.panel)});
+tabs.forEach((tab,index)=>{tab.tabIndex=index===0?0:-1;tab.addEventListener('keydown',event=>{const next=event.key==='ArrowRight'?(index+1)%tabs.length:event.key==='ArrowLeft'?(index+tabs.length-1)%tabs.length:event.key==='Home'?0:event.key==='End'?tabs.length-1:null;if(next!==null){event.preventDefault();tabs[next].click();tabs[next].focus()}})});
+$('run-text').onclick=()=>bookingText();
+$('run-file').onclick=()=>{const file=$('audio-file').files[0];if(!file)return status('Chọn file âm thanh trước khi nhận diện.',true);if(file.size>6*1024*1024)return status('File vượt 6 MiB.',true);bookingAudio(file)};
+function releaseMic(){for(const tab of tabs)tab.disabled=false;clearInterval(ticker);clearTimeout(expired);stream?.getTracks().forEach(track=>track.stop());stream=null;$('record').classList.remove('recording');$('record').setAttribute('aria-label','Bắt đầu thu âm');$('mic-label').textContent='Bấm để bắt đầu thu';$('timer').textContent='Tối đa 30 giây mỗi lượt';for(const id of ['run-file','run-text'])$(id).disabled=busy;}
+$('record').onclick=async()=>{if(permissionPending||busy)return;if(recorder?.state==='recording'){recorder.stop();return}permissionPending=true;$('record').disabled=true;for(const tab of tabs)tab.disabled=true;try{if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw Error('Trình duyệt chưa hỗ trợ thu âm. Dùng Chrome/Edge trên localhost hoặc tải file lên.');stream=await navigator.mediaDevices.getUserMedia({audio:true});recorder=new MediaRecorder(stream);const chunks=[];recorder.ondataavailable=event=>{if(event.data.size)chunks.push(event.data)};recorder.onstop=()=>{const blob=new Blob(chunks,{type:recorder.mimeType});releaseMic();transcribe(blob)};recorder.onerror=()=>{recorder.onstop=null;if(recorder.state==='recording')recorder.stop();releaseMic();status('Thiết bị thu âm gặp lỗi. Hãy kiểm tra micro và thử lại.',true)};recorder.start();started=Date.now();$('record').classList.add('recording');$('record').setAttribute('aria-label','Dừng thu và nhận diện');$('mic-label').textContent='Đang thu · bấm để dừng';for(const id of ['run-file','run-text'])$(id).disabled=true;status('Micro đang bật. Đọc câu rồi bấm dừng để xử lý.');ticker=setInterval(()=>{$('timer').textContent=`${((Date.now()-started)/1000).toFixed(1)} / 30 giây`},100);expired=setTimeout(()=>{if(recorder.state==='recording')recorder.stop()},30000)}catch(error){releaseMic();status(error.name==='NotAllowedError'?'Chưa được cấp quyền micro. Cho phép micro trên thanh địa chỉ hoặc dùng file âm thanh.':error.message,true)}finally{permissionPending=false;$('record').disabled=false}};
+window.addEventListener('pagehide',()=>{if(recorder?.state==='recording'){recorder.onstop=null;recorder.stop()}releaseMic()});
+let bookingSession=null,bookingAudioUrl=null,bookingTraceTurns=[],bookingTraceActive=null,bookingTraceNumber=0;
+const traceLabels={audio:'Audio / chuẩn hóa',stt:'STT → transcript',understanding:'LLM + validator → cập nhật slot',address:'Tra địa điểm',booking:'Lưu booking',workflow:'Workflow → phản hồi',tts:'TTS → audio',playback:'Phát audio'};
+function addBookingTrace(data){
+  bookingTraceActive={number:++bookingTraceNumber,transcript:data.transcript||data.stt?.transcript||'',phase:data.phase,steps:[...(data.trace||[])]};
+  for(const stage of Object.keys(traceLabels))if(!bookingTraceActive.steps.some(s=>s.stage===stage))bookingTraceActive.steps.push({stage,status:stage==='tts'||stage==='playback'?'pending':'skipped',latency_ms:null});
+  bookingTraceTurns.unshift(bookingTraceActive);bookingTraceTurns=bookingTraceTurns.slice(0,5);renderBookingTrace();
+}
+function updateBookingTrace(stage,values){
+  if(!bookingTraceActive)return;
+  const row=bookingTraceActive.steps.find(s=>s.stage===stage);
+  if(row)Object.assign(row,values);else bookingTraceActive.steps.push({stage,...values});
+  renderBookingTrace();
+}
+function renderBookingTrace(){
+  const container=$('booking-trace-list');if(!container)return;container.replaceChildren();
+  const statuses={success:'Xong',error:'Lỗi',running:'Đang chạy',pending:'Chờ',skipped:'Không gọi ở lượt này',blocked:'Chưa chạy'};
+  for(const turn of bookingTraceTurns){
+    const article=document.createElement('article'),title=document.createElement('h3');title.textContent='Lượt '+turn.number+(turn.phase?' · '+turn.phase:'');article.append(title);
+    if(turn.transcript){const p=document.createElement('p');p.textContent='Transcript / văn bản: '+turn.transcript;article.append(p)}
+    const list=document.createElement('ol');
+    for(const stage of Object.keys(traceLabels))for(const row of turn.steps.filter(s=>s.stage===stage)){
+      const item=document.createElement('li');item.className='trace-step trace-'+row.status;
+      const heading=document.createElement('strong');heading.textContent=traceLabels[stage]+' — '+(statuses[row.status]||row.status)+(Number.isFinite(row.latency_ms)?' · '+row.latency_ms.toFixed(0)+' ms':'');item.append(heading);
+      const detail=Object.fromEntries(Object.entries(row).filter(([key,value])=>!['stage','status','latency_ms'].includes(key)&&value!==undefined&&value!==null));
+      if(Object.keys(detail).length){const pre=document.createElement('pre');pre.textContent=JSON.stringify(detail,null,2);item.append(pre)}
+      list.append(item);
+    }
+    article.append(list);container.append(article);
+  }
+}
+function initBooking(){
+  document.body.classList.add('booking-mode');
+  const panel=document.createElement('section');panel.id='booking-panel';panel.className='notice';
+  const title=document.createElement('h2');title.textContent='Đặt xe thử nghiệm bằng hội thoại';
+  const note=document.createElement('p');note.textContent=config.booking_address_source==='seed'?'Địa điểm từ danh mục seed TP.HCM, chưa xác minh Google Maps. Chỉ ghi nhận yêu cầu thử nghiệm, chưa điều phối xe. TTS '+(config.booking_tts_provider==='google'?'Google Cloud, audio được gửi tới Google để nhận diện.':'theo cấu hình server.'):'Prototype chưa live-verified. Chỉ ghi nhận yêu cầu thử nghiệm, chưa điều phối xe. Maps/TTS theo cấu hình server.';
+  const catalog=document.createElement('details'),catalogTitle=document.createElement('summary'),catalogList=document.createElement('ul');catalogTitle.textContent='Các địa điểm được hỗ trợ trong demo';
+  for(const entry of config.booking_places||[]){const item=document.createElement('li');item.textContent=entry.label+' — có thể nói: '+entry.aliases.join(', ');catalogList.append(item)}catalog.append(catalogTitle,catalogList);catalog.hidden=!config.booking_places?.length;
+  const start=document.createElement('button');start.id='booking-start';start.className='secondary';start.textContent='Bắt đầu phiên mới';
+  const question=document.createElement('p');question.id='booking-question';question.setAttribute('aria-live','polite');question.textContent='Bấm bắt đầu phiên, rồi nói điểm đón và điểm đến.';
+  const transcript=document.createElement('p');transcript.id='booking-transcript';transcript.className='subtle';transcript.textContent='Câu của bạn sẽ hiển thị ở đây.';
+  const draft=document.createElement('p');draft.id='booking-slots';draft.className='subtle';draft.textContent='Điểm đón/đến đang được thu thập.';
+  const result=document.createElement('div');result.id='booking-result';result.setAttribute('aria-live','polite');
+  const player=document.createElement('audio');player.id='booking-player';player.controls=true;player.preload='none';
+  const trace=document.createElement('details');trace.id='booking-trace';trace.open=true;
+  const traceTitle=document.createElement('summary');traceTitle.textContent='Trace STT → TTS · 5 lượt gần nhất';
+  const traceNote=document.createElement('p');traceNote.className='subtle';traceNote.textContent='LLM và validator đo chung. Workflow là thời gian tổng gồm các bước con, không cộng lần nữa. TTS đo HTTP trên browser; không hiển thị suy luận nội bộ hoặc credentials.';
+  const traceList=document.createElement('div');traceList.id='booking-trace-list';trace.append(traceTitle,traceNote,traceList);
+  panel.append(title,note,catalog,start,transcript,draft,question,result,player,trace);document.querySelector('.workspace').before(panel);
+  if(config.booking_stt_provider==='google'){$('engine').replaceChildren(new Option('Google Cloud STT V2 · vi-VN','google',true,true))}
+  document.querySelector('footer').textContent='Luồng booking prototype: xác nhận địa điểm và chuyến, lưu yêu cầu thử nghiệm, hiển thị kết quả và phản hồi TTS. Không đặt xe/điều phối thật.';
+  document.querySelector('#micro .hint').textContent='Nói điểm đón, điểm đến và xe 4 hoặc 7 chỗ. Bấm lần nữa để dừng; trả lời câu hỏi tiếp theo trong cùng phiên.';
+  $('sentence').placeholder='Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm, xe bảy chỗ';
+  $('example').onclick=()=>{$('sentence').value='Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm, xe bảy chỗ'};
+  start.onclick=()=>bookingRun(()=>api('/api/booking/start',{}),true);
+}
+function renderBooking(data){
+  addBookingTrace(data);
+  bookingSession=data.session_id;
+  $('booking-transcript').textContent=data.transcript?'Bạn: '+data.transcript:'Phiên mới — chưa có lời nói.';
+  const slots=data.slots||{};
+  $('booking-slots').textContent='Đang hiểu — Điểm đón: '+(slots.pickup||'chưa có')+'; Điểm đến: '+(slots.destination||'chưa có')+'; Loại xe: '+(slots.vehicle_seats?slots.vehicle_seats+' chỗ':'chưa có')+'. Chưa phải booking đã xác nhận.';
+  $('booking-question').textContent=data.text;
+  $('booking-result').replaceChildren();
+  if(data.booking){
+    const b=data.booking,heading=document.createElement('h3');heading.textContent='Đã ghi nhận yêu cầu thử nghiệm';
+    const details=document.createElement('dl');
+    for(const [label,value] of [['Mã yêu cầu',b.id],['Thời gian tạo',b.created_at],['Điểm đón',b.trip.pickup.label],['Điểm đến',b.trip.destination.label],['Loại xe',b.trip.vehicle_seats+' chỗ'],['Trạng thái',b.status],['Nguồn địa điểm',b.trip.pickup.source==='seed'?'Danh mục seed — chưa xác minh Google Maps':b.trip.pickup.source||'Chưa rõ']]){
+      const term=document.createElement('dt'),description=document.createElement('dd');term.textContent=label;description.textContent=value;details.append(term,description);
+    }
+    $('booking-result').append(heading,details);
+  }
+  $('raw').textContent=JSON.stringify(data,null,2);
+  status(data.error||data.text,Boolean(data.error));
+}
+async function playBookingReply(data){
+  const player=$('booking-player');player.pause();player.removeAttribute('src');
+  if(bookingAudioUrl){URL.revokeObjectURL(bookingAudioUrl);bookingAudioUrl=null}
+  const started=performance.now();updateBookingTrace('tts',{status:'running'});
+  const response=await fetch('/api/booking/tts',{method:'POST',headers:{'X-Demo-Token':config.token,'Content-Type':'application/json'},body:JSON.stringify({session_id:data.session_id,reply_id:data.reply_id})});
+  if(!response.ok){const failure=await response.json();updateBookingTrace('tts',{status:'error',latency_ms:performance.now()-started,scope:'browser_HTTP',code:failure.code||'http_'+response.status});updateBookingTrace('playback',{status:'blocked'});throw Error(failure.error||'Không tạo được audio TTS')}
+  const blob=await response.blob();bookingAudioUrl=URL.createObjectURL(blob);player.src=bookingAudioUrl;
+  updateBookingTrace('tts',{status:'success',latency_ms:performance.now()-started,scope:'browser_HTTP',bytes:blob.size,mime:blob.type});
+  updateBookingTrace('playback',{status:'running'});
+  await new Promise((resolve,reject)=>{
+    player.onended=()=>{updateBookingTrace('playback',{status:'success',latency_ms:null,duration_s:player.duration});resolve()};player.onerror=()=>{updateBookingTrace('playback',{status:'error',code:'media_error'});reject(Error('Không phát được audio. Kết quả booking vẫn giữ trên giao diện.'))};
+    player.play().catch(()=>{status('Trình duyệt chặn tự phát. Bấm Play để nghe câu trả lời trước lượt tiếp theo.');});
+  });
+}
+async function bookingRun(action,newSession=false){
+  if(busy)return;
+  if(!newSession&&!bookingSession)return status('Bấm “Bắt đầu phiên mới” trước.',true);
+  setBusy(true);$('booking-start').disabled=true;
+  if(newSession){bookingTraceTurns=[];bookingTraceActive=null;bookingTraceNumber=0;renderBookingTrace()}
+  try{
+    const data=await action();renderBooking(data); // render record trước khi gọi TTS
+    try{await playBookingReply(data)}catch(error){updateBookingTrace('tts',bookingTraceActive.steps.find(s=>s.stage==='tts')?.status==='success'?{}:{status:'error'});status(data.text+' — Lỗi audio: '+error.message,true)}
+  }catch(error){addBookingTrace({trace:error.trace?.length?error.trace:[{stage:'audio',status:'error',code:error.code||'request_error',latency_ms:null}],phase:'request_error'});updateBookingTrace('tts',{status:'blocked'});updateBookingTrace('playback',{status:'blocked'});status(error.message,true)}
+  finally{setBusy(false);$('booking-start').disabled=false;$('engine').disabled=true}
+}
+function bookingText(){return bookingRun(()=>api('/api/booking/text',{session_id:bookingSession,text:$('sentence').value}))}
+function bookingAudio(body){return bookingRun(()=>api('/api/booking/audio?'+new URLSearchParams({session_id:bookingSession,vad:'false'}),body,true))}
+setBusy(true);
+fetch('/api/config').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{config=data;initBooking();setBusy(false)}).catch(()=>{setBusy(true);status('Không kết nối được server localhost. Khởi động lại demo rồi tải lại trang.',true)});
+</script></body></html>

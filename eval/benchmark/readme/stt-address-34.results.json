@@ -1,0 +1,194 @@
+{
+  "benchmark": "stt-address-34",
+  "sources": [
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/chunkformer-benchmark/scores.jsonl",
+      "sha256": "38600d706e4f3f5c59183e737521d3380089ef2b58c79325967cd43ffb8573b1"
+    },
+    {
+      "path": "eval/submission/stt/chunkformer-benchmark/summary.json",
+      "sha256": "4fec638ab1a9e6029fe86999b203d90bf38a263ea887878461e4390ef01a3e42"
+    }
+  ],
+  "configurations": [
+    "ChunkFormer RNNT Large",
+    "Chirp 3"
+  ],
+  "scored_per_model": 34,
+  "correct": {
+    "chunkformer": 20,
+    "chirp_3": 28
+  },
+  "cases": [
+    {
+      "id": "syn-08/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": false
+    },
+    {
+      "id": "syn-14/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-20/clean",
+      "chunkformer_correct": false,
+      "chirp_3_correct": false
+    },
+    {
+      "id": "syn-02/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-02/clean",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-08/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-04/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-15/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-11/clean",
+      "chunkformer_correct": false,
+      "chirp_3_correct": false
+    },
+    {
+      "id": "syn-19/clean",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-01/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-12/clean",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-15/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-06/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-19/noisy",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-05/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": false
+    },
+    {
+      "id": "syn-18/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-11/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": false
+    },
+    {
+      "id": "syn-18/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-09/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-09/noisy",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-03/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-07/noisy",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-05/noisy",
+      "chunkformer_correct": true,
+      "chirp_3_correct": false
+    },
+    {
+      "id": "syn-16/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-17/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-10/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-13/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-13/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-03/noisy",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-10/noisy",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-01/clean",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-12/noisy",
+      "chunkformer_correct": false,
+      "chirp_3_correct": true
+    },
+    {
+      "id": "syn-07/clean",
+      "chunkformer_correct": true,
+      "chirp_3_correct": true
+    }
+  ]
+}

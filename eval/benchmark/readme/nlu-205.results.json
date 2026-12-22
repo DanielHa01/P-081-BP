@@ -1,0 +1,25 @@
+{
+  "benchmark": "nlu-205",
+  "sources": [
+    {
+      "path": "eval/reports/production-baseline/METRIC-SOURCES.csv",
+      "sha256": "ed81ad058a7cf2ea9fde8ae825da6237b3eba6fa5ac260d87cf1e4c044e70c90"
+    }
+  ],
+  "metrics": [
+    {
+      "metric_id": "NLU.INTENT_ACCURACY.DOMAIN205",
+      "metric_name": "Intent Accuracy",
+      "value": "97.56",
+      "numerator": "200",
+      "denominator": "205",
+      "unit": "%",
+      "source_file": "archive:build-phase/eval/phase22-domain-20261203/benchmark-v1.1/metrics.json",
+      "source_section": "intent.correct_count / intent.sample_count",
+      "source_field_or_cell": "200 / 205 (intent_accuracy=0.97561)",
+      "evidence_ids": "E15;E16;E17",
+      "verification": "recomputed",
+      "note": ""
+    }
+  ]
+}

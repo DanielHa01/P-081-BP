@@ -1,0 +1,27 @@
+{
+  "manifest": "eval/datasets/slu/ride_booking_hybrid_text.jsonl",
+  "manifest_sha256": "e9f946513ab9eaa397215afde1a608457d0504a11f2148c1307b1a07f019f3e2",
+  "config": {
+    "mode": "hybrid",
+    "router": "hybrid-router-v1",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "ride-slot-extraction-v2",
+    "prompt_sha256": "c2e54c0d85ba66c39e949c5032afcbb44d0a1eb6a74aad29fd4af4d357f97c84",
+    "schema_sha256": "22116845caa326c70739265429e07b6f430dd050ea1879acd07db83f793d7731",
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "max_completion_tokens": 512,
+    "strict_schema": true,
+    "timeout_connect_s": 2,
+    "timeout_read_s": 3
+  },
+  "proposed_labels": true,
+  "maximum_live_requests": 20,
+  "source_sha256": {
+    "evaluate_voice_understanding.py": "0071829bd7014e8413259cabfd9f8122231ef7b1aaefef92b221b3d00370d635",
+    "voice_understanding.py": "180e6fea066c498f9e0687ee2d48f7d15a7605b3206b0f207c6160390078f576",
+    "llm_understanding.py": "a84ed28d5862d9e0dc451c2bb56df36fbe5052a942718ddeade511e9e8292fcb",
+    "voice_poc.py": "364b490fe18b4e5ef158883d1be1085bcda2f109067cccd2925a0285f26b2c9e"
+  }
+}

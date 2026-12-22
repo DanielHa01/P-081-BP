@@ -1,0 +1,953 @@
+{
+  "contract_version": "1.16.0",
+  "data_origin": "SYNTHETIC_TEST_FIXTURES",
+  "fixtures": [
+    {
+      "name": "customer_account_profile",
+      "schema": "#/components/schemas/AccountProfile",
+      "value": {
+        "user": {
+          "user_id": "00000000-0000-4000-8000-000000000081",
+          "display_name": "Minh An",
+          "role": "CUSTOMER"
+        },
+        "email": "rider@example.test",
+        "booked_trip_count": 2
+      }
+    },
+    {
+      "name": "operator_pickup_from_latest_shared_location",
+      "schema": "#/components/schemas/PickupLocationRequest",
+      "value": {
+        "location": {
+          "lat": 21.0301,
+          "lng": 105.8501
+        },
+        "accuracy_m": 20,
+        "observed_at": "2026-11-17T14:00:00.123Z",
+        "expected_context_revision": 7
+      },
+      "note": "Synthetic fixture. observed_at is the current handoff measured_at_ms converted to ISO 8601."
+    },
+    {
+      "name": "operator_verbal_route_attestation",
+      "schema": "#/components/schemas/OperatorRouteConfirmationRequest",
+      "value": {
+        "expected_context_revision": 2,
+        "verbal_consent": true
+      }
+    },
+    {
+      "name": "operator_verbal_booking_attestation",
+      "schema": "#/components/schemas/OperatorBookingRequest",
+      "value": {
+        "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+        "expected_context_revision": 3,
+        "verbal_consent": true
+      }
+    },
+    {
+      "name": "email_otp_request_synthetic",
+      "schema": "#/components/schemas/RequestOtp",
+      "value": {
+        "channel": "email",
+        "email": "customer@example.test"
+      }
+    },
+    {
+      "name": "email_otp_verify_synthetic",
+      "schema": "#/components/schemas/VerifyPhoneOtp",
+      "value": {
+        "challenge_id": "00000000-0000-8000-8000-000000000001",
+        "code": "000000"
+      }
+    },
+    {
+      "name": "phone_otp_request_synthetic",
+      "schema": "#/components/schemas/RequestPhoneOtp",
+      "value": {
+        "phone_number": "+84900000000"
+      }
+    },
+    {
+      "name": "phone_otp_verify_synthetic",
+      "schema": "#/components/schemas/VerifyPhoneOtp",
+      "value": {
+        "challenge_id": "00000000-0000-4000-8000-000000000001",
+        "code": "000000"
+      }
+    },
+    {
+      "name": "01_login",
+      "schema": "#/components/schemas/LoginRequest",
+      "value": {
+        "email": "customer.demo@example.test",
+        "password": "example-password-not-a-secret"
+      },
+      "note": ""
+    },
+    {
+      "name": "02_create_call",
+      "schema": "#/components/schemas/CreateCallRequest",
+      "value": {
+        "voice_mode": "LIVE",
+        "locale": "vi-VN"
+      },
+      "note": ""
+    },
+    {
+      "name": "03_call_snapshot",
+      "schema": "#/components/schemas/CallSessionResponse",
+      "value": {
+        "data": {
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "status": "ACTIVE",
+          "voice_mode": "LIVE",
+          "context_revision": 3,
+          "audio_epoch": 2,
+          "state_snapshot": {
+            "schema_version": "1.0",
+            "intent": "BOOK_RIDE",
+            "workflow_state": "QUOTING",
+            "audio_state": "LISTENING",
+            "route": {
+              "pickup": {
+                "display_address": "Điểm đón mẫu Quận 1, TP.HCM",
+                "location": {
+                  "lat": 10.7756,
+                  "lng": 106.7009
+                },
+                "place_ref": "demo-pickup-001",
+                "provider": "DEMO_FIXTURE"
+              },
+              "dropoff": {
+                "display_address": "Điểm đến mẫu Quận 3, TP.HCM",
+                "location": {
+                  "lat": 10.7833,
+                  "lng": 106.6861
+                },
+                "place_ref": "demo-dropoff-001",
+                "provider": "DEMO_FIXTURE"
+              },
+              "confirmed": true,
+              "confirmed_context_revision": 3
+            },
+            "candidate_sets": {
+              "pickup": {
+                "candidate_set_id": "00000000-0000-4000-8000-000000000013",
+                "expires_at": "2026-11-16T10:05:00Z",
+                "candidates": [
+                  {
+                    "candidate_id": "00000000-0000-4000-8000-000000000011",
+                    "address": {
+                      "display_address": "Điểm đón mẫu Quận 1, TP.HCM",
+                      "location": {
+                        "lat": 10.7756,
+                        "lng": 106.7009
+                      },
+                      "place_ref": "demo-pickup-001",
+                      "provider": "DEMO_FIXTURE"
+                    },
+                    "label": "Điểm đón mẫu"
+                  }
+                ]
+              },
+              "dropoff": {
+                "candidate_set_id": "00000000-0000-4000-8000-000000000014",
+                "expires_at": "2026-11-16T10:05:00Z",
+                "candidates": [
+                  {
+                    "candidate_id": "00000000-0000-4000-8000-000000000012",
+                    "address": {
+                      "display_address": "Điểm đến mẫu Quận 3, TP.HCM",
+                      "location": {
+                        "lat": 10.7833,
+                        "lng": 106.6861
+                      },
+                      "place_ref": "demo-dropoff-001",
+                      "provider": "DEMO_FIXTURE"
+                    },
+                    "label": "Điểm đến mẫu"
+                  }
+                ]
+              }
+            },
+            "fallback": {
+              "manual_input_allowed": false,
+              "retry_count": 0
+            },
+            "current_quote_id": null,
+            "current_confirmation_request_id": null,
+            "current_booking_id": null
+          },
+          "last_event_seq": 12,
+          "created_at": "2026-11-16T10:00:00Z",
+          "ended_at": null
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "04_stream_ticket",
+      "schema": "#/components/schemas/StreamTicketResponse",
+      "value": {
+        "data": {
+          "ticket": "opaque-single-use-example-ticket-0001",
+          "expires_at": "2026-11-16T10:00:30Z",
+          "websocket_url": "wss://api.example.test/api/v1/voice-stream",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "participant_role": "CUSTOMER",
+          "resume_after_seq": 12
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "05_route_confirmation_button",
+      "schema": "#/components/schemas/RouteConfirmationRequest",
+      "value": {
+        "pickup_candidate_id": "00000000-0000-4000-8000-000000000011",
+        "dropoff_candidate_id": "00000000-0000-4000-8000-000000000012",
+        "expected_context_revision": 2
+      },
+      "note": ""
+    },
+    {
+      "name": "06_quote_request",
+      "schema": "#/components/schemas/CreateQuoteRequest",
+      "value": {
+        "expected_context_revision": 3
+      },
+      "note": ""
+    },
+    {
+      "name": "07_quote_response",
+      "schema": "#/components/schemas/QuoteResponse",
+      "value": {
+        "data": {
+          "quote_id": "00000000-0000-4000-8000-000000000020",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "context_revision": 3,
+          "status": "READY",
+          "pickup": {
+            "display_address": "Điểm đón mẫu Quận 1, TP.HCM",
+            "location": {
+              "lat": 10.7756,
+              "lng": 106.7009
+            },
+            "place_ref": "demo-pickup-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "dropoff": {
+            "display_address": "Điểm đến mẫu Quận 3, TP.HCM",
+            "location": {
+              "lat": 10.7833,
+              "lng": 106.6861
+            },
+            "place_ref": "demo-dropoff-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "distance_m": 5200,
+          "duration_s": 900,
+          "options": [
+            {
+              "option_id": "00000000-0000-4000-8000-000000000021",
+              "service_type_code": "DEMO_CAR_4",
+              "service_name": "Xe 4 chỗ — demo",
+              "fare_vnd": 80000,
+              "eta_s": 240,
+              "vehicle_ready": true,
+              "rank": 1,
+              "pricing_policy_version": "DEMO-HCM-v1",
+              "fare_basis": "PROJECT_DEMO",
+              "included_fee_labels": [
+                "Cước demo theo hành trình"
+              ],
+              "excluded_or_unknown_fee_labels": [
+                "Phí phát sinh chưa xác minh không tự cộng"
+              ]
+            }
+          ],
+          "data_origin": "SIMULATED",
+          "created_at": "2026-11-16T10:00:00Z",
+          "expires_at": "2026-11-16T10:05:00Z"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": "Synthetic PROJECT_DEMO policy; 80,000 VND is a fixture, not a published Green SM fare."
+    },
+    {
+      "name": "08_select_option",
+      "schema": "#/components/schemas/CreateConfirmationRequest",
+      "value": {
+        "quote_id": "00000000-0000-4000-8000-000000000020",
+        "selected_option_id": "00000000-0000-4000-8000-000000000021",
+        "expected_context_revision": 3
+      },
+      "note": ""
+    },
+    {
+      "name": "09_confirmation_response",
+      "schema": "#/components/schemas/ConfirmationResponse",
+      "value": {
+        "data": {
+          "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "quote_id": "00000000-0000-4000-8000-000000000020",
+          "selected_option_id": "00000000-0000-4000-8000-000000000021",
+          "context_revision": 3,
+          "status": "PENDING",
+          "amount_vnd": 80000,
+          "summary_text": "Đón tại điểm mẫu Quận 1, đến điểm mẫu Quận 3. Xe 4 chỗ, cước demo 80.000 đồng. Bạn xác nhận đặt xe?",
+          "summary_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "idempotency_key": "00000000-0000-4000-8000-000000000030",
+          "expires_at": "2026-11-16T10:05:00Z",
+          "fare_basis": "PROJECT_DEMO",
+          "pricing_policy_version": "DEMO-HCM-v1"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": "summary_hash is placeholder fixture; actual implementation hashes canonical server summary including exact route/service/amount."
+    },
+    {
+      "name": "10_screen_presented",
+      "schema": "#/components/schemas/ScreenPresentationRequest",
+      "value": {
+        "summary_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "expected_context_revision": 3
+      },
+      "note": ""
+    },
+    {
+      "name": "11_booking_button",
+      "schema": "#/components/schemas/CreateBookingRequest",
+      "value": {
+        "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+        "expected_context_revision": 3
+      },
+      "note": "Idempotency-Key: 00000000-0000-4000-8000-000000000030"
+    },
+    {
+      "name": "12_booking_voice_internal",
+      "schema": "#/components/schemas/VoiceBookingRequest",
+      "value": {
+        "call_session_id": "00000000-0000-4000-8000-000000000010",
+        "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+        "expected_context_revision": 3,
+        "audio_epoch": 2,
+        "customer_final_event_id": "00000000-0000-4000-8000-000000000032",
+        "presentation_event_id": "00000000-0000-4000-8000-000000000031"
+      },
+      "note": "Internal credential only. Same Idempotency-Key as button; events must be genuine trusted pipeline events."
+    },
+    {
+      "name": "13_booking_pending_202",
+      "schema": "#/components/schemas/BookingResponse",
+      "value": {
+        "data": {
+          "kind": "BOOKING",
+          "booking_id": "00000000-0000-4000-8000-000000000040",
+          "booking_code": "GSM-DEMO-20261116-0001",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "quote_id": "00000000-0000-4000-8000-000000000020",
+          "selected_option_id": "00000000-0000-4000-8000-000000000021",
+          "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+          "status": "PENDING_DISPATCH",
+          "fare_vnd": 80000,
+          "pickup": {
+            "display_address": "Điểm đón mẫu Quận 1, TP.HCM",
+            "location": {
+              "lat": 10.7756,
+              "lng": 106.7009
+            },
+            "place_ref": "demo-pickup-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "dropoff": {
+            "display_address": "Điểm đến mẫu Quận 3, TP.HCM",
+            "location": {
+              "lat": 10.7833,
+              "lng": 106.6861
+            },
+            "place_ref": "demo-dropoff-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "service_name": "Xe 4 chỗ — demo",
+          "dispatch_mode": "SIMULATED",
+          "dispatch_snapshot": null,
+          "failure_code": null,
+          "created_at": "2026-11-16T10:00:00Z",
+          "updated_at": "2026-11-16T10:00:00Z",
+          "fare_basis": "PROJECT_DEMO",
+          "pricing_policy_version": "DEMO-HCM-v1"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": "Replay of a stored pre-1.4 response only. Get current state by booking ID."
+    },
+    {
+      "name": "14_booking_confirmed_200",
+      "schema": "#/components/schemas/BookingResponse",
+      "value": {
+        "data": {
+          "kind": "BOOKING",
+          "booking_id": "00000000-0000-4000-8000-000000000040",
+          "booking_code": "GSM-DEMO-20261116-0001",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "quote_id": "00000000-0000-4000-8000-000000000020",
+          "selected_option_id": "00000000-0000-4000-8000-000000000021",
+          "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+          "status": "CONFIRMED",
+          "fare_vnd": 80000,
+          "pickup": {
+            "display_address": "Điểm đón mẫu Quận 1, TP.HCM",
+            "location": {
+              "lat": 10.7756,
+              "lng": 106.7009
+            },
+            "place_ref": "demo-pickup-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "dropoff": {
+            "display_address": "Điểm đến mẫu Quận 3, TP.HCM",
+            "location": {
+              "lat": 10.7833,
+              "lng": 106.6861
+            },
+            "place_ref": "demo-dropoff-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "service_name": "Xe 4 chỗ — demo",
+          "dispatch_mode": "SIMULATED",
+          "dispatch_snapshot": {
+            "accepted_at": "2026-11-16T10:00:03Z",
+            "vehicle_ref": "sim-vehicle-01",
+            "vehicle_label": "Xe mô phỏng 01",
+            "driver_display_name": "Tài xế mô phỏng 01",
+            "eta_s": 240,
+            "provider": "SIMULATOR"
+          },
+          "failure_code": null,
+          "created_at": "2026-11-16T10:00:00Z",
+          "updated_at": "2026-11-16T10:00:03Z",
+          "fare_basis": "PROJECT_DEMO",
+          "pricing_policy_version": "DEMO-HCM-v1"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": "Success only after simulator acceptance; UI labels demo."
+    },
+    {
+      "name": "15_booking_no_vehicle",
+      "schema": "#/components/schemas/BookingResponse",
+      "value": {
+        "data": {
+          "kind": "BOOKING",
+          "booking_id": "00000000-0000-4000-8000-000000000040",
+          "booking_code": "GSM-DEMO-20261116-0001",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "quote_id": "00000000-0000-4000-8000-000000000020",
+          "selected_option_id": "00000000-0000-4000-8000-000000000021",
+          "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+          "status": "NO_VEHICLE",
+          "fare_vnd": 80000,
+          "pickup": {
+            "display_address": "Điểm đón mẫu Quận 1, TP.HCM",
+            "location": {
+              "lat": 10.7756,
+              "lng": 106.7009
+            },
+            "place_ref": "demo-pickup-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "dropoff": {
+            "display_address": "Điểm đến mẫu Quận 3, TP.HCM",
+            "location": {
+              "lat": 10.7833,
+              "lng": 106.6861
+            },
+            "place_ref": "demo-dropoff-001",
+            "provider": "DEMO_FIXTURE"
+          },
+          "service_name": "Xe 4 chỗ — demo",
+          "dispatch_mode": "SIMULATED",
+          "dispatch_snapshot": null,
+          "failure_code": "NO_VEHICLE",
+          "created_at": "2026-11-16T10:00:00Z",
+          "updated_at": "2026-11-16T10:00:00Z",
+          "fare_basis": "PROJECT_DEMO",
+          "pricing_policy_version": "DEMO-HCM-v1"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": "Display reason, return customer call page; preserve booking history for reconciliation."
+    },
+    {
+      "name": "16_reconcile_unknown",
+      "schema": "#/components/schemas/OperationResponse",
+      "value": {
+        "data": {
+          "kind": "OPERATION",
+          "idempotency_key": "00000000-0000-4000-8000-000000000030",
+          "operation": "CREATE_BOOKING",
+          "status": "UNKNOWN",
+          "resource_type": "BOOKING",
+          "resource_id": "00000000-0000-4000-8000-000000000040",
+          "resource_url": "/api/v1/bookings/00000000-0000-4000-8000-000000000040",
+          "original_http_status": null,
+          "retry_after_s": 2
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "17_handoff",
+      "schema": "#/components/schemas/HandoffResponse",
+      "value": {
+        "data": {
+          "handoff_request_id": "00000000-0000-4000-8000-000000000050",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "status": "WAITING",
+          "reason_code": "CUSTOMER_REQUEST",
+          "operator_id": null,
+          "context": {
+            "summary_redacted": "Khách cần hỗ trợ xác nhận điểm đón.",
+            "last_event_seq": 12,
+            "context_revision": 3,
+            "quote_id": "00000000-0000-4000-8000-000000000020",
+            "booking_id": null,
+            "missing_slots": [
+              "CUSTOMER_CONFIRMATION"
+            ]
+          },
+          "created_at": "2026-11-16T10:00:00Z",
+          "claimed_at": null,
+          "resolved_at": null
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "18_rebook",
+      "schema": "#/components/schemas/RebookRequest",
+      "value": {
+        "call_session_id": "00000000-0000-4000-8000-000000000010",
+        "expected_context_revision": 3
+      },
+      "note": ""
+    },
+    {
+      "name": "error_QUOTE_EXPIRED",
+      "schema": "#/components/schemas/ErrorResponse",
+      "value": {
+        "error": {
+          "code": "QUOTE_EXPIRED",
+          "message": "Thông báo lỗi mẫu: QUOTE_EXPIRED",
+          "retryable": false,
+          "recovery_action": "REQUOTE",
+          "details": []
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "error_STALE_CONTEXT",
+      "schema": "#/components/schemas/ErrorResponse",
+      "value": {
+        "error": {
+          "code": "STALE_CONTEXT",
+          "message": "Thông báo lỗi mẫu: STALE_CONTEXT",
+          "retryable": false,
+          "recovery_action": "REFRESH_SESSION",
+          "details": []
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "error_IDEMPOTENCY_CONFLICT",
+      "schema": "#/components/schemas/ErrorResponse",
+      "value": {
+        "error": {
+          "code": "IDEMPOTENCY_CONFLICT",
+          "message": "Thông báo lỗi mẫu: IDEMPOTENCY_CONFLICT",
+          "retryable": false,
+          "recovery_action": "CONTACT_SUPPORT",
+          "details": []
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "error_OUTCOME_UNKNOWN",
+      "schema": "#/components/schemas/ErrorResponse",
+      "value": {
+        "error": {
+          "code": "OUTCOME_UNKNOWN",
+          "message": "Thông báo lỗi mẫu: OUTCOME_UNKNOWN",
+          "retryable": true,
+          "recovery_action": "RECONCILE",
+          "details": []
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "error_NO_VEHICLE",
+      "schema": "#/components/schemas/ErrorResponse",
+      "value": {
+        "error": {
+          "code": "NO_VEHICLE",
+          "message": "Thông báo lỗi mẫu: NO_VEHICLE",
+          "retryable": false,
+          "recovery_action": "RETURN_TO_CALL",
+          "details": []
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "error_VOICE_PROOF_INVALID",
+      "schema": "#/components/schemas/ErrorResponse",
+      "value": {
+        "error": {
+          "code": "VOICE_PROOF_INVALID",
+          "message": "Thông báo lỗi mẫu: VOICE_PROOF_INVALID",
+          "retryable": false,
+          "recovery_action": "ENABLE_MANUAL_OR_HANDOFF",
+          "details": []
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "25_withdraw_waiting_handoff",
+      "schema": "#/components/schemas/WithdrawHandoffRequest",
+      "value": {
+        "expected_context_revision": 3
+      },
+      "note": "Owner customer only; claim/withdraw race must be tested in implementation."
+    },
+    {
+      "name": "26_handoff_withdrawn",
+      "schema": "#/components/schemas/HandoffResponse",
+      "value": {
+        "data": {
+          "handoff_request_id": "00000000-0000-4000-8000-000000000050",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "status": "CANCELLED",
+          "reason_code": "CUSTOMER_REQUEST",
+          "operator_id": null,
+          "context": {
+            "summary_redacted": "Khách cần hỗ trợ xác nhận điểm đón.",
+            "last_event_seq": 12,
+            "context_revision": 3,
+            "quote_id": "00000000-0000-4000-8000-000000000020",
+            "booking_id": null,
+            "missing_slots": [
+              "CUSTOMER_CONFIRMATION"
+            ]
+          },
+          "created_at": "2026-11-16T10:00:00Z",
+          "claimed_at": null,
+          "resolved_at": "2026-11-16T10:02:00Z"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      },
+      "note": "A control transition only: the existing booking is unchanged; read call snapshot to resume."
+    },
+    {
+      "name": "google_pickup_location_request",
+      "schema": "#/components/schemas/PickupLocationRequest",
+      "value": {
+        "location": {
+          "lat": 21.03,
+          "lng": 105.85
+        },
+        "accuracy_m": 20,
+        "observed_at": "2026-11-17T14:00:00Z",
+        "expected_context_revision": 0
+      }
+    },
+    {
+      "name": "booking_context_other",
+      "schema": "#/components/schemas/BookingContextRequest",
+      "value": {
+        "booking_for": "OTHER",
+        "expected_context_revision": 2
+      }
+    },
+    {
+      "name": "google_motorbike_route",
+      "schema": "#/components/schemas/RouteMetrics",
+      "value": {
+        "provider": "GOOGLE",
+        "travel_mode": "TWO_WHEELER",
+        "distance_m": 2700,
+        "duration_s": 600
+      }
+    },
+    {
+      "name": "motorbike_provider_unavailable",
+      "schema": "#/components/schemas/VehicleAvailability",
+      "value": {
+        "vehicle_category": "MOTORBIKE",
+        "status": "PROVIDER_UNAVAILABLE"
+      }
+    },
+    {
+      "name": "booking_confirmed_201",
+      "schema": "#/components/schemas/ConfirmedBookingResponse",
+      "note": "Both channels return this shape after commit. Sample addresses and identifiers are synthetic.",
+      "value": {
+        "data": {
+          "kind": "BOOKING",
+          "booking_id": "00000000-0000-4000-8000-000000000040",
+          "booking_code": "GSM-DEMO-20261116-0001",
+          "call_session_id": "00000000-0000-4000-8000-000000000010",
+          "quote_id": "00000000-0000-4000-8000-000000000020",
+          "selected_option_id": "00000000-0000-4000-8000-000000000021",
+          "confirmation_request_id": "00000000-0000-4000-8000-000000000030",
+          "status": "CONFIRMED",
+          "fare_vnd": 54500,
+          "pickup": {
+            "display_address": "Điểm A (fixture)",
+            "location": {
+              "lat": 21.028,
+              "lng": 105.852
+            },
+            "place_ref": "synthetic-pickup",
+            "provider": "GOOGLE",
+            "source": "TEXT_SEARCH"
+          },
+          "dropoff": {
+            "display_address": "Điểm B (fixture)",
+            "location": {
+              "lat": 21.025,
+              "lng": 105.841
+            },
+            "place_ref": "synthetic-dropoff",
+            "provider": "GOOGLE",
+            "source": "TEXT_SEARCH"
+          },
+          "service_name": "Eco 4 cho",
+          "dispatch_mode": "SIMULATED",
+          "dispatch_snapshot": {
+            "accepted_at": "2026-11-16T10:00:03Z",
+            "vehicle_ref": "SIM-FLEET-CAR-01",
+            "vehicle_label": "Simulated CAR",
+            "driver_display_name": "Simulated driver",
+            "eta_s": 420,
+            "provider": "SIMULATOR"
+          },
+          "failure_code": null,
+          "created_at": "2026-11-16T10:00:00Z",
+          "updated_at": "2026-11-16T10:00:03Z",
+          "fare_basis": "PROJECT_DEMO",
+          "pricing_policy_version": "gsm-car-tier-1",
+          "booking_for": "SELF",
+          "vehicle_category": "CAR",
+          "route": {
+            "provider": "GOOGLE",
+            "travel_mode": "DRIVE",
+            "distance_m": 5000,
+            "duration_s": 780
+          }
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      }
+    },
+    {
+      "name": "OperatorNoteInput_synthetic",
+      "schema": "#/components/schemas/OperatorNoteInput",
+      "value": {
+        "note_id": "00000000-0000-4000-8000-000000000088",
+        "body": "Ghi chú kiểm thử tổng hợp."
+      }
+    },
+    {
+      "name": "OperatorNote_synthetic",
+      "schema": "#/components/schemas/OperatorNote",
+      "value": {
+        "note_id": "00000000-0000-4000-8000-000000000088",
+        "body": "Ghi chú kiểm thử tổng hợp.",
+        "created_at": "2026-11-25T05:00:00Z"
+      }
+    },
+    {
+      "name": "OperatorToday_synthetic",
+      "schema": "#/components/schemas/OperatorToday",
+      "value": {
+        "local_date": "2026-11-25",
+        "resolved_count": 2
+      }
+    },
+    {
+      "name": "OperatorAssignments_synthetic",
+      "schema": "#/components/schemas/OperatorAssignments",
+      "value": {
+        "items": [],
+        "next_cursor": null
+      }
+    },
+    {
+      "name": "OperatorNotes_synthetic",
+      "schema": "#/components/schemas/OperatorNotes",
+      "value": {
+        "items": [],
+        "next_cursor": null
+      }
+    },
+    {
+      "name": "operator_queue_search_empty",
+      "schema": "#/components/schemas/HandoffQueueResponse",
+      "value": {
+        "data": { "items": [], "next_cursor": null },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-12-01T08:00:00Z",
+          "api_version": "1.0"
+        }
+      }
+    },
+    {
+      "name": "booking_pickup_approach_200",
+      "schema": "#/components/schemas/BookingPickupApproachResponse",
+      "value": {
+        "data": {
+          "booking_id": "00000000-0000-4000-8000-000000000040",
+          "vehicle_location": {"lat": 21.03, "lng": 105.85},
+          "pickup_location": {"lat": 21.03, "lng": 105.85},
+          "map_route": null,
+          "location_source": "CATALOG_SNAPSHOT",
+          "status": "AT_PICKUP"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-12-05T08:00:00Z",
+          "api_version": "1.0"
+        }
+      }
+    },
+    {
+      "name": "booking_map_route_200",
+      "schema": "#/components/schemas/BookingMapRouteResponse",
+      "value": {
+        "data": {
+          "map_route": {
+            "provider": "VIETMAP",
+            "profile": "vietmap/car",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [[105.85, 21.03], [105.856, 21.034], [105.86, 21.04]]
+            },
+            "expires_at": "2026-12-05T08:05:00Z",
+            "warnings": []
+          }
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-12-05T08:00:00Z",
+          "api_version": "1.0"
+        }
+      }
+    },
+    {
+      "name": "support_location_200",
+      "schema": "#/components/schemas/SharedHandoffLocationResponse",
+      "value": {
+        "data": {
+          "share_id": "00000000-0000-4000-8000-000000000041",
+          "lat": 21.03,
+          "lng": 105.85,
+          "accuracy_m": 24,
+          "measured_at_ms": 1796112000000,
+          "shared_at": "2026-12-01T08:00:00Z"
+        },
+        "meta": {
+          "trace_id": "00000000-0000-4000-8000-000000000900",
+          "server_time": "2026-11-16T10:00:00Z",
+          "api_version": "1.0"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+services:
+  api:
+    command: ["uvicorn", "src.main:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log", "--ws-max-size", "4096", "--ws-max-queue", "16"]
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /run/credentials/google-wif.json
+      GOOGLE_CLOUD_PROJECT: gsm-08
+      GOOGLE_CLOUD_QUOTA_PROJECT: ""
+      GSM_MANUAL_INPUT_POLICY: VOICE_FIRST
+      GSM_VOICE_WS_URL: wss://g08va.duckdns.org/api/v1/voice-stream
+      GSM_VOICE_PILOT_CAPTION_ORIGIN: https://g08va.duckdns.org
+      GSM_VOICE_AUTO_BARGE_IN: "0"
+      GSM_VOICE_USAGE_DIR: /app/data/voice-pilot
+      GOOGLE_STT_DISABLE_LOCAL_CAP: "1"
+      GOOGLE_TTS_DISABLE_LOCAL_CAP: "1"
+    networks:
+      default: {}
+      otp_private: {}
+      metadata:
+        ipv4_address: 172.29.250.2
+        gw_priority: 1
+    volumes:
+      - voice_usage:/app/data
+      - type: bind
+        source: /etc/gsm08/google-wif.json
+        target: /run/credentials/google-wif.json
+        read_only: true
+        bind:
+          create_host_path: false
+networks:
+  metadata:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.name: br-gsm08-imds
+    ipam:
+      config:
+        - subnet: 172.29.250.0/28
+          gateway: 172.29.250.1
+volumes:
+  voice_usage:

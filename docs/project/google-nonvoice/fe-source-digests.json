@@ -1,0 +1,21 @@
+{
+  "frontend/package.json": "19c973f00dc03fdd1d33ea2275542e32df1841f6fa61492a77117f16a5b1253b",
+  "frontend/playwright.config.ts": "474f0d0462ab9a556a6426216262fd2734a79b0613326dece1751b3aaaebf4e2",
+  "frontend/playwright.live.config.ts": "e3f8e33ab2440422da6a40acf99ecbc46721b3928faa3e8cf79f33e8a7d23cd8",
+  "frontend/src/shared/config/env.ts": "4d7057ba9d9b540312755ea4737be6a552fac8e4d937726890c3014e2729924e",
+  "frontend/src/shared/styles/global.css": "bf20613cd46e0ba9e8011dcd7a995bc66cc190652576175e6019675e46bd9896",
+  "frontend/src/app/providers/AppProviders.tsx": "27a3625066f8e3725109f048e95bd88eabb00af22d67f2507a466f1201dc5258",
+  "frontend/src/modules/booking/api/ride.gateway.ts": "738595ab9d48f367e0b8880004dc7839aedd1eff3e55c13a3a63497c13c73b9f",
+  "frontend/src/modules/booking/api/RideProvider.tsx": "89614491217f0664d3bb9665684965c9e57aab484def500a0d349af5944281ae",
+  "frontend/src/modules/booking/model/useBookingController.ts": "48045d95e8ecb36842ae8b8fad15b4311f33ca29d6d84084702eabbf6b515e93",
+  "frontend/src/modules/booking/ui/BookingPanel.tsx": "6678375982d0196b0bddbc8fcbc6aba20f834de17da75ec323519a1f55907a66",
+  "frontend/src/modules/booking/ui/GoogleRouteMap.tsx": "eb7f38e0621beb19b8e8ed36fe141a7e5dd624ba1397b43441f5bd2907e46819",
+  "frontend/src/modules/booking/ui/ServiceOptionCard.tsx": "2bbe92f5895162989dd3b755af28bb0dee8e6046e4f94dee922241c1f1788287",
+  "frontend/src/modules/booking/ui/BookingSnapshot.tsx": "5519f681910928a60b42cafc6ac5d353f53036c9e506f1235eaee8237f6e26d6",
+  "frontend/src/modules/handoff/api/SupportProvider.tsx": "5cccd4cfbc7394301b2b95e9df3fb2dc1e1c601ed930e11a64246203c824265b",
+  "frontend/src/pages/operator/CallWorkspacePage.tsx": "e604e49d9497f9bce9f30797e94fab4de1d455df89bd7f3607a84e0514b05035",
+  "frontend/tests/live/google-nonvoice.spec.ts": "c869dfe1ab9cf8b78eca90ab8dd790c8ec39c512a0bd69c3431402c8ae45925e",
+  "scripts/gsm_integration/run.py": "441f1eed44f790c395fd72672a1a0e220ca5b59de0559ba41f4aa1fa5ee6ef16",
+  "scripts/gsm_integration/browser.cjs": "00c957f7b580c348d4224d84b2ea123d6393aab6116408991a297ae98a08e1be",
+  "docs/contracts/reference/openapi.json": "a0f40788c7278aa5d668ff67cba2954177acbe270b50aee21bd0ed5cf7a33a4c"
+}

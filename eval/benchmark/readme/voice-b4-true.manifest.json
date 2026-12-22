@@ -1,0 +1,202 @@
+{
+  "benchmark": "voice-b4-true",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/voice-b4.manifest.json",
+      "sha256": "5bc5224dba0db686c4f15b0579fd80b06b66fe2d66c7151546d2c6c50552e161"
+    }
+  ],
+  "scope": "B4a: eligible Optimize V1 trials for this measurement",
+  "case_count": 17,
+  "cases": [
+    {
+      "split": "B4a",
+      "trial_id": "TI-006",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "e0bcf3a74c17b307899e5c3bd6219390cc5089929021a7e8b58dc94b90f0e675"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-009",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "a422d9153c52538a36ce676b23c4ca6e3b24964e8678d5c82f16f2475fe5e527"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-016",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "5607efdff908f2479e103fcd7984a21753a769fafc3ca789cdbc1e086a6e31ab"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-019",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "6ee97a8eec0109dcdf007761f005b0f73e885ab6febbbd2ed72cba7c8d80e1d2"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-029",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_DROPOFF",
+      "audio_sha256": "d455d05e4004c690f30856074853856f3b0d9e19c4d7f0ad82542e91172f5731"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-039",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "f68eae6c9d0178753ab0da61f844544699ac4dfce3967bd3fc0a9abe37597d49"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-046",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "REQUEST_HANDOFF",
+      "audio_sha256": "0236fffe1f230944ea1165b35ee1f4195802b0338214b3a4c92e35d08646c5ca"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-049",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "REQUEST_HANDOFF",
+      "audio_sha256": "595dee66e863ae0d05919108f8143839ed5a217319fe269bc34fb9822cc5c392"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-007",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "77a5ac49190b8c113f0151ee8011e0a37239ae444430bd7aa69e92f4a580dafe"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-012",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "43115aa9ef58a35ba01924670b53999ba3a9ddd1cfe1cf53be71c1e27165cc38"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-017",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "48ca7531c4eb098207b07ac0c2cfa33551df80bd5a44064479af1cdc7fceb3b9"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-053",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CANCEL_TRIP",
+      "audio_sha256": "c99c60478f533d25259238ecb30d40944e355cbd4220e51b1f84e23b7a7a0319"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-059",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CANCEL_TRIP",
+      "audio_sha256": "45e1d3166e6da01a14a97d948877930c671ddc3bb303320a6f34d40ede0756b7"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-063",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "c44cebd3045c12f3b187b5db04140f3d800828d7b9fdd4849961f566b3eee609"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-073",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CORRECT_ADDRESS",
+      "audio_sha256": "9c24f20d8eb811d279da005490652c97c14cb73b6030006c39977ea88e0f85d7"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-061",
+      "difficulty": "medium",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "97e408509077ef4c074997853617a510d25b79c973317cde5c7a5d1f02f9bb45"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-056",
+      "difficulty": "challenging",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "10",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CANCEL_TRIP",
+      "audio_sha256": "ab08f1ecc46d06a39d4b2f201a3883a1c71bcb7eea40a172f78f5d79c68f193b"
+    }
+  ],
+  "eligible": 17,
+  "planned": 40
+}

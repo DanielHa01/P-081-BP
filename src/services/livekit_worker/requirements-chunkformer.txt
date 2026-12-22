@@ -1,0 +1,15 @@
+# Install torch==2.7.1 and torchaudio==2.7.1 from the PyTorch CPU index first.
+# Install chunkformer==1.2.2 with --no-deps after these inference dependencies.
+transformers==4.53.3
+PyYAML>=6,<7
+pandas>=2,<3
+tqdm>=4.62,<5
+jiwer>=3,<5
+colorama>=0.4.4,<1
+pydub==0.25.1
+sentencepiece>=0.2,<1
+filelock
+sympy==1.14.0
+networkx
+jinja2
+fsspec

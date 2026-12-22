@@ -1,0 +1,54 @@
+# Use with the target environment's reviewed ingress, SFU, PostgreSQL and Redis definitions.
+# Role-specific env files provide the settings validated by src/gsm/native_release_manifest.json.
+# Do not layer this over QA/staging overlays that still inherit API secrets in the worker.
+services:
+  backend:
+    image: ${GSM_NATIVE_API_IMAGE:?approve the API image digest}
+    env_file: ${GSM_NATIVE_API_ENV_FILE:?set the role-specific API env file}
+    environment:
+      GSM_NATIVE_WORKER_ATTESTATION: /run/gsm08-release/worker.json
+      GSM_VOICE_USAGE_DIR: /app/data
+    volumes:
+      - native-release-runtime:/run/gsm08-release:ro
+      - native-release-usage:/app/data
+    mem_limit: ${GSM_NATIVE_API_MEMORY_LIMIT:?approve the API memory limit}
+    cpus: ${GSM_NATIVE_API_CPU_LIMIT:?approve the API CPU limit}
+    # Liveness here avoids a dependency cycle. The external release gate uses /ready.
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4)"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  worker:
+    image: ${GSM_NATIVE_WORKER_IMAGE:?approve the worker image digest}
+    command: ["python", "-m", "src.services.livekit_worker", "start"]
+    network_mode: service:backend
+    depends_on:
+      backend:
+        condition: service_healthy
+    env_file: ${GSM_NATIVE_WORKER_ENV_FILE:?set the role-specific worker env file}
+    environment:
+      GSM_NATIVE_WORKER_ATTESTATION: /run/gsm08-release/worker.json
+      GSM_VOICE_USAGE_DIR: /app/data
+      GSM_LIVEKIT_CHUNKFORMER_MODEL_DIR: /chunkformer-model
+    volumes:
+      - native-release-runtime:/run/gsm08-release
+      - native-release-usage:/app/data
+      - ${GSM_NATIVE_CHUNKFORMER_HOST_DIR:?set the pinned model path}:/chunkformer-model:ro
+    mem_limit: ${GSM_NATIVE_WORKER_MEMORY_LIMIT:?approve the worker memory limit}
+    cpus: ${GSM_NATIVE_WORKER_CPU_LIMIT:?approve the worker CPU limit}
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:17891/', timeout=4)"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  livekit:
+    image: ${GSM_NATIVE_SFU_IMAGE:?approve the LiveKit SFU image digest}
+    mem_limit: ${GSM_NATIVE_SFU_MEMORY_LIMIT:?approve the SFU memory limit}
+    cpus: ${GSM_NATIVE_SFU_CPU_LIMIT:?approve the SFU CPU limit}
+
+volumes:
+  native-release-runtime:
+  native-release-usage:

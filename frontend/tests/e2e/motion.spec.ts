@@ -1,0 +1,65 @@
+import { writeFile } from 'node:fs/promises';
+import { pickAddress } from '../address-choice';
+import { expect, test } from '@playwright/test';
+
+test('reduced motion keeps controls, selection and status visible on mobile', async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const page = await context.newPage();
+  await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: 'dark' });
+  await page.goto('/dev/login');
+  const customer = page.getByRole('button', { name: /Tôi là khách hàng/ });
+  await expect(customer).toBeVisible();
+  expect(await customer.evaluate((node) => getComputedStyle(node).animationName)).toBe('none');
+  await customer.tap(); await page.getByRole('button', { name: 'Trải nghiệm cuộc gọi mẫu' }).tap();
+  await expect(page.getByText('[Ví dụ] Tôi cần được hỗ trợ.')).toHaveCount(1);
+  await page.getByRole('button', { name: 'Đặt xe mẫu' }).click();
+  await pickAddress(page, 'Điểm đón', 'Điểm A — địa chỉ demo');
+  await pickAddress(page, 'Điểm đến', 'Điểm B — địa chỉ demo');
+  await page.getByRole('button', { name: 'Xác nhận hành trình & xem giá' }).click();
+  const radio = page.getByRole('radio', { name: /Xe 4 chỗ/ }); await radio.check(); await expect(radio).toBeChecked();
+  await page.getByRole('button', { name: 'Tiếp tục' }).click();
+  await expect(page.getByRole('button', { name: 'Xác nhận đặt xe' })).toBeEnabled();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await context.close();
+});
+
+test('desktop interaction and call-to-quote performance trace', async ({ page }, info) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send('Tracing.start', { categories: 'devtools.timeline,toplevel,blink.user_timing', transferMode: 'ReturnAsStream' });
+  await page.goto('/dev/login');
+  const card = page.getByRole('button', { name: /Tôi là khách hàng/ });
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: info.outputPath('before-hover.png') });
+  await card.hover();
+  await expect(card).toHaveCSS('animation-name', /support-gradient-sweep/);
+  await page.screenshot({ path: info.outputPath('during-hover.png') });
+  await expect(card).toHaveCSS('scale', '1.045');
+  await page.screenshot({ path: info.outputPath('hover-light.png') });
+  await card.click();
+  await page.getByRole('button', { name: 'Trải nghiệm cuộc gọi mẫu' }).click();
+  await expect(page.getByText('[Ví dụ] Tôi cần được hỗ trợ.')).toHaveCount(1);
+  const mascot = page.locator('.voice-panel .voice-mascot');
+  await expect(mascot).toHaveAttribute('data-active', 'true');
+  await page.evaluate(() => { Object.defineProperty(document, 'hidden', { configurable: true, value: true }); document.dispatchEvent(new Event('visibilitychange')); });
+  await expect(mascot).toHaveAttribute('data-active', 'false');
+  await page.evaluate(() => { Object.defineProperty(document, 'hidden', { configurable: true, value: false }); document.dispatchEvent(new Event('visibilitychange')); });
+  await expect(mascot).toHaveAttribute('data-active', 'true');
+  await page.getByRole('button', { name: 'Đặt xe mẫu' }).click();
+  await pickAddress(page, 'Điểm đón', 'Điểm A — địa chỉ demo');
+  await pickAddress(page, 'Điểm đến', 'Điểm B — địa chỉ demo');
+  await page.getByRole('button', { name: 'Xác nhận hành trình & xem giá' }).click();
+  const radio = page.getByRole('radio', { name: /Xe 4 chỗ/ }); await radio.focus(); await radio.check();
+  await page.getByRole('button', { name: 'Giao diện' }).click(); await page.getByRole('button', { name: /Tối/ }).click();
+  await expect(radio).toBeChecked(); await expect(page.getByText('[Ví dụ] Tôi cần được hỗ trợ.')).toHaveCount(1);
+  await page.screenshot({ path: info.outputPath('selection-dark.png'), fullPage: true });
+  const completed = new Promise<string>((resolve) => cdp.once('Tracing.tracingComplete', (event) => resolve(event.stream ?? '')));
+  await cdp.send('Tracing.end');
+  const stream = await completed; expect(stream).not.toBe('');
+  const chunks: Buffer[] = [];
+  for (;;) { const chunk = await cdp.send('IO.read', { handle: stream }); chunks.push(Buffer.from(chunk.data, chunk.base64Encoded ? 'base64' : 'utf8')); if (chunk.eof) break; }
+  await cdp.send('IO.close', { handle: stream });
+  const trace = Buffer.concat(chunks); expect(trace.length).toBeGreaterThan(1000);
+  await writeFile(info.outputPath('call-quote-trace.json'), trace);
+  await cdp.detach();
+});

@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "artifact_type": {
+      "const": "gsm08_release_trace"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+    },
+    "mode": {
+      "enum": [
+        "transcript",
+        "audio"
+      ]
+    },
+    "attempt_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+    },
+    "partition": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+    },
+    "execution_status": {
+      "enum": [
+        "completed",
+        "error",
+        "unavailable"
+      ]
+    },
+    "failure_kind": {
+      "enum": [
+        null,
+        "provider",
+        "harness",
+        "budget",
+        "provenance",
+        "unsupported"
+      ]
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "runtime": {
+      "type": "object"
+    },
+    "build_verified": {
+      "type": "boolean"
+    },
+    "treatment": {
+      "enum": [
+        "fixture",
+        "qa"
+      ]
+    },
+    "gold": {
+      "type": "object"
+    },
+    "observation": {
+      "type": "object"
+    },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "span_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+          },
+          "turn_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "observed",
+              "simulated",
+              "skipped",
+              "error"
+            ]
+          },
+          "at_ms": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "data": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "span_id",
+          "turn_id",
+          "stage",
+          "status",
+          "at_ms",
+          "data"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "usage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "run_id",
+    "case_id",
+    "mode",
+    "attempt_id",
+    "partition",
+    "execution_status",
+    "failure_kind",
+    "reason",
+    "runtime",
+    "build_verified",
+    "treatment",
+    "gold",
+    "observation",
+    "spans",
+    "usage"
+  ],
+  "additionalProperties": false
+}

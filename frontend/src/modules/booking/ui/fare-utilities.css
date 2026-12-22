@@ -1,0 +1,4 @@
+/* Generate only C4's prefixed utilities, with theme values from GSM-08. */
+@import "tailwindcss/theme.css" prefix(gsm);
+@tailwind utilities source(none);
+@source "./FareScreen.tsx";

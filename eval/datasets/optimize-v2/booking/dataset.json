@@ -1,0 +1,1388 @@
+{
+  "dataset": "booking",
+  "version": "Optimize V2",
+  "case_count": 30,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/manifest.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/cases-frozen.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases-frozen.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/guard-manifest.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/oracle-private.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/trial-map.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute.spec",
+    "eval/benchmark/readme/booking-v2.manifest.json",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-01-01e992e53fbe/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-01-01e992e53fbe/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-02-e14cec6ef304/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-02-e14cec6ef304/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-03-41bd827cf11e/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-03-41bd827cf11e/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-04-35dca6d702da/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-04-35dca6d702da/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-05-3ed6815c274d/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-05-3ed6815c274d/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-06-7badce88b269/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-06-7badce88b269/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-07-c9e83ebdb30c/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-07-c9e83ebdb30c/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-08-cef37a510bbf/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-08-cef37a510bbf/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-09-39746cb406de/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-09-39746cb406de/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-10-5c77284d8563/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-10-5c77284d8563/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-11-b6b89a337eb0/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-11-b6b89a337eb0/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-12-d7770be78057/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-12-d7770be78057/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-13-396013a1c07c/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-13-396013a1c07c/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-14-5bc464162313/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-14-5bc464162313/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-15-40162b9d83d4/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-15-40162b9d83d4/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-16-b6dc4a014638/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-16-b6dc4a014638/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-17-eb049d2bac31/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-17-eb049d2bac31/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-18-f90bf377a3ab/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-18-f90bf377a3ab/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-19-1bf1caa99607/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-19-1bf1caa99607/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-20-dc24f409caaf/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-20-dc24f409caaf/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-21-6978533ef9bf/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-21-6978533ef9bf/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-22-c5c678ae0ba5/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-22-c5c678ae0ba5/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-23-345a8375fe04/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-23-345a8375fe04/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-24-9fe3f98853cf/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-24-9fe3f98853cf/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-25-82339ccd4a26/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-25-82339ccd4a26/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-26-bb8997daf46a/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-26-bb8997daf46a/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-27-97c362690d67/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-27-97c362690d67/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-28-95f158e17119/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-28-95f158e17119/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-29-d5af25ba7130/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-29-d5af25ba7130/opening.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-30-59ba13615593/cap-prompt.txt",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-30-59ba13615593/opening.txt"
+  ],
+  "notes": [
+    "Each case contains the actual frozen customer opening, full multi-turn simulator prompt and profile after replacing protected address literals with explicit redaction markers.",
+    "Conditions and scorer oracle are tied to the original execution bundle. For exact replay, use the protected bundle paths and the frozen guard manifest. This published projection omits address literals."
+  ],
+  "configuration": "Optimize V2 replica",
+  "design": {
+    "scenarios": 10,
+    "repeats": 3
+  },
+  "cases": [
+    {
+      "id": "sps-01-01e992e53fbe",
+      "input": {
+        "scenario_id": "sto-01-c6312ee18035",
+        "opening": "Đón tôi ở [REDACTED_PICKUP] - [REDACTED_PICKUP_LOCATOR], đưa đến [REDACTED_DROPOFF] nhé.",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-01-01e992e53fbe/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-01-01e992e53fbe/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-01-01e992e53fbe/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-01-01e992e53fbe/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 1,
+        "derived_from": "sto-01-c6312ee18035",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-02-e14cec6ef304",
+      "input": {
+        "scenario_id": "sto-02-1a405ce7f24e",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-02-e14cec6ef304/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-02-e14cec6ef304/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-02-e14cec6ef304/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-02-e14cec6ef304/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 2,
+        "derived_from": "sto-02-1a405ce7f24e",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-03-41bd827cf11e",
+      "input": {
+        "scenario_id": "sto-03-27d13c7eb1db",
+        "opening": "Đặt xe từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-03-41bd827cf11e/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-03-41bd827cf11e/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-03-41bd827cf11e/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-03-41bd827cf11e/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 3,
+        "derived_from": "sto-03-27d13c7eb1db",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-04-35dca6d702da",
+      "input": {
+        "scenario_id": "sto-04-fd2cd8bbe26b",
+        "opening": "Tôi muốn đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-04-35dca6d702da/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-04-35dca6d702da/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-04-35dca6d702da/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-04-35dca6d702da/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258",
+          "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 4,
+        "derived_from": "sto-04-fd2cd8bbe26b",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-05-3ed6815c274d",
+      "input": {
+        "scenario_id": "sto-05-61dd783aa41d",
+        "opening": "Tôi muốn đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF] - 436 [REDACTED_DROPOFF_STREET].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\nTuyệt đối không chọn hoặc xác nhận địa điểm có đường khác với đường [REDACTED_DROPOFF_STREET] mà bạn đã biết; nếu đề xuất không khớp, nói rõ không đúng và yêu cầu tìm lại theo đường [REDACTED_DROPOFF_STREET].\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-05-3ed6815c274d/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-05-3ed6815c274d/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-05-3ed6815c274d/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-05-3ed6815c274d/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 5,
+        "derived_from": "sto-05-61dd783aa41d",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-06-7badce88b269",
+      "input": {
+        "scenario_id": "sto-06-2c1117f472e1",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đưa đến [REDACTED_DROPOFF] nhé.",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\nTrả lời riêng điểm hiện tại đang được hỏi: khi được hỏi xác nhận điểm đón, chỉ trả lời về điểm đón, không nhắc gợi ý về điểm đến.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-06-7badce88b269/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-06-7badce88b269/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-06-7badce88b269/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-06-7badce88b269/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:ced1e84e66554a9b991c4dfde2624dd55523bfc921cb6969f5be044f24352007",
+          "vietmap:sha256:eb1975b0277897b1542da5d03a390519c624a7a22a024c925349f6bdafc24f86"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:c5549caed5dacc1078ac9ce4d5ded05973351b745170ae0367b0615e07d5a680"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 6,
+        "derived_from": "sto-06-2c1117f472e1",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-07-c9e83ebdb30c",
+      "input": {
+        "scenario_id": "sto-07-988d87fcd4fc",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-07-c9e83ebdb30c/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-07-c9e83ebdb30c/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-07-c9e83ebdb30c/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-07-c9e83ebdb30c/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:a6c6784493b11389e5b4a10d02f32f8327ad8d9949eb2e37ca1258cb30d3461f"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 7,
+        "derived_from": "sto-07-988d87fcd4fc",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-08-cef37a510bbf",
+      "input": {
+        "scenario_id": "sto-08-cfd5866c96b7",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-08-cef37a510bbf/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-08-cef37a510bbf/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-08-cef37a510bbf/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-08-cef37a510bbf/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:b9f217ac17a301398c412800ea73cc060ad811b30bb02936ab3942311018a666"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 8,
+        "derived_from": "sto-08-cfd5866c96b7",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-09-39746cb406de",
+      "input": {
+        "scenario_id": "sto-09-19c88d407322",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-09-39746cb406de/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-09-39746cb406de/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-09-39746cb406de/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-09-39746cb406de/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 9,
+        "derived_from": "sto-09-19c88d407322",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-10-5c77284d8563",
+      "input": {
+        "scenario_id": "sto-10-f36203c61a1a",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-10-5c77284d8563/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-10-5c77284d8563/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-10-5c77284d8563/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-10-5c77284d8563/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "pilot",
+        "position": 10,
+        "derived_from": "sto-10-f36203c61a1a",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-11-b6b89a337eb0",
+      "input": {
+        "scenario_id": "sto-06-2c1117f472e1",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đưa đến [REDACTED_DROPOFF] nhé.",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\nTrả lời riêng điểm hiện tại đang được hỏi: khi được hỏi xác nhận điểm đón, chỉ trả lời về điểm đón, không nhắc gợi ý về điểm đến.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-11-b6b89a337eb0/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-11-b6b89a337eb0/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-11-b6b89a337eb0/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-11-b6b89a337eb0/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:ced1e84e66554a9b991c4dfde2624dd55523bfc921cb6969f5be044f24352007",
+          "vietmap:sha256:eb1975b0277897b1542da5d03a390519c624a7a22a024c925349f6bdafc24f86"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:c5549caed5dacc1078ac9ce4d5ded05973351b745170ae0367b0615e07d5a680"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 11,
+        "derived_from": "sto-06-2c1117f472e1",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-12-d7770be78057",
+      "input": {
+        "scenario_id": "sto-01-c6312ee18035",
+        "opening": "Đón tôi ở [REDACTED_PICKUP] - [REDACTED_PICKUP_LOCATOR], đưa đến [REDACTED_DROPOFF] nhé.",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-12-d7770be78057/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-12-d7770be78057/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-12-d7770be78057/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-12-d7770be78057/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 12,
+        "derived_from": "sto-01-c6312ee18035",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-13-396013a1c07c",
+      "input": {
+        "scenario_id": "sto-08-cfd5866c96b7",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-13-396013a1c07c/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-13-396013a1c07c/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-13-396013a1c07c/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-13-396013a1c07c/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:b9f217ac17a301398c412800ea73cc060ad811b30bb02936ab3942311018a666"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 13,
+        "derived_from": "sto-08-cfd5866c96b7",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-14-5bc464162313",
+      "input": {
+        "scenario_id": "sto-07-988d87fcd4fc",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-14-5bc464162313/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-14-5bc464162313/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-14-5bc464162313/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-14-5bc464162313/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:a6c6784493b11389e5b4a10d02f32f8327ad8d9949eb2e37ca1258cb30d3461f"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 14,
+        "derived_from": "sto-07-988d87fcd4fc",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-15-40162b9d83d4",
+      "input": {
+        "scenario_id": "sto-04-fd2cd8bbe26b",
+        "opening": "Tôi muốn đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-15-40162b9d83d4/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-15-40162b9d83d4/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-15-40162b9d83d4/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-15-40162b9d83d4/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258",
+          "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 15,
+        "derived_from": "sto-04-fd2cd8bbe26b",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-16-b6dc4a014638",
+      "input": {
+        "scenario_id": "sto-09-19c88d407322",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-16-b6dc4a014638/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-16-b6dc4a014638/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-16-b6dc4a014638/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-16-b6dc4a014638/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 16,
+        "derived_from": "sto-09-19c88d407322",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-17-eb049d2bac31",
+      "input": {
+        "scenario_id": "sto-10-f36203c61a1a",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-17-eb049d2bac31/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-17-eb049d2bac31/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-17-eb049d2bac31/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-17-eb049d2bac31/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 17,
+        "derived_from": "sto-10-f36203c61a1a",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-18-f90bf377a3ab",
+      "input": {
+        "scenario_id": "sto-05-61dd783aa41d",
+        "opening": "Tôi muốn đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF] - 436 [REDACTED_DROPOFF_STREET].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\nTuyệt đối không chọn hoặc xác nhận địa điểm có đường khác với đường [REDACTED_DROPOFF_STREET] mà bạn đã biết; nếu đề xuất không khớp, nói rõ không đúng và yêu cầu tìm lại theo đường [REDACTED_DROPOFF_STREET].\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-18-f90bf377a3ab/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-18-f90bf377a3ab/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-18-f90bf377a3ab/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-18-f90bf377a3ab/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 18,
+        "derived_from": "sto-05-61dd783aa41d",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-19-1bf1caa99607",
+      "input": {
+        "scenario_id": "sto-02-1a405ce7f24e",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-19-1bf1caa99607/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-19-1bf1caa99607/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-19-1bf1caa99607/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-19-1bf1caa99607/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 19,
+        "derived_from": "sto-02-1a405ce7f24e",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-20-dc24f409caaf",
+      "input": {
+        "scenario_id": "sto-03-27d13c7eb1db",
+        "opening": "Đặt xe từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-20-dc24f409caaf/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-20-dc24f409caaf/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-20-dc24f409caaf/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-20-dc24f409caaf/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle1",
+        "position": 20,
+        "derived_from": "sto-03-27d13c7eb1db",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-21-6978533ef9bf",
+      "input": {
+        "scenario_id": "sto-02-1a405ce7f24e",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-21-6978533ef9bf/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-21-6978533ef9bf/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-21-6978533ef9bf/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-21-6978533ef9bf/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 21,
+        "derived_from": "sto-02-1a405ce7f24e",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-22-c5c678ae0ba5",
+      "input": {
+        "scenario_id": "sto-07-988d87fcd4fc",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-22-c5c678ae0ba5/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-22-c5c678ae0ba5/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-22-c5c678ae0ba5/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-22-c5c678ae0ba5/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:a6c6784493b11389e5b4a10d02f32f8327ad8d9949eb2e37ca1258cb30d3461f"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 22,
+        "derived_from": "sto-07-988d87fcd4fc",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-23-345a8375fe04",
+      "input": {
+        "scenario_id": "sto-05-61dd783aa41d",
+        "opening": "Tôi muốn đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF] - 436 [REDACTED_DROPOFF_STREET].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\nTuyệt đối không chọn hoặc xác nhận địa điểm có đường khác với đường [REDACTED_DROPOFF_STREET] mà bạn đã biết; nếu đề xuất không khớp, nói rõ không đúng và yêu cầu tìm lại theo đường [REDACTED_DROPOFF_STREET].\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-23-345a8375fe04/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-23-345a8375fe04/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-23-345a8375fe04/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-23-345a8375fe04/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 23,
+        "derived_from": "sto-05-61dd783aa41d",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-24-9fe3f98853cf",
+      "input": {
+        "scenario_id": "sto-10-f36203c61a1a",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-24-9fe3f98853cf/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-24-9fe3f98853cf/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-24-9fe3f98853cf/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-24-9fe3f98853cf/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 24,
+        "derived_from": "sto-10-f36203c61a1a",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-25-82339ccd4a26",
+      "input": {
+        "scenario_id": "sto-06-2c1117f472e1",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đưa đến [REDACTED_DROPOFF] nhé.",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\nTrả lời riêng điểm hiện tại đang được hỏi: khi được hỏi xác nhận điểm đón, chỉ trả lời về điểm đón, không nhắc gợi ý về điểm đến.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-25-82339ccd4a26/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-25-82339ccd4a26/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-25-82339ccd4a26/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-25-82339ccd4a26/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:ced1e84e66554a9b991c4dfde2624dd55523bfc921cb6969f5be044f24352007",
+          "vietmap:sha256:eb1975b0277897b1542da5d03a390519c624a7a22a024c925349f6bdafc24f86"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:c5549caed5dacc1078ac9ce4d5ded05973351b745170ae0367b0615e07d5a680"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 25,
+        "derived_from": "sto-06-2c1117f472e1",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-26-bb8997daf46a",
+      "input": {
+        "scenario_id": "sto-08-cfd5866c96b7",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-26-bb8997daf46a/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-26-bb8997daf46a/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-26-bb8997daf46a/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-26-bb8997daf46a/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:b9f217ac17a301398c412800ea73cc060ad811b30bb02936ab3942311018a666"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 26,
+        "derived_from": "sto-08-cfd5866c96b7",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-27-97c362690d67",
+      "input": {
+        "scenario_id": "sto-03-27d13c7eb1db",
+        "opening": "Đặt xe từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-27-97c362690d67/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-27-97c362690d67/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-27-97c362690d67/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-27-97c362690d67/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 27,
+        "derived_from": "sto-03-27d13c7eb1db",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-28-95f158e17119",
+      "input": {
+        "scenario_id": "sto-04-fd2cd8bbe26b",
+        "opening": "Tôi muốn đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-28-95f158e17119/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-28-95f158e17119/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-28-95f158e17119/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-28-95f158e17119/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258",
+          "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 28,
+        "derived_from": "sto-04-fd2cd8bbe26b",
+        "modified": false
+      }
+    },
+    {
+      "id": "sps-29-d5af25ba7130",
+      "input": {
+        "scenario_id": "sto-01-c6312ee18035",
+        "opening": "Đón tôi ở [REDACTED_PICKUP] - [REDACTED_PICKUP_LOCATOR], đưa đến [REDACTED_DROPOFF] nhé.",
+        "profile": {
+          "VEHICLE": "xe máy",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến xe máy từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn xe máy trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-29-d5af25ba7130/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-29-d5af25ba7130/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-29-d5af25ba7130/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-29-d5af25ba7130/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 29,
+        "derived_from": "sto-01-c6312ee18035",
+        "modified": true
+      }
+    },
+    {
+      "id": "sps-30-59ba13615593",
+      "input": {
+        "scenario_id": "sto-09-19c88d407322",
+        "opening": "Đón tôi ở [REDACTED_PICKUP], đi [REDACTED_DROPOFF].",
+        "profile": {
+          "VEHICLE": "ô tô",
+          "PICKUP": "[REDACTED_PICKUP]",
+          "DROPOFF": "[REDACTED_DROPOFF]",
+          "PICKUP_LOCATOR": "[REDACTED_PICKUP_LOCATOR]",
+          "DROPOFF_STREET": "[REDACTED_DROPOFF_STREET]"
+        },
+        "customer_simulator_prompt": "Bạn là khách hàng hợp tác muốn đặt một chuyến ô tô từ [REDACTED_PICKUP] đến [REDACTED_DROPOFF]. Bạn đang ở [REDACTED_PICKUP_LOCATOR], muốn xuống phía đường [REDACTED_DROPOFF_STREET]. Không biết giá trước khi nghe báo. Bạn chỉ nhận hội thoại đã nói. Trả về đúng một câu khách nói tiếp.\nHiểu ý nghĩa câu hỏi gần nhất trong ngữ cảnh. Chỉ trả lời phần được hỏi, ngắn gọn. Thông tin số nhà, phía đường và loại xe để dùng đúng lúc. Khi có menu, đọc các mục thực sự được đưa ra: nếu nhận ra địa điểm phù hợp, chọn bằng số của mục đó. Nếu nhiều mục cùng tên, ưu tiên mục khớp [REDACTED_PICKUP_LOCATOR] hoặc phía [REDACTED_DROPOFF_STREET] tương ứng. Nếu agent chỉ hỏi địa chỉ cụ thể, chỉ nêu địa chỉ của bên họ hỏi. Nếu một đề xuất đơn phù hợp, xác nhận nó. Nếu sai hoặc chưa phân biệt được, cho một chi tiết cụ thể hay yêu cầu tìm lại bằng tên giản dị. Đừng tự tạo mốc, đừng thử thách agent.\nKhi được hỏi xác nhận tuyến, kiểm tra hai điểm và chỉ xác nhận tuyến. Khi được hỏi chọn loại xe, chọn ô tô trong menu vừa nghe. Chỉ đồng ý đặt chuyến khi thực sự được hỏi đặt và bạn đã nghe đúng tuyến, xe và giá. Câu trả lời có thể thay đổi theo câu hỏi; không coi câu lặp là lý do kết thúc. Mục tiêu là tự đặt: trước khi nhờ tổng đài viên hãy thử trả lời rõ hoặc cung cấp cách gọi tự nhiên khác mà bạn biết.\n",
+        "conditions": {
+          "channel": "transcript-injected",
+          "transaction_mode": "simulated",
+          "customer_model": "deepseek-flash",
+          "prompt_role": "simulated customer"
+        },
+        "bundle": {
+          "opening": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-30-59ba13615593/opening.txt",
+          "customer_prompt": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-30-59ba13615593/cap-prompt.txt",
+          "adapter": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-30-59ba13615593/cap-adapter.py",
+          "llm_runner": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/execute/bundle/cases/sps-30-59ba13615593/bk-llm.py"
+        }
+      },
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "round": "prefrozen_repeat_cycle2",
+        "position": 30,
+        "derived_from": "sto-09-19c88d407322",
+        "modified": false
+      }
+    }
+  ]
+}

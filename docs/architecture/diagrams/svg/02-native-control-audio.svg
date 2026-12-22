@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 448" width="1040" height="448" font-family="'Noto Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="t-02-native-control-audio">
+<title id="t-02-native-control-audio">Đường thoại thời gian thực</title>
+<defs><marker id="ah-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="as-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="ah-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="as-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="ah-7b35d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7b35d6"/></marker><marker id="as-7b35d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7b35d6"/></marker></defs>
+<rect width="1040" height="448" fill="#fbfdff"/>
+<text x="520.0" y="40" font-size="27" font-weight="800" fill="#162c46" text-anchor="middle">Đường thoại thời gian thực</text>
+<text x="520.0" y="64" font-size="13.5" fill="#5b6b80" text-anchor="middle">Âm thanh đi qua LiveKit; Voice Worker chốt lượt và phát phản hồi</text>
+<rect x="42" y="116" width="194" height="72" rx="13" fill="#eef2f7" stroke="#162c46" stroke-width="1.5"/>
+<rect x="292" y="116" width="178" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="526" y="116" width="200" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="782" y="116" width="216" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="782" y="274" width="216" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="526" y="274" width="200" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="292" y="274" width="178" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="42" y="274" width="194" height="72" rx="13" fill="#eef2f7" stroke="#162c46" stroke-width="1.5"/>
+<text x="139.0" y="146" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Micro</text>
+<text x="139.0" y="169" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Xử lý đầu vào</text>
+<text x="381.0" y="146" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">WebRTC</text>
+<text x="381.0" y="169" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">LiveKit SFU</text>
+<text x="626.0" y="146" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Chốt lượt nói</text>
+<text x="626.0" y="169" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Silero VAD</text>
+<text x="890.0" y="146" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Nhận dạng</text>
+<text x="890.0" y="169" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">ChunkFormer · CPU</text>
+<text x="890.0" y="304" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">AI Agent</text>
+<text x="890.0" y="327" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Ngữ cảnh · công cụ</text>
+<text x="626.0" y="304" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Tổng hợp</text>
+<text x="626.0" y="327" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">VieNeu-TTS · CPU</text>
+<text x="381.0" y="304" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">WebRTC</text>
+<text x="381.0" y="327" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">LiveKit SFU</text>
+<text x="139.0" y="304" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Loa</text>
+<text x="139.0" y="327" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Phát từng đoạn</text>
+<path d="M236.0 152.0 L264.0 152.0 L292.0 152.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+<path d="M470.0 152.0 L498.0 152.0 L526.0 152.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+<path d="M726.0 152.0 L754.0 152.0 L782.0 152.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+<path d="M890.0 188.0 L890.0 231.0 L890.0 274.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)"/>
+<path d="M782.0 310.0 L754.0 310.0 L726.0 310.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+<path d="M526.0 310.0 L498.0 310.0 L470.0 310.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+<path d="M292.0 310.0 L264.0 310.0 L236.0 310.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+<path d="M626.0 188.0 L626.0 230.0 L381.0 230.0 L381.0 274.0" fill="none" stroke="#7b35d6" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-7b35d6)"/>
+<text x="502" y="221" font-size="15" fill="#7b35d6" text-anchor="middle" font-weight="700">Barge-in · ngắt phát</text>
+<text x="520.0" y="405" font-size="16" fill="#008a73" text-anchor="middle" font-weight="600">Âm thanh vào liên tục · nhận dạng khi chốt lượt · tổng hợp và phát theo đoạn</text>
+</svg>

@@ -1,0 +1,129 @@
+{
+ "B4a": {
+  "frozen": 40,
+  "base": {
+   "executed": 40,
+   "not_run": 0,
+   "valid_measurements": 15,
+   "interrupted": 0,
+   "not_interrupted": 15,
+   "interrupted_rate_of_valid": 0.0,
+   "resume_after_stop": 0,
+   "stop_latency_ms": {
+    "n": 0,
+    "p50": null,
+    "p95": null
+   },
+   "followup_render_ms": {
+    "n": 0,
+    "p50": null
+   },
+   "invalid_reasons": {
+    "TARGET_OUTCOME_UNVERIFIED": 10,
+    "CONTROL_FARE_CONTENT_MISMATCH": 2,
+    "FARE_DIALOGUE_GATE_UNREACHED": 2,
+    "CONTROL_WINDOW_TOO_SHORT": 10,
+    "FARE_PICKUP_UNRESOLVED": 1
+   },
+   "by_difficulty_valid": {
+    "easy": 11,
+    "medium": 4,
+    "challenging": 0
+   }
+  },
+  "opt": {
+   "executed": 40,
+   "not_run": 0,
+   "valid_measurements": 17,
+   "interrupted": 17,
+   "not_interrupted": 0,
+   "interrupted_rate_of_valid": 1.0,
+   "resume_after_stop": 0,
+   "stop_latency_ms": {
+    "n": 17,
+    "p50": 396.4,
+    "p95": 977.1
+   },
+   "followup_render_ms": {
+    "n": 15,
+    "p50": 2193.2
+   },
+   "invalid_reasons": {
+    "NO_CORRELATED_RENDER_STOP": 1,
+    "NO_READY_SESSION_OR_GREETING": 9,
+    "UNBOUND_RENDER_AUDIO_AFTER_STOP": 1,
+    "CONTROL_WINDOW_TOO_SHORT": 10,
+    "TARGET_NOT_AUDIBLE_AT_INSERTION": 1,
+    "NO_CORRELATED_FARE_OR_SETUP_REPLY": 1
+   },
+   "by_difficulty_valid": {
+    "easy": 11,
+    "medium": 5,
+    "challenging": 1
+   }
+  }
+ },
+ "B4b": {
+  "frozen": 40,
+  "base": {
+   "executed": 40,
+   "not_run": 0,
+   "valid_measurements": 23,
+   "interrupted": 0,
+   "not_interrupted": 23,
+   "interrupted_rate_of_valid": 0.0,
+   "resume_after_stop": 0,
+   "stop_latency_ms": {
+    "n": 0,
+    "p50": null,
+    "p95": null
+   },
+   "followup_render_ms": {
+    "n": 0,
+    "p50": null
+   },
+   "invalid_reasons": {
+    "TARGET_OUTCOME_UNVERIFIED": 12,
+    "FARE_DIALOGUE_GATE_UNREACHED": 1,
+    "TARGET_NOT_AUDIBLE_AT_INSERTION": 2,
+    "CONTROL_FARE_CONTENT_MISMATCH": 2
+   },
+   "by_difficulty_valid": {
+    "easy": 14,
+    "medium": 7,
+    "challenging": 2
+   }
+  },
+  "opt": {
+   "executed": 40,
+   "not_run": 0,
+   "valid_measurements": 6,
+   "interrupted": 3,
+   "not_interrupted": 3,
+   "interrupted_rate_of_valid": 0.5,
+   "resume_after_stop": 0,
+   "stop_latency_ms": {
+    "n": 3,
+    "p50": 394.5,
+    "p95": 411.0
+   },
+   "followup_render_ms": {
+    "n": 3,
+    "p50": 2199.6
+   },
+   "invalid_reasons": {
+    "TARGET_OUTCOME_UNVERIFIED": 7,
+    "UNBOUND_FALSE_RESUME_SIGNAL": 2,
+    "NO_READY_SESSION_OR_GREETING": 17,
+    "NO_MEASURED_OVERLAP_WITH_TARGET": 3,
+    "CONTROL_FARE_CONTENT_MISMATCH": 3,
+    "UNBOUND_RENDER_AUDIO_AFTER_STOP": 2
+   },
+   "by_difficulty_valid": {
+    "easy": 2,
+    "medium": 3,
+    "challenging": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "algorithm": "one signed delayed tap before unchanged online Silero",
+  "frame_samples": 320,
+  "fit_samples": 3200,
+  "max_delay_samples": 16000,
+  "min_abs_correlation": 0.60,
+  "min_reference_rms": 0.001,
+  "ridge_relative": 0.001,
+  "sample_rate": 16000,
+  "window_ms": 3200,
+  "timely_ms": 300,
+  "primary_grid": "all original 49 mixes; repeat whole grid with wrong-voice reference",
+  "heldout": "use archived different cuts and roles with 737/789/843 ms path and near at 987 ms",
+  "unseen_path_samples_since_first_send": [11949, 12433, 13859],
+  "unseen_path_coefficients": [1.0, -0.46, 0.22],
+  "unseen_clock_offsets_samples": [-1814, 0, 6774],
+  "unseen_near_minus_direct_samples": 4000,
+  "unseen_far_gains": [0.003, 0.12],
+  "unseen_near_gain": 0.18,
+  "physical_screen": "At least two device/output routes, synchronized acoustic timing, randomized paired trials by route, >0 false or premature stops in first 20 echo-only / 20 overlap or <19/20 near-only or overlap audible interruption within 300 ms blocks progression to a larger study. Passing is a screening decision only."
+}

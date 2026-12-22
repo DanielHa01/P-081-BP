@@ -1,0 +1,133 @@
+x-api: &api
+  image: gsm08-api:local
+  build:
+    context: .
+    args:
+      GSM_INCLUDE_VOICE: "1"
+      GSM_RUNTIME_UID: ${GSM_RUNTIME_UID:-1000}
+  env_file:
+    - path: .env
+      required: false
+  environment: &api-environment
+    APP_ENV: development
+    DATABASE_URL: postgresql://gsm08@postgres:5432/gsm08
+    PGPASSWORD: ${GSM_PG_PASSWORD:-}
+    GSM_PHONE_AUTH_MODE: EMULATOR
+    GSM_FIREBASE_PROJECT_ID: demo-gsm08
+    GSM_AUTH_EMULATOR_HOST: auth-emulator
+    GSM_AUTH_EMULATOR_PORT: "9099"
+    GSM_SMS_DAILY_LIMIT: "0"
+    GSM_ENABLE_MOCK: "false"
+    GSM_MAP_PROVIDER: VIETMAP
+    GSM_MANUAL_INPUT_POLICY: VOICE_FIRST
+    GSM_VOICE_WS_URL: ws://localhost:8080/api/v1/voice-stream
+    CORS_ORIGINS: http://localhost:8080,http://127.0.0.1:8080,http://localhost:5173,http://127.0.0.1:5173
+    GSM_WEB_SESSION_ORIGINS: http://localhost:8080,http://127.0.0.1:8080,http://localhost:5173,http://127.0.0.1:5173
+    GSM_WEB_SESSION_ALLOW_HTTP_LOOPBACK: "true"
+    GSM_VOICE_USAGE_DIR: /app/data
+
+services:
+  # One-time setup, runnable even before .env exists. Never prints secret values.
+  setup:
+    image: python:3.11-slim
+    profiles: ["setup"]
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: ["python", "scripts/docker/setup.py"]
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: gsm08
+      POSTGRES_DB: gsm08
+      POSTGRES_PASSWORD: ${GSM_PG_PASSWORD:-}
+    volumes:
+      - local_pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gsm08 -d gsm08"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  auth-emulator:
+    build:
+      context: .
+      dockerfile: scripts/docker/auth.Dockerfile
+    init: true
+    volumes:
+      - local_auth_data:/data
+    restart: unless-stopped
+    stop_grace_period: 60s
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:9099/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  init:
+    <<: *api
+    command: ["sh", "-c", "python -m scripts.docker.import_usage && python -m src.gsm.db migrate && python -m src.gsm.db seed"]
+    volumes:
+      - local_voice_data:/app/data
+      - type: bind
+        source: ./.docker-local/usage
+        target: /usage
+        read_only: true
+        bind:
+          create_host_path: false
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  api:
+    <<: *api
+    init: true
+    environment:
+      <<: *api-environment
+      GOOGLE_APPLICATION_CREDENTIALS: /run/google/adc.json
+    volumes:
+      - local_voice_data:/app/data
+      - type: bind
+        source: ${GSM_GOOGLE_ADC_FILE:-${HOME}/.config/gcloud/application_default_credentials.json}
+        target: /run/google/adc.json
+        read_only: true
+        bind:
+          create_host_path: false
+    command: ["uvicorn", "src.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--ws-max-size", "4096", "--ws-max-queue", "16", "--no-access-log"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+      auth-emulator:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=4)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_VIETMAP_TILEMAP_KEY: ${VITE_VIETMAP_TILEMAP_KEY:-}
+        VITE_CLOUDINARY_CLOUD_NAME: ${VITE_CLOUDINARY_CLOUD_NAME:-kvl1ks7t}
+        VITE_CLOUDINARY_UPLOAD_PRESET: ${VITE_CLOUDINARY_UPLOAD_PRESET:-gsm08_customer_avatars}
+        VITE_CLOUDINARY_FOLDER: ${VITE_CLOUDINARY_FOLDER:-gsm-08/avatars}
+        VITE_VOICE_WS_ORIGIN: ws://localhost:8080
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  local_pgdata:
+  local_auth_data:
+  local_voice_data:

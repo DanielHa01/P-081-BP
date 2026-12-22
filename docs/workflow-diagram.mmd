@@ -1,0 +1,23 @@
+%% GSM-08: luồng một lượt nói khi đặt xe bằng giọng nói (chương 7, bài tập 3). 12 node.
+%% Giải thích các điểm HITL nằm trong docs/workflow-ipo.md, mục "Sơ đồ workflow".
+flowchart TD
+    C(["PERSON: KHÁCH nói"]) --> S["STT + VAD<br/>Google chirp_2"]
+    S -->|"lỗi STT / hết hạn mức<br/>DEGRADED"| C
+    S --> G{"Guard đầu vào<br/>rỗng, >2000 ký tự,<br/>lượt trùng, >4096 lượt"}
+    G -->|"chặn: xin nói lại"| C
+    G --> M["Mask PII<br/>SĐT, email, CCCD, thẻ"]
+    M --> L["LLM hiểu câu<br/>DeepSeek Flash"]
+    L -->|"LLM lỗi / HTTP ≠ 200<br/>DEGRADED: câu dự phòng"| C
+    L --> V{"Kiểm schema<br/>và evidence<br/>có trong câu nói"}
+    V -->|"sai: UNCLEAR, hỏi lại"| C
+    V --> T["Tool backend<br/>tìm địa chỉ, báo giá,<br/>kiểm quyền, chống trùng"]
+    T -->|"map/giá lỗi<br/>DEGRADED: báo rõ"| C
+    T -->|"đọc lại tuyến, giá<br/>rồi hỏi đồng ý"| K(["PERSON: KHÁCH nghe trọn<br/>và nói đồng ý"])
+    K --> X{"Verifier LLM<br/>AUTHORIZE?"}
+    X -->|"DENY / UNCERTAIN:<br/>hỏi lại"| K
+    X -->|AUTHORIZE| B["Tạo chuyến<br/>idempotent, 1 lần"]
+    V -->|"hỏi lại lần 3<br/>hoặc khách xin"| O(["PERSON: TỔNG ĐÀI VIÊN<br/>nhận ca kèm ngữ cảnh"])
+    B --> A[("Audit log<br/>hash input, model,<br/>prompt version, người duyệt")]
+    O --> A
+    V -.->|mọi lượt| A
+    L -.->|lỗi cũng ghi| A

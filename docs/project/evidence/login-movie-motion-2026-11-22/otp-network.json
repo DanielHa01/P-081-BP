@@ -1,0 +1,75 @@
+{
+  "frontend": "http://127.0.0.1:5173/login",
+  "api": "http://127.0.0.1:8001",
+  "otpMode": "EMULATOR",
+  "cases": [
+    {
+      "case": "before changes: fresh number",
+      "operation": "POST /api/v1/auth/otp/request",
+      "httpStatus": 200
+    },
+    {
+      "case": "before changes: valid code",
+      "operation": "POST /api/v1/auth/otp/verify",
+      "httpStatus": 200,
+      "destination": "/customer/call"
+    },
+    {
+      "case": "before changes: same number in another page",
+      "operation": "POST /api/v1/auth/otp/request",
+      "httpStatus": 429,
+      "errorCode": "OTP_RATE_LIMITED",
+      "uiFrame": "A1"
+    },
+    {
+      "case": "after changes: five rapid submits",
+      "operation": "POST /api/v1/auth/otp/request",
+      "httpStatus": 200,
+      "requestCount": 1,
+      "uiFrame": "A2"
+    },
+    {
+      "case": "after changes: wrong code, five rapid submits",
+      "operation": "POST /api/v1/auth/otp/verify",
+      "httpStatus": 401,
+      "errorCode": "UNAUTHORIZED",
+      "requestCount": 1,
+      "inputMarkedInvalid": true
+    },
+    {
+      "case": "after changes: server cooldown",
+      "operation": "POST /api/v1/auth/otp/request",
+      "httpStatus": 429,
+      "errorCode": "OTP_RATE_LIMITED",
+      "uiReportsCooldown": true
+    },
+    {
+      "case": "after changes: changed number",
+      "operation": "POST /api/v1/auth/otp/request",
+      "httpStatus": 200,
+      "replacedNumber": true
+    },
+    {
+      "case": "after changes: valid code via paste",
+      "operation": "POST /api/v1/auth/otp/verify",
+      "httpStatus": 200,
+      "destination": "/customer/call",
+      "role": "CUSTOMER"
+    },
+    {
+      "case": "after changes: server expiry after five minutes",
+      "operation": "POST /api/v1/auth/otp/verify",
+      "httpStatus": 401,
+      "errorCode": "UNAUTHORIZED",
+      "verifyButtonDisabled": true
+    },
+    {
+      "case": "after changes: resend limited by shared dev quota",
+      "operation": "POST /api/v1/auth/otp/request",
+      "httpStatus": 429,
+      "errorCode": "OTP_RATE_LIMITED",
+      "observedLoopbackRequestsLastHour": 10
+    }
+  ],
+  "actualSmsVerified": false
+}

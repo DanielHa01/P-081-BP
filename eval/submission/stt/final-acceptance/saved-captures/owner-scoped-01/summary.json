@@ -1,0 +1,1170 @@
+{
+  "acoustic": {
+    "asr_agrees_normalized": 5,
+    "asr_disagrees": 45
+  },
+  "local": {
+    "A": {
+      "address": [
+        0,
+        0
+      ],
+      "cer": 0.05733879625775071,
+      "cer_edits": 2617,
+      "cer_units": 45641,
+      "empty": 0,
+      "entity": [
+        0,
+        0
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 300,
+      "number": [
+        0,
+        0
+      ],
+      "syer": 0.09670820159940487,
+      "syer_edits": 1040,
+      "syer_units": 10754,
+      "trace_invalid": 0,
+      "uncertain": 15
+    },
+    "B": {
+      "address": [
+        0,
+        0
+      ],
+      "cer": 0.07215194435434462,
+      "cer_edits": 2002,
+      "cer_units": 27747,
+      "empty": 0,
+      "entity": [
+        0,
+        0
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 100,
+      "number": [
+        0,
+        0
+      ],
+      "syer": 0.09747126436781609,
+      "syer_edits": 636,
+      "syer_units": 6525,
+      "trace_invalid": 0,
+      "uncertain": 9
+    },
+    "C": {
+      "address": [
+        20,
+        40
+      ],
+      "cer": 0.06443139678615575,
+      "cer_edits": 417,
+      "cer_units": 6472,
+      "empty": 0,
+      "entity": [
+        45,
+        100
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 100,
+      "number": [
+        6,
+        16
+      ],
+      "syer": 0.13319672131147542,
+      "syer_edits": 195,
+      "syer_units": 1464,
+      "trace_invalid": 0,
+      "uncertain": 2
+    },
+    "Central": {
+      "address": [
+        0,
+        0
+      ],
+      "cer": 0.09807923169267707,
+      "cer_edits": 817,
+      "cer_units": 8330,
+      "empty": 0,
+      "entity": [
+        0,
+        0
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 33,
+      "number": [
+        0,
+        0
+      ],
+      "syer": 0.1365015166835187,
+      "syer_edits": 270,
+      "syer_units": 1978,
+      "trace_invalid": 0,
+      "uncertain": 4
+    },
+    "North": {
+      "address": [
+        0,
+        0
+      ],
+      "cer": 0.061560555289612254,
+      "cer_edits": 643,
+      "cer_units": 10445,
+      "empty": 0,
+      "entity": [
+        0,
+        0
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 34,
+      "number": [
+        0,
+        0
+      ],
+      "syer": 0.0780024762690879,
+      "syer_edits": 189,
+      "syer_units": 2423,
+      "trace_invalid": 0,
+      "uncertain": 3
+    },
+    "South": {
+      "address": [
+        0,
+        0
+      ],
+      "cer": 0.060410164957646006,
+      "cer_edits": 542,
+      "cer_units": 8972,
+      "empty": 0,
+      "entity": [
+        0,
+        0
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 33,
+      "number": [
+        0,
+        0
+      ],
+      "syer": 0.08333333333333333,
+      "syer_edits": 177,
+      "syer_units": 2124,
+      "trace_invalid": 0,
+      "uncertain": 2
+    },
+    "clean": {
+      "address": [
+        11,
+        20
+      ],
+      "cer": 0.049443757725587144,
+      "cer_edits": 160,
+      "cer_units": 3236,
+      "empty": 0,
+      "entity": [
+        25,
+        50
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 50,
+      "number": [
+        4,
+        8
+      ],
+      "syer": 0.11202185792349727,
+      "syer_edits": 82,
+      "syer_units": 732,
+      "trace_invalid": 0,
+      "uncertain": 0
+    },
+    "noisy": {
+      "address": [
+        9,
+        20
+      ],
+      "cer": 0.07941903584672436,
+      "cer_edits": 257,
+      "cer_units": 3236,
+      "empty": 0,
+      "entity": [
+        20,
+        50
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 50,
+      "number": [
+        2,
+        8
+      ],
+      "syer": 0.15437158469945356,
+      "syer_edits": 113,
+      "syer_units": 732,
+      "trace_invalid": 0,
+      "uncertain": 2
+    },
+    "real": {
+      "address": [
+        0,
+        0
+      ],
+      "cer": 0.06293944514089497,
+      "cer_edits": 4619,
+      "cer_units": 73388,
+      "empty": 0,
+      "entity": [
+        0,
+        0
+      ],
+      "failed": 0,
+      "incomplete": 0,
+      "latency_n": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "n": 400,
+      "number": [
+        0,
+        0
+      ],
+      "syer": 0.09699635395566873,
+      "syer_edits": 1676,
+      "syer_units": 17279,
+      "trace_invalid": 0,
+      "uncertain": 24
+    }
+  },
+  "paired": {
+    "clean": {
+      "chirp": {
+        "address": [
+          16,
+          20
+        ],
+        "cer": 0.029666254635352288,
+        "cer_edits": 96,
+        "cer_units": 3236,
+        "empty": 0,
+        "entity": [
+          35,
+          50
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 49,
+        "latency_p50": 1589.4986999999996,
+        "latency_p95": 1826.0753999999997,
+        "n": 50,
+        "number": [
+          3,
+          8
+        ],
+        "syer": 0.06420765027322405,
+        "syer_edits": 47,
+        "syer_units": 732,
+        "trace_invalid": 0,
+        "uncertain": 1
+      },
+      "fp32": {
+        "address": [
+          11,
+          20
+        ],
+        "cer": 0.049443757725587144,
+        "cer_edits": 160,
+        "cer_units": 3236,
+        "empty": 0,
+        "entity": [
+          25,
+          50
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 50,
+        "latency_p50": 751.4834999999998,
+        "latency_p95": 1274.0515999999998,
+        "n": 50,
+        "number": [
+          4,
+          8
+        ],
+        "syer": 0.11202185792349727,
+        "syer_edits": 82,
+        "syer_units": 732,
+        "trace_invalid": 0,
+        "uncertain": 0
+      },
+      "paired_bootstrap": {
+        "cer": {
+          "ci": [
+            0.005220315293219775,
+            0.034656797629387406
+          ],
+          "delta": 0.019777503090234856
+        },
+        "clusters": 50,
+        "draws": 20000,
+        "seed": 8108,
+        "syer": {
+          "ci": [
+            0.02091977366231163,
+            0.0761298967195959
+          ],
+          "delta": 0.04781420765027322
+        }
+      }
+    },
+    "common_latency": {
+      "chirp": {
+        "n": 81,
+        "p50": 1592.9619000000002,
+        "p95": 1728.3204
+      },
+      "fp32": {
+        "n": 81,
+        "p50": 779.4410000000003,
+        "p95": 1249.7583
+      }
+    },
+    "matched_clean": {
+      "chirp": {
+        "address": [
+          11,
+          14
+        ],
+        "cer": 0.031938821412505626,
+        "cer_edits": 71,
+        "cer_units": 2223,
+        "empty": 0,
+        "entity": [
+          24,
+          35
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 34,
+        "latency_p50": 1593.5004,
+        "latency_p95": 1888.9636,
+        "n": 35,
+        "number": [
+          2,
+          6
+        ],
+        "syer": 0.07569721115537849,
+        "syer_edits": 38,
+        "syer_units": 502,
+        "trace_invalid": 0,
+        "uncertain": 1
+      },
+      "fp32": {
+        "address": [
+          7,
+          14
+        ],
+        "cer": 0.049032838506522715,
+        "cer_edits": 109,
+        "cer_units": 2223,
+        "empty": 0,
+        "entity": [
+          18,
+          35
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 35,
+        "latency_p50": 748.8566999999998,
+        "latency_p95": 1249.7583,
+        "n": 35,
+        "number": [
+          3,
+          6
+        ],
+        "syer": 0.11553784860557768,
+        "syer_edits": 58,
+        "syer_units": 502,
+        "trace_invalid": 0,
+        "uncertain": 0
+      },
+      "paired_bootstrap": {
+        "cer": {
+          "ci": [
+            -0.0021958717610891525,
+            0.035353590465986795
+          ],
+          "delta": 0.017094017094017096
+        },
+        "clusters": 35,
+        "draws": 20000,
+        "seed": 8108,
+        "syer": {
+          "ci": [
+            0.007952286282306162,
+            0.07231404958677685
+          ],
+          "delta": 0.0398406374501992
+        }
+      }
+    },
+    "noise": {
+      "indoor": {
+        "chirp": {
+          "address": [
+            3,
+            3
+          ],
+          "cer": 0.03531300160513644,
+          "cer_edits": 22,
+          "cer_units": 623,
+          "empty": 0,
+          "entity": [
+            9,
+            10
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 9,
+          "latency_p50": 1640.1404000000002,
+          "latency_p95": 1719.7027999999996,
+          "n": 10,
+          "number": [
+            2,
+            2
+          ],
+          "syer": 0.05714285714285714,
+          "syer_edits": 8,
+          "syer_units": 140,
+          "trace_invalid": 0,
+          "uncertain": 1
+        },
+        "fp32": {
+          "address": [
+            1,
+            3
+          ],
+          "cer": 0.09791332263242375,
+          "cer_edits": 61,
+          "cer_units": 623,
+          "empty": 0,
+          "entity": [
+            5,
+            10
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 9,
+          "latency_p50": 757.4802999999997,
+          "latency_p95": 953.2809000000002,
+          "n": 10,
+          "number": [
+            0,
+            2
+          ],
+          "syer": 0.16428571428571428,
+          "syer_edits": 23,
+          "syer_units": 140,
+          "trace_invalid": 0,
+          "uncertain": 1
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              -0.005042016806722689,
+              0.1523816929571206
+            ],
+            "delta": 0.06260032102728733
+          },
+          "clusters": 10,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.02112676056338028,
+              0.20714285714285716
+            ],
+            "delta": 0.10714285714285714
+          }
+        }
+      },
+      "traffic": {
+        "chirp": {
+          "address": [
+            6,
+            7
+          ],
+          "cer": 0.031413612565445025,
+          "cer_edits": 30,
+          "cer_units": 955,
+          "empty": 0,
+          "entity": [
+            9,
+            15
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 15,
+          "latency_p50": 1610.7805999999996,
+          "latency_p95": 1977.7898000000005,
+          "n": 15,
+          "number": [
+            0,
+            2
+          ],
+          "syer": 0.059907834101382486,
+          "syer_edits": 13,
+          "syer_units": 217,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "fp32": {
+          "address": [
+            3,
+            7
+          ],
+          "cer": 0.07643979057591622,
+          "cer_edits": 73,
+          "cer_units": 955,
+          "empty": 0,
+          "entity": [
+            5,
+            15
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 15,
+          "latency_p50": 806.3424,
+          "latency_p95": 1224.1207999999997,
+          "n": 15,
+          "number": [
+            0,
+            2
+          ],
+          "syer": 0.16129032258064516,
+          "syer_edits": 35,
+          "syer_units": 217,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              0.015957022859339316,
+              0.07764977897345446
+            ],
+            "delta": 0.04502617801047121
+          },
+          "clusters": 15,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.040983606557377046,
+              0.17112419906537543
+            ],
+            "delta": 0.10138248847926268
+          }
+        }
+      },
+      "vehicle": {
+        "chirp": {
+          "address": [
+            2,
+            2
+          ],
+          "cer": 0.04472843450479233,
+          "cer_edits": 14,
+          "cer_units": 313,
+          "empty": 0,
+          "entity": [
+            4,
+            5
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 5,
+          "latency_p50": 1591.2171000000003,
+          "latency_p95": 1702.7659000000003,
+          "n": 5,
+          "number": [
+            1,
+            2
+          ],
+          "syer": 0.07042253521126761,
+          "syer_edits": 5,
+          "syer_units": 71,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "fp32": {
+          "address": [
+            2,
+            2
+          ],
+          "cer": 0.11182108626198083,
+          "cer_edits": 35,
+          "cer_units": 313,
+          "empty": 0,
+          "entity": [
+            2,
+            5
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 4,
+          "latency_p50": 817.2393000000002,
+          "latency_p95": 1669.1081999999997,
+          "n": 5,
+          "number": [
+            0,
+            2
+          ],
+          "syer": 0.18309859154929578,
+          "syer_edits": 13,
+          "syer_units": 71,
+          "trace_invalid": 0,
+          "uncertain": 1
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              0.0,
+              0.19344262295081968
+            ],
+            "delta": 0.0670926517571885
+          },
+          "clusters": 5,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.024390243902439025,
+              0.23333333333333334
+            ],
+            "delta": 0.11267605633802817
+          }
+        }
+      },
+      "wind": {
+        "chirp": {
+          "address": [
+            1,
+            2
+          ],
+          "cer": 0.018072289156626505,
+          "cer_edits": 6,
+          "cer_units": 332,
+          "empty": 0,
+          "entity": [
+            3,
+            5
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 5,
+          "latency_p50": 1518.2334,
+          "latency_p95": 1622.6648999999998,
+          "n": 5,
+          "number": [
+            0,
+            0
+          ],
+          "syer": 0.0945945945945946,
+          "syer_edits": 7,
+          "syer_units": 74,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "fp32": {
+          "address": [
+            0,
+            2
+          ],
+          "cer": 0.08734939759036145,
+          "cer_edits": 29,
+          "cer_units": 332,
+          "empty": 0,
+          "entity": [
+            1,
+            5
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 5,
+          "latency_p50": 794.6562999999996,
+          "latency_p95": 1024.5581000000002,
+          "n": 5,
+          "number": [
+            0,
+            0
+          ],
+          "syer": 0.16216216216216217,
+          "syer_edits": 12,
+          "syer_units": 74,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              0.028901734104046242,
+              0.11347517730496454
+            ],
+            "delta": 0.06927710843373494
+          },
+          "clusters": 5,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.017543859649122806,
+              0.0989010989010989
+            ],
+            "delta": 0.06756756756756757
+          }
+        }
+      }
+    },
+    "noisy": {
+      "chirp": {
+        "address": [
+          12,
+          14
+        ],
+        "cer": 0.032388663967611336,
+        "cer_edits": 72,
+        "cer_units": 2223,
+        "empty": 0,
+        "entity": [
+          25,
+          35
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 34,
+        "latency_p50": 1596.1518,
+        "latency_p95": 1719.7027999999996,
+        "n": 35,
+        "number": [
+          3,
+          6
+        ],
+        "syer": 0.06573705179282868,
+        "syer_edits": 33,
+        "syer_units": 502,
+        "trace_invalid": 0,
+        "uncertain": 1
+      },
+      "fp32": {
+        "address": [
+          6,
+          14
+        ],
+        "cer": 0.08906882591093117,
+        "cer_edits": 198,
+        "cer_units": 2223,
+        "empty": 0,
+        "entity": [
+          13,
+          35
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 33,
+        "latency_p50": 801.7223999999997,
+        "latency_p95": 1224.1207999999997,
+        "n": 35,
+        "number": [
+          0,
+          6
+        ],
+        "syer": 0.16533864541832669,
+        "syer_edits": 83,
+        "syer_units": 502,
+        "trace_invalid": 0,
+        "uncertain": 2
+      },
+      "paired_bootstrap": {
+        "cer": {
+          "ci": [
+            0.02854740167671452,
+            0.09070995114239458
+          ],
+          "delta": 0.05668016194331984
+        },
+        "clusters": 35,
+        "draws": 20000,
+        "seed": 8108,
+        "syer": {
+          "ci": [
+            0.061068702290076333,
+            0.14285714285714285
+          ],
+          "delta": 0.099601593625498
+        }
+      }
+    },
+    "snr": {
+      "10": {
+        "chirp": {
+          "address": [
+            4,
+            4
+          ],
+          "cer": 0.025522041763341066,
+          "cer_edits": 22,
+          "cer_units": 862,
+          "empty": 0,
+          "entity": [
+            11,
+            14
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 14,
+          "latency_p50": 1583.147,
+          "latency_p95": 1977.7898000000005,
+          "n": 14,
+          "number": [
+            2,
+            3
+          ],
+          "syer": 0.05154639175257732,
+          "syer_edits": 10,
+          "syer_units": 194,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "fp32": {
+          "address": [
+            2,
+            4
+          ],
+          "cer": 0.11020881670533643,
+          "cer_edits": 95,
+          "cer_units": 862,
+          "empty": 0,
+          "entity": [
+            6,
+            14
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 12,
+          "latency_p50": 794.6562999999996,
+          "latency_p95": 1224.1207999999997,
+          "n": 14,
+          "number": [
+            0,
+            3
+          ],
+          "syer": 0.15463917525773196,
+          "syer_edits": 30,
+          "syer_units": 194,
+          "trace_invalid": 0,
+          "uncertain": 2
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              0.023706258583571508,
+              0.16
+            ],
+            "delta": 0.08468677494199536
+          },
+          "clusters": 14,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.036455965909090914,
+              0.1827956989247312
+            ],
+            "delta": 0.10309278350515463
+          }
+        }
+      },
+      "20": {
+        "chirp": {
+          "address": [
+            6,
+            8
+          ],
+          "cer": 0.02875399361022364,
+          "cer_edits": 27,
+          "cer_units": 939,
+          "empty": 0,
+          "entity": [
+            9,
+            14
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 14,
+          "latency_p50": 1597.5316999999995,
+          "latency_p95": 1719.7027999999996,
+          "n": 14,
+          "number": [
+            0,
+            2
+          ],
+          "syer": 0.06103286384976526,
+          "syer_edits": 13,
+          "syer_units": 213,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "fp32": {
+          "address": [
+            3,
+            8
+          ],
+          "cer": 0.05750798722044728,
+          "cer_edits": 54,
+          "cer_units": 939,
+          "empty": 0,
+          "entity": [
+            5,
+            14
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 14,
+          "latency_p50": 806.3424,
+          "latency_p95": 1024.5581000000002,
+          "n": 14,
+          "number": [
+            0,
+            2
+          ],
+          "syer": 0.14553990610328638,
+          "syer_edits": 31,
+          "syer_units": 213,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              0.00681044267877412,
+              0.051960840918353485
+            ],
+            "delta": 0.02875399361022364
+          },
+          "clusters": 14,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.033816425120772944,
+              0.14084667093469896
+            ],
+            "delta": 0.08450704225352113
+          }
+        }
+      },
+      "5": {
+        "chirp": {
+          "address": [
+            2,
+            2
+          ],
+          "cer": 0.054502369668246446,
+          "cer_edits": 23,
+          "cer_units": 422,
+          "empty": 0,
+          "entity": [
+            5,
+            7
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 6,
+          "latency_p50": 1554.2012999999997,
+          "latency_p95": 1702.7659000000003,
+          "n": 7,
+          "number": [
+            1,
+            1
+          ],
+          "syer": 0.10526315789473684,
+          "syer_edits": 10,
+          "syer_units": 95,
+          "trace_invalid": 0,
+          "uncertain": 1
+        },
+        "fp32": {
+          "address": [
+            1,
+            2
+          ],
+          "cer": 0.11611374407582939,
+          "cer_edits": 49,
+          "cer_units": 422,
+          "empty": 0,
+          "entity": [
+            2,
+            7
+          ],
+          "failed": 0,
+          "incomplete": 0,
+          "latency_n": 7,
+          "latency_p50": 777.3272000000002,
+          "latency_p95": 1669.1081999999997,
+          "n": 7,
+          "number": [
+            0,
+            1
+          ],
+          "syer": 0.23157894736842105,
+          "syer_edits": 22,
+          "syer_units": 95,
+          "trace_invalid": 0,
+          "uncertain": 0
+        },
+        "paired_bootstrap": {
+          "cer": {
+            "ci": [
+              0.0053163785460992935,
+              0.11704312114989733
+            ],
+            "delta": 0.061611374407582936
+          },
+          "clusters": 7,
+          "draws": 20000,
+          "seed": 8108,
+          "syer": {
+            "ci": [
+              0.03296703296703297,
+              0.23809523809523808
+            ],
+            "delta": 0.12631578947368421
+          }
+        }
+      }
+    },
+    "total": {
+      "chirp": {
+        "address": [
+          28,
+          34
+        ],
+        "cer": 0.03077486719179337,
+        "cer_edits": 168,
+        "cer_units": 5459,
+        "empty": 0,
+        "entity": [
+          60,
+          85
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 83,
+        "latency_p50": 1592.9619000000002,
+        "latency_p95": 1728.3204,
+        "n": 85,
+        "number": [
+          6,
+          14
+        ],
+        "syer": 0.06482982171799027,
+        "syer_edits": 80,
+        "syer_units": 1234,
+        "trace_invalid": 0,
+        "uncertain": 2
+      },
+      "fp32": {
+        "address": [
+          17,
+          34
+        ],
+        "cer": 0.06557977651584539,
+        "cer_edits": 358,
+        "cer_units": 5459,
+        "empty": 0,
+        "entity": [
+          38,
+          85
+        ],
+        "failed": 0,
+        "incomplete": 0,
+        "latency_n": 83,
+        "latency_p50": 777.3272000000002,
+        "latency_p95": 1249.7583,
+        "n": 85,
+        "number": [
+          4,
+          14
+        ],
+        "syer": 0.13371150729335493,
+        "syer_edits": 165,
+        "syer_units": 1234,
+        "trace_invalid": 0,
+        "uncertain": 2
+      },
+      "paired_bootstrap": {
+        "cer": {
+          "ci": [
+            0.019174266108345647,
+            0.05166750867120118
+          ],
+          "delta": 0.03480490932405202
+        },
+        "clusters": 50,
+        "draws": 20000,
+        "seed": 8108,
+        "syer": {
+          "ci": [
+            0.04541831053725083,
+            0.09442119694802094
+          ],
+          "delta": 0.06888168557536467
+        }
+      }
+    }
+  },
+  "scope": {
+    "all_in_cap_nanodollars": 2000000000,
+    "archive_sha256": "431c0c6ece1382169fb67d086fc9b9f9d0869bedbf2ae22fbb9dc730d39469db",
+    "base_nanodollars": 112800000,
+    "capture_complete": true,
+    "completed_pairs": 85,
+    "conservative_bound_nanodollars": 551200000,
+    "maximum_physical_attempts": 91,
+    "owner_authorization_sha256": "eab82a42b1f6fc5eb3f4574e74e6320fe5c929386da10d3595ede8c035992fdb",
+    "plan_sha256": "3eb34edd1ef6ed5a47bd666fbfc41ea2c0f8c423eb8f7ce2c0bef924e315738f",
+    "planned_pairs": 85,
+    "prior_holds": 4,
+    "total_channel_seconds": 423
+  }
+}

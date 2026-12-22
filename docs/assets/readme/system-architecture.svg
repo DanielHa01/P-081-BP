@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 863" width="1500" height="863" font-family="Segoe UI, Noto Sans, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Kiến trúc hệ thống Bé Xanh · GSM-08</title>
+<defs><marker id="a008475" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#008475"/></marker><marker id="a2458dc" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2458dc"/></marker><marker id="a4943ad" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#4943ad"/></marker><marker id="a596d84" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#596d84"/></marker><marker id="a7830cc" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#7830cc"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8fbfa"/>
+<text x="750.0" y="53" fill="#142e48" font-size="36" font-weight="780" text-anchor="middle">Kiến trúc hệ thống Bé Xanh · GSM-08</text>
+<rect x="350" y="68" width="220" height="30" rx="8" fill="#fff" stroke="#008475" />
+<path d="M364 83h31" stroke="#008475" stroke-width="3.5" />
+<text x="406" y="89" fill="#142e48" font-size="16" font-weight="720" text-anchor="start">Luồng đặt xe</text>
+<rect x="584" y="68" width="215" height="30" rx="8" fill="#fff" stroke="#2458dc" />
+<path d="M598 83h31" stroke="#2458dc" stroke-width="3.5" />
+<text x="640" y="89" fill="#142e48" font-size="16" font-weight="720" text-anchor="start">Luồng thoại AI</text>
+<rect x="813" y="68" width="337" height="30" rx="8" fill="#fff" stroke="#7830cc" />
+<path d="M827 83h31" stroke="#7830cc" stroke-width="3.5" />
+<text x="869" y="89" fill="#142e48" font-size="16" font-weight="720" text-anchor="start">Luồng thoại tổng đài viên</text>
+<rect x="39" y="109" width="1422" height="129" rx="16" fill="#f4f7f9" stroke="#d2dee7" />
+<rect x="56" y="121" width="37" height="29" rx="7" fill="#142e48" />
+<text x="74.5" y="142" fill="#ffffff" font-size="16" font-weight="750" text-anchor="middle">01</text>
+<text x="106" y="142" fill="#142e48" font-size="22" font-weight="750" text-anchor="start">Tầng ứng dụng</text>
+<rect x="39" y="285" width="1422" height="340" rx="16" fill="#fff" stroke="#d2dee7" />
+<rect x="56" y="297" width="37" height="29" rx="7" fill="#142e48" />
+<text x="74.5" y="318" fill="#ffffff" font-size="16" font-weight="750" text-anchor="middle">02</text>
+<text x="106" y="318" fill="#142e48" font-size="22" font-weight="750" text-anchor="start">Tầng xử lý nghiệp vụ và thoại</text>
+<rect x="39" y="686" width="1422" height="151" rx="16" fill="#f4f7f9" stroke="#d2dee7" />
+<rect x="56" y="698" width="37" height="29" rx="7" fill="#142e48" />
+<text x="74.5" y="719" fill="#ffffff" font-size="16" font-weight="750" text-anchor="middle">03</text>
+<text x="106" y="719" fill="#142e48" font-size="22" font-weight="750" text-anchor="start">Tầng dữ liệu và tích hợp</text>
+<rect x="57" y="328" width="327" height="276" rx="13" fill="#e6f4f0" />
+<rect x="70" y="337" width="5" height="22" rx="2" fill="#008475" />
+<text x="84" y="354" fill="#008475" font-size="16" font-weight="750" text-anchor="start">ĐẶT XE</text>
+<rect x="404" y="328" width="622" height="276" rx="13" fill="#ebf1fe" />
+<rect x="417" y="337" width="5" height="22" rx="2" fill="#2458dc" />
+<text x="431" y="354" fill="#2458dc" font-size="16" font-weight="750" text-anchor="start">THOẠI AI</text>
+<rect x="1047" y="328" width="395" height="276" rx="13" fill="#f2ebfc" />
+<rect x="1060" y="337" width="5" height="22" rx="2" fill="#7830cc" />
+<text x="1074" y="354" fill="#7830cc" font-size="16" font-weight="750" text-anchor="start">THOẠI TỔNG ĐÀI VIÊN</text>
+<path d="M482,189 L550,189" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M482,189 L550,189" fill="none" stroke="#596d84" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a596d84)" marker-end="url(#a596d84)" />
+<path d="M828,189 L965,189" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M828,189 L965,189" fill="none" stroke="#596d84" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a596d84)" marker-end="url(#a596d84)" />
+<path d="M989,225 L989,248 L446,248 L446,332 L289,332 L289,387" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M989,225 L989,248 L446,248 L446,332 L289,332 L289,387" fill="none" stroke="#008475" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#a008475)" />
+<path d="M462,225 L462,269 L540,269 L540,387" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M462,225 L462,269 L540,269 L540,387" fill="none" stroke="#2458dc" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a2458dc)" marker-end="url(#a2458dc)" />
+<path d="M654,424 L716,424" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M654,424 L716,424" fill="none" stroke="#2458dc" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a2458dc)" marker-end="url(#a2458dc)" />
+<path d="M853,479 L853,514" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M853,479 L853,514" fill="none" stroke="#2458dc" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a2458dc)" marker-end="url(#a2458dc)" />
+<path d="M1264,225 L1264,387" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M1264,225 L1264,387" fill="none" stroke="#7830cc" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a7830cc)" marker-end="url(#a7830cc)" />
+<path d="M716,550 L311,550 L311,479" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M716,550 L311,550 L311,479" fill="none" stroke="#2458dc" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#a2458dc)" />
+<path d="M124,479 L124,642 L49,642 L49,781 L69,781" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M124,479 L124,642 L49,642 L49,781 L69,781" fill="none" stroke="#008475" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a008475)" marker-end="url(#a008475)" />
+<path d="M210,479 L210,656 L497,656 L497,739" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M210,479 L210,656 L497,656 L497,739" fill="none" stroke="#008475" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a008475)" marker-end="url(#a008475)" />
+<path d="M856,588 L856,739" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M856,588 L856,739" fill="none" stroke="#4943ad" stroke-width="2.6" stroke-linejoin="round"  marker-start="url(#a4943ad)" marker-end="url(#a4943ad)" />
+<path d="M1429,192 L1450,192 L1450,648 L1124,648 L1124,739" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M1429,192 L1450,192 L1450,648 L1124,648 L1124,739" fill="none" stroke="#596d84" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#a596d84)" />
+<path d="M1335,648 L1335,739" fill="none" stroke="#f8fbfa" stroke-width="6.5" stroke-linejoin="round" />
+<path d="M1335,648 L1335,739" fill="none" stroke="#596d84" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#a596d84)" />
+<rect x="69" y="154" width="413" height="71" rx="11" fill="#fff" stroke="#142e48" stroke-width="1.2" />
+<path d="M69 189V165Q69 154 80 154H471Q482 154 482 165V189Z" fill="#142e48"/>
+<text x="275.5" y="177.77" fill="#ffffff" font-size="19" font-weight="750" text-anchor="middle">Giao diện khách hàng và tổng đài viên</text>
+<text x="275.5" y="212.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">React</text>
+<rect x="550" y="154" width="278" height="71" rx="11" fill="#fff" stroke="#ad650a" stroke-width="1.2" />
+<path d="M550 189V165Q550 154 561 154H817Q828 154 828 165V189Z" fill="#ad650a"/>
+<text x="689.0" y="178.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">Nginx · Caddy</text>
+<text x="689.0" y="212.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Ingress và phục vụ web</text>
+<rect x="965" y="154" width="464" height="71" rx="11" fill="#fff" stroke="#142e48" stroke-width="1.2" />
+<path d="M965 189V165Q965 154 976 154H1418Q1429 154 1429 165V189Z" fill="#142e48"/>
+<text x="1197.0" y="178.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">FastAPI</text>
+<text x="1197.0" y="212.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">REST · điều phối phiên thoại</text>
+<rect x="81" y="387" width="277" height="92" rx="11" fill="#fff" stroke="#008475" stroke-width="1.2" />
+<path d="M81 422V398Q81 387 92 387H347Q358 387 358 398V422Z" fill="#008475"/>
+<text x="219.5" y="411.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">Nghiệp vụ đặt xe</text>
+<text x="219.5" y="445.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Địa chỉ · tuyến · báo giá</text>
+<text x="219.5" y="466.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Xác nhận · tạo chuyến · tra cứu</text>
+<rect x="429" y="387" width="225" height="74" rx="11" fill="#fff" stroke="#2458dc" stroke-width="1.2" />
+<path d="M429 422V398Q429 387 440 387H643Q654 387 654 398V422Z" fill="#2458dc"/>
+<text x="541.5" y="411.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">LiveKit Server</text>
+<text x="541.5" y="447.0" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">SFU · WebRTC</text>
+<rect x="716" y="387" width="285" height="92" rx="11" fill="#fff" stroke="#2458dc" stroke-width="1.2" />
+<path d="M716 422V398Q716 387 727 387H990Q1001 387 1001 398V422Z" fill="#2458dc"/>
+<text x="858.5" y="411.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">Voice Agent Worker</text>
+<text x="858.5" y="445.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Silero · ChunkFormer · VieNeu</text>
+<text x="858.5" y="466.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">AgentSession · Adaptive</text>
+<rect x="716" y="514" width="285" height="74" rx="11" fill="#fff" stroke="#2458dc" stroke-width="1.2" />
+<path d="M716 549V525Q716 514 727 514H990Q1001 514 1001 525V549Z" fill="#2458dc"/>
+<text x="858.5" y="538.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">LangGraph Agent</text>
+<text x="858.5" y="574.0" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Backend · ngữ cảnh · công cụ</text>
+<rect x="1073" y="387" width="342" height="92" rx="11" fill="#fff" stroke="#7830cc" stroke-width="1.2" />
+<path d="M1073 422V398Q1073 387 1084 387H1404Q1415 387 1415 398V422Z" fill="#7830cc"/>
+<text x="1244.0" y="411.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">Relay WebSocket</text>
+<text x="1244.0" y="445.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Khách hàng ↔ tổng đài viên</text>
+<text x="1244.0" y="466.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Sau khi chấp nhận lời mời</text>
+<rect x="69" y="739" width="255" height="84" rx="11" fill="#fff" stroke="#142e48" stroke-width="1.2" />
+<path d="M69 774V750Q69 739 80 739H313Q324 739 324 750V774Z" fill="#142e48"/>
+<text x="196.5" y="763.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">PostgreSQL</text>
+<text x="196.5" y="804.0" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Phiên · báo giá · chuyến</text>
+<rect x="365" y="739" width="273" height="84" rx="11" fill="#fff" stroke="#008475" stroke-width="1.2" />
+<path d="M365 774V750Q365 739 376 739H627Q638 739 638 750V774Z" fill="#008475"/>
+<text x="501.5" y="763.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">VietMap</text>
+<text x="501.5" y="804.0" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Xác minh địa chỉ · tính tuyến</text>
+<rect x="680" y="739" width="321" height="84" rx="11" fill="#fff" stroke="#4943ad" stroke-width="1.2" />
+<path d="M680 774V750Q680 739 691 739H990Q1001 739 1001 750V774Z" fill="#4943ad"/>
+<text x="840.5" y="763.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">DeepSeek · Jev</text>
+<text x="840.5" y="793.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">DeepSeek · hiểu ý định</text>
+<text x="840.5" y="814.5" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Jev · xác minh lời đồng ý</text>
+<rect x="1031" y="739" width="187" height="84" rx="11" fill="#fff" stroke="#596d84" stroke-width="1.2" />
+<path d="M1031 774V750Q1031 739 1042 739H1207Q1218 739 1218 750V774Z" fill="#596d84"/>
+<text x="1124.5" y="763.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">Redis</text>
+<text x="1124.5" y="804.0" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Quản lý OTP</text>
+<rect x="1241" y="739" width="188" height="84" rx="11" fill="#fff" stroke="#ad650a" stroke-width="1.2" />
+<path d="M1241 774V750Q1241 739 1252 739H1418Q1429 739 1429 750V774Z" fill="#ad650a"/>
+<text x="1335.0" y="763.43" fill="#ffffff" font-size="21" font-weight="750" text-anchor="middle">SMTP</text>
+<text x="1335.0" y="804.0" fill="#142e48" font-size="18" font-weight="450" text-anchor="middle">Gửi email xác thực</text>
+<rect x="489.0" y="156" width="54" height="23" rx="4" fill="#f8fbfa" />
+<text x="516" y="172" fill="#596d84" font-size="14" font-weight="600" text-anchor="middle">HTTPS</text>
+<rect x="853.0" y="156" width="86" height="23" rx="4" fill="#f8fbfa" />
+<text x="896" y="172" fill="#596d84" font-size="14" font-weight="600" text-anchor="middle">REST · WSS</text>
+<rect x="626.5" y="234" width="91" height="23" rx="4" fill="#f8fbfa" />
+<text x="672" y="250" fill="#008475" font-size="14" font-weight="600" text-anchor="middle">Nghiệp vụ</text>
+<rect x="467.5" y="255" width="69" height="23" rx="4" fill="#f8fbfa" />
+<text x="502" y="271" fill="#2458dc" font-size="14" font-weight="600" text-anchor="middle">WebRTC</text>
+<rect x="1184.0" y="256" width="160" height="23" rx="4" fill="#f8fbfa" />
+<text x="1264" y="272" fill="#7830cc" font-size="14" font-weight="600" text-anchor="middle">Âm thanh hai chiều</text>
+<rect x="489.0" y="536" width="90" height="23" rx="4" fill="#f8fbfa" />
+<text x="534" y="552" fill="#2458dc" font-size="14" font-weight="600" text-anchor="middle">Công cụ</text>
+<rect x="1184.0" y="634" width="92" height="23" rx="4" fill="#f8fbfa" />
+<text x="1230" y="650" fill="#596d84" font-size="14" font-weight="600" text-anchor="middle">OTP email</text>
+</svg>

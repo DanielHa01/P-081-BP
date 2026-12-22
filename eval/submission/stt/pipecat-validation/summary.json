@@ -1,0 +1,1828 @@
+{
+  "panel_n": 50,
+  "models": {
+    "vietnote": {
+      "native": {
+        "n": 50,
+        "syer": 0.23708381171067738,
+        "cer": 0.19741574530438258,
+        "syer_edits": 413,
+        "syer_units": 1742,
+        "cer_edits": 1482,
+        "cer_units": 7507,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 22,
+        "trace_invalid": 0,
+        "latency_n": 0,
+        "latency_p50": null,
+        "latency_p95": null,
+        "address": [
+          2,
+          7
+        ],
+        "entity": [
+          5,
+          18
+        ],
+        "number": [
+          0,
+          2
+        ]
+      },
+      "hardware": {
+        "n": 50,
+        "syer": 0.08955223880597014,
+        "cer": 0.05301718396163581,
+        "syer_edits": 156,
+        "syer_units": 1742,
+        "cer_edits": 398,
+        "cer_units": 7507,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 0,
+        "trace_invalid": 0,
+        "latency_n": 50,
+        "latency_p50": 661.1375779999998,
+        "latency_p95": 698.2282419999992,
+        "address": [
+          3,
+          7
+        ],
+        "entity": [
+          8,
+          18
+        ],
+        "number": [
+          1,
+          2
+        ]
+      },
+      "returned_in_both": {
+        "ids": [
+          "gs2/29-67",
+          "gs2/18-0",
+          "vimd/67_0271.wav",
+          "gs2/4-133",
+          "original/22-128",
+          "gs2/18-108",
+          "gs2/3-125",
+          "original/11-110",
+          "vimd/90_0253.wav",
+          "original/14-87",
+          "gs2/27-16",
+          "vimd/35_0240.wav",
+          "original/28-0",
+          "gs2/5-19",
+          "syn-07/noisy",
+          "original/3-29",
+          "vimd/34_0269.wav",
+          "original/13-53",
+          "syn-08/clean",
+          "syn-41/clean",
+          "vimd/77_0281.wav",
+          "gs2/9-146",
+          "syn-33/clean",
+          "syn-01/noisy",
+          "syn-25/clean",
+          "syn-11/noisy",
+          "syn-39/noisy",
+          "syn-42/noisy",
+          "syn-10/clean",
+          "syn-12/noisy",
+          "vimd/64_0280.wav",
+          "vimd/75_0292.wav",
+          "gs2/6-105",
+          "syn-27/clean",
+          "syn-35/noisy",
+          "vimd/25_0286.wav",
+          "syn-49/noisy",
+          "syn-21/noisy",
+          "syn-29/clean",
+          "gs2/26-125",
+          "vimd/66_0270.wav",
+          "gs2/24-122",
+          "syn-39/clean",
+          "gs2/9-113",
+          "syn-15/clean",
+          "vimd/49_0291.wav",
+          "gs2/2-44",
+          "original/17-103",
+          "original/22-18",
+          "gs2/27-26"
+        ],
+        "native": {
+          "n": 50,
+          "syer": 0.23708381171067738,
+          "cer": 0.19741574530438258,
+          "syer_edits": 413,
+          "syer_units": 1742,
+          "cer_edits": 1482,
+          "cer_units": 7507,
+          "failed": 0,
+          "empty": 0,
+          "incomplete": 0,
+          "uncertain": 22,
+          "trace_invalid": 0,
+          "latency_n": 0,
+          "latency_p50": null,
+          "latency_p95": null,
+          "address": [
+            2,
+            7
+          ],
+          "entity": [
+            5,
+            18
+          ],
+          "number": [
+            0,
+            2
+          ]
+        },
+        "hardware": {
+          "n": 50,
+          "syer": 0.08955223880597014,
+          "cer": 0.05301718396163581,
+          "syer_edits": 156,
+          "syer_units": 1742,
+          "cer_edits": 398,
+          "cer_units": 7507,
+          "failed": 0,
+          "empty": 0,
+          "incomplete": 0,
+          "uncertain": 0,
+          "trace_invalid": 0,
+          "latency_n": 50,
+          "latency_p50": 661.1375779999998,
+          "latency_p95": 698.2282419999992,
+          "address": [
+            3,
+            7
+          ],
+          "entity": [
+            8,
+            18
+          ],
+          "number": [
+            1,
+            2
+          ]
+        }
+      },
+      "agreement": {
+        "n": 50,
+        "raw": 2,
+        "normalized": 2
+      },
+      "counts": {
+        "input_identity": 50,
+        "wire_identity": 0,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 22,
+        "eligible_ttfs": 50,
+        "native_ttfs_reported": 50,
+        "native_nonpositive_ttfs": 0,
+        "multiple_vad_stops": 32,
+        "multiple_finals": 32,
+        "returned_without_ttfs": 0,
+        "returned_no_ttfs_final_before_last_vad_stop": 0,
+        "returned_no_ttfs_final_after_timeout": 0,
+        "empty_with_vendor_interim": 0
+      },
+      "native_ttfs": {
+        "n": 50,
+        "p50": 200.18887519836426,
+        "p95": 200.30951499938965
+      },
+      "first_partial": {
+        "n": 50,
+        "p50": 1111.8005399998765,
+        "p95": 1782.9914189999272
+      },
+      "old_finalization": {
+        "n": 50,
+        "p50": 661.1375779999998,
+        "p95": 698.2282419999992
+      },
+      "extra_received_audio_ms": {
+        "n": 50,
+        "p50": 4320.0,
+        "p95": 4367.375
+      },
+      "frame_sizes_bytes": [
+        1280
+      ],
+      "no_timing_ids": [],
+      "no_ttfs_finals_after_2s": [],
+      "groups": {
+        "original": {
+          "native": {
+            "n": 8,
+            "syer": 0.22115384615384615,
+            "cer": 0.1780821917808219,
+            "syer_edits": 46,
+            "syer_units": 208,
+            "cer_edits": 156,
+            "cer_units": 876,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 4,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 8,
+            "syer": 0.07692307692307693,
+            "cer": 0.03995433789954338,
+            "syer_edits": 16,
+            "syer_units": 208,
+            "cer_edits": 35,
+            "cer_units": 876,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 8,
+            "latency_p50": 661.1251080000002,
+            "latency_p95": 661.2517560000006,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "A": {
+          "native": {
+            "n": 14,
+            "syer": 0.23613963039014374,
+            "cer": 0.17717862301396245,
+            "syer_edits": 115,
+            "syer_units": 487,
+            "cer_edits": 368,
+            "cer_units": 2077,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 7,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 14,
+            "syer": 0.10061601642710473,
+            "cer": 0.058257101588830046,
+            "syer_edits": 49,
+            "syer_units": 487,
+            "cer_edits": 121,
+            "cer_units": 2077,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 14,
+            "latency_p50": 661.1369880000002,
+            "latency_p95": 698.2282419999992,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "B": {
+          "native": {
+            "n": 10,
+            "syer": 0.2332065906210393,
+            "cer": 0.21197886083382267,
+            "syer_edits": 184,
+            "syer_units": 789,
+            "cer_edits": 722,
+            "cer_units": 3406,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 8,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 10,
+            "syer": 0.07224334600760456,
+            "cer": 0.05431591309453905,
+            "syer_edits": 57,
+            "syer_units": 789,
+            "cer_edits": 185,
+            "cer_units": 3406,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 10,
+            "latency_p50": 661.1618759999983,
+            "latency_p95": 703.7574700000005,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "C-clean": {
+          "native": {
+            "n": 9,
+            "syer": 0.2857142857142857,
+            "cer": 0.23426573426573427,
+            "syer_edits": 36,
+            "syer_units": 126,
+            "cer_edits": 134,
+            "cer_units": 572,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 1,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              2,
+              3
+            ],
+            "entity": [
+              3,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          },
+          "hardware": {
+            "n": 9,
+            "syer": 0.12698412698412698,
+            "cer": 0.03671328671328671,
+            "syer_edits": 16,
+            "syer_units": 126,
+            "cer_edits": 21,
+            "cer_units": 572,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 9,
+            "latency_p50": 661.0828410000004,
+            "latency_p95": 698.6865439999997,
+            "address": [
+              2,
+              3
+            ],
+            "entity": [
+              5,
+              9
+            ],
+            "number": [
+              1,
+              1
+            ]
+          }
+        },
+        "C-noisy": {
+          "native": {
+            "n": 9,
+            "syer": 0.24242424242424243,
+            "cer": 0.17708333333333334,
+            "syer_edits": 32,
+            "syer_units": 132,
+            "cer_edits": 102,
+            "cer_units": 576,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 2,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              4
+            ],
+            "entity": [
+              2,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          },
+          "hardware": {
+            "n": 9,
+            "syer": 0.13636363636363635,
+            "cer": 0.0625,
+            "syer_edits": 18,
+            "syer_units": 132,
+            "cer_edits": 36,
+            "cer_units": 576,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 9,
+            "latency_p50": 661.106855,
+            "latency_p95": 661.358471,
+            "address": [
+              1,
+              4
+            ],
+            "entity": [
+              3,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "chirp3_vi": {
+      "native": {
+        "n": 50,
+        "syer": 0.09758897818599312,
+        "cer": 0.07273211669108831,
+        "syer_edits": 170,
+        "syer_units": 1742,
+        "cer_edits": 546,
+        "cer_units": 7507,
+        "failed": 0,
+        "empty": 2,
+        "incomplete": 1,
+        "uncertain": 3,
+        "trace_invalid": 0,
+        "latency_n": 0,
+        "latency_p50": null,
+        "latency_p95": null,
+        "address": [
+          6,
+          7
+        ],
+        "entity": [
+          12,
+          18
+        ],
+        "number": [
+          1,
+          2
+        ]
+      },
+      "hardware": {
+        "n": 50,
+        "syer": 0.0774971297359357,
+        "cer": 0.054482483015851874,
+        "syer_edits": 135,
+        "syer_units": 1742,
+        "cer_edits": 409,
+        "cer_units": 7507,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 1,
+        "trace_invalid": 0,
+        "latency_n": 49,
+        "latency_p50": 1587.3426,
+        "latency_p95": 2243.309867,
+        "address": [
+          5,
+          7
+        ],
+        "entity": [
+          12,
+          18
+        ],
+        "number": [
+          1,
+          2
+        ]
+      },
+      "returned_in_both": {
+        "ids": [
+          "gs2/29-67",
+          "gs2/18-0",
+          "vimd/67_0271.wav",
+          "gs2/4-133",
+          "original/22-128",
+          "gs2/18-108",
+          "gs2/3-125",
+          "original/11-110",
+          "vimd/90_0253.wav",
+          "original/14-87",
+          "gs2/27-16",
+          "vimd/35_0240.wav",
+          "original/28-0",
+          "gs2/5-19",
+          "syn-07/noisy",
+          "original/3-29",
+          "vimd/34_0269.wav",
+          "original/13-53",
+          "syn-08/clean",
+          "syn-41/clean",
+          "vimd/77_0281.wav",
+          "gs2/9-146",
+          "syn-33/clean",
+          "syn-01/noisy",
+          "syn-25/clean",
+          "syn-11/noisy",
+          "syn-42/noisy",
+          "syn-10/clean",
+          "syn-12/noisy",
+          "vimd/64_0280.wav",
+          "vimd/75_0292.wav",
+          "gs2/6-105",
+          "syn-27/clean",
+          "syn-35/noisy",
+          "vimd/25_0286.wav",
+          "syn-49/noisy",
+          "syn-29/clean",
+          "gs2/26-125",
+          "vimd/66_0270.wav",
+          "gs2/24-122",
+          "syn-39/clean",
+          "gs2/9-113",
+          "syn-15/clean",
+          "vimd/49_0291.wav",
+          "gs2/2-44",
+          "original/17-103",
+          "original/22-18",
+          "gs2/27-26"
+        ],
+        "native": {
+          "n": 48,
+          "syer": 0.08604651162790698,
+          "cer": 0.06008641641911963,
+          "syer_edits": 148,
+          "syer_units": 1720,
+          "cer_edits": 445,
+          "cer_units": 7406,
+          "failed": 0,
+          "empty": 0,
+          "incomplete": 1,
+          "uncertain": 3,
+          "trace_invalid": 0,
+          "latency_n": 0,
+          "latency_p50": null,
+          "latency_p95": null,
+          "address": [
+            6,
+            7
+          ],
+          "entity": [
+            12,
+            16
+          ],
+          "number": [
+            1,
+            2
+          ]
+        },
+        "hardware": {
+          "n": 48,
+          "syer": 0.07732558139534884,
+          "cer": 0.05509046718876587,
+          "syer_edits": 133,
+          "syer_units": 1720,
+          "cer_edits": 408,
+          "cer_units": 7406,
+          "failed": 0,
+          "empty": 0,
+          "incomplete": 0,
+          "uncertain": 1,
+          "trace_invalid": 0,
+          "latency_n": 47,
+          "latency_p50": 1587.3426,
+          "latency_p95": 2243.309867,
+          "address": [
+            5,
+            7
+          ],
+          "entity": [
+            11,
+            16
+          ],
+          "number": [
+            1,
+            2
+          ]
+        }
+      },
+      "agreement": {
+        "n": 50,
+        "raw": 26,
+        "normalized": 33
+      },
+      "counts": {
+        "input_identity": 50,
+        "wire_identity": 50,
+        "failed": 0,
+        "empty": 2,
+        "incomplete": 1,
+        "uncertain": 3,
+        "eligible_ttfs": 36,
+        "native_ttfs_reported": 36,
+        "native_nonpositive_ttfs": 0,
+        "multiple_vad_stops": 31,
+        "multiple_finals": 7,
+        "returned_without_ttfs": 12,
+        "returned_no_ttfs_final_before_last_vad_stop": 1,
+        "returned_no_ttfs_final_after_timeout": 11,
+        "empty_with_vendor_interim": 0
+      },
+      "native_ttfs": {
+        "n": 36,
+        "p50": 1726.5071868896484,
+        "p95": 2156.3615798950195
+      },
+      "first_partial": {
+        "n": 31,
+        "p50": 6112.9058940000505,
+        "p95": 11586.405773000024
+      },
+      "old_finalization": {
+        "n": 49,
+        "p50": 1587.3426,
+        "p95": 2243.309867
+      },
+      "extra_received_audio_ms": {
+        "n": 50,
+        "p50": 3920.0,
+        "p95": 13564.125
+      },
+      "frame_sizes_bytes": [
+        1280
+      ],
+      "no_timing_ids": [
+        "gs2/29-67",
+        "vimd/67_0271.wav",
+        "vimd/90_0253.wav",
+        "original/14-87",
+        "gs2/27-16",
+        "gs2/5-19",
+        "vimd/34_0269.wav",
+        "syn-39/noisy",
+        "syn-35/noisy",
+        "vimd/25_0286.wav",
+        "syn-21/noisy",
+        "vimd/66_0270.wav",
+        "original/22-18",
+        "gs2/27-26"
+      ],
+      "no_ttfs_finals_after_2s": [
+        {
+          "sample_id": "vimd/67_0271.wav",
+          "last_final_after_last_vad_stop_ms": 2060.3460529996482
+        },
+        {
+          "sample_id": "vimd/90_0253.wav",
+          "last_final_after_last_vad_stop_ms": 2430.423550999876
+        },
+        {
+          "sample_id": "original/14-87",
+          "last_final_after_last_vad_stop_ms": 6665.067004000321
+        },
+        {
+          "sample_id": "gs2/27-16",
+          "last_final_after_last_vad_stop_ms": 10763.356270999793
+        },
+        {
+          "sample_id": "gs2/5-19",
+          "last_final_after_last_vad_stop_ms": 2054.302916999859
+        },
+        {
+          "sample_id": "vimd/34_0269.wav",
+          "last_final_after_last_vad_stop_ms": 2951.0413370003334
+        },
+        {
+          "sample_id": "syn-35/noisy",
+          "last_final_after_last_vad_stop_ms": 2086.8730669999422
+        },
+        {
+          "sample_id": "vimd/25_0286.wav",
+          "last_final_after_last_vad_stop_ms": 2350.342716999876
+        },
+        {
+          "sample_id": "vimd/66_0270.wav",
+          "last_final_after_last_vad_stop_ms": 2154.2473419995076
+        },
+        {
+          "sample_id": "original/22-18",
+          "last_final_after_last_vad_stop_ms": 2534.4107239998266
+        },
+        {
+          "sample_id": "gs2/27-26",
+          "last_final_after_last_vad_stop_ms": 2025.6230229997527
+        }
+      ],
+      "groups": {
+        "original": {
+          "native": {
+            "n": 8,
+            "syer": 0.057692307692307696,
+            "cer": 0.030821917808219176,
+            "syer_edits": 12,
+            "syer_units": 208,
+            "cer_edits": 27,
+            "cer_units": 876,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 8,
+            "syer": 0.04807692307692308,
+            "cer": 0.0228310502283105,
+            "syer_edits": 10,
+            "syer_units": 208,
+            "cer_edits": 20,
+            "cer_units": 876,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 8,
+            "latency_p50": 1521.1945080000005,
+            "latency_p95": 1695.8832839999995,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "A": {
+          "native": {
+            "n": 14,
+            "syer": 0.0944558521560575,
+            "cer": 0.0693307655272027,
+            "syer_edits": 46,
+            "syer_units": 487,
+            "cer_edits": 144,
+            "cer_units": 2077,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 1,
+            "uncertain": 3,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 14,
+            "syer": 0.08008213552361396,
+            "cer": 0.06210881078478575,
+            "syer_edits": 39,
+            "syer_units": 487,
+            "cer_edits": 129,
+            "cer_units": 2077,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 1,
+            "trace_invalid": 0,
+            "latency_n": 13,
+            "latency_p50": 1753.098102,
+            "latency_p95": 1969.0572269999993,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "B": {
+          "native": {
+            "n": 10,
+            "syer": 0.08618504435994931,
+            "cer": 0.06928948913681739,
+            "syer_edits": 68,
+            "syer_units": 789,
+            "cer_edits": 236,
+            "cer_units": 3406,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 10,
+            "syer": 0.08745247148288973,
+            "cer": 0.06928948913681739,
+            "syer_edits": 69,
+            "syer_units": 789,
+            "cer_edits": 236,
+            "cer_units": 3406,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 10,
+            "latency_p50": 2020.7107109999997,
+            "latency_p95": 2852.3390709999985,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "C-clean": {
+          "native": {
+            "n": 9,
+            "syer": 0.15079365079365079,
+            "cer": 0.05944055944055944,
+            "syer_edits": 19,
+            "syer_units": 126,
+            "cer_edits": 34,
+            "cer_units": 572,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              2,
+              3
+            ],
+            "entity": [
+              6,
+              9
+            ],
+            "number": [
+              1,
+              1
+            ]
+          },
+          "hardware": {
+            "n": 9,
+            "syer": 0.10317460317460317,
+            "cer": 0.033216783216783216,
+            "syer_edits": 13,
+            "syer_units": 126,
+            "cer_edits": 19,
+            "cer_units": 572,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 9,
+            "latency_p50": 1465.1946049999997,
+            "latency_p95": 1593.3483190000006,
+            "address": [
+              2,
+              3
+            ],
+            "entity": [
+              6,
+              9
+            ],
+            "number": [
+              1,
+              1
+            ]
+          }
+        },
+        "C-noisy": {
+          "native": {
+            "n": 9,
+            "syer": 0.1893939393939394,
+            "cer": 0.18229166666666666,
+            "syer_edits": 25,
+            "syer_units": 132,
+            "cer_edits": 105,
+            "cer_units": 576,
+            "failed": 0,
+            "empty": 2,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              4,
+              4
+            ],
+            "entity": [
+              6,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          },
+          "hardware": {
+            "n": 9,
+            "syer": 0.030303030303030304,
+            "cer": 0.008680555555555556,
+            "syer_edits": 4,
+            "syer_units": 132,
+            "cer_edits": 5,
+            "cer_units": 576,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 9,
+            "latency_p50": 1557.5687669999998,
+            "latency_p95": 1801.2383160000004,
+            "address": [
+              3,
+              4
+            ],
+            "entity": [
+              6,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "chunkformer_buffered": {
+      "native": {
+        "n": 50,
+        "syer": 0.1113662456946039,
+        "cer": 0.07552950579459171,
+        "syer_edits": 194,
+        "syer_units": 1742,
+        "cer_edits": 567,
+        "cer_units": 7507,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 2,
+        "trace_invalid": 0,
+        "latency_n": 0,
+        "latency_p50": null,
+        "latency_p95": null,
+        "address": [
+          1,
+          7
+        ],
+        "entity": [
+          6,
+          18
+        ],
+        "number": [
+          1,
+          2
+        ]
+      },
+      "hardware": {
+        "n": 50,
+        "syer": 0.10332950631458095,
+        "cer": 0.06873584654322633,
+        "syer_edits": 180,
+        "syer_units": 1742,
+        "cer_edits": 516,
+        "cer_units": 7507,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 2,
+        "trace_invalid": 0,
+        "latency_n": 0,
+        "latency_p50": null,
+        "latency_p95": null,
+        "address": [
+          4,
+          7
+        ],
+        "entity": [
+          10,
+          18
+        ],
+        "number": [
+          1,
+          2
+        ]
+      },
+      "returned_in_both": {
+        "ids": [
+          "gs2/29-67",
+          "gs2/18-0",
+          "vimd/67_0271.wav",
+          "gs2/4-133",
+          "original/22-128",
+          "gs2/18-108",
+          "gs2/3-125",
+          "original/11-110",
+          "vimd/90_0253.wav",
+          "original/14-87",
+          "gs2/27-16",
+          "vimd/35_0240.wav",
+          "original/28-0",
+          "gs2/5-19",
+          "syn-07/noisy",
+          "original/3-29",
+          "vimd/34_0269.wav",
+          "original/13-53",
+          "syn-08/clean",
+          "syn-41/clean",
+          "vimd/77_0281.wav",
+          "gs2/9-146",
+          "syn-33/clean",
+          "syn-01/noisy",
+          "syn-25/clean",
+          "syn-11/noisy",
+          "syn-39/noisy",
+          "syn-42/noisy",
+          "syn-10/clean",
+          "syn-12/noisy",
+          "vimd/64_0280.wav",
+          "vimd/75_0292.wav",
+          "gs2/6-105",
+          "syn-27/clean",
+          "syn-35/noisy",
+          "vimd/25_0286.wav",
+          "syn-49/noisy",
+          "syn-21/noisy",
+          "syn-29/clean",
+          "gs2/26-125",
+          "vimd/66_0270.wav",
+          "gs2/24-122",
+          "syn-39/clean",
+          "gs2/9-113",
+          "syn-15/clean",
+          "vimd/49_0291.wav",
+          "gs2/2-44",
+          "original/17-103",
+          "original/22-18",
+          "gs2/27-26"
+        ],
+        "native": {
+          "n": 50,
+          "syer": 0.1113662456946039,
+          "cer": 0.07552950579459171,
+          "syer_edits": 194,
+          "syer_units": 1742,
+          "cer_edits": 567,
+          "cer_units": 7507,
+          "failed": 0,
+          "empty": 0,
+          "incomplete": 0,
+          "uncertain": 2,
+          "trace_invalid": 0,
+          "latency_n": 0,
+          "latency_p50": null,
+          "latency_p95": null,
+          "address": [
+            1,
+            7
+          ],
+          "entity": [
+            6,
+            18
+          ],
+          "number": [
+            1,
+            2
+          ]
+        },
+        "hardware": {
+          "n": 50,
+          "syer": 0.10332950631458095,
+          "cer": 0.06873584654322633,
+          "syer_edits": 180,
+          "syer_units": 1742,
+          "cer_edits": 516,
+          "cer_units": 7507,
+          "failed": 0,
+          "empty": 0,
+          "incomplete": 0,
+          "uncertain": 2,
+          "trace_invalid": 0,
+          "latency_n": 0,
+          "latency_p50": null,
+          "latency_p95": null,
+          "address": [
+            4,
+            7
+          ],
+          "entity": [
+            10,
+            18
+          ],
+          "number": [
+            1,
+            2
+          ]
+        }
+      },
+      "agreement": {
+        "n": 50,
+        "raw": 15,
+        "normalized": 15
+      },
+      "counts": {
+        "input_identity": 50,
+        "wire_identity": 0,
+        "failed": 0,
+        "empty": 0,
+        "incomplete": 0,
+        "uncertain": 2,
+        "eligible_ttfs": 50,
+        "native_ttfs_reported": 50,
+        "native_nonpositive_ttfs": 0,
+        "multiple_vad_stops": 32,
+        "multiple_finals": 32,
+        "returned_without_ttfs": 0,
+        "returned_no_ttfs_final_before_last_vad_stop": 0,
+        "returned_no_ttfs_final_after_timeout": 0,
+        "empty_with_vendor_interim": 0
+      },
+      "native_ttfs": {
+        "n": 50,
+        "p50": 346.6603755950928,
+        "p95": 461.9309902191162
+      },
+      "first_partial": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "old_finalization": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "extra_received_audio_ms": {
+        "n": 50,
+        "p50": 5157.5625,
+        "p95": 5241.0
+      },
+      "frame_sizes_bytes": [
+        1280
+      ],
+      "no_timing_ids": [],
+      "no_ttfs_finals_after_2s": [],
+      "groups": {
+        "original": {
+          "native": {
+            "n": 8,
+            "syer": 0.10096153846153846,
+            "cer": 0.06050228310502283,
+            "syer_edits": 21,
+            "syer_units": 208,
+            "cer_edits": 53,
+            "cer_units": 876,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 8,
+            "syer": 0.08653846153846154,
+            "cer": 0.0410958904109589,
+            "syer_edits": 18,
+            "syer_units": 208,
+            "cer_edits": 36,
+            "cer_units": 876,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "A": {
+          "native": {
+            "n": 14,
+            "syer": 0.10061601642710473,
+            "cer": 0.06499759268175252,
+            "syer_edits": 49,
+            "syer_units": 487,
+            "cer_edits": 135,
+            "cer_units": 2077,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 1,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 14,
+            "syer": 0.12320328542094455,
+            "cer": 0.08810784785748677,
+            "syer_edits": 60,
+            "syer_units": 487,
+            "cer_edits": 183,
+            "cer_units": 2077,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 1,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "B": {
+          "native": {
+            "n": 10,
+            "syer": 0.11660329531051965,
+            "cer": 0.08778625954198473,
+            "syer_edits": 92,
+            "syer_units": 789,
+            "cer_edits": 299,
+            "cer_units": 3406,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 1,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          },
+          "hardware": {
+            "n": 10,
+            "syer": 0.10266159695817491,
+            "cer": 0.0728126834997064,
+            "syer_edits": 81,
+            "syer_units": 789,
+            "cer_edits": 248,
+            "cer_units": 3406,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 1,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              0
+            ],
+            "entity": [
+              0,
+              0
+            ],
+            "number": [
+              0,
+              0
+            ]
+          }
+        },
+        "C-clean": {
+          "native": {
+            "n": 9,
+            "syer": 0.18253968253968253,
+            "cer": 0.09965034965034965,
+            "syer_edits": 23,
+            "syer_units": 126,
+            "cer_edits": 57,
+            "cer_units": 572,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              0,
+              3
+            ],
+            "entity": [
+              3,
+              9
+            ],
+            "number": [
+              1,
+              1
+            ]
+          },
+          "hardware": {
+            "n": 9,
+            "syer": 0.1111111111111111,
+            "cer": 0.057692307692307696,
+            "syer_edits": 14,
+            "syer_units": 126,
+            "cer_edits": 33,
+            "cer_units": 572,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              3,
+              3
+            ],
+            "entity": [
+              6,
+              9
+            ],
+            "number": [
+              1,
+              1
+            ]
+          }
+        },
+        "C-noisy": {
+          "native": {
+            "n": 9,
+            "syer": 0.06818181818181818,
+            "cer": 0.03993055555555555,
+            "syer_edits": 9,
+            "syer_units": 132,
+            "cer_edits": 23,
+            "cer_units": 576,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              1,
+              4
+            ],
+            "entity": [
+              3,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          },
+          "hardware": {
+            "n": 9,
+            "syer": 0.05303030303030303,
+            "cer": 0.027777777777777776,
+            "syer_edits": 7,
+            "syer_units": 132,
+            "cer_edits": 16,
+            "cer_units": 576,
+            "failed": 0,
+            "empty": 0,
+            "incomplete": 0,
+            "uncertain": 0,
+            "trace_invalid": 0,
+            "latency_n": 0,
+            "latency_p50": null,
+            "latency_p95": null,
+            "address": [
+              1,
+              4
+            ],
+            "entity": [
+              4,
+              9
+            ],
+            "number": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    }
+  },
+  "matched": {
+    "native_ids": [
+      "gs2/18-0",
+      "gs2/4-133",
+      "original/22-128",
+      "gs2/18-108",
+      "gs2/3-125",
+      "original/11-110",
+      "vimd/35_0240.wav",
+      "original/28-0",
+      "syn-07/noisy",
+      "original/3-29",
+      "original/13-53",
+      "syn-08/clean",
+      "syn-41/clean",
+      "vimd/77_0281.wav",
+      "gs2/9-146",
+      "syn-33/clean",
+      "syn-01/noisy",
+      "syn-25/clean",
+      "syn-11/noisy",
+      "syn-42/noisy",
+      "syn-10/clean",
+      "syn-12/noisy",
+      "vimd/64_0280.wav",
+      "vimd/75_0292.wav",
+      "gs2/6-105",
+      "syn-27/clean",
+      "syn-49/noisy",
+      "syn-29/clean",
+      "gs2/26-125",
+      "gs2/24-122",
+      "syn-39/clean",
+      "gs2/9-113",
+      "syn-15/clean",
+      "vimd/49_0291.wav",
+      "gs2/2-44",
+      "original/17-103"
+    ],
+    "historical_ids": [
+      "gs2/29-67",
+      "vimd/67_0271.wav",
+      "gs2/4-133",
+      "original/22-128",
+      "gs2/18-108",
+      "gs2/3-125",
+      "original/11-110",
+      "vimd/90_0253.wav",
+      "original/14-87",
+      "gs2/27-16",
+      "vimd/35_0240.wav",
+      "original/28-0",
+      "gs2/5-19",
+      "syn-07/noisy",
+      "original/3-29",
+      "vimd/34_0269.wav",
+      "original/13-53",
+      "syn-08/clean",
+      "syn-41/clean",
+      "vimd/77_0281.wav",
+      "gs2/9-146",
+      "syn-33/clean",
+      "syn-01/noisy",
+      "syn-25/clean",
+      "syn-11/noisy",
+      "syn-39/noisy",
+      "syn-42/noisy",
+      "syn-10/clean",
+      "syn-12/noisy",
+      "vimd/64_0280.wav",
+      "vimd/75_0292.wav",
+      "gs2/6-105",
+      "syn-27/clean",
+      "syn-35/noisy",
+      "vimd/25_0286.wav",
+      "syn-49/noisy",
+      "syn-21/noisy",
+      "syn-29/clean",
+      "gs2/26-125",
+      "vimd/66_0270.wav",
+      "gs2/24-122",
+      "syn-39/clean",
+      "gs2/9-113",
+      "syn-15/clean",
+      "vimd/49_0291.wav",
+      "gs2/2-44",
+      "original/17-103",
+      "original/22-18",
+      "gs2/27-26"
+    ],
+    "common_across_framework_ids": [
+      "gs2/4-133",
+      "original/22-128",
+      "gs2/18-108",
+      "gs2/3-125",
+      "original/11-110",
+      "vimd/35_0240.wav",
+      "original/28-0",
+      "syn-07/noisy",
+      "original/3-29",
+      "original/13-53",
+      "syn-08/clean",
+      "syn-41/clean",
+      "vimd/77_0281.wav",
+      "gs2/9-146",
+      "syn-33/clean",
+      "syn-01/noisy",
+      "syn-25/clean",
+      "syn-11/noisy",
+      "syn-42/noisy",
+      "syn-10/clean",
+      "syn-12/noisy",
+      "vimd/64_0280.wav",
+      "vimd/75_0292.wav",
+      "gs2/6-105",
+      "syn-27/clean",
+      "syn-49/noisy",
+      "syn-29/clean",
+      "gs2/26-125",
+      "gs2/24-122",
+      "syn-39/clean",
+      "gs2/9-113",
+      "syn-15/clean",
+      "vimd/49_0291.wav",
+      "gs2/2-44",
+      "original/17-103"
+    ],
+    "native_vietnote": {
+      "n": 36,
+      "p50": 200.18911361694336,
+      "p95": 200.30975341796875
+    },
+    "native_chirp": {
+      "n": 36,
+      "p50": 1726.5071868896484,
+      "p95": 2156.3615798950195
+    },
+    "historical_vietnote": {
+      "n": 49,
+      "p50": 661.1375779999998,
+      "p95": 698.0225229999996
+    },
+    "historical_chirp": {
+      "n": 49,
+      "p50": 1587.3426,
+      "p95": 2243.309867
+    },
+    "joint_native_vietnote": {
+      "n": 35,
+      "p50": 200.18959045410156,
+      "p95": 200.30975341796875
+    },
+    "joint_native_chirp": {
+      "n": 35,
+      "p50": 1735.0358963012695,
+      "p95": 2156.3615798950195
+    },
+    "joint_historical_vietnote": {
+      "n": 35,
+      "p50": 661.1375779999998,
+      "p95": 698.0225229999996
+    },
+    "joint_historical_chirp": {
+      "n": 35,
+      "p50": 1534.7115350000004,
+      "p95": 2020.7107109999997
+    },
+    "joint_first_partial_ids": [
+      "gs2/18-0",
+      "gs2/4-133",
+      "original/22-128",
+      "gs2/18-108",
+      "gs2/3-125",
+      "original/11-110",
+      "vimd/35_0240.wav",
+      "original/28-0",
+      "original/13-53",
+      "syn-08/clean",
+      "vimd/77_0281.wav",
+      "gs2/9-146",
+      "vimd/64_0280.wav",
+      "vimd/75_0292.wav",
+      "gs2/6-105",
+      "gs2/26-125",
+      "gs2/24-122",
+      "gs2/9-113",
+      "vimd/49_0291.wav",
+      "gs2/2-44",
+      "original/17-103"
+    ],
+    "first_partial_vietnote": {
+      "n": 21,
+      "p50": 1132.2365959999843,
+      "p95": 1883.4860890001437
+    },
+    "first_partial_chirp": {
+      "n": 21,
+      "p50": 6112.9058940000505,
+      "p95": 11586.405773000024
+    }
+  },
+  "jiwer_verified": 150
+}

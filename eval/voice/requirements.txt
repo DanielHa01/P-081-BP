@@ -1,0 +1,11 @@
+# Voice booking runtime; faster-whisper supplies decoder/Silero VAD, no local STT weights.
+requests==2.34.2
+numpy==2.5.4; python_version >= "3.12"
+numpy>=2.2,<2.5; python_version < "3.12"
+faster-whisper==1.2.1
+# PyAV 19 removed metadata_errors, which faster-whisper 1.2.1 still passes.
+# 18.1.0 was yanked for a decoder double-free; retain the <19 API compatibility.
+av==18.1.1
+# MVP Google STT V2 / TTS; ADC is supplied by google-auth, no API keys.
+google-cloud-speech==2.41.0
+google-cloud-texttospeech==2.38.0

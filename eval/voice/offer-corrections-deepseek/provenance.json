@@ -1,0 +1,83 @@
+{
+  "live_capture_sha256": "b670daa710fe4eee82e938e6a42ba347107f5d45a2b900500da301907e5728f6",
+  "dataset_sha256": "1d3f508a2b55c0026f0e5511fe0b7925ed8388cf365c702c1addfa2c882f9571",
+  "fixture_harness_commit": "19e3474100e998a63ab07efe13278281db5341c9",
+  "baseline_product_commit": "34a830307ae226c95229ce770ac4b658a90c0ca9",
+  "graph_sha256": {
+    "baseline": "b867fb1c39a310a4d2161d1a16eed35f623288f75fc3c4969a90ac8820bdb4a3",
+    "integrated": "b7c6c69199ac4ae3671e8e0e02409a43f4cb5bf906ab3b42fbca401914fe7eb3",
+    "previous_integrated": "4cd6dfa253626a64f1252a3675c3b97856d7ba3f8af288e7de99901f9263134a"
+  },
+  "semantic_input_sha256": {
+    "offer-pickup-book-02-omitted": "cef67984f162bf7f4c4ab7c7cd39aa8c0b7ac9ca307b9c6b3d67026bfeae4cee",
+    "offer-dropoff-book-06-omitted": "b41b6100a2f164cca366ed665e45b53dc27be337041b767acbbb742523eb54a6",
+    "offer-dropoff-book-10-omitted": "3be2f060bc68f450501224cfd04bb9fede6e66b1369d875d908367df08e3577d",
+    "offer-vague-pickup-omitted": "38217be4213e2786c06267cfddf6d575628f1be899235e8578893d92ea579c7f"
+  },
+  "postgres_observation_sha256": {
+    "baseline": "f33938d4990a26202c1f1584a5a6dc41518897d1014a20c2a46bb2b986356761",
+    "previous_integrated": "d9e98b666bf0916917c4119a15707e52ef51ab1e77c159f717db7c36cffe55f5"
+  },
+  "database_image": "sha256:3950ad7c3148ca2175ef1b6c36c9efbf78957ae8fbe8b3a5d7c35af50500382f",
+  "app_runtime_image": "sha256:c0ba52ca4e684f74fdbb4969955a7a87cec6b76a41db41b9d7e802b0df5c9e6c",
+  "graph_lf_sha256": {
+    "baseline": "f2bdb236c121d5ae6da78ee582e0241748d8ce75ffb9dda29c602a891f1d1699",
+    "integrated": "a59a350fdaa6ee01cae8ac84843382c4df64adf1226accf673c1ee0d5447580e",
+    "previous_integrated": "67aa63c693147f4617b157e591b76735f186343cd005e2af728fc7bb10ff8c30"
+  },
+  "common_driver_lf_sha256": "42113ba962033750cc93c189c8a16842155c72c6db35c7f0ca63f214f68ee35e",
+  "graph_git_blob": {
+    "baseline": "b495eea72082d9d3827aa4601c825d8f9e5aca4f",
+    "integrated": "70ce89c0f8a9e36ed258f17431ae61246e2f32af",
+    "previous_integrated": "c68b77ad986fe596267bc3a5fae9d61540d7595c"
+  },
+  "interpretation_hash_format": "SHA-256 over UTF-8 JSON with sorted keys, no ASCII escaping, compact separators",
+  "source_history": "Prior live capture on 2026-11-30; four accepted deepseek-flash interpretations. All four supplied offer_context_edit.",
+  "frozen_test_helpers_lf_sha256": "43a046152fac62a2f6637aaf06eb80b0cd5e631cd347f1a92443db04f3320ecf",
+  "integrated_postgres_recheck": {
+    "graph_git_blob": "70ce89c0f8a9e36ed258f17431ae61246e2f32af",
+    "test": "tests/test_api/test_gsm_maps_postgres.py::test_frozen_offer_correction_on_postgres",
+    "case_ids": [
+      "offer-pickup-book-02-omitted",
+      "offer-dropoff-book-06-omitted",
+      "offer-dropoff-book-10-omitted",
+      "offer-vague-pickup-omitted"
+    ],
+    "passed": 4,
+    "skipped": 0,
+    "provider_calls": 0,
+    "data_file": "outcomes.json",
+    "expected_key": "integrated",
+    "evidence_kind": "independent pytest run against stored PostgreSQL outcome projections",
+    "junit_sha256": "aded0c83552a512202016db226ae34cb617b07ee478c8580368016e454e0c64b",
+    "voice_backend_git_blob": "f53857b01f688ec95abdce4b02b076d8d5c18754",
+    "other_tests_in_junit": 2
+  },
+  "interrupted_offer_verification": {
+    "graph_git_blob": "70ce89c0f8a9e36ed258f17431ae61246e2f32af",
+    "voice_backend_git_blob": "f53857b01f688ec95abdce4b02b076d8d5c18754",
+    "baseline_git_blob": "92b8dfaa48b3b8d23d4aa18a67fe0812457acce0",
+    "before_after_matrix": {
+      "cases": 48,
+      "passed_before": 27,
+      "passed_after": 48,
+      "provider": "independent fixed place record",
+      "model": "fixed typed and legacy interpretations"
+    },
+    "ordinary_backend": {
+      "passed": 945,
+      "skipped": 9,
+      "subtests_passed": 359,
+      "postgres": "16.16",
+      "redis": "7.4.12",
+      "pytest_exit": 0
+    },
+    "opt_in_voice_chromium": {
+      "passed": 6,
+      "skipped": 0,
+      "input": "synthetic microphone",
+      "map_and_model": "fixture"
+    },
+    "qa_archive_sha256": "769f62f3f646d1f03f1c830fb5ec02dd258c151b2639c419f23d249efd36310c"
+  }
+}

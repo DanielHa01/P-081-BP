@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 340">
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#47626b"/></marker></defs>
+<rect x="9" y="8" width="531" height="325" rx="12" fill="#fff" stroke="#d1dedb"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#172c38" text-anchor="middle">
+<rect x="24" y="32" width="252" height="55" rx="8" fill="#eaf1ef"/>
+<text x="150" y="54" font-weight="700">Câu tiếng Việt</text><text x="150" y="75">+ trạng thái phiên</text>
+<rect x="24" y="108" width="252" height="51" rx="8" fill="#14576a"/>
+<text x="150" y="140" font-weight="700" fill="#fff">NLU của GSM-08</text>
+<rect x="24" y="180" width="252" height="55" rx="8" fill="#eaf1ef"/>
+<text x="150" y="202" font-weight="700">Đầu ra dự đoán</text><text x="150" y="223">Ý định và trường thông tin</text>
+<rect x="320" y="180" width="200" height="55" rx="8" fill="#f9efe5"/>
+<text x="420" y="202" font-weight="700">Nhãn tham chiếu</text><text x="420" y="223">Từ bộ đánh giá</text>
+<rect x="110" y="268" width="330" height="46" rx="8" fill="#eaf1ef"/>
+<text x="275" y="297" font-weight="700">Đối chiếu đầu ra để chấm</text>
+<text x="420" y="56" font-weight="700">Ngoài phạm vi</text>
+<text x="420" y="79">Nhận dạng giọng nói</text><text x="420" y="101">Tìm địa chỉ thực</text><text x="420" y="123">Xử lý giao dịch đặt xe</text>
+</g>
+<g fill="none" stroke="#47626b" stroke-width="1.8" marker-end="url(#arrow)"><path d="M150 87 V106"/><path d="M150 159 V178"/><path d="M150 235 V258 H220 V266"/><path d="M420 235 V258 H330 V266"/></g>
+</svg>

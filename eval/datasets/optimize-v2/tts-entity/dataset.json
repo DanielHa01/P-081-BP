@@ -1,0 +1,376 @@
+{
+  "dataset": "tts-entity",
+  "version": "Optimize V2",
+  "case_count": 12,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+    "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+    "eval/benchmark/readme/tts-entities-v2.manifest.json"
+  ],
+  "notes": [
+    "The audio locator points to the actual VieNeu WAV decoded by the scorer.",
+    "Entity counts use the complete original labels; the public list only contains approved non-sensitive labels."
+  ],
+  "configuration": "VieNeu audio scored with ChunkFormer",
+  "cases": [
+    {
+      "id": "short-01",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/short-01.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [],
+        "expected_entity_count": 0,
+        "withheld_entity_count": 0,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "short-01",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "short",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "short-02",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/short-02.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [],
+        "expected_entity_count": 0,
+        "withheld_entity_count": 0,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "short-02",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "short",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "address-01",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/address-01.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [],
+        "expected_entity_count": 2,
+        "withheld_entity_count": 2,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "address-01",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "address",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "address-02",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/address-02.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [],
+        "expected_entity_count": 2,
+        "withheld_entity_count": 2,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "address-02",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "address",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "menu-01",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/menu-01.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [
+          "số 1",
+          "số 2",
+          "số 3",
+          "nhà hát thành phố",
+          "đường đồng khởi",
+          "cổng chính"
+        ],
+        "expected_entity_count": 6,
+        "withheld_entity_count": 0,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "menu-01",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "menu",
+        "ground_truth_status": "verified_public"
+      }
+    },
+    {
+      "id": "menu-02",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/menu-02.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [],
+        "expected_entity_count": 6,
+        "withheld_entity_count": 6,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "menu-02",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "menu",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "route-01",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/route-01.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [],
+        "expected_entity_count": 4,
+        "withheld_entity_count": 4,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "route-01",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "route",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "route-02",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/route-02.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [
+          "ga sài gòn"
+        ],
+        "expected_entity_count": 4,
+        "withheld_entity_count": 3,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "route-02",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "route",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "price-01",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/price-01.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [
+          "4 chỗ",
+          "5 chỗ",
+          "7 chỗ",
+          "xe máy",
+          "bốn mươi chín nghìn",
+          "năm mươi tám nghìn",
+          "bảy mươi lăm nghìn",
+          "hai mươi bảy nghìn",
+          "8 phút",
+          "9 phút"
+        ],
+        "expected_entity_count": 10,
+        "withheld_entity_count": 0,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "price-01",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "price",
+        "ground_truth_status": "verified_public"
+      }
+    },
+    {
+      "id": "price-02",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/price-02.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [
+          "4 chỗ",
+          "5 chỗ",
+          "7 chỗ",
+          "xe máy",
+          "ba mươi bốn nghìn",
+          "bốn mươi nghìn",
+          "năm mươi hai nghìn",
+          "mười tám nghìn",
+          "2 phút"
+        ],
+        "expected_entity_count": 9,
+        "withheld_entity_count": 0,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "price-02",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "price",
+        "ground_truth_status": "verified_public"
+      }
+    },
+    {
+      "id": "booking-01",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/booking-01.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [
+          "xe máy"
+        ],
+        "expected_entity_count": 6,
+        "withheld_entity_count": 5,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "booking-01",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "booking",
+        "ground_truth_status": "partially_restricted"
+      }
+    },
+    {
+      "id": "booking-02",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/gsm08-tts-abc-1214-results/vieneu/booking-02.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        }
+      },
+      "ground_truth": {
+        "expected_entities_public": [
+          "ga sài gòn",
+          "xe máy"
+        ],
+        "expected_entity_count": 6,
+        "withheld_entity_count": 4,
+        "reference_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+          "id": "booking-02",
+          "arm": "vieneu"
+        }
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "category": "booking",
+        "ground_truth_status": "partially_restricted"
+      }
+    }
+  ]
+}

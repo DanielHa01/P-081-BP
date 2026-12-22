@@ -1,0 +1,11 @@
+[Unit]
+Description=Limit forwarded EC2 metadata traffic to the GSM-08 API container
+Before=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/gsm08-imds-guard
+RemainAfterExit=yes
+
+[Install]
+RequiredBy=docker.service

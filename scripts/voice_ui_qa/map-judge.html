@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thử LLM judge với VietMap</title>
+  <link rel="stylesheet" href="./ui.css">
+  <script type="module" src="./transcript.mjs"></script>
+</head>
+<body>
+  <main class="transcript-probe">
+    <header>
+      <h1>Thử LLM judge với VietMap</h1>
+      <p>Mỗi lần thử bắt đầu từ một transcript mới và dừng sau khi kiểm ghim.</p>
+    </header>
+    <section aria-label="Nhập câu cần thử">
+      <form id="probe" data-mode="map-judge">
+        <label for="transcript">Transcript</label>
+        <textarea id="transcript" rows="3" maxlength="2000" autocomplete="off" spellcheck="false"
+          required placeholder="Đón ở cổng đón trả khách Nhà hát Lớn Hà Nội, đến Hồ Hoàn Kiếm."></textarea>
+        <button type="submit">Thử tra địa chỉ</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+    <div id="result" hidden>
+      <section aria-labelledby="decision-title">
+        <h2 id="decision-title">LLM hiểu câu</h2>
+        <dl id="decision"></dl>
+      </section>
+      <section aria-labelledby="map-title">
+        <h2 id="map-title">Gợi ý VietMap và quyết định của judge</h2>
+        <p id="judge-status" class="hint"></p>
+        <div id="lookups"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

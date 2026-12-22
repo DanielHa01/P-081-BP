@@ -1,0 +1,7 @@
+0fd78fc6dc39f1df63431e25c4f0ac2bdedce816e6ea5de6009f369be399221a  .\model\decoder.int8.onnx
+7fdfba7c964ee4d0c2acbe9bc83c0aafdcb7632ad7df41f51f0810b21b26c746  .\model\encoder.int8.onnx
+5ab3c31a61a5d12f2820f2b966a25cc90a1189e150992beaed2b89a09c7b99c5  .\model\joiner.int8.onnx
+ddcb57e85bea2adaf7ffddaf3398ac3046eff16a44ca5b5f3d291f1558638e80  .\model\tokens.txt
+d142e2e885468c9b4c4abfc89d1ce8538d22d95c33143d9a7c617a96c0753e87  .\upstream\vnasr\metrics.py
+daf4a409731ee5310ebe91134bf57218d4d7276b4d9e3f240de80bcef498ca5f  .\upstream\vnasr\numbers.py
+d3474c3fd3d15ec79b8be4ca8caaf8d01fec92bba9959d5b1db039a37095bdcc  .\upstream\vnasr\text.py

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "traffic-portharcourt",
+    "kind": "traffic",
+    "path": "phase2-assets/C/noise-sources/traffic-portharcourt.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:Audio_sound_of_a_busy_traffic_in_Porthacourt.ogg",
+    "author": "ElemePodcast",
+    "license": "CC-BY-4.0",
+    "sha256": "9702be26fec457ac8c54df61fbe62f120189119b5734377cda9e5ae442566efd",
+    "encoding": "original"
+  },
+  {
+    "id": "speech-cafe",
+    "kind": "speech",
+    "path": "phase2-assets/C/noise-sources/speech-cafe.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg",
+    "author": "Marble Toast",
+    "license": "CC0-1.0",
+    "sha256": "6360791fdcee1f64638f0fc9abd6d2c7a1aa75fd3d2b80033170a02d025099dc",
+    "encoding": "original"
+  },
+  {
+    "id": "speech-restaurant",
+    "kind": "speech",
+    "path": "phase2-assets/C/noise-sources/speech-restaurant.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg",
+    "author": "stephan",
+    "license": "public-domain dedication",
+    "sha256": "0aeb1fa7a3d9647d3284e97d9880b6375b54db2eda6a517c64e3bb02ac8a51cc",
+    "encoding": "original"
+  },
+  {
+    "id": "traffic-city",
+    "kind": "traffic",
+    "path": "phase2-assets/C/noise-sources/traffic-city.mp3",
+    "source": "https://freesound.org/people/chimerical/sounds/106839/",
+    "author": "chimerical",
+    "license": "CC0-1.0",
+    "sha256": "9981ff097c344671a5cf88971f6a96fa32e0a3c0b6ac4e86ea8aa4284838a93d",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/106/106839_420640-lq.mp3"
+  },
+  {
+    "id": "traffic-busy",
+    "kind": "traffic",
+    "path": "phase2-assets/C/noise-sources/traffic-busy.mp3",
+    "source": "https://freesound.org/people/lastraindrop/sounds/718465/",
+    "author": "lastraindrop",
+    "license": "CC0-1.0",
+    "sha256": "3fdff8f3746128a15c70508ac2e4d152adccff1ad543f2b3d2ae8cf9898c24c0",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/718/718465_12768873-lq.mp3"
+  },
+  {
+    "id": "traffic-evening",
+    "kind": "traffic",
+    "path": "phase2-assets/C/noise-sources/traffic-evening.mp3",
+    "source": "https://freesound.org/people/Colonnades/sounds/805343/",
+    "author": "Colonnades",
+    "license": "CC0-1.0",
+    "sha256": "10f7cfaee7b7bb7966db1afa55e643cadab0d6064bdea7ff6382b44f915bbcfe",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/805/805343_11666191-lq.mp3"
+  },
+  {
+    "id": "speech-outdoor-cafe",
+    "kind": "speech",
+    "path": "phase2-assets/C/noise-sources/speech-outdoor-cafe.mp3",
+    "source": "https://freesound.org/people/priesjensen/sounds/482990/",
+    "author": "priesjensen",
+    "license": "CC0-1.0",
+    "sha256": "9fc9fd8956e979eeef4f28d668b441a9ec448f406e5feebd4c4ebcbae8b05ebe",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/482/482990_8972317-lq.mp3"
+  },
+  {
+    "id": "speech-campus-cafe",
+    "kind": "speech",
+    "path": "phase2-assets/C/noise-sources/speech-campus-cafe.mp3",
+    "source": "https://freesound.org/people/bvsowle/sounds/457895/",
+    "author": "bvsowle",
+    "license": "CC0-1.0",
+    "sha256": "01bf98477c42166b6fcf3df7cd5f6d6b365ff258f0cc00191c4c9252a97c87da",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/457/457895_2741562-lq.mp3"
+  },
+  {
+    "id": "indoor-kitchen",
+    "kind": "indoor",
+    "path": "phase2-assets/C/noise-sources/indoor-kitchen.mp3",
+    "source": "https://freesound.org/people/jmbphilmes/sounds/129443/",
+    "author": "jmbphilmes",
+    "license": "CC0-1.0",
+    "sha256": "2ec7f0b5e3eaf9c5a2b234443f75be470ae5d5e1333cb73e20f10e2883f7d3dd",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/129/129443_2322692-lq.mp3"
+  },
+  {
+    "id": "indoor-room-tone",
+    "kind": "indoor",
+    "path": "phase2-assets/C/noise-sources/indoor-room-tone.mp3",
+    "source": "https://freesound.org/people/richwise/sounds/881436/",
+    "author": "richwise",
+    "license": "CC0-1.0",
+    "sha256": "668342c71f0f7e14bd1978ec978ccfa5f402d55678c71e6e70615bb83d09086e",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/881/881436_1481531-lq.mp3"
+  },
+  {
+    "id": "wind-trees",
+    "kind": "wind",
+    "path": "phase2-assets/C/noise-sources/wind-trees.mp3",
+    "source": "https://freesound.org/people/Garuda1982/sounds/757474/",
+    "author": "Garuda1982",
+    "license": "CC0-1.0",
+    "sha256": "cda4d945ff2cec98c78bb9443b85ff0be38fe9e33bc73059389edd864df3edd2",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/757/757474_2061858-lq.mp3"
+  },
+  {
+    "id": "wind-farmland",
+    "kind": "wind",
+    "path": "phase2-assets/C/noise-sources/wind-farmland.mp3",
+    "source": "https://freesound.org/people/tbsound101/sounds/487542/",
+    "author": "tbsound101",
+    "license": "CC0-1.0",
+    "sha256": "4b1bb1c8d50ea01085e072132dd0206204b02e7cc129128d201d5c4818d50111",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/487/487542_10432520-lq.mp3"
+  },
+  {
+    "id": "vehicle-running",
+    "kind": "vehicle",
+    "path": "phase2-assets/C/noise-sources/vehicle-running.mp3",
+    "source": "https://freesound.org/people/squareal/sounds/237374/",
+    "author": "squareal",
+    "license": "CC0-1.0",
+    "sha256": "e6ad9a211e24938b38ebd36f2993c2e269180c3add253a71aa3ada9fe4c173c6",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/237/237374_1502374-lq.mp3"
+  },
+  {
+    "id": "vehicle-start-idle",
+    "kind": "vehicle",
+    "path": "phase2-assets/C/noise-sources/vehicle-start-idle.mp3",
+    "source": "https://freesound.org/people/samararaine/sounds/187075/",
+    "author": "samararaine",
+    "license": "CC0-1.0",
+    "sha256": "0d35b35f93f7e654b3d60e15fa4b06fc20f71a0db25ee7488e53c91daf12893f",
+    "encoding": "official lossy preview",
+    "audio_url": "https://cdn.freesound.org/previews/187/187075_2421128-lq.mp3"
+  }
+]

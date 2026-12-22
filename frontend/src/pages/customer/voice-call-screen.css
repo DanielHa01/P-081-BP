@@ -1,0 +1,541 @@
+/* C1/C2 · Trang gọi & hội thoại AI, port từ Gsm08VoiceScreen (export Figma).
+   Scope là .desktop-call (CallPage). Cột trái luôn là nền navy nên màu chữ cố định;
+   bản đồ bên phải đổi theo [data-theme='dark']. */
+
+/* ---------- Cột trái: tiêu đề, trạng thái nghe ---------- */
+.desktop-call .voice-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; width: 100%; }
+.desktop-call .voice-panel .voice-panel-heading h2 { margin: 0; color: #abfafa; font-size: 15px; letter-spacing: .02em; }
+.desktop-call .voice-panel-heading .listening-status { order: -1; }
+.desktop-call .badge.listening-status {
+  min-height: 38px; padding: 0 14px; display: inline-flex; align-items: center; gap: 9px;
+  color: #e0fafa; background: rgba(0, 210, 211, .13); border: 1px solid rgba(52, 211, 153, .32);
+  border-radius: 999px; font-size: 14px; font-weight: 700;
+}
+.desktop-call .listening-status i, .desktop-call .listening-mini i {
+  flex: none; width: 8px; height: 8px; background: #00d2d3; border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(52, 211, 153, .12); animation: voice-breathe 1.7s ease-in-out infinite;
+}
+.desktop-call .badge.listening-status[data-live='false'] { color: #cbd5e1; background: rgba(148, 163, 184, .12); border-color: rgba(148, 163, 184, .3); }
+.desktop-call .listening-status[data-live='false'] i { background: #94a3b8; box-shadow: none; animation: none; }
+
+/* ---------- Thú cưng trợ lý + bong bóng thoại ---------- */
+.desktop-call .call-main .desktop-pet-stage,
+.desktop-call .call-main .voice-panel .voice-mascot.desktop-pet-stage {
+  position: relative; width: 100%; min-height: 232px; margin: 8px 0 0; padding-left: 18px;
+  display: flex; align-items: flex-end; justify-content: flex-start;
+}
+.desktop-call .call-main .pet-speech-bubble {
+  position: absolute; z-index: 3; inset: 26px 0 auto auto; max-width: 52%;
+  padding: 12px 16px; color: #071928; background: #fff; border-radius: 18px 18px 18px 4px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .28); font-size: 17px; font-weight: 800; line-height: 1.3;
+}
+.desktop-call .voice-mascot[data-active='true'] .pet-speech-bubble {
+  animation: voice-bubble-float 3s ease-in-out infinite;
+}
+.desktop-call .call-main .pet-speech-bubble::after {
+  content: ''; position: absolute; left: -6px; bottom: 4px;
+  border-top: 9px solid transparent; border-right: 12px solid var(--call-panel);
+}
+
+/* C1: màn trước khi gọi dùng cùng sân khấu thú cưng. */
+.desktop-call .call-main .voice-stage { align-items: stretch; text-align: left; }
+
+/* ---------- Dock micro (C2) ---------- */
+.desktop-call .button-row.pet-control-dock {
+  width: min(100%, 372px); margin: 4px auto 0; padding: 9px 14px 9px 9px;
+  display: grid; grid-template-columns: minmax(0, 1fr) 64px 78px; align-items: center; gap: 12px;
+  background: rgba(255, 255, 255, .07); border: 1px solid rgba(0, 210, 211, .24); border-radius: 36px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+.desktop-call .pet-mic-button {
+  width: 64px; height: 64px; display: grid; place-items: center; flex: 0 0 auto; padding: 0;
+  color: #052026; background: #00d2d3; border: 4px solid rgba(255, 255, 255, .2); border-radius: 50%;
+  box-shadow: 0 0 0 8px rgba(0, 210, 211, .16), 0 10px 26px rgba(0, 210, 211, .45);
+  cursor: pointer;
+}
+.desktop-call button.pet-mic-button:not(.off) {
+  box-shadow: 0 0 0 calc(5px + var(--mic-level, 0) * 15px) rgb(0 210 211 / .26), 0 10px 26px rgb(0 210 211 / .32);
+  transition: box-shadow .14s ease-out;
+}
+.desktop-call button.pet-mic-button:hover:not(:disabled) { background: #00b8b9; }
+.desktop-call .pet-mic-button.off { color: #e2e8f0; background: #475569; box-shadow: none; animation: none; }
+.desktop-call span.pet-mic-button { cursor: default; opacity: .75; }
+.desktop-call .pet-mic-button.interrupt { color: #052026; background: #00d2d3; }
+.desktop-call button.pet-mic-button:disabled { opacity: .55; cursor: not-allowed; }
+.desktop-call .pet-dock-caption { width: 78px; color: #b8cbd9; font-size: 12px; line-height: 1.3; }
+.desktop-call .voice-panel > .voice-panel-note { margin: 0; padding: 0; border: 0; color: #b8cbd9; font-size: 13px; text-align: center; }
+.desktop-call .voice-stage > .voice-panel-note { margin: 0; color: #b8cbd9; font-size: 13px; }
+
+/* Gsm08VoiceScreen's desktop rail. The live signal is supplied by the existing PCM meter. */
+.desktop-call [data-desktop-voice] .voice-panel-heading { min-height: 38px; }
+.desktop-call [data-desktop-voice] .voice-stage .voice-panel-heading h2 {
+  margin: 0; color: #abfafa; font-size: 15px; letter-spacing: .02em;
+}
+.desktop-call [data-desktop-voice] .listening-status[data-attention='true'] {
+  color: #ffe6aa; background: #ffb80014; border-color: #ffb80060;
+}
+.desktop-call [data-desktop-voice] .listening-status[data-attention='true'] i { background: #ffb800; }
+.desktop-call [data-desktop-voice] .voice-mic-feedback { overflow: clip; }
+.desktop-call [data-desktop-voice] .voice-mic-feedback[data-live='true'] i { animation: none; }
+.desktop-call [data-desktop-voice] .pet-mic-button[data-capturing='true'] { background: radial-gradient(circle at 35% 30%, #00d2d3 58%, #00b8b9); }
+.desktop-call [data-desktop-voice] .pet-mic-button[data-capturing='true']:not(.off) {
+  box-shadow: 0 0 0 calc(4px + var(--mic-level, 0) * 15px) rgb(0 210 211 / .3), 0 10px 26px rgb(0 210 211 / .28);
+}
+.desktop-call [data-desktop-voice] .pet-mic-button[data-capturing='true'].interrupt {
+  box-shadow: 0 0 0 calc(4px + var(--mic-level, 0) * 15px) rgb(0 210 211 / .3);
+  transition: box-shadow .14s ease-out;
+}
+.desktop-call [data-desktop-voice] .pet-manual-pill { white-space: normal; text-align: left; }
+.desktop-call [data-desktop-voice] .pet-manual-pill svg { flex: none; }
+.desktop-call .voice-rail-details { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: #d9edef; }
+.desktop-call .voice-rail-details:empty { display: none; }
+.desktop-call .voice-rail-details .voice-reply-feedback { flex-basis: 100%; font-size: 14px; line-height: 1.4; }
+.desktop-call .voice-rail-details .button,
+.desktop-call .voice-rail-details .voice-mic-retry { min-height: 44px; padding: 6px 12px; font-size: 14px; }
+.desktop-call .voice-rail-details .voice-mic-retry { border: 1px solid #72949b; border-radius: 10px; color: #e0fafa; background: #0d2b44; }
+.desktop-call .voice-rail-details .voice-mic-retry:hover { border-color: #00d2d3; }
+.desktop-call .voice-rail-details .error-message { flex-basis: 100%; margin: 0; color: #ffd0c7; }
+
+@media (prefers-reduced-motion: reduce) {
+  .desktop-call [data-desktop-voice] .pet-mic-button[data-capturing='true']:is(:not(.off), .interrupt) {
+    box-shadow: 0 0 0 4px rgb(0 210 211 / .3);
+    transition: none;
+  }
+}
+
+/* Nút nhập tay dùng chung dock với micro. */
+.desktop-call .call-manual-dock > .pet-manual-pill {
+  align-self: center; min-height: 52px; padding: 0 14px; display: inline-flex; align-items: center; gap: 8px;
+  color: #e0fafa; background: rgba(8, 28, 46, .65); border: 1px solid rgba(230, 248, 247, .28);
+  border-radius: 999px; font-size: 16px; font-weight: 800; white-space: nowrap;
+}
+.desktop-call .call-manual-dock > .pet-manual-pill:not(:disabled):hover { border-color: #00d2d3; }
+.desktop-call .call-voice-actions:empty, .desktop-call .call-voice-actions .route-entry:empty { display: none; }
+.desktop-call :is(.call-voice-actions, .route-entry) fieldset { min-width: 0; margin: 0; padding: 8px; }
+.desktop-call .route-entry fieldset label { display: flex; align-items: baseline; gap: 8px; }
+.desktop-call .route-entry fieldset input { flex: none; }
+.desktop-call .call-grid:not([data-support-active='true']):has(.booking-stage[data-stage='planner']) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.desktop-call.desktop-call .call-grid:has(.booking-stage[data-stage='planner']):not([data-waiting-support='true']) { --stage-height: calc(100dvh - var(--ride-header-height, 80px)); }
+.desktop-call .call-grid:not([data-support-active='true']):has(.booking-stage[data-stage='planner']) > .call-main { display: none; }
+.desktop-call .route-stage > :is(.planner-map-shell, .hanoi-map) { position: absolute; inset: 0; width: 100%; height: 100%; }
+.desktop-call .route-stage .vietmapgl-ctrl-top-right { top: var(--map-controls-top, 108px); right: 14px; }
+#customer-call-header-actions:empty { display: none; }
+.call-support-button { gap: 8px; white-space: nowrap; min-height: 44px; }
+.call-support-button svg { flex: none; }
+
+/* ---------- Nội dung cuộc trò chuyện ---------- */
+.desktop-call .call-main .transcript-panel { padding: 16px; background: rgba(13, 43, 68, .78); border: 1px solid #1d4060; border-radius: 16px; }
+.desktop-call .call-main .transcript-title { margin-bottom: 13px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.desktop-call .call-main .transcript-title h3 { margin: 0; display: flex; align-items: center; gap: 8px; color: #e2e8f0; font-size: 14px; font-weight: 700; letter-spacing: 0; }
+.desktop-call .transcript-panel > .muted { margin: 0; color: #b8cbd9; }
+.desktop-call .voice-panel .transcript-title small { color: #00d2d3; font-size: 12px; font-weight: 700; }
+.desktop-call .voice-panel .transcript-list { gap: 12px; }
+.desktop-call .voice-panel .transcript-list li,
+.desktop-call .voice-panel .transcript-list li[data-speaker] {
+  display: flex; align-items: flex-start; gap: 9px; margin: 0; padding: 0; background: transparent; border-radius: 0;
+}
+.desktop-call .voice-panel .transcript-list li > div { flex: 1; min-width: 0; }
+.desktop-call .transcript-avatar { width: 34px; height: 34px; display: grid; place-items: center; flex: 0 0 auto; color: #cbd5e1; background: #173a58; border-radius: 10px; }
+.desktop-call li[data-speaker='agent'] .transcript-avatar { color: #052026; background: #00b8b9; }
+.desktop-call .voice-panel .transcript-list li strong { display: block; color: var(--call-muted); font-size: 12px; font-weight: 600; }
+.desktop-call .voice-panel .transcript-list li p { margin: 4px 0 0; padding: 9px 12px; color: var(--call-ink); background: var(--call-form); border-radius: 4px 12px 12px; font-size: 15px; line-height: 1.35; }
+.desktop-call .voice-panel .transcript-list li[data-speaker='agent'] p { color: var(--call-ink); background: var(--call-selected); border: 1px solid rgba(0, 210, 211, .22); }
+
+/* ---------- Bản đồ: thanh khu vực đón ---------- */
+.desktop-call .route-stage-top.map-context-bar {
+  inset: 20px 24px auto; min-height: 70px; padding: 10px 14px; display: flex; align-items: center; gap: 11px; flex-wrap: wrap;
+  color: #0f172a; background: rgba(255, 255, 255, .96); border: 1px solid #e2e8f0; border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .11);
+}
+.desktop-call .map-context-icon { width: 42px; height: 42px; display: grid; place-items: center; flex: none; color: #052026; background: #00d2d3; border-radius: 12px; }
+.desktop-call .route-stage-top.map-context-bar > div { min-width: 0; }
+.desktop-call .route-stage-top.map-context-bar small { color: #475569; font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+.desktop-call .route-stage-top.map-context-bar strong { margin-top: 3px; font-size: 17px; overflow-wrap: anywhere; }
+.desktop-call .route-stage-top.map-context-bar > div { flex: 1 1 140px; }
+.desktop-call .map-context-bar .map-location { flex: 0 0 auto; min-height: 44px; gap: 6px; }
+.desktop-call .map-location-message { flex: 0 0 100%; margin: 0; font-size: 13px; }
+.desktop-call .map-context-bar .desktop-gps-invite { display: none; }
+@media (min-width: 901px) {
+  .desktop-call .map-context-bar .desktop-gps-invite { display: inline; }
+  .desktop-call .map-context-bar button.desktop-gps-invite { display: inline-flex; min-height: 44px; }
+  .desktop-call .map-context-bar .gps-default-label { display: none; }
+}
+.desktop-call .map-context-bar > .map-pickup-options {
+  flex: 0 0 100%; display: flex; flex-wrap: wrap; gap: 6px; max-height: 142px; overflow: auto; padding: 3px;
+}
+.desktop-call .map-pickup-options button { max-width: 100%; text-align: left; overflow-wrap: anywhere; }
+.desktop-call .route-stage strong[title] {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+}
+.desktop-call .route-stage-top.map-context-bar > .map-verified {
+  margin-inline-start: auto; min-height: 38px; padding: 0 12px; display: flex; align-items: center; gap: 7px;
+  color: #00676b; background: #e0fafa; border-radius: 999px; font-size: 13px; font-weight: 700;
+}
+
+/* ---------- Bản đồ: thẻ thông tin chuyến ---------- */
+.desktop-call .route-stage-bottom.extracted-trip-card {
+  inset: auto 24px 24px; padding: 18px 20px; color: #0f172a; background: rgba(255, 255, 255, .97);
+  border: 1px solid #cbd5e1; border-radius: 18px; box-shadow: 0 18px 42px rgba(15, 23, 42, .15);
+}
+.desktop-call .extracted-trip-card header { padding-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid #e2e8f0; }
+.desktop-call .extracted-trip-card header > div { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.desktop-call .extracted-icon { width: 40px; height: 40px; display: grid; place-items: center; flex: none; color: #052026; background: #00d2d3; border-radius: 11px; }
+.desktop-call .extracted-trip-card header small { display: block; color: #00676b; font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+.desktop-call .route-stage-bottom.extracted-trip-card h2 { margin: 3px 0 0; color: inherit; font-size: 18px; }
+.desktop-call :is(.listening-mini, .verified-check) {
+  min-height: 36px; padding: 0 12px; display: flex; align-items: center; gap: 8px;
+  color: #00676b; background: #e0fafa; border-radius: 999px; font-size: 12px; font-weight: 700;
+}
+.desktop-call .extracted-route { padding-top: 15px; display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 12px; }
+.desktop-call .extracted-rail { padding-top: 5px; display: flex; flex-direction: column; align-items: center; }
+.desktop-call .extracted-rail span, .desktop-call .extracted-rail b { width: 11px; height: 11px; flex: 0 0 auto; }
+.desktop-call .extracted-rail span { background: #00d2d3; border-radius: 50%; box-shadow: 0 0 0 4px #e0fafa; }
+.desktop-call .extracted-rail i { flex: 1; min-height: 40px; margin: 5px 0; border-left: 2px dashed #94a3b8; }
+.desktop-call .extracted-rail b { border: 2px solid #64748b; border-radius: 3px; }
+.desktop-call .extracted-route section + section { margin-top: 14px; }
+.desktop-call .extracted-route section { border-radius: 8px; }
+@media (prefers-reduced-motion: no-preference) {
+  .desktop-call .extracted-route section[data-arriving] { animation: trip-point-arrival 680ms ease-out; }
+}
+@keyframes trip-point-arrival {
+  from { background-color: rgb(0 210 211 / .2); }
+  to { background-color: transparent; }
+}
+.desktop-call .extracted-route small { display: block; color: #475569; font-size: 11px; font-weight: 800; letter-spacing: .06em; }
+.desktop-call .extracted-route strong { display: block; margin-top: 3px; font-size: 17px; overflow-wrap: anywhere; }
+.desktop-call .extracted-route p { margin: 3px 0 0; color: #475569; font-size: 14px; }
+.desktop-call .extracted-route .waiting-destination strong { color: #475569; font-weight: 600; }
+
+/* ---------- Dark theme (chỉ phần bản đồ) ---------- */
+[data-theme='dark'] .desktop-call :is(.route-stage-top.map-context-bar, .route-stage-bottom.extracted-trip-card) { color: #f8fafc; background: #0b2033; border-color: #1a3a57; }
+[data-theme='dark'] .desktop-call .extracted-trip-card header { border-color: var(--call-line); }
+[data-theme='dark'] .desktop-call :is(.route-stage-top.map-context-bar small, .extracted-route small, .extracted-route p, .extracted-route .waiting-destination strong) { color: var(--call-muted); }
+[data-theme='dark'] .desktop-call .extracted-trip-card header small { color: #77e5e6; }
+[data-theme='dark'] .desktop-call :is(.route-stage-top.map-context-bar > .map-verified, .listening-mini, .verified-check) { color: #a5f3f3; background: rgba(0, 210, 211, .14); }
+[data-theme='dark'] .desktop-call .extracted-rail span { box-shadow: 0 0 0 4px var(--call-hover); }
+[data-theme='dark'] .desktop-call .extracted-rail b { border-color: var(--call-muted); }
+
+@keyframes voice-breathe { 50% { transform: scale(1.25); opacity: .7; } }
+@keyframes voice-bubble-float { 50% { transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .desktop-call :is(.listening-status i, .listening-mini i, .pet-mic-button),
+  .desktop-call .voice-mascot[data-active='true'] .pet-speech-bubble { animation: none; }
+  .desktop-call button.pet-mic-button:not(.off) { transition: none; box-shadow: 0 0 0 6px rgb(0 210 211 / .3); }
+}
+
+.call-toast-region, .call-pending-actions, .call-error-banner {
+  position: fixed; z-index: 30; inset: auto 24px 24px auto; max-width: min(430px, calc(100vw - 48px));
+}
+.call-toast-region { pointer-events: none; }
+.desktop-call .call-error-banner, .call-pending-actions {
+  margin: 0; padding: 12px 16px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 8px 24px rgb(7 25 40 / .22);
+}
+.call-pending-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.call-recovery-dialog {
+  position: fixed; inset: 0; width: min(500px, calc(100vw - 32px)); max-height: calc(100dvh - 32px);
+  padding: 24px; border: 1px solid var(--border);
+  color: var(--ink); background: var(--surface); border-radius: 16px; box-shadow: 0 18px 42px rgb(7 25 40 / .24);
+}
+.call-recovery-dialog::backdrop { background: rgb(3 16 26 / .56); }
+.call-recovery-dialog h2 { margin: 0 0 8px; font-size: 23px; }
+.call-recovery-dialog button:focus { outline: 3px solid var(--focus); outline-offset: 3px; }
+.call-recovery-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+
+/* Khi cột trái hẹp (zoom 200%), bong bóng xuống dưới để không đè thú cưng. */
+@media (max-width: 900px) {
+  .desktop-call .booking-stage[data-stage='call'] > .route-stage { min-height: 520px; }
+  .desktop-call .call-main .desktop-pet-stage,
+  .desktop-call .call-main .voice-panel .voice-mascot.desktop-pet-stage { min-height: 0; flex-direction: column; align-items: center; padding-left: 0; gap: 8px; }
+  .desktop-call .call-main .pet-speech-bubble { position: static; max-width: 100%; }
+  .desktop-call .call-main .pet-speech-bubble::after { display: none; }
+}
+@media (max-width: 430px) {
+  .desktop-call .button-row.pet-control-dock { display: flex; flex-wrap: wrap; justify-content: center; }
+}
+
+.desktop-call .call-grid.decision-active:not([data-waiting-support='true']) > .call-main { display: none; }
+
+.call-toast-region {
+  inset: 82px auto auto 50%;
+  translate: -50% 0;
+  max-width: min(520px, calc(100vw - 32px));
+}
+
+.desktop-call :is(.consent-modal,.found-vehicle-modal,.booking-stage,.vehicle-selection-panel,.scan-sidebar,.call-main) { scrollbar-width: none; }
+.desktop-call .consent-screen-frame .consent-modal { width: min(780px,100%); }
+.desktop-call .consent-summary-rows p { margin-block: 0; }
+.desktop-call .consent-server-summary p { margin-block: 6px; }
+:root:not([data-theme='dark']) .desktop-call .fare-voice-panel { background: var(--call-rail); }
+:root:not([data-theme='dark']) .desktop-call .scan-sidebar { background: var(--call-rail); }
+
+:root:not([data-theme='dark']) .desktop-call .directions-sidebar {
+  background: linear-gradient(155deg,#d5f1ef 0%,#f6fafb 38%,#edf5f6 100%);
+  border-inline-end-color: #b9d9d9;
+  box-shadow: 8px 0 28px #07556418;
+}
+html:has(.desktop-call), .desktop-call :is(.directions-scroll,.voice-transcript) { scrollbar-width: none; }
+
+@media (min-width: 961px) {
+  body:has(.desktop-call .booking-stage:is([data-frame='C5'], [data-frame='C55a'], [data-frame='C55b'], [data-frame='C6'])) .call-toast-region {
+    inset: 88px auto auto 50%;
+    translate: -50% 0;
+  }
+  .desktop-call:has(.booking-stage[data-frame='C55a']) .scan-map-status {
+    left: 20px;
+    width: min(470px, calc(100% - 410px));
+    min-width: 220px;
+    transform: none;
+  }
+}
+@media (max-width: 960px) {
+  .desktop-call .call-grid:not(.decision-active, [data-support-active='true']):not(:has(> [data-desktop-voice])):has(.booking-stage[data-stage='call']) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.desktop-workspace-customer .desktop-call {
+  & .call-grid:is(:not(.decision-active), [data-waiting-support='true']) > .call-main {
+    color: var(--call-hero-ink);
+    --surface: var(--call-form); --ink: var(--call-ink); --ink-strong: var(--call-ink);
+    --green-dark: var(--call-accent); --green-soft: var(--call-selected); --focus: var(--call-focus);
+    --muted: var(--call-muted); --border: var(--call-line); --control-border: var(--call-control-line);
+    --canvas: var(--call-page);
+  }
+  & .call-grid:not([data-support-view='true']):not(.decision-active) > .call-main {
+    background: var(--call-rail);
+    border-right: 1px solid var(--call-line);
+  }
+  & .call-main :is(.voice-panel-heading h2,.pet-dock-caption,.voice-panel-note,.voice-rail-details,.transcript-title h3) { color: var(--call-ink); }
+  & .call-main :is(.listening-status,.pet-speech-bubble,.pet-control-dock,.pet-manual-pill,.transcript-panel) {
+    color: var(--call-ink); background: var(--call-panel); border: 1px solid var(--call-line); backdrop-filter: blur(10px);
+  }
+  & .call-main .transcript-panel > .muted { color: var(--call-muted); }
+  & .call-main .voice-panel .transcript-title small { color: var(--call-accent); }
+  & .call-main .call-end { background: var(--call-glass); color: var(--call-end); border-color: color-mix(in srgb,var(--call-end) 30%,transparent); }
+  & .call-main .call-end:hover { background: var(--call-end-hover); }
+  & :is(.route-stage-top.map-context-bar,.route-stage-bottom.extracted-trip-card) {
+    color: var(--call-ink); background: var(--call-glass); border: 1px solid var(--call-line);
+    backdrop-filter: blur(12px); box-shadow: var(--call-shadow);
+  }
+  & :is(.map-context-bar,.extracted-route) small { color: var(--call-accent); font-weight: 700; }
+  & .verified-check, & .map-context-bar button.map-location { color: var(--call-accent); background: var(--call-soft); border: 1px solid var(--call-line); }
+}
+
+.call-main[data-urban-voice='true']:has(> .urban-map-art) .desktop-pet-stage .pet-mascot {
+  position: relative; isolation: isolate; --ring: rgb(255 255 255 / 30%);
+}
+[data-theme=dark] .call-main[data-urban-voice='true']:has(> .urban-map-art) .desktop-pet-stage .pet-mascot { --ring: rgb(45 212 191 / 20%); }
+[data-theme=dark] .call-main[data-desktop-voice]:has(.call-end) .urban-corner-route {
+  bottom: 16px; width: min(28%, 112px);
+}
+.call-main[data-urban-voice='true']:has(> .urban-map-art) .desktop-pet-stage .pet-mascot::before,
+.call-main[data-urban-voice='true']:has(> .urban-map-art) .desktop-pet-stage .pet-mascot::after {
+  content: ''; position: absolute; z-index: -1; inset: 2%; margin: auto;
+  aspect-ratio: 1; border: 1px solid var(--ring); border-radius: 50%; pointer-events: none;
+}
+.call-main[data-urban-voice='true']:has(> .urban-map-art) .desktop-pet-stage .pet-mascot::after { inset: 10%; }
+
+.desktop-call .button-row.pet-control-dock:has(> .pet-mic-surface) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding: 8px;
+  border-radius: 20px;
+}
+.desktop-call .pet-mic-surface {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  min-width: 0;
+}
+.desktop-call .pet-mic-stage {
+  --support-mic-level: var(--mic-level, 0);
+  --ai-wave-start: #1557a6;
+  --ai-wave-middle: #0079bc;
+  --ai-wave-end: #244fcb;
+  width: 100%;
+  height: 76px;
+  border-radius: 12px;
+}
+[data-theme='dark'] .desktop-call .pet-mic-stage {
+  --ai-wave-start: #60a5fa;
+  --ai-wave-middle: #7dd3fc;
+  --ai-wave-end: #93aaff;
+}
+.desktop-call .pet-mic-stage .support-mic-waves { inset-inline: 2%; width: 96%; }
+.desktop-call .pet-mic-surface .pet-dock-caption { width: auto; text-align: center; color: var(--call-muted); }
+.desktop-call .pet-mic-surface .pet-mic-button { width: 62px; height: 62px; }
+.desktop-call .pet-mic-stage .pet-mic-button { z-index: 1; }
+.desktop-call .pet-mic-stage .pet-mic-button svg { width: 34px; height: 34px; }
+.desktop-call .call-manual-dock > .pet-manual-pill {
+  width: 100%; min-height: 44px; justify-content: center; white-space: normal;
+  text-align: center; border-radius: 12px;
+}
+/* The waveform carries speech activity. Keep the AI rail mic steady at peak volume. */
+.desktop-call [data-desktop-voice] .pet-mic-stage .pet-mic-button:not(.off) {
+  box-shadow: inset 0 1px 2px #fff5, 0 3px 8px #00353e26;
+}
+.desktop-call [data-ai-call] .pet-mic-stage[data-wave-source='customer'] .pet-mic-button[data-capturing='true'] {
+  color: #fff;
+  background: linear-gradient(145deg, #136fa9, #233f9d);
+}
+.desktop-call [data-ai-call] .voice-panel .transcript-list [data-speaker='customer'] p {
+  color: #102d57;
+  background: linear-gradient(135deg, #e4f5ff, #d9e4ff);
+  border: 1px solid #aacaf0;
+}
+[data-theme='dark'] .desktop-call [data-ai-call] .voice-panel .transcript-list [data-speaker='customer'] p {
+  color: #edf6ff;
+  background: linear-gradient(135deg, #163f62, #263b6e);
+  border-color: #5278a0;
+}
+.desktop-call .pet-voice-mouth {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scaleY(calc(.22 + .78 * var(--support-remote-level, 0)));
+}
+@media (prefers-reduced-motion: reduce) {
+  .desktop-call .pet-voice-mouth { transform: scaleY(.55); }
+  .desktop-call .pet-mic-stage[data-wave-source]:not([data-wave-source='idle']) .support-mic-waves { transform: scaleY(.45); }
+}
+
+.desktop-call [data-ai-call] .ai-call-content {
+  display: grid;
+  grid-auto-rows: max-content;
+  align-content: start;
+  gap: 12px;
+  min-width: 0;
+}
+.desktop-call [data-ai-call] .ai-call-content:focus-visible { outline-offset: -3px; }
+.desktop-call [data-ai-call] .call-voice-actions:not(:has(.route-entry > *)) { display: none; }
+.desktop-call [data-ai-call] .call-voice-actions .route-entry { padding: 0; }
+.desktop-call [data-ai-call] .call-voice-actions fieldset {
+  border: 1px solid var(--call-control-line);
+  border-radius: 12px;
+  background: var(--call-panel);
+  color: var(--call-ink);
+}
+.desktop-call [data-ai-call] .call-voice-actions legend { padding-inline: 6px; font-weight: 700; }
+.desktop-call [data-ai-call] .call-voice-actions label {
+  align-items: flex-start;
+  min-height: 44px;
+  padding: 8px;
+  overflow-wrap: anywhere;
+}
+.desktop-call [data-ai-call] .call-voice-actions label:focus-within { outline: 2px solid var(--call-focus); border-radius: 8px; }
+.desktop-call [data-ai-call] .call-voice-actions input[type='radio'] { margin-top: .25em; accent-color: var(--call-accent); }
+.desktop-call [data-ai-call] .transcript-list {
+  overscroll-behavior-y: auto;
+  scrollbar-width: none;
+  overflow-wrap: anywhere;
+}
+
+.desktop-call .call-grid:not(.decision-active, [data-support-active='true']):has(> [data-desktop-voice]):has(.booking-stage[data-stage='call']) {
+  grid-template-columns: clamp(320px, 26%, 720px) minmax(0, 1fr);
+}
+
+@media (min-height: 500px) {
+  .desktop-call .call-grid:has(> [data-ai-call]):has(.booking-stage[data-stage='call']) {
+    height: var(--stage-height);
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .desktop-call .call-main[data-ai-call] {
+    min-height: 0;
+    padding: clamp(10px, 1.8vh, 24px) clamp(16px, 1.8vw, 30px);
+  }
+  .desktop-call .call-main[data-ai-call] > .voice-panel {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .desktop-call [data-ai-call] .voice-panel > :not(.ai-call-content),
+  .desktop-call [data-ai-call] > .call-end { flex-shrink: 0; }
+  .desktop-call [data-ai-call] .ai-call-content {
+    flex: 1 1 0;
+    min-height: 0;
+    container-type: size;
+    overflow: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-width: none;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .desktop-call [data-ai-call] .transcript-panel {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 0;
+    padding: clamp(10px, 1.8vh, 16px);
+  }
+  .desktop-call [data-ai-call] .transcript-panel > :not(.transcript-list) { flex-shrink: 0; }
+  .desktop-call [data-ai-call] .transcript-list { flex: 1 1 auto; max-block-size: none; }
+  .desktop-call [data-ai-call] .ai-call-content:has(.call-voice-actions .route-entry > *) {
+    grid-template-rows: max-content;
+  }
+  .desktop-call [data-ai-call] .ai-call-content:has(.call-voice-actions .route-entry > *) .transcript-panel {
+    block-size: clamp(120px, calc(100cqh - 18px), 320px);
+    max-block-size: 100cqh;
+  }
+  .desktop-call .call-main[data-ai-call] .voice-panel .voice-mascot.desktop-pet-stage { min-height: 0; margin: 0; }
+  .desktop-call [data-ai-call] .voice-mascot .pet-mascot {
+    width: clamp(76px, calc(23vh - 46px), 180px) !important;
+    height: clamp(76px, calc(23vh - 46px), 180px) !important;
+  }
+  .desktop-call [data-ai-call] .pet-control-dock { width: 100%; }
+}
+@media (max-height: 720px) {
+  .desktop-call [data-ai-call] .voice-mascot .pet-speech-bubble { inset-block-start: 8px; padding: 8px 10px; font-size: 14px; }
+  .desktop-call [data-ai-call] .button-row.pet-control-dock:has(> .pet-mic-surface),
+  .desktop-call [data-ai-call] .pet-mic-surface { gap: 4px; }
+  .desktop-call [data-ai-call] .pet-mic-stage { height: 66px; }
+}
+@media (min-height: 500px) and (max-height: 660px) {
+  .desktop-call .call-main[data-ai-call] { gap: 8px; }
+  .desktop-call [data-ai-call] .voice-mascot .pet-mascot {
+    width: 76px !important;
+    height: 76px !important;
+  }
+  .desktop-call [data-ai-call] .pet-mic-surface .pet-mic-button { width: 52px; height: 52px; }
+  .desktop-call [data-ai-call] .pet-mic-stage { height: 54px; }
+}
+@media (min-height: 500px) and (max-height: 539px), (min-height: 500px) and (max-width: 960px) {
+  .desktop-call .call-main[data-ai-call] > .voice-panel { position: relative; }
+  .desktop-call [data-ai-call] .voice-panel:has(> .voice-mascot) > .voice-panel-heading {
+    min-height: 48px;
+    padding-inline-end: 54px;
+    margin: 0;
+  }
+  .desktop-call .call-main[data-ai-call] .voice-panel .voice-mascot.desktop-pet-stage {
+    position: absolute;
+    inset: 0 0 auto auto;
+    width: auto;
+    padding: 0;
+  }
+  .desktop-call [data-ai-call] .voice-mascot .pet-mascot {
+    width: 48px !important;
+    height: 48px !important;
+  }
+  .desktop-call [data-ai-call] .voice-mascot .pet-speech-bubble { display: none; }
+  .desktop-call [data-ai-call] .button-row.pet-control-dock:has(> .pet-mic-surface) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    padding: 4px 8px;
+  }
+  .desktop-call [data-ai-call] .transcript-title { margin-bottom: 6px; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .route-stage-top.map-context-bar { inset: 12px 12px auto; padding: 7px 10px; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .route-stage-bottom.extracted-trip-card { inset: auto 12px 12px; padding: 8px 12px; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .extracted-trip-card header { padding-bottom: 6px; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .extracted-route { display: block; padding-top: 6px; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .extracted-rail { display: none; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .extracted-route > div:last-child {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .desktop-call .call-grid:has(> [data-ai-call]) .extracted-route section + section { margin: 0; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .hanoi-station-pin { left: 8%; }
+  .desktop-call .call-grid:has(> [data-ai-call]) .thong-nhat-pin { left: 53%; }
+  .desktop-call .call-grid:has(> [data-ai-call]) :is(.hanoi-station-pin, .thong-nhat-pin) { max-width: 39%; }
+}

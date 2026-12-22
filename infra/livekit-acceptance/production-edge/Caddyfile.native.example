@@ -1,0 +1,48 @@
+{
+	auto_https disable_redirects
+	servers {
+		protocols h1 h2
+	}
+	servers 127.0.0.1:8443 {
+		protocols h1 h2
+		listener_wrappers {
+			proxy_protocol {
+				allow 127.0.0.1/32
+				fallback_policy reject
+			}
+			tls
+		}
+	}
+}
+
+http://{$GSM_NATIVE_WEB_HOST} {
+	bind {$GSM_NATIVE_EDGE_BIND_IPV4}
+	redir https://{$GSM_NATIVE_WEB_HOST}{uri} 308
+}
+
+https://{$GSM_NATIVE_WEB_HOST}:8443 {
+	bind 127.0.0.1
+	tls {
+		issuer acme {
+			disable_tlsalpn_challenge
+		}
+	}
+	header X-Content-Type-Options nosniff
+	route {
+		@private path /api/v1/internal /api/v1/internal/* /docs /docs/* /redoc /redoc/* /debug /debug/* /health /metrics /metrics/* /qa /qa/* /twirp /twirp/*
+		respond @private 404
+		@rtc path /rtc /rtc/*
+		handle @rtc {
+			reverse_proxy 127.0.0.1:17880
+		}
+		@api path /api/v1 /api/v1/* /ready /openapi.json
+		handle @api {
+			reverse_proxy {$GSM_NATIVE_API_LOOPBACK}
+		}
+		handle {
+			root * {$GSM_NATIVE_WEB_ROOT}
+			try_files {path} /index.html
+			file_server
+		}
+	}
+}

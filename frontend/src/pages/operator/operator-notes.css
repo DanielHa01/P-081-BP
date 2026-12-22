@@ -1,0 +1,7 @@
+.operator-notes ul { list-style: none; padding: 0; margin: 0; }
+.operator-notes li { padding-block: 8px; border-bottom: 1px solid var(--o2-line, var(--border)); overflow-wrap: anywhere; }
+.operator-notes li p { margin: 0 0 4px; white-space: pre-wrap; }
+.operator-notes time { font-size: .875rem; }
+.operator-notes form { display: grid; gap: 8px; margin-top: 12px; }
+.operator-notes textarea { display: block; width: 100%; margin-top: 4px; }
+.operator-notes h2 { font-size: 1rem; }

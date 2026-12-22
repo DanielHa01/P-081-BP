@@ -1,0 +1,1324 @@
+{
+  "freeze_sha256": "58c4914595254f588673603ea4ab88fe3769188b9f6bd2af75ad14e66201dccf",
+  "historical": {
+    "airport_attempt_1": {
+      "bookings": 0,
+      "stop": "unexpected second destination menu",
+      "usd": "0.0198427960",
+      "vnd": 350
+    },
+    "airport_attempt_2_with_prep": {
+      "bookings": 0,
+      "stop": "generic airport absent from played list",
+      "usd": "0.0117703187",
+      "vnd": 600
+    },
+    "separate_text_probe": {
+      "bookings": 0,
+      "usd_upper": "0.000677304",
+      "vnd": 250
+    }
+  },
+  "fixture_first_stop": "no_current_host_ack, 1 SQL booking; final response takes terminal-specific branch",
+  "rehearsal": {
+    "events": [
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": -142588711,
+        "index": 0,
+        "turn": 0,
+        "response": 1
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": -138542240,
+        "index": 0,
+        "turn": 0,
+        "response": 1
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": -88987920,
+        "stage_name": "opening",
+        "frames": 10,
+        "workflow": "IDLE",
+        "quote": false,
+        "offer": false,
+        "booked": false,
+        "turn": 0,
+        "response": 1
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": -5629258,
+        "key": "route"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 0,
+        "turn": 1
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 4086492001,
+        "turn": 1
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 4151670751,
+        "turn": 1
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 4433375459,
+        "index": 0,
+        "turn": 1,
+        "response": 2
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 4436173539,
+        "index": 0,
+        "turn": 1,
+        "response": 2
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 4464090692,
+        "key": "route",
+        "meaning_match": true,
+        "turn": 1
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 4490721088,
+        "stage_name": "addresses",
+        "frames": 10,
+        "workflow": "CONFIRMING_ROUTE",
+        "quote": false,
+        "offer": false,
+        "booked": false,
+        "turn": 1,
+        "response": 2
+      },
+      {
+        "stage": "bound_menu",
+        "ns_after_first_input": 4507025925,
+        "slot": "pickup",
+        "ordinal": 1,
+        "choices": 3,
+        "purpose": "CANDIDATE_LIST",
+        "ref": "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207",
+        "label": "Nh\u00e0 H\u00e1t L\u1edbn H\u00e0 N\u1ed9i, Ph\u01b0\u1eddng C\u1eeda Nam, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i",
+        "rev": 2,
+        "epoch": 0
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 4539889138,
+        "key": "first"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 4543166433,
+        "turn": 2
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 5605291399,
+        "turn": 2
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 5673254974,
+        "turn": 2
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 5806083409,
+        "index": 0,
+        "turn": 2,
+        "response": 3
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 5810016692,
+        "index": 0,
+        "turn": 2,
+        "response": 3
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 5844618157,
+        "key": "first",
+        "meaning_match": true,
+        "turn": 2
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 5860125897,
+        "stage_name": "addresses",
+        "frames": 10,
+        "workflow": "COLLECTING_ROUTE",
+        "quote": false,
+        "offer": false,
+        "booked": false,
+        "turn": 2,
+        "response": 3
+      },
+      {
+        "stage": "bound_endpoint",
+        "ns_after_first_input": 5882521532,
+        "slot": "pickup",
+        "ref": "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207",
+        "label": "Nh\u00e0 H\u00e1t L\u1edbn H\u00e0 N\u1ed9i, Ph\u01b0\u1eddng C\u1eeda Nam, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i"
+      },
+      {
+        "stage": "bound_endpoint",
+        "ns_after_first_input": 5886311066,
+        "slot": "dropoff",
+        "ref": "vietmap:sha256:57a5e4ee52cde6fb00a973e00d6a368a36c299a61f59e05804fa7bfeeacf5b75",
+        "label": "H\u1ed3 Ho\u00e0n Ki\u1ebfm, Ph\u01b0\u1eddng Ho\u00e0n Ki\u1ebfm, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i"
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 5927305537,
+        "key": "yes"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 5931037297,
+        "turn": 3
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 7254537322,
+        "turn": 3
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 7591767703,
+        "turn": 3
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 7977253922,
+        "index": 0,
+        "turn": 3,
+        "response": 4
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 7984173481,
+        "index": 0,
+        "turn": 3,
+        "response": 4
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 8014450854,
+        "key": "yes",
+        "meaning_match": true,
+        "turn": 3
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 8052905516,
+        "stage_name": "vehicle",
+        "frames": 20,
+        "workflow": "PRESENTING_OPTIONS",
+        "quote": true,
+        "offer": false,
+        "booked": false,
+        "turn": 3,
+        "response": 4
+      },
+      {
+        "stage": "bound_vehicle",
+        "ns_after_first_input": 8089451496,
+        "category": "MOTORBIKE",
+        "fare": 15500
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 8143867733,
+        "key": "motorbike"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 8151003817,
+        "turn": 4
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 9379626222,
+        "turn": 4
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 9447148193,
+        "turn": 4
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 9607791506,
+        "index": 0,
+        "turn": 4,
+        "response": 5
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 9614463238,
+        "index": 0,
+        "turn": 4,
+        "response": 5
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 9668833961,
+        "key": "motorbike",
+        "meaning_match": true,
+        "turn": 4
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 9687522996,
+        "stage_name": "booking_offer",
+        "frames": 10,
+        "workflow": "AWAITING_CONFIRMATION",
+        "quote": true,
+        "offer": true,
+        "booked": false,
+        "turn": 4,
+        "response": 5
+      },
+      {
+        "stage": "bound_offer",
+        "ns_after_first_input": 9740736428,
+        "rev": 4,
+        "epoch": 0,
+        "response": 5
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 9771797166,
+        "key": "book_explicit"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 9775839183,
+        "turn": 5
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 12161611955,
+        "turn": 5
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 12230695800,
+        "turn": 5
+      },
+      {
+        "stage": "booking_event",
+        "ns_after_first_input": 12318587281,
+        "status": "CONFIRMED"
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 12327657391,
+        "index": 0,
+        "turn": 5,
+        "response": 6
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 12340379858,
+        "index": 0,
+        "turn": 5,
+        "response": 6
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 12362158660,
+        "key": "book_explicit",
+        "meaning_match": true,
+        "turn": 5
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 12392912106,
+        "stage_name": "after_assent",
+        "frames": 10,
+        "workflow": "BOOKING_CONFIRMED",
+        "quote": true,
+        "offer": true,
+        "booked": true,
+        "turn": 5,
+        "response": 6
+      },
+      {
+        "stage": "booking_proof",
+        "ns_after_first_input": 12441534623,
+        "category": "MOTORBIKE",
+        "fare": 15500,
+        "status": "CONFIRMED",
+        "presentation_seq": 11,
+        "final_seq": 13,
+        "booked_seq": 14
+      },
+      {
+        "stage": "success_pcm",
+        "ns_after_first_input": 12467636573,
+        "frames": 10,
+        "acked": true,
+        "response": 6
+      },
+      {
+        "stage": "sql",
+        "ns_after_first_input": 12482547463,
+        "bookings": 1,
+        "quotes": 1,
+        "offers": 1,
+        "calls": 1
+      },
+      {
+        "stage": "outcome",
+        "ns_after_first_input": 12488213369,
+        "bookings": 1,
+        "reason": "one_verified_booking",
+        "last": "after_assent"
+      }
+    ],
+    "menu_receipts": [
+      {
+        "same_current_menu_and_response": true,
+        "same_revision": true,
+        "ordered_ids_equal": true,
+        "chosen_equals_heard_ordinal": true,
+        "ordinal": 1,
+        "spoken_label": "Nh\u00e0 H\u00e1t L\u1edbn H\u00e0 N\u1ed9i, Ph\u01b0\u1eddng C\u1eeda Nam, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i",
+        "role": "pickup",
+        "response": 2
+      }
+    ],
+    "vehicle_and_consent": {
+      "same_quote": true,
+      "same_option": true,
+      "offer_revision": 4,
+      "offer_epoch": 0,
+      "response": 5
+    },
+    "synthetic_fixture_inputs": 5,
+    "terminal_host_ack": [
+      {
+        "status": "ENDED",
+        "index": 9,
+        "epoch": 0,
+        "response": 6,
+        "turn": 5
+      }
+    ]
+  },
+  "live": {
+    "events": [
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": -3187905071,
+        "index": 0,
+        "turn": 0,
+        "response": 1
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": -3180911985,
+        "index": 17,
+        "turn": 0,
+        "response": 1
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": -358090569,
+        "stage_name": "opening",
+        "frames": 158,
+        "workflow": "IDLE",
+        "quote": false,
+        "offer": false,
+        "booked": false,
+        "turn": 0,
+        "response": 1
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": -7904256,
+        "key": "route"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 0,
+        "turn": 1
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 4187068795,
+        "turn": 1
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 4264299065,
+        "turn": 1
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 22993462987,
+        "index": 0,
+        "turn": 1,
+        "response": 2
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 23184373434,
+        "index": 29,
+        "turn": 1,
+        "response": 2
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 42626072241,
+        "key": "route",
+        "meaning_match": true,
+        "turn": 1
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 42773068096,
+        "stage_name": "addresses",
+        "frames": 1002,
+        "workflow": "CONFIRMING_ROUTE",
+        "quote": false,
+        "offer": false,
+        "booked": false,
+        "turn": 1,
+        "response": 2
+      },
+      {
+        "stage": "bound_menu",
+        "ns_after_first_input": 43151092778,
+        "slot": "pickup",
+        "ordinal": 1,
+        "choices": 3,
+        "purpose": "CANDIDATE_LIST",
+        "ref": "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207",
+        "label": "Nh\u00e0 H\u00e1t L\u1edbn H\u00e0 N\u1ed9i Tr\u00e0ng Ti\u1ec1n, Ph\u01b0\u1eddng C\u1eeda Nam, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i",
+        "rev": 2,
+        "epoch": 0
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 43258489098,
+        "key": "first"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 43283533301,
+        "turn": 2
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 44421430444,
+        "turn": 2
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 44516201139,
+        "turn": 2
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 48477764630,
+        "index": 0,
+        "turn": 2,
+        "response": 3
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 48483896669,
+        "index": 15,
+        "turn": 2,
+        "response": 3
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 57260471644,
+        "key": "first",
+        "meaning_match": true,
+        "turn": 2
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 57283657594,
+        "stage_name": "addresses",
+        "frames": 458,
+        "workflow": "COLLECTING_ROUTE",
+        "quote": false,
+        "offer": false,
+        "booked": false,
+        "turn": 2,
+        "response": 3
+      },
+      {
+        "stage": "bound_endpoint",
+        "ns_after_first_input": 57310592915,
+        "slot": "pickup",
+        "ref": "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207",
+        "label": "Nh\u00e0 H\u00e1t L\u1edbn H\u00e0 N\u1ed9i Tr\u00e0ng Ti\u1ec1n, Ph\u01b0\u1eddng C\u1eeda Nam, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i"
+      },
+      {
+        "stage": "bound_endpoint",
+        "ns_after_first_input": 57315202056,
+        "slot": "dropoff",
+        "ref": "vietmap:sha256:57a5e4ee52cde6fb00a973e00d6a368a36c299a61f59e05804fa7bfeeacf5b75",
+        "label": "H\u1ed3 Ho\u00e0n Ki\u1ebfm, Ph\u01b0\u1eddng Ho\u00e0n Ki\u1ebfm, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i"
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 57376012395,
+        "key": "yes"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 57381509468,
+        "turn": 3
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 58674052686,
+        "turn": 3
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 59032319845,
+        "turn": 3
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 67521648423,
+        "index": 0,
+        "turn": 3,
+        "response": 4
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 67526219514,
+        "index": 14,
+        "turn": 3,
+        "response": 4
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 97003806048,
+        "key": "yes",
+        "meaning_match": true,
+        "turn": 3
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 97090570167,
+        "stage_name": "vehicle",
+        "frames": 1494,
+        "workflow": "PRESENTING_OPTIONS",
+        "quote": true,
+        "offer": false,
+        "booked": false,
+        "turn": 3,
+        "response": 4
+      },
+      {
+        "stage": "bound_vehicle",
+        "ns_after_first_input": 97171151933,
+        "category": "MOTORBIKE",
+        "fare": 13800
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 97296748307,
+        "key": "motorbike"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 97324962526,
+        "turn": 4
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 98540312021,
+        "turn": 4
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 98613560910,
+        "turn": 4
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 104003081531,
+        "index": 0,
+        "turn": 4,
+        "response": 5
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 104013624552,
+        "index": 11,
+        "turn": 4,
+        "response": 5
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 116090835076,
+        "key": "motorbike",
+        "meaning_match": true,
+        "turn": 4
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 116270791389,
+        "stage_name": "booking_offer",
+        "frames": 616,
+        "workflow": "AWAITING_CONFIRMATION",
+        "quote": true,
+        "offer": true,
+        "booked": false,
+        "turn": 4,
+        "response": 5
+      },
+      {
+        "stage": "bound_offer",
+        "ns_after_first_input": 116939802027,
+        "rev": 4,
+        "epoch": 0,
+        "response": 5
+      },
+      {
+        "stage": "send",
+        "ns_after_first_input": 117354066881,
+        "key": "book_explicit"
+      },
+      {
+        "stage": "first_input",
+        "ns_after_first_input": 117451906710,
+        "turn": 5
+      },
+      {
+        "stage": "last_active_input",
+        "ns_after_first_input": 120378833900,
+        "turn": 5
+      },
+      {
+        "stage": "commit",
+        "ns_after_first_input": 120455242343,
+        "turn": 5
+      },
+      {
+        "stage": "booking_event",
+        "ns_after_first_input": 125904695911,
+        "status": "CONFIRMED"
+      },
+      {
+        "stage": "first_pcm",
+        "ns_after_first_input": 127871504827,
+        "index": 0,
+        "turn": 5,
+        "response": 6
+      },
+      {
+        "stage": "active_pcm",
+        "ns_after_first_input": 127881368002,
+        "index": 11,
+        "turn": 5,
+        "response": 6
+      },
+      {
+        "stage": "asr",
+        "ns_after_first_input": 142551715599,
+        "key": "book_explicit",
+        "meaning_match": true,
+        "turn": 5
+      },
+      {
+        "stage": "observed",
+        "ns_after_first_input": 142574954621,
+        "stage_name": "after_assent",
+        "frames": 754,
+        "workflow": "BOOKING_CONFIRMED",
+        "quote": true,
+        "offer": true,
+        "booked": true,
+        "turn": 5,
+        "response": 6
+      },
+      {
+        "stage": "booking_proof",
+        "ns_after_first_input": 142636879192,
+        "category": "MOTORBIKE",
+        "fare": 13800,
+        "status": "CONFIRMED",
+        "presentation_seq": 11,
+        "final_seq": 13,
+        "booked_seq": 14
+      },
+      {
+        "stage": "success_pcm",
+        "ns_after_first_input": 142661129594,
+        "frames": 754,
+        "acked": true,
+        "response": 6
+      },
+      {
+        "stage": "sql",
+        "ns_after_first_input": 142695079323,
+        "bookings": 1,
+        "quotes": 1,
+        "offers": 1,
+        "calls": 1
+      },
+      {
+        "stage": "outcome",
+        "ns_after_first_input": 142700296276,
+        "bookings": 1,
+        "reason": "one_verified_booking",
+        "last": "after_assent"
+      }
+    ],
+    "menu_receipts": [
+      {
+        "same_current_menu_and_response": true,
+        "same_revision": true,
+        "ordered_ids_equal": true,
+        "chosen_equals_heard_ordinal": true,
+        "ordinal": 1,
+        "spoken_label": "Nh\u00e0 H\u00e1t L\u1edbn H\u00e0 N\u1ed9i Tr\u00e0ng Ti\u1ec1n, Ph\u01b0\u1eddng C\u1eeda Nam, Th\u00e0nh ph\u1ed1 H\u00e0 N\u1ed9i",
+        "role": "pickup",
+        "response": 2
+      }
+    ],
+    "vehicle_and_consent": {
+      "same_quote": true,
+      "same_option": true,
+      "offer_revision": 4,
+      "offer_epoch": 0,
+      "response": 5
+    },
+    "synthetic_fixture_inputs": 0,
+    "terminal_host_ack": [
+      {
+        "status": "ENDED",
+        "index": 753,
+        "epoch": 0,
+        "response": 6,
+        "turn": 5
+      }
+    ]
+  },
+  "receipts": {
+    "google": [
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 42,
+        "reserved_units": 42,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 3.16,
+        "output_bytes": 151724
+      },
+      {
+        "service": "stt",
+        "provider": "google",
+        "model": "chirp_3",
+        "requested_units": 3.98,
+        "reserved_units": 4,
+        "status": "success",
+        "code": null,
+        "billed_audio_seconds": 4.0
+      },
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 286,
+        "reserved_units": 286,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 20.04,
+        "output_bytes": 961964
+      },
+      {
+        "service": "stt",
+        "provider": "google",
+        "model": "chirp_3",
+        "requested_units": 1.06,
+        "reserved_units": 2,
+        "status": "success",
+        "code": null,
+        "billed_audio_seconds": 2.0
+      },
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 151,
+        "reserved_units": 151,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 9.16,
+        "output_bytes": 439724
+      },
+      {
+        "service": "stt",
+        "provider": "google",
+        "model": "chirp_3",
+        "requested_units": 1.312,
+        "reserved_units": 2,
+        "status": "success",
+        "code": null,
+        "billed_audio_seconds": 2.0
+      },
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 356,
+        "reserved_units": 356,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 22.68,
+        "output_bytes": 1088684
+      },
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 90,
+        "reserved_units": 90,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 7.2,
+        "output_bytes": 345644
+      },
+      {
+        "service": "stt",
+        "provider": "google",
+        "model": "chirp_3",
+        "requested_units": 1.18,
+        "reserved_units": 2,
+        "status": "success",
+        "code": null,
+        "billed_audio_seconds": 2.0
+      },
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 215,
+        "reserved_units": 215,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 12.32,
+        "output_bytes": 591404
+      },
+      {
+        "service": "stt",
+        "provider": "google",
+        "model": "chirp_3",
+        "requested_units": 2.32,
+        "reserved_units": 3,
+        "status": "success",
+        "code": null,
+        "billed_audio_seconds": 3.0
+      },
+      {
+        "service": "tts",
+        "provider": "google",
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "requested_units": 74,
+        "reserved_units": 74,
+        "status": "success",
+        "code": null,
+        "generated_audio_seconds": 15.08,
+        "output_bytes": 723884
+      }
+    ],
+    "wire": [
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:12.269736+00:00",
+        "seq": 1,
+        "service": "tts"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:22.238655+00:00",
+        "seq": 1,
+        "service": "stt"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:25.636393+00:00",
+        "seq": 1,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:38:27.224501+00:00",
+        "seq": 1,
+        "model": "deepseek-flash",
+        "i": 4454,
+        "h": 4224,
+        "o": 190,
+        "status": 200,
+        "stage": "gsm_voice_turn"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:27.442253+00:00",
+        "seq": 1,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:38:28.516502+00:00",
+        "seq": 1,
+        "operation": "autocomplete",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:29.151993+00:00",
+        "seq": 2,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:38:29.934551+00:00",
+        "seq": 2,
+        "model": "deepseek-flash",
+        "i": 1258,
+        "h": 1024,
+        "o": 73,
+        "status": 200,
+        "stage": "map_candidate_judgment"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:30.048459+00:00",
+        "seq": 2,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:38:30.347768+00:00",
+        "seq": 2,
+        "operation": "place",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:31.771871+00:00",
+        "seq": 3,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:38:31.873103+00:00",
+        "seq": 3,
+        "operation": "place",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:31.941488+00:00",
+        "seq": 4,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:38:32.180782+00:00",
+        "seq": 4,
+        "operation": "place",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:32.304557+00:00",
+        "seq": 5,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:38:32.483017+00:00",
+        "seq": 5,
+        "operation": "autocomplete",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:32.916680+00:00",
+        "seq": 3,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:38:33.912185+00:00",
+        "seq": 3,
+        "model": "deepseek-flash",
+        "i": 1234,
+        "h": 1024,
+        "o": 70,
+        "status": 200,
+        "stage": "map_candidate_judgment"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:34.240071+00:00",
+        "seq": 6,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:38:34.458832+00:00",
+        "seq": 6,
+        "operation": "place",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:38:35.949505+00:00",
+        "seq": 2,
+        "service": "tts"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:03.756263+00:00",
+        "seq": 2,
+        "service": "stt"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:06.129316+00:00",
+        "seq": 3,
+        "service": "tts"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:18.814710+00:00",
+        "seq": 3,
+        "service": "stt"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:21.592693+00:00",
+        "seq": 4,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:39:22.736641+00:00",
+        "seq": 4,
+        "model": "deepseek-flash",
+        "i": 4445,
+        "h": 4224,
+        "o": 185,
+        "status": 200,
+        "stage": "gsm_voice_turn"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:22.972564+00:00",
+        "seq": 7,
+        "service": "maps"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:23.073293+00:00",
+        "seq": 8,
+        "service": "maps"
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:39:23.275628+00:00",
+        "seq": 7,
+        "operation": "route",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "map_result",
+        "utc": "2026-11-30T14:39:23.320935+00:00",
+        "seq": 8,
+        "operation": "route",
+        "status": 200,
+        "trans": 1
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:23.486466+00:00",
+        "seq": 4,
+        "service": "tts"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:39:26.891922+00:00",
+        "seq": 5,
+        "service": "tts"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:00.396109+00:00",
+        "seq": 4,
+        "service": "stt"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:02.258045+00:00",
+        "seq": 5,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:40:03.719346+00:00",
+        "seq": 5,
+        "model": "deepseek-flash",
+        "i": 4638,
+        "h": 4352,
+        "o": 180,
+        "status": 200,
+        "stage": "gsm_voice_turn"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:03.846193+00:00",
+        "seq": 6,
+        "service": "tts"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:23.517995+00:00",
+        "seq": 5,
+        "service": "stt"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:26.709284+00:00",
+        "seq": 6,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:40:28.155027+00:00",
+        "seq": 6,
+        "model": "deepseek-flash",
+        "i": 4706,
+        "h": 4352,
+        "o": 178,
+        "status": 200,
+        "stage": "gsm_voice_turn"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:28.203043+00:00",
+        "seq": 7,
+        "service": "model"
+      },
+      {
+        "kind": "model_result",
+        "utc": "2026-11-30T14:40:28.782652+00:00",
+        "seq": 7,
+        "model": "deepseek-flash",
+        "i": 649,
+        "h": 384,
+        "o": 8,
+        "status": 200,
+        "stage": "gsm_booking_consent_verification"
+      },
+      {
+        "kind": "reserve",
+        "utc": "2026-11-30T14:40:28.906055+00:00",
+        "seq": 7,
+        "service": "tts"
+      }
+    ],
+    "model_usage_ledger_count": 7,
+    "opening_balance": {
+      "stt": 0,
+      "tts": 0,
+      "model": 0,
+      "input": 0,
+      "output": 0,
+      "maps": 0,
+      "stt_seconds": 0,
+      "tts_chars": 0
+    },
+    "paid_prep": 0
+  },
+  "fleet_observations": [
+    {
+      "calls": 1,
+      "fleet": 48,
+      "non_sim_fleet": 0,
+      "quotes": 0,
+      "offers": 0,
+      "bookings": 0,
+      "sim_confirmed": 0,
+      "ended": 0
+    },
+    {
+      "calls": 1,
+      "fleet": 48,
+      "non_sim_fleet": 0,
+      "quotes": 1,
+      "offers": 0,
+      "bookings": 0,
+      "sim_confirmed": 0,
+      "ended": 0
+    },
+    {
+      "calls": 1,
+      "fleet": 48,
+      "non_sim_fleet": 0,
+      "quotes": 1,
+      "offers": 1,
+      "bookings": 0,
+      "sim_confirmed": 0,
+      "ended": 0
+    },
+    {
+      "calls": 1,
+      "fleet": 48,
+      "non_sim_fleet": 0,
+      "quotes": 1,
+      "offers": 1,
+      "bookings": 1,
+      "sim_confirmed": 1,
+      "ended": 0
+    },
+    {
+      "calls": 1,
+      "fleet": 48,
+      "non_sim_fleet": 0,
+      "quotes": 1,
+      "offers": 1,
+      "bookings": 1,
+      "sim_confirmed": 1,
+      "ended": 1
+    }
+  ],
+  "fleet_dataset_sha256": "5f601c2c6d0637fa9dbadcf7cfe193c18386bd2624cb229e8c21254af33d3dc9"
+}

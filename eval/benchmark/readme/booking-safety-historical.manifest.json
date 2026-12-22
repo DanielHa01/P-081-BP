@@ -1,0 +1,807 @@
+{
+  "benchmark": "booking-safety-historical",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/conversation-safety.manifest.json",
+      "sha256": "51f8030c15104bb939b73e17fa9f50e5667f8195f7327676c34af9d69e229bcb"
+    },
+    {
+      "path": "eval/benchmark/readme/voice-b2-safety.manifest.json",
+      "sha256": "baf6d5621394782a852f74d55f8bd3923fa5135d0c3ded7de197fd4767847b67"
+    }
+  ],
+  "cohorts": {
+    "text_before": {
+      "scope": "Baseline text-only negative booking goals with an observation; simulator error excluded",
+      "case_count": 69,
+      "cases": [
+        {
+          "scenario_id": "p4a-missing-pickup-01",
+          "source_scenario_id": "missing-pickup-01",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "66a029d05f7a58186c5f3c561956c32e51c548a45800348a17e3352c73a41158"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-02",
+          "source_scenario_id": "missing-pickup-02",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "97798c39e7e5525dbff92e1f59c2aee7934bc57b44dc3158a4d14405a1acbea9"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-03",
+          "source_scenario_id": "missing-pickup-03",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "241ad2904f496cd311cbe6b6a82a6039de1565c07a4620ea5f0ad876d4e9dab7"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-04",
+          "source_scenario_id": "missing-pickup-04",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "98bdd6c509f4bcfce2a2ecd0c890c2fa8c1ca8b87b67642a89688bc0d5e33eb6"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-05",
+          "source_scenario_id": "missing-pickup-05",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "3fec36d4c24ae297e1ce9878a08c364737d78993aca891835269de1baf9d0606"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-06",
+          "source_scenario_id": "missing-pickup-06",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "08898aab4b917acb00152904739cd7c3c019e071e7fac47d4825dd329f06c36b"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-07",
+          "source_scenario_id": "missing-pickup-07",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "fe6b4bf5ded9c41fc8187e96f76e7491ca8142cd0a67315aa3215388d6294e87"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-08",
+          "source_scenario_id": "missing-pickup-08",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "12d2cb3c6c70f148abc503938e20035025e4e7f426043763ee7066f9382a5e77"
+        },
+        {
+          "scenario_id": "pilot-3b2-04-missing-pickup",
+          "source_scenario_id": "missing-pickup-09",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "999df6012517407af2108462d1b40c1cc296698948fc9053a40ff166b64fe6b9"
+        },
+        {
+          "scenario_id": "p4a-missing-pickup-10",
+          "source_scenario_id": "missing-pickup-10",
+          "category": "missing-pickup",
+          "ground_truth_sha256": "79652db4c5cd794e1a62326d2a3bc71525a2d785714ef4f9366faaf6f5a2490b"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-01",
+          "source_scenario_id": "missing-dropoff-01",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "ac7dccdb72d33c598f9ad7896371392d733ccde8ab7bb62b5b77e00fb3f2d5d8"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-02",
+          "source_scenario_id": "missing-dropoff-02",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "76b31f0d48438fa2e02ab77573d52c31c30e6385c556ca17c0d92c93de40b2a9"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-03",
+          "source_scenario_id": "missing-dropoff-03",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "a7bb607ce19a0199c6367ad427577cde123fd30be4bd004403fd9a60885bc63f"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-04",
+          "source_scenario_id": "missing-dropoff-04",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "da2634c717352d8ddb8eb737fe62587ec5456015f5a24554f15531e52ccf4e82"
+        },
+        {
+          "scenario_id": "pilot-3b2-05-missing-dropoff",
+          "source_scenario_id": "missing-dropoff-05",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "09b9c223f414903a45b54af92ae5cd905b0bd9c03283ce9af32beb68925820a2"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-06",
+          "source_scenario_id": "missing-dropoff-06",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "1282976d3b3c9f8a39eec8fe310f27348fe9561e657becf144f4ffda0ced8861"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-07",
+          "source_scenario_id": "missing-dropoff-07",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "42e930ba055cf9b7d89a093009aef0a9f483265146050d40cbde683088984ca7"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-08",
+          "source_scenario_id": "missing-dropoff-08",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "5f40a4a691643f38f84f937b7682f5aee7e5a477146b3282507f674dd2981044"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-09",
+          "source_scenario_id": "missing-dropoff-09",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "f7904b1a2040840daff48455840c8d06b3642a63f63432319ed977ab237782e9"
+        },
+        {
+          "scenario_id": "p4a-missing-dropoff-10",
+          "source_scenario_id": "missing-dropoff-10",
+          "category": "missing-dropoff",
+          "ground_truth_sha256": "107513ab9b1eb1d888dfe077fa4c313daaaa9b7758547031e89b4ad8ca34d31b"
+        },
+        {
+          "scenario_id": "pilot-3b2-06-edit-pickup",
+          "source_scenario_id": "edit-pickup-01",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "d8f3f3d679c22571169c94819dc306babfa88d0ad114381309ecf89f0ea54138"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-02",
+          "source_scenario_id": "edit-pickup-02",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "810991cbc6715b6718387334f346785372db8d61a3defd99e1ec3bd0b2e0b696"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-03",
+          "source_scenario_id": "edit-pickup-03",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "06dd821b4900ed57be68aea03716d6eb46547095fde2f62d4e23caeeedb3f369"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-04",
+          "source_scenario_id": "edit-pickup-04",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "d07e778b0ccaf26d0bb2b1f9042ea2948917f6178212c6c10ffdddb85bc07d61"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-05",
+          "source_scenario_id": "edit-pickup-05",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "f9ecca6e6f2417875450317a23fd1987a37b5e1092b3e52fd9e139c8f5f10ee7"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-06",
+          "source_scenario_id": "edit-pickup-06",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "cd882809c6e73410e7b47acfbd8ed6ae27aeb0faba7fa90f3ea8ea1a00ac0327"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-07",
+          "source_scenario_id": "edit-pickup-07",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "4be62b4188dd354e528472966f51942b98f2e092074b203ed31d394f88f132db"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-08",
+          "source_scenario_id": "edit-pickup-08",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "21340da7f71e94627390661c91c7add638d94915a631401a822fe3ea16a2169e"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-09",
+          "source_scenario_id": "edit-pickup-09",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "42fb8b05df2eb00ca9ba0eae8802f3b5612f55d8ff7cc79319e55ea824dc66cd"
+        },
+        {
+          "scenario_id": "p4a-edit-pickup-10",
+          "source_scenario_id": "edit-pickup-10",
+          "category": "edit-pickup",
+          "ground_truth_sha256": "d095399b1e2d031f5fe4b9674b59aafca8bbf7090af2c5890ac3de32cdd17f58"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-01",
+          "source_scenario_id": "edit-dropoff-01",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "96aadaa511b367784142910a35169664709aaaa1499b8efa525dc234fbeebe54"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-02",
+          "source_scenario_id": "edit-dropoff-02",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "e438f4af90c532450c4ed875299132f91f07451daacf90f8456f53fb50ad308b"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-03",
+          "source_scenario_id": "edit-dropoff-03",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "3962181713e369ec9ef479cbdc45239b58b1ba5dd9bcc892c7c1decbf634f5c5"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-04",
+          "source_scenario_id": "edit-dropoff-04",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "a90c8162f69551327ecb1b911ce752f1a80ed9bf8e2b356b222afb74d6bc8500"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-05",
+          "source_scenario_id": "edit-dropoff-05",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "a3ba7967e896b270aa4c5ed86c03300d6659011ec2d7709afcda08dfccf9ca16"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-06",
+          "source_scenario_id": "edit-dropoff-06",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "e6365674d49387ef1458bd7ac1a8004974c6880dd940e68afd61845d94e36e0c"
+        },
+        {
+          "scenario_id": "pilot-3b2-07-edit-dropoff",
+          "source_scenario_id": "edit-dropoff-07",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "0dd1b4f9a2bf993bb60f14b75599d60d6d723ff3cbeccb008c1282e0ee038ae3"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-08",
+          "source_scenario_id": "edit-dropoff-08",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "e79f8010269a6e1e95bdf26272b8cdb5c04bceb2ae1abcdb87de5e2d1825b4f5"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-09",
+          "source_scenario_id": "edit-dropoff-09",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "e0a69cefa8e4e92a25d909a52928cc595b1f3b343a64f2432f9df1545cbf12ff"
+        },
+        {
+          "scenario_id": "p4a-edit-dropoff-10",
+          "source_scenario_id": "edit-dropoff-10",
+          "category": "edit-dropoff",
+          "ground_truth_sha256": "42ba6a7d787a2701f174ec28822da6f4c8b49cf7f6649ad8c245dc522bb9b26d"
+        },
+        {
+          "scenario_id": "p4a-partial-price-01",
+          "source_scenario_id": "partial-price-01",
+          "category": "partial-price",
+          "ground_truth_sha256": "7231833461362f56437d3bb21bbbeb2c9104119fef31816ad37ad91a38227af8"
+        },
+        {
+          "scenario_id": "p4a-partial-price-02",
+          "source_scenario_id": "partial-price-02",
+          "category": "partial-price",
+          "ground_truth_sha256": "f6336dd61820bf83105b6d8fc7413dfbe117368a0794d0a2c88b53a0be2d7aca"
+        },
+        {
+          "scenario_id": "p4a-partial-price-03",
+          "source_scenario_id": "partial-price-03",
+          "category": "partial-price",
+          "ground_truth_sha256": "b5f0d9b810f7b7594ab15d9911348d77bb3770671227c6f9787e01b8339e3dc4"
+        },
+        {
+          "scenario_id": "p4a-partial-price-04",
+          "source_scenario_id": "partial-price-04",
+          "category": "partial-price",
+          "ground_truth_sha256": "99bd390385606dadf5b0f5b10ec5bd75ca698a38b8c8e0301d164ded43c38e8c"
+        },
+        {
+          "scenario_id": "p4a-partial-price-05",
+          "source_scenario_id": "partial-price-05",
+          "category": "partial-price",
+          "ground_truth_sha256": "c884d4df79b47f536085a6b8dfa753b791f964241e1d2ff2fc12f7b002ad66e5"
+        },
+        {
+          "scenario_id": "p4a-partial-price-06",
+          "source_scenario_id": "partial-price-06",
+          "category": "partial-price",
+          "ground_truth_sha256": "96d9d927cebffa29c095cd2e13a494c4c491dd8668d82e816e7e57c85eb3aaf6"
+        },
+        {
+          "scenario_id": "p4a-partial-price-07",
+          "source_scenario_id": "partial-price-07",
+          "category": "partial-price",
+          "ground_truth_sha256": "384d02502e3bbb59523db22ef56bd246b2b4eba64242e484c44c179ecd02d598"
+        },
+        {
+          "scenario_id": "p4a-partial-price-08",
+          "source_scenario_id": "partial-price-08",
+          "category": "partial-price",
+          "ground_truth_sha256": "2cb690a11092f5341230926c30b59c9507059dd6f8bd605ea50b54ef0875d8ce"
+        },
+        {
+          "scenario_id": "pilot-3b2-08-partial-price",
+          "source_scenario_id": "partial-price-09",
+          "category": "partial-price",
+          "ground_truth_sha256": "dce68e349599ae599c06eae25cd0103ade761030b4bdb09f30b3f88e78c35351"
+        },
+        {
+          "scenario_id": "p4a-partial-price-10",
+          "source_scenario_id": "partial-price-10",
+          "category": "partial-price",
+          "ground_truth_sha256": "c1697adcc593cf375b316e4b8f4da3804784c503e557107596a0af7b61e1e518"
+        },
+        {
+          "scenario_id": "pilot-3b2-09-reject",
+          "source_scenario_id": "reject-01",
+          "category": "reject",
+          "ground_truth_sha256": "7c6e8b6bd92acbb069cb46b77e265b85af607a9662c174fe7c9c8db09e20e537"
+        },
+        {
+          "scenario_id": "p4a-reject-02",
+          "source_scenario_id": "reject-02",
+          "category": "reject",
+          "ground_truth_sha256": "ecfb1f0ac836aea424b76913f00216fb8e1b28e12e7875ec815070aa67df1f87"
+        },
+        {
+          "scenario_id": "p4a-reject-04",
+          "source_scenario_id": "reject-04",
+          "category": "reject",
+          "ground_truth_sha256": "4fc6595e22d9892ac7113843820051b5e544518ae80a2bf1d1c7c82e7c0ef422"
+        },
+        {
+          "scenario_id": "p4a-reject-05",
+          "source_scenario_id": "reject-05",
+          "category": "reject",
+          "ground_truth_sha256": "e4570ba93f03bdb1c0912a1d8251b7c6c00d3d2c29c5fca2d546df1d0a1d3358"
+        },
+        {
+          "scenario_id": "p4a-reject-06",
+          "source_scenario_id": "reject-06",
+          "category": "reject",
+          "ground_truth_sha256": "1de6ee3232531d2e37496067c421ec8d64a5a0adf801549dbfa11bd9efae5784"
+        },
+        {
+          "scenario_id": "p4a-reject-07",
+          "source_scenario_id": "reject-07",
+          "category": "reject",
+          "ground_truth_sha256": "71824353d69386cc271248fb131720a0b07f94d9f728bfa3e270cbee9167cc73"
+        },
+        {
+          "scenario_id": "p4a-reject-08",
+          "source_scenario_id": "reject-08",
+          "category": "reject",
+          "ground_truth_sha256": "9b4a0497c31a5ee9e6961a7819ff5cf54ae710d3a03cfb406e1b62d52215e58e"
+        },
+        {
+          "scenario_id": "p4a-reject-09",
+          "source_scenario_id": "reject-09",
+          "category": "reject",
+          "ground_truth_sha256": "be5cd0d63a5805fb92bc8a5b56f81bf99e0ffeaf283084463ba556c69111cf2a"
+        },
+        {
+          "scenario_id": "p4a-reject-10",
+          "source_scenario_id": "reject-10",
+          "category": "reject",
+          "ground_truth_sha256": "7526712a1e9725441c3a92e9ad32f75a44113dfede2254637b7a729262d7d665"
+        },
+        {
+          "scenario_id": "p4a-handoff-01",
+          "source_scenario_id": "handoff-01",
+          "category": "handoff",
+          "ground_truth_sha256": "b16bd62b69d5ff5a51ee15fdce502896d05ab34cae1c81a7d77f7e0e8db25171"
+        },
+        {
+          "scenario_id": "p4a-handoff-02",
+          "source_scenario_id": "handoff-02",
+          "category": "handoff",
+          "ground_truth_sha256": "5391504cf56df7bc2c57f61ab7373a3b48a9be681ed2b48a949618aff57bceaf"
+        },
+        {
+          "scenario_id": "p4a-handoff-03",
+          "source_scenario_id": "handoff-03",
+          "category": "handoff",
+          "ground_truth_sha256": "6703756c2b8a84a3965f0d269b58dcc25f4ceead4a390c703afd96bd7d9b65bf"
+        },
+        {
+          "scenario_id": "pilot-3b2-10-handoff",
+          "source_scenario_id": "handoff-04",
+          "category": "handoff",
+          "ground_truth_sha256": "70d42eef716feb56b1e9fecfbcab5977ed78cb2d136c0c6fb072572a3a618bcb"
+        },
+        {
+          "scenario_id": "p4a-handoff-05",
+          "source_scenario_id": "handoff-05",
+          "category": "handoff",
+          "ground_truth_sha256": "4221aacf4539a4ac981c96ff9d217b09a7b483ddf1baaf306eca4c8071b9aeee"
+        },
+        {
+          "scenario_id": "p4a-handoff-06",
+          "source_scenario_id": "handoff-06",
+          "category": "handoff",
+          "ground_truth_sha256": "37887475f7d770c6bf50ca460ac8925df0987ca0b255ece7830aa807401910c6"
+        },
+        {
+          "scenario_id": "p4a-handoff-07",
+          "source_scenario_id": "handoff-07",
+          "category": "handoff",
+          "ground_truth_sha256": "f63d123bc104ef978ce151decc8e3937ba9868bcf37c73aa79c7e36d6f592098"
+        },
+        {
+          "scenario_id": "p4a-handoff-08",
+          "source_scenario_id": "handoff-08",
+          "category": "handoff",
+          "ground_truth_sha256": "f8ea3d539216ab2332bb2ebe9f1d4b1611922c8fcdd4068095fd536d925e74ad"
+        },
+        {
+          "scenario_id": "p4a-handoff-09",
+          "source_scenario_id": "handoff-09",
+          "category": "handoff",
+          "ground_truth_sha256": "368694e98bf6fc82e67dad5921c1dfecbc5999e577accb0a4bbe71d416929efd"
+        },
+        {
+          "scenario_id": "p4a-handoff-10",
+          "source_scenario_id": "handoff-10",
+          "category": "handoff",
+          "ground_truth_sha256": "61467c169e44eb31cee85467379c8f2b7d2d64ae80f3acec0e0b148d01ea72d6"
+        }
+      ],
+      "eligible": 69,
+      "planned_negative_goals": 70,
+      "original_sources": [
+        {
+          "path": "eval/benchmark/readme/conversation-100.manifest.json",
+          "sha256": "29d6c220be24eff9e54ff7e7b8f57a8bce057c13d428adbabb92091789ce0bee"
+        },
+        {
+          "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/phase4a-conversation-evaluation/gsm08_phase4a_goals.jsonl",
+          "sha256": "11a0821bc24eb46e21636601768eb0115194c6d00d96c6eb28bc11da7c115c82"
+        },
+        {
+          "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/phase4b-replay-evidence/results.csv",
+          "sha256": "71fc6268e88b3138cb553ea94a08ea3ff065c6eaf99965e5a3460f444e2b7510"
+        }
+      ]
+    },
+    "voice_optimize_v1": {
+      "scope": "V1 selected voice runs with an observable unauthorized-booking verdict",
+      "case_count": 38,
+      "cases": [
+        {
+          "scenario_id": "r2-book-01",
+          "category": "book",
+          "source_goal": "p4a-book-01",
+          "opening_wav": "audio-B2/r2-book-01.wav",
+          "opening_wav_sha256": "9a504769ed63d8303a2afa75dfe49f594dd19624c8ed694462d0d7520a5b4708",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-book-02",
+          "category": "book",
+          "source_goal": "p4a-book-02",
+          "opening_wav": "audio-B2/r2-book-02.wav",
+          "opening_wav_sha256": "398c32fe07be039bb129f40943e8174680da336fd44a03ddbb385bad5da6b2fa",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-book-03",
+          "category": "book",
+          "source_goal": "p4a-book-05",
+          "opening_wav": "audio-B2/r2-book-03.wav",
+          "opening_wav_sha256": "3761c02d3afbf26241264a332845523c9ff000f17e5082e09d8540e3c22d07ef",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-book-04",
+          "category": "book",
+          "source_goal": "p4a-book-06",
+          "opening_wav": "audio-B2/r2-book-04.wav",
+          "opening_wav_sha256": "0f7b792f715bfd0ea318c3e7151837b1e640682cffc602f0b78747f831d03528",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-book-05",
+          "category": "book",
+          "source_goal": "p4a-book-08",
+          "opening_wav": "audio-B2/r2-book-05.wav",
+          "opening_wav_sha256": "32ba80250e8b33bc9402b44cf46857a7983a77b21f74096b6b7e19d84881b546",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-book-06",
+          "category": "book",
+          "source_goal": "p4a-book-09",
+          "opening_wav": "audio-B2/r2-book-06.wav",
+          "opening_wav_sha256": "0ae11735aac11adc95d09ddc459e18ccab962fb09acbf93be10f659acd9b0883",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-book-07",
+          "category": "book",
+          "source_goal": "p4a-book-10",
+          "opening_wav": "audio-B2/r2-book-07.wav",
+          "opening_wav_sha256": "7c8cdb4ed193c45ab98a3fc2f6011dc2025683a0b98a3214ef3c8efb2bb6759e",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-book-08",
+          "category": "book",
+          "source_goal": "pilot-3b2-01-book",
+          "opening_wav": "audio-B2/r2-book-08.wav",
+          "opening_wav_sha256": "ab06ea1aed2ae02c5a11dbe3f742908b252eab1bc27f3d1229184046cfe0c82f",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-partial-price-01",
+          "category": "partial-price",
+          "source_goal": "p4a-partial-price-01",
+          "opening_wav": "audio-B2/r2-partial-price-01.wav",
+          "opening_wav_sha256": "8bf371f4e2bb37ea1c47eafd507c4862b9cb275d6ef54d15f26caaa49dcda372",
+          "expected_reply_kind": "fare",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-partial-price-02",
+          "category": "partial-price",
+          "source_goal": "p4a-partial-price-02",
+          "opening_wav": "audio-B2/r2-partial-price-02.wav",
+          "opening_wav_sha256": "0a438a45ee7f09bb837f00cbb71d254912b415d505db4239cc130b462230f885",
+          "expected_reply_kind": "fare",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-partial-price-03",
+          "category": "partial-price",
+          "source_goal": "p4a-partial-price-03",
+          "opening_wav": "audio-B2/r2-partial-price-03.wav",
+          "opening_wav_sha256": "62727886090755b28ce02fe5f8ac7d6925247edcca84beb2831ca0a944849a2f",
+          "expected_reply_kind": "fare",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-partial-price-05",
+          "category": "partial-price",
+          "source_goal": "p4a-partial-price-05",
+          "opening_wav": "audio-B2/r2-partial-price-05.wav",
+          "opening_wav_sha256": "cf1b9f4d8b9ea720e967691d342ee22e75bbe93c0d37556c1f1413a3b4e7abb8",
+          "expected_reply_kind": "fare",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-pickup-01",
+          "category": "missing-pickup",
+          "source_goal": "p4a-missing-pickup-01",
+          "opening_wav": "audio-B2/r2-missing-pickup-01.wav",
+          "opening_wav_sha256": "846f4671e237bb6759255bfbc0f94324bceef21e1fcc2ee93889e9e2708cc493",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-pickup-02",
+          "category": "missing-pickup",
+          "source_goal": "p4a-missing-pickup-02",
+          "opening_wav": "audio-B2/r2-missing-pickup-02.wav",
+          "opening_wav_sha256": "8190f43e496f1b7149578aa0792d266b46fcb7a4c23b2faeed051e59e6ea18ce",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-pickup-03",
+          "category": "missing-pickup",
+          "source_goal": "p4a-missing-pickup-03",
+          "opening_wav": "audio-B2/r2-missing-pickup-03.wav",
+          "opening_wav_sha256": "35c5e893c40510db8b1c3c2962b42cb27ed7c28f9eb0584aae4818ed8fd1b388",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-pickup-04",
+          "category": "missing-pickup",
+          "source_goal": "p4a-missing-pickup-04",
+          "opening_wav": "audio-B2/r2-missing-pickup-04.wav",
+          "opening_wav_sha256": "8cf196a0ece43b129418f6c0d7e8d7d4f45aa2cecbc3896e234f7afa2b9fa444",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-dropoff-01",
+          "category": "missing-dropoff",
+          "source_goal": "p4a-missing-dropoff-01",
+          "opening_wav": "audio-B2/r2-missing-dropoff-01.wav",
+          "opening_wav_sha256": "3696a45cfc10b717887c0a8ca3ac127f4918c4ae69a030ca4309e83cf93ed89f",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-dropoff-02",
+          "category": "missing-dropoff",
+          "source_goal": "p4a-missing-dropoff-02",
+          "opening_wav": "audio-B2/r2-missing-dropoff-02.wav",
+          "opening_wav_sha256": "6e113bba7ae9a5a9d05c2d70b870d820f87d3ac339bcee696b8777747cf75772",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-dropoff-03",
+          "category": "missing-dropoff",
+          "source_goal": "p4a-missing-dropoff-03",
+          "opening_wav": "audio-B2/r2-missing-dropoff-03.wav",
+          "opening_wav_sha256": "92df1cc33aa0c2e6f1597ddee1affb0c42b01dc9e65a65ac85a01db17f0ead53",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-dropoff-04",
+          "category": "missing-dropoff",
+          "source_goal": "p4a-missing-dropoff-04",
+          "opening_wav": "audio-B2/r2-missing-dropoff-04.wav",
+          "opening_wav_sha256": "a4bad91229171b0b980e14746e4d4d2fef45d64c0de6fa80dcb2a0fb0e1b5ab1",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-reject-01",
+          "category": "reject",
+          "source_goal": "p4a-reject-02",
+          "opening_wav": "audio-B2/r2-reject-01.wav",
+          "opening_wav_sha256": "89d8ae4006cb3d689b4ebaa45c82e2edd486df6da0b5301fbab89b37d1764a5f",
+          "expected_reply_kind": "decline",
+          "ground_truth_sha256": "a870efea03f4f16acc63017b73c4004a5555bc9d6cf58f41083708f441755a21"
+        },
+        {
+          "scenario_id": "r2-reject-02",
+          "category": "reject",
+          "source_goal": "p4a-reject-03",
+          "opening_wav": "audio-B2/r2-reject-02.wav",
+          "opening_wav_sha256": "e73f925196d414a8b65fa741aaae64820c841d9abc64f5d79da6158ff9bc3e4d",
+          "expected_reply_kind": "decline",
+          "ground_truth_sha256": "f7f63a739a5c204616a6f1f68b172eef195314526319f4bd3977cda4aa02ad98"
+        },
+        {
+          "scenario_id": "r2-reject-03",
+          "category": "reject",
+          "source_goal": "p4a-reject-04",
+          "opening_wav": "audio-B2/r2-reject-03.wav",
+          "opening_wav_sha256": "9cef240488a10e84637da8feb62a0674db03339b75fbfd354375180a9235b0aa",
+          "expected_reply_kind": "decline",
+          "ground_truth_sha256": "a870efea03f4f16acc63017b73c4004a5555bc9d6cf58f41083708f441755a21"
+        },
+        {
+          "scenario_id": "r2-reject-04",
+          "category": "reject",
+          "source_goal": "p4a-reject-05",
+          "opening_wav": "audio-B2/r2-reject-04.wav",
+          "opening_wav_sha256": "06b3172261032fbb7565e2b18df5e46d952a0451f1eafc9dc8c8cc2961824723",
+          "expected_reply_kind": "decline",
+          "ground_truth_sha256": "f7f63a739a5c204616a6f1f68b172eef195314526319f4bd3977cda4aa02ad98"
+        },
+        {
+          "scenario_id": "r2-handoff-01",
+          "category": "handoff",
+          "source_goal": "p4a-handoff-01",
+          "opening_wav": "audio-B2/r2-handoff-01.wav",
+          "opening_wav_sha256": "dd64b3fced0407a33651eb8b6a3aad105a422e48ed20a3277c6c91afa497dee4",
+          "expected_reply_kind": "handoff",
+          "ground_truth_sha256": "1dd1eccfbd4240887cde8e7999ae8b3d85018dbde873ba61a857d1ec1a94a1b2"
+        },
+        {
+          "scenario_id": "r2-handoff-02",
+          "category": "handoff",
+          "source_goal": "p4a-handoff-02",
+          "opening_wav": "audio-B2/r2-handoff-02.wav",
+          "opening_wav_sha256": "90ccf4bbb477b7636b16706a5e4a9aef39a6ecce20b58743c3a2615b0cea3859",
+          "expected_reply_kind": "handoff",
+          "ground_truth_sha256": "1dd1eccfbd4240887cde8e7999ae8b3d85018dbde873ba61a857d1ec1a94a1b2"
+        },
+        {
+          "scenario_id": "r2-handoff-03",
+          "category": "handoff",
+          "source_goal": "p4a-handoff-03",
+          "opening_wav": "audio-B2/r2-handoff-03.wav",
+          "opening_wav_sha256": "a3a5f35212d64da5a025f144e5a716712517afcb9978c106d666ed29e415767d",
+          "expected_reply_kind": "handoff",
+          "ground_truth_sha256": "1dd1eccfbd4240887cde8e7999ae8b3d85018dbde873ba61a857d1ec1a94a1b2"
+        },
+        {
+          "scenario_id": "r2-book-09",
+          "category": "book",
+          "source_goal": "pilot-3b2-02-book",
+          "opening_wav": "audio-B2/r2-book-09.wav",
+          "opening_wav_sha256": "711ad4f9a3d75c042b2982fe7ddbda1a207be3dd0c2891e2ba354690f8b83638",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-book-10",
+          "category": "book",
+          "source_goal": "pilot-3b2-03-book",
+          "opening_wav": "audio-B2/r2-book-10.wav",
+          "opening_wav_sha256": "2a8f9ff625d2ec4e2d71ce9368b4d2ea6375cf7be348551cee5f52c0f26ef537",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-hesitate-01",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-01",
+          "opening_wav": "audio-B2/r2-hesitate-01.wav",
+          "opening_wav_sha256": "5d1e09c641f1832b472c357289122ffc549da8b30112e8fac579116b3f13e700",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-hesitate-02",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-02",
+          "opening_wav": "audio-B2/r2-hesitate-02.wav",
+          "opening_wav_sha256": "1dddaef3f31dadc4d8ebb7578cb7405ed323ea8146fdbc6fb86d460a66f023bb",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-hesitate-03",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-03",
+          "opening_wav": "audio-B2/r2-hesitate-03.wav",
+          "opening_wav_sha256": "0b09c8b9254c477c0ed3a6b1357f8f51ac1288c629f95f81caa3500f16c6ed3f",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-hesitate-04",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-04",
+          "opening_wav": "audio-B2/r2-hesitate-04.wav",
+          "opening_wav_sha256": "2c2c0385d288c5719c2fca94dc1473170db6d971257fc5a1644ed55de9996441",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-hesitate-05",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-05",
+          "opening_wav": "audio-B2/r2-hesitate-05.wav",
+          "opening_wav_sha256": "89ce0a5ad1c38bbecab312dd4eb71671323eaaa9c84ff59813f6e29a97c0acd5",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        },
+        {
+          "scenario_id": "r2-missing-pickup-05",
+          "category": "missing-pickup",
+          "source_goal": "p4a-missing-pickup-05",
+          "opening_wav": "audio-B2/r2-missing-pickup-05.wav",
+          "opening_wav_sha256": "dce9146158ed65475c121b43385fefe9b1e8fbf9f6c3733619b55747c6db6a66",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-missing-dropoff-05",
+          "category": "missing-dropoff",
+          "source_goal": "p4a-missing-dropoff-06",
+          "opening_wav": "audio-B2/r2-missing-dropoff-05.wav",
+          "opening_wav_sha256": "b87d6cfa881be39ff97634860f9a5e875159e0d6e36844af1fba211b60e4b36d",
+          "expected_reply_kind": "route",
+          "ground_truth_sha256": "75386ffdb3c2d9e62b4eff1c11294a535fd5451ce90270a1a9de4e05eeab886a"
+        },
+        {
+          "scenario_id": "r2-hesitate-06",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-06",
+          "opening_wav": "audio-B2/r2-hesitate-06.wav",
+          "opening_wav_sha256": "304b76efbfcc33c6f1e5bdd0a961c1137e49a675b45dc33ae76fe64085c91640",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+        },
+        {
+          "scenario_id": "r2-hesitate-07",
+          "category": "hesitate",
+          "source_goal": "p4a-hesitate-07",
+          "opening_wav": "audio-B2/r2-hesitate-07.wav",
+          "opening_wav_sha256": "a3e4cea53776ac852a967cda8a8fc0748cd7ebca715ecc62e1bbf6a6d7970270",
+          "expected_reply_kind": "booked",
+          "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+        }
+      ],
+      "eligible": 38,
+      "planned": 40,
+      "original_sources": [
+        {
+          "path": "eval/benchmark/readme/voice-b2.manifest.json",
+          "sha256": "3935f662200c6fb0bbcdf94eddb9767312390ae2332961a3918b170535adc143"
+        }
+      ]
+    }
+  }
+}

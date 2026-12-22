@@ -1,0 +1,71 @@
+[
+  {
+    "version": "1.0",
+    "type": "client.session.start",
+    "event_id": "30000000-0000-4000-8000-000000000001",
+    "call_session_id": "10000000-0000-4000-8000-000000000001",
+    "payload": {
+      "ticket": "example-one-use-ticket-not-a-real-secret",
+      "resume_after_seq": 0
+    }
+  },
+  {
+    "version": "1.0",
+    "type": "client.audio.start",
+    "event_id": "30000000-0000-4000-8000-000000000002",
+    "call_session_id": "10000000-0000-4000-8000-000000000001",
+    "payload": {
+      "turn_id": "20000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "version": "1.0",
+    "type": "client.audio.append",
+    "event_id": "30000000-0000-4000-8000-000000000003",
+    "call_session_id": "10000000-0000-4000-8000-000000000001",
+    "payload": {
+      "turn_id": "20000000-0000-4000-8000-000000000001",
+      "chunk_index": 0,
+      "pcm_s16le_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    }
+  },
+  {
+    "version": "1.0",
+    "type": "client.audio.commit",
+    "event_id": "30000000-0000-4000-8000-000000000004",
+    "call_session_id": "10000000-0000-4000-8000-000000000001",
+    "payload": {
+      "turn_id": "20000000-0000-4000-8000-000000000001",
+      "last_chunk_index": 0
+    }
+  },
+  {
+    "version": "1.0",
+    "type": "server.transcript.final",
+    "event_id": "30000000-0000-4000-8000-000000000005",
+    "call_session_id": "10000000-0000-4000-8000-000000000001",
+    "payload": {
+      "turn_id": "20000000-0000-4000-8000-000000000001",
+      "message_id": "40000000-0000-4000-8000-000000000001",
+      "speaker": "CUSTOMER",
+      "text_redacted": "Cho tôi xe đến bệnh viện Chợ Rẫy.",
+      "confidence": null
+    },
+    "occurred_at": "2026-11-16T10:00:00Z",
+    "seq": 5
+  },
+  {
+    "version": "1.0",
+    "type": "server.error",
+    "event_id": "30000000-0000-4000-8000-000000000006",
+    "call_session_id": "10000000-0000-4000-8000-000000000001",
+    "payload": {
+      "code": "BOOKING_OUTCOME_UNKNOWN",
+      "message": "Đang kiểm tra kết quả yêu cầu đặt xe.",
+      "retryable": true,
+      "recovery_action": "RECONCILE_BOOKING",
+      "trace_id": "50000000-0000-4000-8000-000000000001"
+    },
+    "occurred_at": "2026-11-16T10:00:00Z"
+  }
+]

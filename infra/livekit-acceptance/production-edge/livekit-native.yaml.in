@@ -1,0 +1,16 @@
+port: 7880
+rtc:
+  node_ip: @PUBLIC_IPV4@
+  use_external_ip: false
+  advertise_internal_ip: true
+  udp_port: 7882
+  tcp_port: 7881
+turn:
+  enabled: true
+  domain: @TURN_HOST@
+  udp_port: 3478
+  tls_port: 443
+  cert_file: /run/gsm08-turn/fullchain.pem
+  key_file: /run/gsm08-turn/privkey.pem
+logging:
+  level: warn

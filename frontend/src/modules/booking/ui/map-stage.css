@@ -1,0 +1,56 @@
+/* The map stage owns the bleed. Its pane remains the containing box for the overlays. */
+[data-map-stage]:has([data-map-bleed]) { isolation: isolate; overflow: clip; }
+[data-map-pane][data-map-bleed],
+[data-map-pane][data-map-bleed] :is(.hanoi-map, .route-art, .radar-scan-stage) { overflow: visible; }
+
+[data-map-bleed] :is(.planner-live-map, .hanoi-map-roads) {
+  position: absolute;
+  inset: calc(-1 * var(--map-bleed-top)) calc(-1 * var(--map-bleed-right))
+    calc(-1 * var(--map-bleed-bottom)) calc(-1 * var(--map-bleed-left));
+  width: auto;
+  height: auto;
+}
+
+[data-map-bleed] .hanoi-map-roads {
+  width: calc(100% + var(--map-bleed-left) + var(--map-bleed-right));
+  height: calc(100% + var(--map-bleed-top) + var(--map-bleed-bottom));
+}
+[data-map-bleed] .hanoi-map { isolation: isolate; }
+[data-map-bleed] .hanoi-map-roads { z-index: -1; background: inherit; }
+
+[data-map-bleed] .radar-map-shade {
+  inset-inline: calc(-1 * var(--map-bleed-left)) calc(-1 * var(--map-bleed-right));
+  --radar-shade-center: calc(50% + (var(--map-bleed-left) - var(--map-bleed-right)) / 2);
+}
+
+[data-map-bleed] :is(.vietmapgl-ctrl-top-right, .vietmapgl-ctrl-bottom-right) {
+  margin-inline-end: var(--map-bleed-right);
+}
+[data-map-bleed] .vietmapgl-ctrl-top-right { margin-top: var(--map-bleed-top); }
+[data-map-bleed] .vietmapgl-ctrl-bottom-right { margin-bottom: var(--map-bleed-bottom); }
+[data-map-bleed] .vietmapgl-ctrl-bottom-left {
+  margin-inline-start: var(--map-bleed-left);
+  margin-bottom: var(--map-bleed-bottom);
+}
+
+.desktop-call:has(.mini-call-floating > .mini-call) :is(.scan-map-panel, .success-map-panel) .vietmapgl-ctrl-bottom-right {
+  margin-bottom: calc(68px + var(--map-bleed-bottom, 0px));
+}
+
+/* Keep O2 summary and return-to-route control in flow above the existing map. */
+[data-map-stage='operator'] [data-map-bleed] > .route-map:not([hidden]) {
+  position: relative;
+  border-radius: 0;
+  width: calc(100% + var(--map-bleed-left) + var(--map-bleed-right));
+  margin: calc(-1 * var(--map-bleed-top)) calc(-1 * var(--map-bleed-right))
+    calc(-1 * var(--map-bleed-bottom)) calc(-1 * var(--map-bleed-left));
+}
+[data-map-stage='operator'] [data-map-bleed] > :is(button, p, [role='status']),
+[data-map-stage='operator']:has([data-map-bleed]) .operator-map-head { position: relative; z-index: 1; }
+[data-map-stage='operator'] [data-map-bleed] .route-art-canvas {
+  inset: calc(-1 * var(--map-bleed-top)) calc(-1 * var(--map-bleed-right))
+    calc(-1 * var(--map-bleed-bottom)) calc(-1 * var(--map-bleed-left));
+  width: auto;
+  height: auto;
+  background: var(--gsm-map);
+}

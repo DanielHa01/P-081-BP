@@ -1,0 +1,27 @@
+# The pinned app exports OTLP/HTTP. Translate to gRPC without modifying it.
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 172.29.251.1:4316
+processors:
+  batch: {}
+exporters:
+  otlp:
+    endpoint: 127.0.0.1:4317
+    tls:
+      insecure: true
+connectors:
+  spanmetrics:
+    aggregation_temporality: AGGREGATION_TEMPORALITY_CUMULATIVE
+    metrics_flush_interval: 30s
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [otlp, spanmetrics]
+    metrics:
+      receivers: [spanmetrics]
+      processors: [batch]
+      exporters: [otlp]

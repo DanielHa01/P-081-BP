@@ -1,0 +1,11 @@
+export { AuthProvider } from './model/AuthProvider';
+export { useAuth } from './model/useAuth';
+export { ProtectedRoute } from './ui/ProtectedRoute';
+export { PhoneOtpForm } from './ui/PhoneOtpForm';
+export { hasPermission, canAccessRole } from './model/permissions';
+export type { Permission } from './model/permissions';
+export { ROLES, isRole, homeForRole, homeForSession } from './model/roles';
+export type { Role, AuthSession } from './model/roles';
+export type { AuthGateway } from './api/auth.gateway';
+export { realAuthGateway, unavailableAuthGateway } from './api/auth.gateway';
+export { checkAvatarFile, prepareAvatar, requestAccountProfile, uploadAvatar, type AccountProfile, type ProfileChanges } from './api/account-profile';

@@ -1,0 +1,11 @@
+{
+ "status": "ACCEPTED_AND_FROZEN_BY_USER",
+ "do_not_rerun": true,
+ "frozen_at_utc": "2026-12-08T11:28:50.533206+00:00",
+ "sha256": {
+  "b1c.tgz": "da61c3943de6e1c976362c2021598de76714baea03623021f6d22da59ec52199",
+  "b1d.tgz": "7fbf1bce4d608274a7a3fe43520654139cf1a4e2d4ae6563d41986c2fe5e9a8e",
+  "b1_results_R.json": "e7c09fdf87f0e3b0a48d32d223ce53b281225966080bbb26dd1928c71c23c5e3",
+  "REPORT-B1.vi.md": "c4363f03a6ba1d770e5623778d8a27bc36e784824448dbef3f33e07485010262"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "local_candidate_requires_labels_and_rights_for_transfer",
+  "revision": "3a5b30157034e7eadd5c75fae1a820c6f9383398",
+  "metadata_rows": 2026,
+  "count": 100,
+  "regions": {
+    "North": 34,
+    "Central": 33,
+    "South": 33
+  },
+  "provinces": 63,
+  "speakers": 99,
+  "source_seconds": 1905.8615,
+  "billed_channel_seconds_partial_B": 2025,
+  "replacements": [],
+  "overlap": "old ViMD IDs excluded and same-rate exact/shifted PCM shingles vs Giga checked. Opaque train/program overlap open."
+}

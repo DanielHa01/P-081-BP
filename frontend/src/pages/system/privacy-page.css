@@ -1,0 +1,19 @@
+.privacy-page { width: min(880px, 100%); margin: 0 auto; padding: 56px 24px 64px; }
+.privacy-header { margin-bottom: 36px; }
+.privacy-header > p { color: var(--muted); font-size: 16px; }
+.privacy-updated { font-size: 13px !important; }
+.privacy-page section { margin-bottom: 36px; }
+.privacy-points { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.privacy-points li { padding: 14px 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.privacy-points strong { color: var(--ink-strong); }
+.privacy-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.privacy-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px; }
+.privacy-table th, .privacy-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.privacy-table thead th { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.privacy-table tbody th { color: var(--ink-strong); font-weight: 650; }
+.privacy-table tbody tr:last-child > * { border-bottom: 0; }
+.privacy-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
+.privacy-footer { text-align: center; }
+@media (max-width: 640px) {
+  .privacy-page { padding: 32px 16px 48px; }
+}

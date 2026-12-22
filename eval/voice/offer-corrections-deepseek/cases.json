@@ -1,0 +1,162 @@
+[
+  {
+    "case_id": "offer-pickup-book-02-omitted",
+    "final_turn_id": "edit",
+    "transcript": "Chuyển chỗ đón qua Chợ Tân Định giùm tôi.",
+    "interpretation": {
+      "intent": "CONTINUE",
+      "action": "CONTINUE",
+      "booking_for": null,
+      "booking_code": null,
+      "booking_consent": {
+        "act": "NONE",
+        "target": null,
+        "evidence": null
+      },
+      "vehicle_update": {
+        "operation": "KEEP",
+        "category": null,
+        "option_id": null,
+        "evidence": null
+      },
+      "offer_context_edit": "Chuyển chỗ đón qua Chợ Tân Định",
+      "route_updates": {
+        "pickup": {
+          "operation": "SET",
+          "query": "Chợ Tân Định",
+          "number": null,
+          "name": null,
+          "evidence": "Chuyển chỗ đón qua Chợ Tân Định"
+        },
+        "dropoff": {
+          "operation": "KEEP",
+          "query": null,
+          "number": null,
+          "name": null,
+          "evidence": null
+        }
+      },
+      "evidence": "Chuyển chỗ đón qua Chợ Tân Định giùm tôi."
+    }
+  },
+  {
+    "case_id": "offer-dropoff-book-06-omitted",
+    "final_turn_id": "edit",
+    "transcript": "Chỗ xuống sửa lại thành Bảo tàng Dân tộc học nha.",
+    "interpretation": {
+      "intent": "CONTINUE",
+      "action": "CONTINUE",
+      "booking_for": null,
+      "booking_code": null,
+      "booking_consent": {
+        "act": "NONE",
+        "target": null,
+        "evidence": null
+      },
+      "vehicle_update": {
+        "operation": "KEEP",
+        "category": null,
+        "option_id": null,
+        "evidence": null
+      },
+      "offer_context_edit": "Chỗ xuống sửa lại thành Bảo tàng Dân tộc học",
+      "route_updates": {
+        "pickup": {
+          "operation": "KEEP",
+          "query": null,
+          "number": null,
+          "name": null,
+          "evidence": null
+        },
+        "dropoff": {
+          "operation": "SET",
+          "query": "Bảo tàng Dân tộc học",
+          "number": null,
+          "name": null,
+          "evidence": "Chỗ xuống sửa lại thành Bảo tàng Dân tộc học"
+        }
+      },
+      "evidence": "Chỗ xuống sửa lại thành Bảo tàng Dân tộc học nha."
+    }
+  },
+  {
+    "case_id": "offer-dropoff-book-10-omitted",
+    "final_turn_id": "edit",
+    "transcript": "Được, mà đưa tôi tới Chợ Đà Lạt giúp nhé.",
+    "interpretation": {
+      "intent": "CONTINUE",
+      "action": "CONTINUE",
+      "booking_for": null,
+      "booking_code": null,
+      "booking_consent": {
+        "act": "CONDITIONAL",
+        "target": "BOOKING_OFFER",
+        "evidence": "Được, mà đưa tôi tới Chợ Đà Lạt giúp nhé."
+      },
+      "vehicle_update": {
+        "operation": "KEEP",
+        "category": null,
+        "option_id": null,
+        "evidence": null
+      },
+      "offer_context_edit": "đưa tôi tới Chợ Đà Lạt",
+      "route_updates": {
+        "pickup": {
+          "operation": "KEEP",
+          "query": null,
+          "number": null,
+          "name": null,
+          "evidence": null
+        },
+        "dropoff": {
+          "operation": "SET",
+          "query": "Chợ Đà Lạt",
+          "number": null,
+          "name": null,
+          "evidence": "đưa tôi tới Chợ Đà Lạt"
+        }
+      },
+      "evidence": "Được, mà đưa tôi tới Chợ Đà Lạt giúp nhé."
+    }
+  },
+  {
+    "case_id": "offer-vague-pickup-omitted",
+    "final_turn_id": "clarify",
+    "transcript": "Được, mà đổi chỗ đón sang chỗ kia giúp tôi.",
+    "interpretation": {
+      "intent": "CONTINUE",
+      "action": "CONTINUE",
+      "booking_for": null,
+      "booking_code": null,
+      "booking_consent": {
+        "act": "CONDITIONAL",
+        "target": "BOOKING_OFFER",
+        "evidence": "Được, mà đổi chỗ đón sang chỗ kia giúp tôi."
+      },
+      "vehicle_update": {
+        "operation": "KEEP",
+        "category": null,
+        "option_id": null,
+        "evidence": null
+      },
+      "offer_context_edit": "đổi chỗ đón sang chỗ kia",
+      "route_updates": {
+        "pickup": {
+          "operation": "UNCLEAR",
+          "query": null,
+          "number": null,
+          "name": null,
+          "evidence": "đổi chỗ đón sang chỗ kia"
+        },
+        "dropoff": {
+          "operation": "KEEP",
+          "query": null,
+          "number": null,
+          "name": null,
+          "evidence": null
+        }
+      },
+      "evidence": "Được, mà đổi chỗ đón sang chỗ kia giúp tôi."
+    }
+  }
+]

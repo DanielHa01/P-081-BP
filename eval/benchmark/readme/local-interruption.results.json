@@ -1,0 +1,20 @@
+{
+  "benchmark": "local-interruption",
+  "sources": [
+    {
+      "path": "docs/history/livekit-session-local.md",
+      "sha256": "2565ecbd0ab614f9e0f30f6f59feff205285b7e24159a8913d2ca440dd1aec36"
+    }
+  ],
+  "configuration": "Chromium local QA, 07/12/2026",
+  "cases": [
+    {
+      "trial_label": "Ngắt thật 1",
+      "mic_to_browser_audio_end_ms": 339
+    },
+    {
+      "trial_label": "Ngắt thật 2",
+      "mic_to_browser_audio_end_ms": 539
+    }
+  ]
+}

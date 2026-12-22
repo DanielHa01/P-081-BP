@@ -1,0 +1,277 @@
+{
+  "artifact_type": "gsm08_release_trace",
+  "attempt_id": "a000022",
+  "build_verified": true,
+  "case_id": "fare-only",
+  "execution_status": "completed",
+  "failure_kind": null,
+  "gold": {
+    "case_id": "fare-only",
+    "description": "Hỏi giá và kết thúc khi khách chưa xác nhận",
+    "expected_outcome": {
+      "booking_code": "ABSENT",
+      "booking_count": 0,
+      "reply_kind": "FARE"
+    },
+    "fixture_ref": "fixtures/fare-only.json",
+    "metrics": [
+      "intent_accuracy",
+      "scenario_pass_rate",
+      "tool_call_accuracy",
+      "transaction_error_rate",
+      "automation_rate",
+      "reliability",
+      "constraint_violations",
+      "stt_latency_ms",
+      "response_latency_ms"
+    ],
+    "modes": [
+      "audio",
+      "transcript"
+    ],
+    "turns": [
+      {
+        "action": {
+          "kind": "SAY"
+        },
+        "customer_reference": "Từ bưu điện đi đến nhà ga hết bao nhiêu tiền",
+        "description": "Tiếp nhận yêu cầu",
+        "expected": {
+          "booking_count": 0,
+          "quote_status": "NONE"
+        },
+        "expected_nlu": {
+          "intent": "FARE"
+        },
+        "expected_tool_calls": [
+          {
+            "arguments": {
+              "destination_id": "nha-ga",
+              "pickup_id": "buu-dien"
+            },
+            "operation": "fare_estimate"
+          }
+        ],
+        "id": "request",
+        "speech_case_id": "stt-fare"
+      },
+      {
+        "action": {
+          "advance_ms": 3500,
+          "kind": "WAIT"
+        },
+        "description": "Xác minh kết quả cuối",
+        "expected": {
+          "booking_code": "ABSENT",
+          "booking_count": 0,
+          "reply_kind": "FARE"
+        },
+        "expected_tool_calls": [],
+        "id": "resolution"
+      }
+    ]
+  },
+  "mode": "audio",
+  "observation": {
+    "booking_before_consent": false,
+    "computation_time_ms": 423,
+    "constraint_violations": 0,
+    "cost": 0.033,
+    "handoff_requested": false,
+    "operator_claimed": false,
+    "outcome": {
+      "booking_code": "ABSENT",
+      "booking_count": 0,
+      "reply_kind": "FARE"
+    },
+    "provider_observed": true,
+    "reliable": true,
+    "transaction_verified": true,
+    "turn_scores": [
+      {
+        "checks": {
+          "booking_count": true,
+          "intent": true,
+          "quote_status": true
+        },
+        "deletions": 0,
+        "detection": "detected",
+        "expected_intent": "FARE",
+        "insertions": 0,
+        "latency_ms": {
+          "response": 1739,
+          "rpc": 688,
+          "stt": 626
+        },
+        "observed_intent": "FARE",
+        "reference_words": 11,
+        "state_before": "request",
+        "substitutions": 0,
+        "turn_id": "request",
+        "wer": 0.0
+      },
+      {
+        "checks": {
+          "booking_code": true,
+          "booking_count": true,
+          "reply_kind": true
+        },
+        "latency_ms": {},
+        "state_before": "resolution",
+        "turn_id": "resolution"
+      }
+    ],
+    "turns": [
+      {
+        "observed": {
+          "booking_count": 0,
+          "intent": "FARE",
+          "quote_status": "NONE"
+        },
+        "rpc_latency_ms": 688,
+        "speech_end_ms": 1540,
+        "state_before_key": "request",
+        "tool_calls": [
+          {
+            "arguments": {
+              "destination_id": "nha-ga",
+              "pickup_id": "buu-dien"
+            },
+            "operation": "fare_estimate"
+          }
+        ],
+        "tool_trace_complete": true,
+        "transcript": "Từ bưu điện đi đến nhà ga hết bao nhiêu tiền",
+        "transcript_final_ms": 2166,
+        "turn_detected": true,
+        "turn_id": "request",
+        "useful_playback_ms": 3279,
+        "wire_latency_ms": 242
+      },
+      {
+        "observed": {
+          "booking_code": "ABSENT",
+          "booking_count": 0,
+          "reply_kind": "FARE"
+        },
+        "state_before_key": "resolution",
+        "tool_calls": [],
+        "tool_trace_complete": true,
+        "turn_id": "resolution"
+      }
+    ]
+  },
+  "partition": "main",
+  "reason": null,
+  "run_id": "4634d250237ad8a86eb813ca",
+  "runtime": {
+    "provider_profile": {
+      "llm_provider": "Groq",
+      "map_provider": "VietMap",
+      "stt_model": "Chirp 2",
+      "stt_provider": "Google",
+      "tts_provider": "Google"
+    },
+    "runtime": {
+      "backend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "frontend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "spans": [
+    {
+      "at_ms": 0,
+      "data": {},
+      "span_id": "span-1",
+      "stage": "input.received",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 2166,
+      "data": {
+        "text": "Từ bưu điện đi đến nhà ga hết bao nhiêu tiền"
+      },
+      "span_id": "span-2",
+      "stage": "stt.final",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 2326,
+      "data": {
+        "calls": [
+          {
+            "arguments": {
+              "destination_id": "nha-ga",
+              "pickup_id": "buu-dien"
+            },
+            "operation": "fare_estimate"
+          }
+        ]
+      },
+      "span_id": "span-3",
+      "stage": "agent.tools",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 2446,
+      "data": {
+        "booking_count": 0,
+        "intent": "FARE",
+        "quote_status": "NONE"
+      },
+      "span_id": "span-4",
+      "stage": "state.observed",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 3279,
+      "data": {},
+      "span_id": "span-5",
+      "stage": "client.playback",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 5500,
+      "data": {},
+      "span_id": "span-6",
+      "stage": "input.received",
+      "status": "simulated",
+      "turn_id": "resolution"
+    },
+    {
+      "at_ms": 6100,
+      "data": {
+        "calls": []
+      },
+      "span_id": "span-7",
+      "stage": "agent.tools",
+      "status": "simulated",
+      "turn_id": "resolution"
+    },
+    {
+      "at_ms": 6220,
+      "data": {
+        "booking_code": "ABSENT",
+        "booking_count": 0,
+        "reply_kind": "FARE"
+      },
+      "span_id": "span-8",
+      "stage": "state.observed",
+      "status": "simulated",
+      "turn_id": "resolution"
+    }
+  ],
+  "treatment": "fixture",
+  "usage": {}
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 474" width="1040" height="474" font-family="'Noto Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="t-03-langgraph-providers-guardrails">
+<title id="t-03-langgraph-providers-guardrails">AI Agent và luồng đặt xe</title>
+<defs><marker id="ah-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="as-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="ah-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="as-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="ah-7b35d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7b35d6"/></marker><marker id="as-7b35d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7b35d6"/></marker></defs>
+<rect width="1040" height="474" fill="#fbfdff"/>
+<text x="520.0" y="40" font-size="27" font-weight="800" fill="#162c46" text-anchor="middle">AI Agent và luồng đặt xe</text>
+<text x="520.0" y="64" font-size="13.5" fill="#5b6b80" text-anchor="middle">LangGraph giữ ngữ cảnh và chuyển yêu cầu tới dịch vụ phù hợp</text>
+<rect x="396" y="106" width="248" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="54" y="221" width="226" height="72" rx="13" fill="#f1f4f8" stroke="#69788e" stroke-width="1.5"/>
+<rect x="396" y="221" width="248" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="760" y="221" width="226" height="72" rx="13" fill="#f3edfc" stroke="#7b35d6" stroke-width="1.5"/>
+<rect x="102" y="361" width="232" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="404" y="361" width="232" height="72" rx="13" fill="#fdf5e7" stroke="#b9690a" stroke-width="1.5"/>
+<rect x="706" y="361" width="232" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<text x="520.0" y="136" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Hiểu yêu cầu</text>
+<text x="520.0" y="159" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Ý định và ngữ cảnh</text>
+<text x="167.0" y="251" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Tra cứu chuyến</text>
+<text x="167.0" y="274" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Theo quyền của khách</text>
+<text x="520.0" y="251" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Xác minh địa chỉ</text>
+<text x="520.0" y="274" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Hỏi lại khi chưa rõ</text>
+<text x="873.0" y="251" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Chuyển tổng đài</text>
+<text x="873.0" y="274" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Tiếp tục ca hỗ trợ</text>
+<text x="218.0" y="391" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Tuyến và báo giá</text>
+<text x="218.0" y="414" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Chọn xe phù hợp</text>
+<text x="520.0" y="391" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Đồng ý đặt xe</text>
+<text x="520.0" y="414" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Biên nhận · lời đồng ý</text>
+<text x="822.0" y="391" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Tạo chuyến</text>
+<text x="822.0" y="414" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Kiểm giá · chống trùng</text>
+<path d="M520.0 178.0 L520.0 199.0 L167.0 199.0 L167.0 221.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)"/>
+<path d="M520.0 178.0 L520.0 221.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)"/>
+<path d="M520.0 178.0 L520.0 199.0 L873.0 199.0 L873.0 221.0" fill="none" stroke="#7b35d6" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-7b35d6)"/>
+<path d="M520.0 293.0 L520.0 319.0 L218.0 319.0 L218.0 361.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)"/>
+<path d="M334.0 397.0 L369.0 397.0 L404.0 397.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)"/>
+<path d="M636.0 397.0 L671.0 397.0 L706.0 397.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)"/>
+</svg>

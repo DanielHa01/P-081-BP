@@ -1,0 +1,223 @@
+{
+  "12230": {
+    "id": "12230",
+    "utt": "tôi cần một chiếc taxi để về nhà",
+    "source_intent": "transport_taxi",
+    "context": {
+      "intent": "BOOK",
+      "booking_for": "SELF",
+      "waiting_for": null,
+      "question": null,
+      "clarification": null,
+      "current_offer": null,
+      "candidate_choices": [],
+      "options": []
+    },
+    "gold_slots": [
+      {
+        "role": "dropoff",
+        "start": 29,
+        "end": 32,
+        "text": "nhà"
+      }
+    ],
+    "expected_intent": "BOOK",
+    "predicted_intent": "BOOK",
+    "predicted_slots": {
+      "pickup": {
+        "operation": "KEEP",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": null
+      },
+      "dropoff": {
+        "operation": "UNCLEAR",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": "về nhà"
+      }
+    },
+    "dataset": "MASSIVE",
+    "source_annotation_excerpt": "tôi cần một chiếc [transport_type : taxi] để về [place_name : nhà]"
+  },
+  "659daaf99505d8f7f64f8348": {
+    "id": "659daaf99505d8f7f64f8348",
+    "utt": "đặt cho anh taxi về hà nội nhé",
+    "source_intent": "gọi taxi",
+    "context": {
+      "intent": "BOOK",
+      "booking_for": "SELF",
+      "waiting_for": null,
+      "question": null,
+      "clarification": null,
+      "current_offer": null,
+      "candidate_choices": [],
+      "options": []
+    },
+    "gold_slots": [
+      {
+        "role": "dropoff",
+        "start": 20,
+        "end": 26,
+        "text": "hà nội"
+      }
+    ],
+    "expected_intent": "BOOK",
+    "predicted_intent": "BOOK",
+    "predicted_slots": {
+      "pickup": {
+        "operation": "KEEP",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": null
+      },
+      "dropoff": {
+        "operation": "SET",
+        "query": "hà nội",
+        "number": null,
+        "name": null,
+        "evidence": "về hà nội"
+      }
+    },
+    "dataset": "VN-SLU",
+    "source_annotation_excerpt": "đặt cho anh taxi về [ dropoff_location : hà nội ] nhé"
+  },
+  "G22-0019": {
+    "id": "G22-0019",
+    "utt": "Từ Chợ Nam Ô đến Ghềnh Nam Ô, à đến Bãi tắm Xuân Thiều, giá đi là bao nhiêu?",
+    "source_intent": "FARE",
+    "context": {
+      "intent": "BOOK",
+      "booking_for": "SELF",
+      "waiting_for": null,
+      "question": null,
+      "clarification": null,
+      "current_offer": null,
+      "candidate_choices": [],
+      "options": []
+    },
+    "gold_slots": [
+      {
+        "role": "pickup",
+        "start": 3,
+        "end": 12,
+        "text": "Chợ Nam Ô"
+      },
+      {
+        "role": "dropoff",
+        "start": 36,
+        "end": 54,
+        "text": "Bãi tắm Xuân Thiều"
+      }
+    ],
+    "expected_intent": "FARE",
+    "predicted_intent": "BOOK",
+    "predicted_slots": {
+      "pickup": {
+        "operation": "SET",
+        "query": "Chợ Nam Ô",
+        "number": null,
+        "name": null,
+        "evidence": "Từ Chợ Nam Ô"
+      },
+      "dropoff": {
+        "operation": "SET",
+        "query": "Bãi tắm Xuân Thiều",
+        "number": null,
+        "name": null,
+        "evidence": "à đến Bãi tắm Xuân Thiều"
+      }
+    },
+    "dataset": "GSM-08",
+    "reference_rider": null,
+    "observed_rider": null
+  },
+  "G22-0126": {
+    "id": "G22-0126",
+    "utt": "Cổng Bắc Công viên Gia Định nằm trên đường nào? Tôi hỏi để vẽ sơ đồ.",
+    "source_intent": "OTHER",
+    "context": {
+      "intent": "BOOK",
+      "booking_for": "SELF",
+      "waiting_for": null,
+      "question": null,
+      "clarification": "dropoff",
+      "current_offer": null,
+      "candidate_choices": [
+        {
+          "number": 1,
+          "spoken_label": "Cổng Nam Công viên Gia Định",
+          "label": "Cổng Nam Công viên Gia Định"
+        },
+        {
+          "number": 2,
+          "spoken_label": "Cổng Bắc Công viên Gia Định",
+          "label": "Cổng Bắc Công viên Gia Định"
+        }
+      ],
+      "options": []
+    },
+    "gold_slots": null,
+    "expected_intent": "OTHER",
+    "predicted_intent": "CONTINUE",
+    "predicted_slots": {
+      "pickup": {
+        "operation": "KEEP",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": null
+      },
+      "dropoff": {
+        "operation": "KEEP",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": null
+      }
+    },
+    "dataset": "GSM-08",
+    "reference_rider": null,
+    "observed_rider": null
+  },
+  "G22-0206": {
+    "id": "G22-0206",
+    "utt": "Cho cô đi lại chuyến cô vừa đi sáng nay.",
+    "source_intent": "REBOOK",
+    "context": {
+      "intent": "BOOK",
+      "booking_for": "SELF",
+      "waiting_for": null,
+      "question": null,
+      "clarification": null,
+      "current_offer": null,
+      "candidate_choices": [],
+      "options": []
+    },
+    "gold_slots": null,
+    "expected_intent": "REBOOK",
+    "predicted_intent": "REBOOK",
+    "predicted_slots": {
+      "pickup": {
+        "operation": "KEEP",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": null
+      },
+      "dropoff": {
+        "operation": "KEEP",
+        "query": null,
+        "number": null,
+        "name": null,
+        "evidence": null
+      }
+    },
+    "dataset": "GSM-08",
+    "reference_rider": "SELF",
+    "observed_rider": "OTHER"
+  }
+}

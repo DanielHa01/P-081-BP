@@ -1,0 +1,29 @@
+{
+  "comparisons": {
+    "new_A__new_B": {
+      "exact_pcm_matches": 0,
+      "normal_text_duplicate_flags": [],
+      "right_rows_sharing_cluster_proxy": 0
+    },
+    "old_100__new_A": {
+      "exact_pcm_matches": 0,
+      "normal_text_duplicate_flags": [],
+      "right_rows_sharing_cluster_proxy": 291
+    },
+    "old_100__new_B": {
+      "exact_pcm_matches": 0,
+      "normal_text_duplicate_flags": [],
+      "right_rows_sharing_cluster_proxy": 0
+    }
+  },
+  "counts": {
+    "new_A": 300,
+    "new_B": 100,
+    "old_100": 100
+  },
+  "limit": "Text similarity flags are investigative only. Edited/resampled acoustics, training and original program identity are not verified.",
+  "viewer_vs_parquet_pcm": {
+    "applicable": 10,
+    "identical": 10
+  }
+}

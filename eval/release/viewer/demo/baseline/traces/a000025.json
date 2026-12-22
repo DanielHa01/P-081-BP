@@ -1,0 +1,236 @@
+{
+  "artifact_type": "gsm08_release_trace",
+  "attempt_id": "a000025",
+  "build_verified": true,
+  "case_id": "handoff-operator",
+  "execution_status": "completed",
+  "failure_kind": null,
+  "gold": {
+    "case_id": "handoff-operator",
+    "description": "Chuyển ca để tổng đài viên tiếp nhận",
+    "expected_outcome": {
+      "booking_code": "ABSENT",
+      "booking_count": 0,
+      "handoff_status": "CLAIMED",
+      "request_preserved": true
+    },
+    "fixture_ref": "fixtures/handoff-operator.json",
+    "metrics": [
+      "intent_accuracy",
+      "scenario_pass_rate",
+      "tool_call_accuracy",
+      "transaction_error_rate",
+      "automation_rate",
+      "reliability",
+      "constraint_violations",
+      "handoff_success_rate"
+    ],
+    "modes": [
+      "transcript"
+    ],
+    "turns": [
+      {
+        "action": {
+          "kind": "SAY"
+        },
+        "customer_reference": "Cho tôi gặp tổng đài viên để được hỗ trợ",
+        "description": "Tiếp nhận yêu cầu",
+        "expected": {
+          "booking_count": 0,
+          "handoff_status": "WAITING"
+        },
+        "expected_nlu": {
+          "intent": "HANDOFF"
+        },
+        "expected_tool_calls": [
+          {
+            "arguments": {},
+            "operation": "request_operator"
+          }
+        ],
+        "id": "request",
+        "speech_case_id": "stt-operator"
+      },
+      {
+        "action": {
+          "kind": "OPERATOR_CLAIM"
+        },
+        "description": "Xác minh kết quả cuối",
+        "expected": {
+          "booking_code": "ABSENT",
+          "booking_count": 0,
+          "handoff_status": "CLAIMED",
+          "request_preserved": true
+        },
+        "expected_tool_calls": [],
+        "id": "resolution"
+      }
+    ]
+  },
+  "mode": "transcript",
+  "observation": {
+    "booking_before_consent": false,
+    "computation_time_ms": 381,
+    "constraint_violations": 0,
+    "cost": 0.031,
+    "handoff_requested": true,
+    "operator_claimed": false,
+    "outcome": {
+      "booking_code": "ABSENT",
+      "booking_count": 0,
+      "handoff_status": "WAITING",
+      "request_preserved": true
+    },
+    "provider_observed": true,
+    "reliable": true,
+    "transaction_verified": true,
+    "turn_scores": [
+      {
+        "checks": {
+          "booking_count": true,
+          "handoff_status": true,
+          "intent": true
+        },
+        "expected_intent": "HANDOFF",
+        "latency_ms": {},
+        "observed_intent": "HANDOFF",
+        "state_before": "request",
+        "turn_id": "request"
+      },
+      {
+        "checks": {
+          "booking_code": true,
+          "booking_count": true,
+          "handoff_status": false,
+          "request_preserved": true
+        },
+        "latency_ms": {},
+        "state_before": "resolution",
+        "turn_id": "resolution"
+      }
+    ],
+    "turns": [
+      {
+        "observed": {
+          "booking_count": 0,
+          "handoff_status": "WAITING",
+          "intent": "HANDOFF"
+        },
+        "state_before_key": "request",
+        "tool_calls": [
+          {
+            "arguments": {},
+            "operation": "request_operator"
+          }
+        ],
+        "tool_trace_complete": true,
+        "turn_id": "request"
+      },
+      {
+        "observed": {
+          "booking_code": "ABSENT",
+          "booking_count": 0,
+          "handoff_status": "WAITING",
+          "request_preserved": true
+        },
+        "state_before_key": "resolution",
+        "tool_calls": [],
+        "tool_trace_complete": true,
+        "turn_id": "resolution"
+      }
+    ]
+  },
+  "partition": "main",
+  "reason": null,
+  "run_id": "4634d250237ad8a86eb813ca",
+  "runtime": {
+    "provider_profile": {
+      "llm_provider": "Groq",
+      "map_provider": "VietMap",
+      "stt_model": "Chirp 2",
+      "stt_provider": "Google",
+      "tts_provider": "Google"
+    },
+    "runtime": {
+      "backend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "frontend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "spans": [
+    {
+      "at_ms": 0,
+      "data": {},
+      "span_id": "span-1",
+      "stage": "input.received",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 600,
+      "data": {
+        "calls": [
+          {
+            "arguments": {},
+            "operation": "request_operator"
+          }
+        ]
+      },
+      "span_id": "span-2",
+      "stage": "agent.tools",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 720,
+      "data": {
+        "booking_count": 0,
+        "handoff_status": "WAITING",
+        "intent": "HANDOFF"
+      },
+      "span_id": "span-3",
+      "stage": "state.observed",
+      "status": "simulated",
+      "turn_id": "request"
+    },
+    {
+      "at_ms": 5500,
+      "data": {},
+      "span_id": "span-4",
+      "stage": "input.received",
+      "status": "simulated",
+      "turn_id": "resolution"
+    },
+    {
+      "at_ms": 6100,
+      "data": {
+        "calls": []
+      },
+      "span_id": "span-5",
+      "stage": "agent.tools",
+      "status": "simulated",
+      "turn_id": "resolution"
+    },
+    {
+      "at_ms": 6220,
+      "data": {
+        "booking_code": "ABSENT",
+        "booking_count": 0,
+        "handoff_status": "WAITING",
+        "request_preserved": true
+      },
+      "span_id": "span-6",
+      "stage": "state.observed",
+      "status": "simulated",
+      "turn_id": "resolution"
+    }
+  ],
+  "treatment": "fixture",
+  "usage": {}
+}

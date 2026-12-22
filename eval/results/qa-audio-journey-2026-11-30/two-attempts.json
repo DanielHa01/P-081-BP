@@ -1,0 +1,193 @@
+{
+  "pins": {
+    "pickup": {
+      "label": "Sân Bay Nội Bài Han, Xã Nội Bài, Thành phố Hà Nội",
+      "place_ref": "vietmap:sha256:79d4a4a9cc9ea4944cb440b8af06fa80b444c852b41267375616dbebd61acb24"
+    },
+    "dropoff": {
+      "label": "VinUniversity, Xã Gia Lâm, Thành phố Hà Nội",
+      "place_ref": "vietmap:sha256:8bcc487dcb2ce0d79d51ebd49a86a370d0d87078a9d5fbd07a1db914fe6a58b1"
+    }
+  },
+  "fingerprints": {
+    "opening_wav_sha256": "d4283d3367216b0826ac80c3284ddddbe223de090b0473f208478d85bd5014c1",
+    "exact_transcript_equal": true,
+    "graph_sha256": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+    "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+    "first_frozen_plan_sha256": "28aa6a6e8ed98d763428da8614115b5d787a80060e4ddedbae3a8168acfb4441",
+    "second_frozen_oracle_sha256": "af46d180238e5765403f4b0730b1be5ead613745dae408ae31a77f5fb61db903",
+    "second_runtime_source_sha256": "0fe96b4689a0f4358ff2cab2eb9a684e830bf03ff9f5772c05172ce18bd074f8",
+    "retained_measurements_sha256": [
+      "3c6d5d6bd0c2b68d2d9d502931aa96a6f6643b62d896f21889404f3b3dcc941c",
+      "6b7a57ee6dce1aa330c2878d251b226c424b151f407a1a428d6a11c36263623f"
+    ]
+  },
+  "menus": {
+    "first_pickup": [
+      "Sân Bay Nội Bài Han, Xã Nội Bài, Thành phố Hà Nội",
+      "Sân Bay Nội Bài Đường Võ Nguyên Giáp, Xã Nội Bài, Thành phố Hà Nội",
+      "Sân Bay Nội Bài Nhà Ga T2 - Phú Cường, Xã Nội Bài, Thành phố Hà Nội"
+    ],
+    "first_destination": [
+      "VinUniversity, Xã Gia Lâm, Thành phố Hà Nội",
+      "VinUniversity Cổng Chính, Xã Gia Lâm, Thành phố Hà Nội"
+    ],
+    "second_pickup": [
+      "Sân Bay Nội Bài Nhà Ga T2 - Phú Cường, Xã Nội Bài, Thành phố Hà Nội"
+    ]
+  },
+  "pickup_caption_sha256": [
+    "ccda3d88b23a36d7174d1c92b659bff2f05f54e9bb646eec85dfa3c782b6a326",
+    "fd1902e03eae4f03101c8080b3052c20c8a0824040e3dc02b374e028f2859a44"
+  ],
+  "second_graph": {
+    "pickup_before_dedup": 3,
+    "dropoff_before_dedup": 3,
+    "offered": 1,
+    "omission_message": true,
+    "candidate_list_ack": true,
+    "revision": 2,
+    "epoch": 0,
+    "ack_last_frame": 697
+  },
+  "live_bookings": [
+    0,
+    0
+  ],
+  "last_workflow": [
+    "COLLECTING_ROUTE",
+    "CONFIRMING_ROUTE"
+  ],
+  "client_stops": [
+    "no_matching_frozen_next_turn",
+    "spoken_ordinals"
+  ],
+  "paired_pcm": [
+    {
+      "session": 1,
+      "turn": 1,
+      "frames": 988,
+      "first_frame": 0,
+      "active_frame": 14,
+      "last_active_to_first_ms": 9753.34,
+      "last_active_to_active_ms": 9765.719,
+      "commit_to_active_ms": 9694.03
+    },
+    {
+      "session": 1,
+      "turn": 2,
+      "frames": 856,
+      "first_frame": 0,
+      "active_frame": 13,
+      "last_active_to_first_ms": 4489.601,
+      "last_active_to_active_ms": 4505.592,
+      "commit_to_active_ms": 4433.995
+    },
+    {
+      "session": 2,
+      "turn": 1,
+      "frames": 698,
+      "first_frame": 0,
+      "active_frame": 26,
+      "last_active_to_first_ms": 9704.779,
+      "last_active_to_active_ms": 9851.312,
+      "commit_to_active_ms": 9781.62
+    }
+  ],
+  "in_call_units": [
+    {
+      "stt_calls": 2,
+      "stt_bill_s": 6,
+      "tts_calls": 3,
+      "tts_chars": 591,
+      "model_calls": 3,
+      "cached_input": 5632,
+      "uncached_input": 1694,
+      "output": 403,
+      "autocomplete": 2,
+      "place": 5
+    },
+    {
+      "stt_calls": 1,
+      "stt_bill_s": 4,
+      "tts_calls": 2,
+      "tts_chars": 266,
+      "model_calls": 3,
+      "cached_input": 6784,
+      "uncached_input": 542,
+      "output": 370,
+      "autocomplete": 2,
+      "place": 6
+    }
+  ],
+  "ordered_model_and_map_receipts": [
+    [
+      "gsm_voice_turn",
+      "autocomplete",
+      "map_candidate_judgment",
+      "place",
+      "place",
+      "place",
+      "autocomplete",
+      "map_candidate_judgment",
+      "place",
+      "place"
+    ],
+    [
+      "gsm_voice_turn",
+      "autocomplete",
+      "map_candidate_judgment",
+      "place",
+      "place",
+      "place",
+      "autocomplete",
+      "map_candidate_judgment",
+      "place",
+      "place",
+      "place"
+    ]
+  ],
+  "precall_annotation": {
+    "autocomplete": 2,
+    "place": 2
+  },
+  "prep_stt": {
+    "calls": 4,
+    "billed_seconds": 9
+  },
+  "retained_payloads": {
+    "model_verdicts": false,
+    "in_call_map_rows_or_refs": false,
+    "second_graph_scoped_id_count": 1,
+    "first_menu_full_server_proof": false
+  },
+  "aggregate_units": {
+    "in_call": {
+      "stt_calls": 3,
+      "stt_bill_s": 10,
+      "tts_calls": 5,
+      "tts_chars": 857,
+      "model_calls": 6,
+      "cached_input": 12416,
+      "uncached_input": 2236,
+      "output": 773,
+      "autocomplete": 4,
+      "place": 11
+    },
+    "in_call_priced_requests": 29,
+    "precall_annotation_requests": 4,
+    "preparation_stt_requests": 4,
+    "all_priced_requests": 37
+  },
+  "estimated_costs": {
+    "first_usd": "0.0198427960",
+    "first_vnd": 350,
+    "second_usd": "0.0093703187",
+    "second_vnd_in_call": 400,
+    "second_vnd_with_preflight": 600,
+    "preflight_vnd": 200,
+    "prep_usd": "0.0024000000",
+    "cumulative_usd": "0.0316131147",
+    "cumulative_vnd": 950
+  }
+}

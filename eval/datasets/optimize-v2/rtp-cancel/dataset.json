@@ -1,0 +1,36 @@
+{
+  "dataset": "rtp-cancel",
+  "version": "Optimize V2",
+  "case_count": 1,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/LIVE-RTP-VALIDATION.md",
+    "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/run-cand-full.sh",
+    "eval/benchmark/readme/rtp-cancel-v2.manifest.json"
+  ],
+  "notes": [
+    "The original focused validation report identifies the fixture and measurement boundary.",
+    "The exact input WAV and an independently declared expected output were not located. Observed behavior belongs to Results."
+  ],
+  "configuration": "RTP cancel overlay",
+  "cases": [
+    {
+      "id": "rtp-cancel/r2-book-03-2026-12-13T17-49-26-702Z",
+      "input": {
+        "fixture": "motorbike",
+        "audio": null,
+        "overlap_target": "ANSWER reply",
+        "harness": "launch-price-v3.sh",
+        "configuration": "RTP cancel overlay"
+      },
+      "ground_truth": {
+        "reference_event": "worker sink-stop",
+        "expected_output": null,
+        "status": "no_predeclared_output_label_verified"
+      },
+      "metadata": {
+        "input_status": "missing_audio",
+        "reason": "The run report identifies the WAV fixture but its exact bytes were not located in the accessible archive."
+      }
+    }
+  ]
+}

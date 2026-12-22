@@ -1,0 +1,35 @@
+{
+  "host": {
+    "concurrency": 1,
+    "host": "Ama",
+    "model_hashes": {
+      "decoder.onnx": "87bd71bc46a58cc9770271b1b85821410a19a95a10d6f48dae68b8d73e9175d9",
+      "encoder.onnx": "7060b12ba781e34d4a8a6b9e46d7d8b77b43bad8bde8897d7eda0b8290223cea",
+      "joiner.onnx": "d919ebf78fbb9dc333dd409e815d1ee56eedb5df5f86d4130967e53271dfa294",
+      "tokens.txt": "ddcb57e85bea2adaf7ffddaf3398ac3046eff16a44ca5b5f3d291f1558638e80"
+    },
+    "os": "Windows-10-10.0.26300-SP0",
+    "paced": false,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "provider": "cpu",
+    "runtime": "2.0.3",
+    "threads": 2,
+    "warmup": true
+  },
+  "method": "standalone FP32 only, three warmed fast-feed passes",
+  "pass_compute_seconds": [
+    866.7788635,
+    1307.8351569,
+    1185.4344199
+  ],
+  "pass_rtf": [
+    0.17362558903568132,
+    0.26197414247207834,
+    0.23745589340655243
+  ],
+  "plan_digest": "8160272ba6f80671221b77c36f4dbd6a247877bd84789de44037e1725ba2fd56",
+  "profile_sha256": "3f4068f6fcb77bdb44eb466e07a97b0b7615b59432676f62cc96823699bbb224",
+  "rtf": 0.20931870580530526,
+  "samples": 500,
+  "source_audio_seconds": 4992.2299375
+}

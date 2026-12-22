@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "release": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/release"
+    },
+    "harness": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/build"
+    }
+  },
+  "required": [
+    "release",
+    "harness"
+  ],
+  "additionalProperties": false
+}

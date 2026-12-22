@@ -1,0 +1,99 @@
+{
+  "endpoint_sample_ms": {
+    "n": 10,
+    "p50": 1293.5,
+    "p95": 1301.25,
+    "minimum": 1285.75,
+    "maximum": 1301.25,
+    "values": [
+      1285.75,
+      1285.75,
+      1285.75,
+      1285.75,
+      1285.75,
+      1301.25,
+      1301.25,
+      1301.25,
+      1301.25,
+      1301.25
+    ]
+  },
+  "endpoint_paced_wall_ms": {
+    "n": 10,
+    "p50": 1299.9631,
+    "p95": 1313.315315,
+    "minimum": 1280.3501,
+    "maximum": 1313.9108,
+    "values": [
+      1280.3501,
+      1286.3572,
+      1286.9002,
+      1289.218,
+      1292.3804,
+      1307.5458,
+      1309.3582,
+      1311.8953,
+      1312.5875,
+      1313.9108
+    ]
+  },
+  "endpoint_vad_wait_ms": {
+    "n": 10,
+    "p50": 1280.0,
+    "p95": 1280.0,
+    "minimum": 1280.0,
+    "maximum": 1280.0,
+    "values": [
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0,
+      1280.0
+    ]
+  },
+  "endpoint_vad_offset_ms": {
+    "n": 10,
+    "p50": 13.5,
+    "p95": 21.25,
+    "minimum": 5.75,
+    "maximum": 21.25,
+    "values": [
+      5.75,
+      5.75,
+      5.75,
+      5.75,
+      5.75,
+      21.25,
+      21.25,
+      21.25,
+      21.25,
+      21.25
+    ]
+  },
+  "endpoint_max_pacer_late_ms": 38.9386,
+  "early_pause": {
+    "early": 0,
+    "scored": 10,
+    "attempts": 10
+  },
+  "barge": {
+    "success": 0,
+    "scored": 10,
+    "attempts": 10,
+    "full_audio": 10,
+    "wait_for_agent": 10
+  },
+  "errors": [],
+  "source_sha256": {
+    "turns.csv": "70557be486edf30f3dcfcb302bfa7847af27682b334d1a9b64f03bcfdd879b39",
+    "events.jsonl": "5a9357bd1b3141928f0976508eed97384b1f00867d4aa0abb1edebc83065dd8a",
+    "mini_replay.py": "e6daad4de3900b0dc842ed7ecf3ff7df18868b8047dd070bc8e6247ea9253a18",
+    "summary.json": "6ca3edee4a45b5c29f152f7dd543c2268d2c8a751bd2eae09e5df3e0f35b7473",
+    "provenance.txt": "af5c6739330a8c867bd4d0add89399fbb9e5e133f5df12d9807007b17377e0f9"
+  }
+}

@@ -1,0 +1,438 @@
+phase	purpose	path	bytes	sha256
+1–2	Runner, pinned dependencies and scorer	benchmark.py	13473	0ee97887ce549775a30a7de59b0d4ff4993c8b69a8ba300b5b6928e6c476ebd0
+1–2	Frozen 100-clip manifest, initial raw and aggregates	evidence.jsonl	286964	857c77a22875cd6137ef9b2a19f98efa3f7f3ba1cef5f7611f73006cc0acd973
+3	Local FP32 profile, trace and derived scores	final-acceptance/.local-preflight/fp32-reference-01/prepared-plan.json	1020122	e23519fcaddecedafa388dc29d8d448b52ef18d6b09950eb713643eba5d6969c
+3	Local FP32 profile, trace and derived scores	final-acceptance/.local-preflight/fp32-reference-01/rtf.json	90659301	3f4068f6fcb77bdb44eb466e07a97b0b7615b59432676f62cc96823699bbb224
+3	Local FP32 profile, trace and derived scores	final-acceptance/.local-preflight/fp32-reference-01/summary.json	1221	0305150ebf9a7b403cea520c3a5d937ad63dba5d01f51ff35b6125088a96454a
+3	Observed ledger and scope	final-acceptance/.local-preflight/google-live.sqlite	176128	2356dc78edb3022aabbd9dc82b5a974febbf89bc89b1c5ac85e5300e747bd767
+3	Local FP32 profile, trace and derived scores	final-acceptance/.local-preflight/owner-local-scoring/per-sample.json	709321	50bec5d45e87694ae0187ddb8b7715c264f1e6ded9cff6cf5cff06596a70dbff
+3	Local FP32 profile, trace and derived scores	final-acceptance/.local-preflight/owner-local-scoring/summary.json	5206	17545ffe3f77b95f4d0ddacea1c02f7852561566d24f5708995fed14f125bfe0
+3	Real-speech owner attestation and incremental Chirp capture	final-acceptance/.local-preflight/owner-real-speech-01/attempts.raw.jsonl	11392821	ebb4b54eeee75203fb0a3800044762fd45ee9acededa09e0cae083dc1ef37102
+3	Real-speech owner attestation and incremental Chirp capture	final-acceptance/.local-preflight/owner-real-speech-01/capture-lock.json	183	198630aef1bbb18c87f9772bd7811d6456f50d23b282dcc374c3667ea8012125
+3	Real-speech owner attestation and incremental Chirp capture	final-acceptance/.local-preflight/owner-real-speech-01/per-sample-pairs.jsonl	984380	ca75f3895dbc0e983fb54420a258b9c7e5d74bc460ea9ee782728e4961d8e90c
+3	Real-speech owner attestation and incremental Chirp capture	final-acceptance/.local-preflight/owner-real-speech-01/scope.json	18124	47f949f6c9b906c4732f9916b6add5bd627063fe6a45e7dfcd1f285790ee84e4
+3	Real-speech owner attestation and incremental Chirp capture	final-acceptance/.local-preflight/owner-real-speech-01/summary.json	31527	991c693168ed7dd1675241ef1e9ce6f6752b8508e97a0057359a5dff4c14eec4
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/owner-scoped-01/archived-smoke.jsonl	79161	431c0c6ece1382169fb67d086fc9b9f9d0869bedbf2ae22fbb9dc730d39469db
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl	1726324	d45aa2175c88125268d44ce78c52023255e7fc6c338c63f31d091de6b205e836
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/owner-scoped-01/capture-lock.json	364	2d08f624c17f02ab2399965f0eb0c81f2fe3e5029fa2506f7a998c0dc7ac5b9e
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/owner-scoped-01/per-sample.json	236402	d54d190ea39553397e54a12d635c2e295ca18ad926ff31690d92e70e17816b2d
+3	Observed ledger and scope	final-acceptance/.local-preflight/owner-scoped-01/scope.json	43988	562bcd6face98d1450c73b861f299b8d78942bd0addbf37f2106c0b3f899f1bb
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/owner-scoped-01/smoke.jsonl	25123	04fc3195c5211e231e0021c04788fbff76b7fa0aa93890a959ab86079f62d38b
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/owner-scoped-01/summary.json	26566	bd8ab37b6db04a22919a817d3ce52770ada4d89fd401693f9272a2d4b818b882
+3	Archived smoke and paced live evidence, scores and capture seal	final-acceptance/.local-preflight/paired-01/smoke.jsonl	79161	431c0c6ece1382169fb67d086fc9b9f9d0869bedbf2ae22fbb9dc730d39469db
+3	Observed ledger and scope	final-acceptance/.local-preflight/paired-01-log.txt	4736	b734621bd8ccd0eb696fe9fecd4d62fa16044e3cc9318189098be2864cfa7fc9
+3	Specification, changes, final scope, handoff and final result	final-acceptance/AMENDMENT-01-OPERATIONS.md	6597	c073b485f68eaa4d6fa2cb4c1374529de0ec5cc9cb02e4d7576783d61a07495a
+3	Specification, changes, final scope, handoff and final result	final-acceptance/AMENDMENT-01-REVIEW.md	5616	231ad5e2b6574753090664b1e58e4b67447263e4b1387fb03d7c7d47711de401
+3	Specification, changes, final scope, handoff and final result	final-acceptance/AMENDMENT-01.md	4144	e9932570970a6d9141c7dd18d4d9f1b33df91e5033b40f4c2e09dae675b169bf
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/00-fp32-va-live-smoke.pdf	16319	8fb15d84e3796dcb77ee80d8929ac19b28c26c19876edc7821c1a736a5755347
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/00-fp32-va-live-smoke.png	120822	d9b38cf3ce08b96d2ea920aeae32ae2b92103294a285d324ec0af7806760b175
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/00-fp32-va-live-smoke.svg	19140	8393251d8bb32f1eb35153ff0dd489763f3bdebc3dd5af44ba2999f25b7346b0
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/01-owner-local-accuracy.pdf	16385	b2bef0b43ccb3d060df600815db861ffd568795c0ac60e1997b80307f745575f
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/01-owner-local-accuracy.png	113400	babf7c454c9b1d0a15bcfcccbe107cb7664cefe1db25ffd63b46f38dcd8f2d4d
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/01-owner-local-accuracy.svg	19239	230157fcf53ca71b532501bb09270ce33c733406e11418daaff9ed69e1c6887f
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/02-owner-paired-accuracy.pdf	15959	4b3172ce44856723511ff6eb2b183e17ea6ca2d11942dda6f8b2c7471d16f7e3
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/02-owner-paired-accuracy.png	102924	8388dabb665688c16e67490c5ed5e2b0e230ccfb379714b5ec3b8d3948b867c3
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/02-owner-paired-accuracy.svg	19602	4323b5dc6543e1c1ac8ac59f4923221e305ae1979cdc167f152f9dc96243dea9
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/03-owner-paired-latency.pdf	15687	5545e22ec75fbf7137d89344b4c422e2f7a674e6c2ae404b9695dc0e2f09a2a7
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/03-owner-paired-latency.png	64889	2314c68c5897a3987c75ed4b4504bca3f8e6226837528c486f0c94860f496ead
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/03-owner-paired-latency.svg	15190	c78ee9e2353fd014c598fb0e8bb56bac52ea4108b4c2a25ed597d9cf292be3ac
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/04-owner-confidence-and-entities.pdf	18838	a91bc1833d87e11d664d979d07945c1a3d9fd5baf20c38bcea57c1c33f784f7b
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/04-owner-confidence-and-entities.png	122148	623ecdda094672e3feefc6ab37d2a37ebb5f5797513f535baf133908d58cd7d5
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/04-owner-confidence-and-entities.svg	24690	d16941a851d7533e229a164e57803d545e8b592e1b3ac006a6bfec5692c57f3a
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/05-owner-noise-robustness.pdf	17458	9fac44eaa713182fb1e37ee570300fd0c60ddc3a9b8a9662a61baec1a6733cea
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/05-owner-noise-robustness.png	104034	42c371c303ec74136b2a752cf1a9bcf60e977982811de2104561ca6e5f3bbc5d
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/05-owner-noise-robustness.svg	20751	0c217ecdddfc16ef4d62a7bd0291d99693716e16711bbdfa1dea06064e819241
+3	Original Figure4Paper exports and plot inputs	final-acceptance/figures/plot-data-smoke.json	1937	ac6400c5063ad56430d7c40a630aa50c2a2094307e8a955f3568d538c1456fbf
+3	Specification, changes, final scope, handoff and final result	final-acceptance/FINAL-PREFLIGHT-01.md	9265	2598ecaca23f1f33ab76040b1afbcaf4b7a0f042d0a53f4ff3b5e74ef5b73953
+3	Historical snapshots preserved	final-acceptance/history/first-live-smoke/phase2_chirp_live.py	5137	d7aa3cc4aceb78ff9bc096e90d70164c1006fbc786dc75b7b35db696444bd3f7
+3	Historical snapshots preserved	final-acceptance/history/first-live-smoke/phase2_launch.py	23793	0fdc1bab3a7e93c69caa8ed55f3e884e539af02975c0040ff1c3c22b8bfd322d
+3	Historical snapshots preserved	final-acceptance/history/first-live-smoke/phase2_runner.py	20029	a4cfb135e9fdbebc2500fc89104d6131a69133a557d3e82476ffb672050765da
+3	Historical snapshots preserved	final-acceptance/history/first-live-smoke/run-plan-preflight-01.json	1020122	cd1c00d85bb5419fd8d570561f52dde268c6417c1820ec13d324e0df172d3bf5
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2-assets/final-validator-evidence.json	214	76d5dae295a477003a3c2c43abb6d96593b0d3c76c2b614b96d685d36eb1d018
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2-assets/freeze-candidate.json	438024	cdcadf87f33b82ed5b0108e901df95f073b9021eca1a7bd0197db15f1956bd1a
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2-assets/preflight-cost.json	345668	941a9f8257f41d454428bd21a6a1c9f55434f7486846e64d752193e9e3527895
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2-assets/preflight-precision.json	11820	6ce16b3d8b19a1cf3490b04b804b1fa4dd9fb8988089fd862e1fd57c64e97126
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2-cost-consent.json	574	1922e2f17bf7bff59a572499af1efee71d97a879a459f33083fd75798edd1a00
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2-test-evidence.txt	5568	3b43dcc08ad19c105d399e72a5a3dd004af9f34de41c10f0a8802ebdf2f07915
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2_analysis.py	18866	51bce0e668baca3a81ff911e57581caecd67d0077524bad05e1c4e7a93806d6a
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2_authorization.py	14470	2a0ef067af434b437d96c00a1e09988be2a1df00de9ca4d269b2c40617a320f1
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2_candidate.py	13309	a99f549b499018419cc1c10895f9a46365c4a608f1be2e95863378ae5a35b2e9
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2_ledger.py	18631	59aee167a3d150aed23e6a522b86b65a21293da954bf82f6914506a79926504c
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/phase2_metrics.py	12629	221bf1023594ffaa7498cf45370442cb62ecf7b19ccd2752ede5defaf808b5b3
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/PLAN.md	23762	2d10f3d47fa74ffcd3681c932646f8c9e8b361a75c9c53b1c71e3427f3f957b9
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/SPEC.md	36875	155ece933eb5e7c86820485080cd9ac927fc0bb54bd1ebeef50ee42e6578b1e4
+3	Historical snapshots preserved	final-acceptance/history/pre-amendment-01/test_phase2.py	66812	d667006c8e3ccc26b0e08d80ef8ab50bbadf5b177cd960b228cee64f5bff31c3
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/AMENDMENT-01.md	4144	e9932570970a6d9141c7dd18d4d9f1b33df91e5033b40f4c2e09dae675b169bf
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/phase2-assets/freeze-candidate.json	439716	8be101020cb4a10f9cab0753a5eb11c353c42f9c7644b5735f8ae996bde02ca0
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/phase2-test-evidence.txt	6144	16448cc5f185bcc0fd9499b914c785647384659e494eea59bbbe701c3544d503
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/phase2_analysis.py	20232	d57304a1c1a3277661e151c73f1d927baca70a1eadb72c1d673f3773a8503d08
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/phase2_authorization.py	14996	99e1071cc719912c8a56ca62fe0a6a4fafcdd582905e3aa523aa8c36da11fb95
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/phase2_candidate.py	14690	c3fc5a3bab54116ef658814bdfcad5818d116191af723dd0616140e6362a6c5f
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/PLAN.md	24581	9ba9278ceb39c632a92b1570aaea7226945a0e4ee582bfd11ad93074bff1d9d4
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/SPEC.md	38262	340ef753690d9780be4bd90d631cb7086b87194e81956a277303af9ecfa89f3d
+3	Historical snapshots preserved	final-acceptance/history/pre-final-preflight-01/test_phase2.py	66812	d667006c8e3ccc26b0e08d80ef8ab50bbadf5b177cd960b228cee64f5bff31c3
+3	Historical snapshots preserved	final-acceptance/history/report-before-owner-scope.vi.md	7562	c35341e81bd0ee61b2456b8d50bf1d3875d38c0809026fec2bd30cfcf0f4d93d
+3	Smoke/fixture and methodology evidence	final-acceptance/methodology-fixture-evidence.json	9361	f84501ed52a7e0a78d7b5f38131d9d41ec5aa680107661192a328f8d3f231097
+3	Runner, score, provenance and validation code	final-acceptance/methodology_fixtures.py	15908	6294f667974fd734b321b1af15dbcc1aea6cd63c4ea0ac90cce630af8e08669c
+3	Real-speech owner attestation and incremental Chirp capture	final-acceptance/OWNER-ATTESTATION-REAL-SPEECH.md	1252	d0ff32bdf350324c339c5cfc217323fb4abf47a788474ad430f9966101cf4371
+3	Specification, changes, final scope, handoff and final result	final-acceptance/OWNER-EXECUTION-SCOPE.md	1662	eab82a42b1f6fc5eb3f4574e74e6320fe5c929386da10d3595ede8c035992fdb
+3	Specification, changes, final scope, handoff and final result	final-acceptance/phase-02-implementation.md	9980	63645c24f6a94bae2e377c4b2af9ad1f8cba95031a230721a906ab310e6012c3
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/A/candidate.json	242606	31253c48c29e752043705a7fad8e6cdc9eca3286ce2c56c90220c012a7f06425
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/A/summary.json	1544	482beb540abbb4c6d5126ecd6331e242fe406c55b106141cdc4614cc697bcea4
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/11_0352.wav.json	1464	c60abe57defc7ca7a81e821fbc5a94a8b913a3afdc7b728830bd5bba5b07cee7
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/12_0282.wav.json	1424	25d581a28aa8380eb81ae599be5d77a4db0acc7b95336fa7cab9f8ed462520b6
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/12_0303.wav.json	1132	292ca97b5836e65a1045cddbda7ba028e440aca6f42d28a051300d48800a0cd5
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/14_0298.wav.json	1580	c61602d5d62a9fee799c536736cc762876504d68c6ce01177b1040f98d43f27b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/15_0304.wav.json	1713	afb9f45377cdfbecaf68a62fcb942a7380cb721918f9f97943dadbbbb5fd835c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/17_0303.wav.json	1427	f0bd0d000c5f1bbbc6a6fa2f255d9b09ec26cdd9f328a9e2eaa158df1e3ab3e0
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/17_0307.wav.json	1604	cdc7bb0c175d376381affbc93c22fa60b6f0b42d0b603acfd73b4a960b48c5b6
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/18_0291.wav.json	1942	51176d44cb3a515874403665b5bd2a7e3ab49090ecec37aa2b964632f4c0712b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/19_0273.wav.json	1113	147395e1c506c7e3a0c387018b116b245f73fd0f66525054c820015f0ead6b8c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/20_0302.wav.json	1384	a1d23a1f02f58b11fd5bef8b926305287b641f9cbf9ef30aa8002792e4513a2c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/20_0311.wav.json	2081	a87c3b23c136d6817a7774b7df87781c0f0ada9746d0aa4d06f52d14dd151333
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/21_0259.wav.json	1431	96fdd6feb0270e81cd8d0692b93249ff2ad3a262039c05c572bdf2deb4ca8c6c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/21_0273.wav.json	1223	50dd9c8088541c84ccb4b7cfa0b3972a80e27a211a4db7203073abd9af98c4ef
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/22_0266.wav.json	1501	9347504e48ce3d67ec07da1290b38c22b650f374bab6c6fa36597b096f058334
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/22_0274.wav.json	1533	7254c8205357d1ffe61c18732eb07a8cfc218fa5c9bd4dbe8507fd79de0d3242
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/23_0318.wav.json	1344	a17b856789db810665e87cb832a9249541158c3bda5636b265e19e287626e3fb
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/23_0321.wav.json	1524	22444417164b6ec6a74785956e4a260b01edf99c2b02f955b67ba4ef4cee3de3
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/24_0311.wav.json	1440	91348038b6c5df76400289f10f61109c0ddbfd11b20130161970d6f02b49709a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/25_0278.wav.json	1566	8c371fbeacc5e4c82c7c55026679f357064a646c42593f909e384d245a0763eb
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/25_0286.wav.json	2020	6e9d0da07d02a7478e077c97e79287b1ba2e03956affa9d387ae94775f244bbe
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/26_0280.wav.json	1084	ba42e3405cace42fcbfac95ec7e7ccd60d2a554e98db1b6d48749d71c835e59e
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/26_0283.wav.json	1359	6f305ef3b9feb5ddc7ebc820a8d9247e56fb1fb3f78f4eab7450f4abda86a1fa
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/27_0271.wav.json	1393	78b43377607e991c92dd1d2dc0a4ebd08f633cb34cf64c22f9c074f523f8983e
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/27_0272.wav.json	1487	68908da1fb6ca4d2ec83e49c3af2c7f81d1febeeed90f1844704eec8b2db98ba
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/28_0278.wav.json	1706	405815629291a2d70b12586b8d5a94d47e927b86af2be49c94e0519bed9295c9
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/30_0296.wav.json	1414	04898674ace57db0013b8180474bd45557812386982f7304acbd71c36d66b1ee
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/34_0269.wav.json	2047	b30771eecf04808fe9ddf698546f219aa838c755d0603a620106ad79edfcf8d2
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/34_0285.wav.json	1875	b5b8a06ee2193fc9414d7154e21da7da89d43c4c772733fa743dbdfd677b561f
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/35_0240.wav.json	1346	62cd7fc7c5219d729571ae673372627ad043dc9b2c3eacb32140cea4a5fd3629
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/35_0265.wav.json	1855	ad59ee4657f7d1febfeafb9baf0f6db0ad56efc8a9bec9e40d02e5c366f79d17
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/36_0280.wav.json	1581	d1782c550e1f6d7bed5f22126f87be83b784f246e61ffa86bf362c17b81f0419
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/36_0289.wav.json	1329	b30576db1bab72b7f253e6b51a73d5b91d5ed92e9b5ba195458eef866ce9ce57
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/37_0332.wav.json	1501	f3c253e0d04911770510524b0ee9c78a76e162b9439ff2a0eb70b2ef4148394e
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/37_0348.wav.json	1031	fb1e8d0c9de37959bd0772a8301ee28b1d0a8355838e67d2dc85e795e9a6d0b5
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/38_0286.wav.json	1217	a3d41a7f63a062dd1bd953a7b81f3fe7b556e867f8d84ab627ef7b78f43b5ca9
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/38_0292.wav.json	1489	e20c41b126e67b5637d029ca56d94e455d8a6daa54c1ea96cbf3fc2ead6ad441
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/43_0309.wav.json	1467	cc91f5651ba6b87baf5ffa0df5b5370fb9888faad5baf8bc91fbab266bcc2dbd
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/43_0335.wav.json	1405	f619a31a90e277d6c39edb14e38ae374e10a35c41a982c329c627eed597ca63d
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/47_0286.wav.json	1353	5fdf32d9031acd1fc7421f114f5cce0c1c59d73ecba36ef8ec7dede45bb82541
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/47_0291.wav.json	1167	ad1a345c881b1bbd566af41df58e5b4100e416f77d44ed9ed4a50a49fc60bb86
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/48_0283.wav.json	1382	51d50abab7b6c04f2210153a2b9c123ff2f6ff6cec4c1a7671015f6a6324551d
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/48_0289.wav.json	1252	921ec76821e07b10c03633291dab1b5085a572d3051fbdcb3c1bd1069178a09f
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/49_0291.wav.json	1475	a86ddb00346d298f26ab2087f31545a164a6d3f73901c50cf61b58b2bb9884f4
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/49_0295.wav.json	1343	293dd5c1c8756d9f3fa6006de0e3871ce7fc27e96b85bb84a2dcf51762223734
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/59_0310.wav.json	1124	55dea9d745f3d17e2b1667c864f3e73a488d238758a7eb34705b05dabe8a0470
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/59_0312.wav.json	1565	1b087e06d48067aec66aba371090f84d5103f063905b940528c1348d3af320cd
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/60_0237.wav.json	1771	f7291eb7898c7017e118269132728a5cf83a3d381b1db8662cd69f80158d8e49
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/60_0256.wav.json	1412	4ccc739228f24bbf6b6ca64ef1ead4456de2e5899805be3222e28ca1706fbafe
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/61_0295.wav.json	1160	7d6d31ea25b5a0df2523092ed7d22f7457318a35cadffe00e76b22a48f871d9b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/61_0308.wav.json	1954	b4cbacd176e0d5f4e7db9a00973316521bbef1b0f2e24973006f5c0748a46307
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/62_0263.wav.json	1107	27ecc332870e0c33ed413d389e9c9de8e9b72837c127e8b11a51e35517d03fea
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/62_0269.wav.json	1305	05d7ea38dfa2bd14ab5dc9ad90e656840798fe31d32247524fd6f8afcc06941a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/62_0281.wav.json	1235	82b0aa629d47887ee2937e5f52e3a33bc2ab390a95088c6c7ca3eb6eb5fdc3d7
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/63_0272.wav.json	952	81415681dc28287dcbc6b172aebc177e7c8c6abe71de39a93570153e517b6869
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/63_0283.wav.json	1356	fed0647fc70d61c7704b89d8f975a9e5124f3ffac43cc70fc7bb8a5057cb7d6b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/64_0252.wav.json	1621	e2555d9ac9444f9166e1dee88790327bc8eb904e6334570f26e14a7da5a85c9e
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/64_0280.wav.json	1615	587a04ea5754af4aad6d509bb5ecd8f773677336fab8c7f787c010af408428b7
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/65_0240.wav.json	1557	16cb2b54c9a6363a73d28369b525bfe3e840146edb47e828a6992a959ee793c1
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/65_0249.wav.json	1079	69ef7065a9528759de8fcfef5d2df5b712ea61b8f023fa923f3d6f956e0b3a36
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/66_0270.wav.json	1559	b1244ea5e30e3e7002f32e3afcb57f8a06317997d211a9707095cbf3a4c64bf3
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/66_0273.wav.json	1739	d02d13688e5121f908b9c1b07c4910b75219722d22c30acbf9e8488db8686c7f
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/67_0271.wav.json	1658	73cb37975526a6e3100dcacee1103f576927bef944df08e8fbfc3acf20434ade
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/67_0275.wav.json	1639	48fc73bf783297061e9ecb7e5aa0aa548566f44e0cc5f8188dd82e14eb2efb37
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/68_0251.wav.json	1696	f850bc856c6f78682a860bb2673c188c6df203f51a206f2faab25adb58b35ab0
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/68_0275.wav.json	1722	6e04f578e52b8dfd29f20277c3e839262ea63b3b1d407b15a522c2e954b3440a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/69_0260.wav.json	1135	a41700a42a53b0f937fdd214a60dca105bd6939087f370804247e075b8efdfab
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/69_0287.wav.json	1176	d793890186b51b53801bb0e96a33b4495f0ff7a87328f651e2addf535d3429c6
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/70_0292.wav.json	1564	dc5660988055d940259c7ddb285801b6e6941540fac99364cfbd71f3cc9d64b3
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/70_0293.wav.json	1502	1301935b15169ce9271752cf529402383006b2f130ae5c640c389de17c9dd097
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/71_0271.wav.json	1213	315d270ba82bacfa07e96ccef7ff223e95dd1143c8401d5dd99225850646e1e1
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/71_0286.wav.json	1283	c483366f8c688e6c0018799c327e5b4f70fddc79fa8ec187a915fdd5ce89dff4
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/72_0294.wav.json	2156	3b55fa7c173a73d9ea2e74a4da49b49b92712ced161aacc1871a0535c0d79f95
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/72_0318.wav.json	1547	45f58083ab034c7aefd52bfbe964c4971cf450a50c7c1cf4b5df97d388ec34f8
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/73_0321.wav.json	1789	b4a576c5b5b6a8a8de0d3b844481361b6bb955d0a7b616e950f92ae74901d789
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/73_0325.wav.json	1593	ff9dd80c01e745cc10ea7fc24bab139fd77824b4eb840bc46894290a20041d21
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/74_0265.wav.json	1091	7e7705fc24fe472273060747ad3152b90bf6c762cfb1e577700f41d1f1d51577
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/74_0275.wav.json	1103	e0b28c9083c40a573cf2f1007ab65bf1ef78b0d646edbf31684c1a40af7953c4
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/75_0289.wav.json	1459	90fca2598b5c39c5ead5dd36a1d7c070797c9554a209de71c77f0e65789372d8
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/75_0292.wav.json	1307	275d207a6378627468bb0fd03275c8d0e8695662fa22dd33068d0476dd934c5a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/76_0293.wav.json	1476	8dbe287a4763b11f519df11425b7bfc0d520046b70ee75380cbea626c12eb4c4
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/76_0316.wav.json	1282	8e6e65c9625dc16318026074bdfe9fa154da4fcb5ecc18986e3a8e7c5a993687
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/77_0281.wav.json	1585	98e9293e988ef6492f37e0a0b57cad9a09f510327eb1024a7126f6d8e0f98208
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/77_0284.wav.json	1287	4412ac3a3362af139b04f4d3a2059ecd5b72585b42742da3bf78967371b9110b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/78_0273.wav.json	1761	09df1819588607512b2c98862c461e0d071c46ee621d0e500f9df2dd10eb702b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/78_0278.wav.json	1482	3fc00951f58dbfba1811e67fcf776fffd725f9f0d02bbfe3d495d1ab5db56e8e
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/79_0219.wav.json	1780	296f2a31e3ee4e781ff9cbbacc591106d57d765c2f5e0b622991e159b59b1c12
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/79_0276.wav.json	1820	e3b0fa858479fd93c10b97ae635242187cc03f756ce9ed693958e5c5e4f337fd
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/81_0291.wav.json	1900	8881b7db50eccbd2982786b76b457768881edce903834d1d3cc44d0c7705930b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/81_0294.wav.json	994	4cb5a5a5fa0e1ec515884807ca9d59b99b5bd796c62912f26dbf852612bb2381
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/82_0300.wav.json	1328	491ee20b878ede0b7f240719cf7dd56406902560e383d3acabc1e1e9d1ba1150
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/82_0303.wav.json	1006	0d4309f6f5a10992e5f9e95a579987a1e41cdfc51946465ce2275c2f29596e69
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/82_0304.wav.json	1432	591b867cfac5b89a2c60f21f227ea4be96a5617cc5a68a1042b740d80065e9a1
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/83_0265.wav.json	1528	decdb6b58722c9f0b1e7107e59f7b0b625e934e3b0de17803a5aa005fa4c34d7
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/83_0267.wav.json	1388	82a80b262418cef88dec7ad974533c754e4649ede23522e7a78687bc50a78c1a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/84_0263.wav.json	1513	2fac4346556e306b77dcf6d65589347446cff8ec1adca0a779fa9e7074bc340b
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/84_0289.wav.json	1003	4ada0e51e8c319591873b8773587e0dcfdebceb001456b9ca9c4a7313cb3c62a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/85_0295.wav.json	1349	841bce6823a1e00599fa28112f192e07b34f38c3a4ad490d168ab40355e6f26a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/85_0299.wav.json	1067	afa8409ada4f760b4a466441be1fdf134dacb5d92aed8aed118ab5f080f3c92a
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/86_0321.wav.json	1487	cd11b0e1cfefb035dd5b20da7321a87ac5b778ec396be1b63bf1e0d8b03fa004
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/86_0325.wav.json	1369	1f94d6bd27ba91083535c3d51c9bfc8df0c1eafe70ac709320a4082d2dd34c01
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/88_0258.wav.json	1175	91ed6ce728b7209834933c951a4fb80777589d9682dc6bf339180e1c7a83a385
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/89_0238.wav.json	2017	d09cf8f08e87b02561fdfacefbd092ad85b2fad3327269ced9f0c72cf1f857ce
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/89_0253.wav.json	1715	1f88cedf74bfeb2c5c99dfbdd48714d91224e7c5cff8910e8aab9748714f4f2d
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/90_0253.wav.json	1757	a0626e259570243634f69fcf5a662d940a0ff77105e1022367ff1d501e573aec
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/90_0254.wav.json	1719	c09fd0fa788b377646cf90be42853bdc3fe58758c7854a0033933811a2556c4d
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/92_0241.wav.json	1540	52f07832e1f204ee6faa6d0a57d99ef476a399c3051ba5a398ec7aee44e162a1
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/92_0279.wav.json	1708	78428943720a130b52664a608c71cd063c3fb43183ba9f625dd8684d85b6180c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/93_0300.wav.json	1797	4530fc0829f5613e721eab2643a662f3b4b73f340843359620b48e44cd042195
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/93_0303.wav.json	1685	cef3c04405469dec6f8628f1216e9bab47d3a0d313ce817a4f2c39f8024c2ce7
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/94_0261.wav.json	1440	751e37dc73090ebd6ac55106ad7a17e464a467b0af022873a1fd1dc9c4d64084
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/94_0278.wav.json	1729	8f788173e0c76489660f66fa735b1f6e089439ca211a5f1880a293aa103e5ed5
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/95_0304.wav.json	1540	e238d14d9e3e1fb70e2e7cdfddd2dc76d003f77f9edba37e2d1245da8433713c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/95_0306.wav.json	1454	3a32bf2f4cec60048c1e54bf9afe692537aede72b06a25e0ba96d626a9e2461c
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/97_0262.wav.json	1596	76590e80bbd4c0ec4ef63bc4da7c0f85f7d3be7bfd114f82a162bd559fc7d3bd
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/97_0274.wav.json	1584	f9b709f2a75cac32538324fd045689283bc37da94d353cd77e06055f291b1f91
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/98_0271.wav.json	1292	9e30892651096d42c3b676af618630914f0af7b83859633034e25d754adaa2d2
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/99_0269.wav.json	1555	435178210d6d209ac23a0057c78141b07e95dd0908e587882732b84355c75e71
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/99_0274.wav.json	1327	771020702f790f2de5904ea586e49163b5da1e4f35989eae168c5fcd9135bf19
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/candidate.json	161113	edac6336db92b720b7ee52db65f3524fac1ead8b163fba8a7ec7fad67b5c3da5
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/metadata.json	1267542	25bd0ea210108adc3c99500d28a454e8dd72f64c97280d4e33936a8bbc7e9c20
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/selection-plan.json	76825	a8ed9688c28c8b5162aa8dd1b2ec83dd9091385eed6b6ad76d387b8029479b30
+3	Original test references and corpus provenance	final-acceptance/phase2-assets/B/summary.json	527	130154d9f1ae7cf2ffe0da9731097bf41da11d1438cc99f9989290b122d653c2
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/assets.json	3498	8a6e46b1d77186f34f371a7bb351bdc85660296300b7ebd3ade3aa3429d50e31
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/.agent_harnesses.json	9285	6b9243071c605c41a973720cb3b09dd8419eb0c4a5de23d31ccc1ef8ca665017
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--OpenMOSS-Team--MOSS-Audio-Tokenizer-Nano-ONNX/snapshots/ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae/codec_browser_onnx_meta.json	17036	3e291c883bb7d11ff2fe8e964e3e495519760358859f35c951254c7741592731
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--OpenMOSS-Team--MOSS-Audio-Tokenizer-Nano-ONNX/trees/ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae.json	1988	f11918df823ff93a61f7296c0631a8113600060692f5831fe53b6407d1f82d7a
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--pnnbao-ump--VieNeu-TTS-v3-Turbo/snapshots/61b85e3d937fbbacb387714180e8182823512523/config.json	1553	eee8e032cb936a60312f594a8156c086173a9c0255a545bd11a448f22a7c77ae
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--pnnbao-ump--VieNeu-TTS-v3-Turbo/snapshots/61b85e3d937fbbacb387714180e8182823512523/gguf/voices/manifest.json	3855	c11561e2b31636c1cd6d7244894342d37e03283171f9cfc4bd9fbb782debda7e
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--pnnbao-ump--VieNeu-TTS-v3-Turbo/snapshots/61b85e3d937fbbacb387714180e8182823512523/onnx_update/config.json	2152	17d89d414ee302a82db7b330bf57b4cdf8541569392119c81f552178cafcb79b
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--pnnbao-ump--VieNeu-TTS-v3-Turbo/snapshots/61b85e3d937fbbacb387714180e8182823512523/onnx_update/tokenizer.json	22320	6cc6bcbe380b8c37bd9f2514e37c5dfa3e00e122c6e3125dae5c4afe48e39158
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/checkpoints/hub/hub/models--pnnbao-ump--VieNeu-TTS-v3-Turbo/trees/61b85e3d937fbbacb387714180e8182823512523.json	14778	0563a01a90420ee444c246064930845de827452632055625c067c22e1f555d11
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-01.json	1522	b9c02ef10856ecd2d898ae9fd55fe1af1fbb83902d7e5e81cb3b0f7022138d9c
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-02.json	1546	7623bbd754960179cdc3c7737be920c8aabdf1e3a8077cf43cfb1c4a10a12d92
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-03.json	1505	54af86dd54e75eada208b61d0bbcbe3f946fbe83096a4eb2ec1147284df1f483
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-04.json	1534	e3d9798104164762cb90556a3c516eac453932ee97c69716432a9cfaf6254ee7
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-05.json	1545	61ea47c47e0cd60ae8fe4c5fc6985adecb8d1fe09ec516295c2562a77da0f0c8
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-06.json	1555	756092351128c149dc222fa28d3c8099133fc2c596ccffc74bfa2f0e1d764513
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-07.json	1525	b2d011bc79b9f27c69b82f5c93a3f1b58324c906242ba60d9168cadd39167bef
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-08.json	1549	dc90d50c5f2212a7e661eead7332cf91005e02165c32d5d5f0cf12ce6ce39c90
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-09.json	1517	6d59ee07b33b7fbed3c1c93b12e5eeff6962d13d309a9b81fb1f2ba227fd220c
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-10.json	1546	d3970af31f37099011818c958248d0f3b4913b2d8e09e9798eaaf550e2f2023e
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-11.json	1517	839956b37fa33b390d60c4ba730967e3619555313c278fcd94a6a2220e443764
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-12.json	1526	2081f51190017a6fa29f4deed116732c804c28fba9e864bb9df3d5c40ba7c64e
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-13.json	1520	c86deb18ef503f69578549043f04677749fed3d832f6e6f7da58dd7fbf7711d2
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-14.json	1543	a540264088c34f895d9efc3de74fed294388e99ce9a1c1b36128e62e1d180904
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-15.json	1531	e83da544f9fa02a493c465533813d9b71ede5f7230d9facd205636ed0436c7d0
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-16.json	1561	cca9e73bb8d57a80e469ddc0122c652c1f753a3157e62de100c149496f8cc443
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-17.json	1508	2294be94418c0105019c43f93b4e2b8eb5149e92bda17532aae182321cee797b
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-18.json	1517	705d0ca1c6de8b81d128e3b00a1a915364dbd1ff6fea5e78e775f1f19ef6fd85
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-19.json	1516	e8d7b30b4d2b03ff095f867509d1ba57bd50dd1815c0a75891cee646caddf927
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-20.json	1541	350178eaa121fbb7d39b1b6b922bc86f7b18e57752c98dba1f429133f5c2b3b4
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-21.json	1359	8bf6717ec4fd48453bd37ea04d5f82b656f7549ca7be9e74d09dc1d74b800add
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-22.json	1374	bb193bdf1f218c29cf1d912a81e96d44e4fa313c691c29b5c4db2864f9a51753
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-23.json	1389	0a22449ecb2907e75a5d1d25c085429f3329dbee42b43500f472d54ff72881b1
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-24.json	1380	a487152701e05aeea1cd6a806c8174ac6f9d0acc1af0b768e4e2d6db0cb4dd74
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-25.json	1358	22bf466ae03b87aa867dedec6fc700571d4e6d03f18cdfdb1af143366bacb362
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-26.json	1367	5f100514b38d5ab5fafaef9573d0443091260e396a6e060b8e1442d7ad99a4f2
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-27.json	1364	0a056a3db463e7b4273e2d19a0ebc252d358f03d603caa94c3d3202c5c0d17f0
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-28.json	1376	68245f6a5ecbac48d4ee7943765b8d6241c3762c5125bbe40580fa7c2c1e7e2d
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-29.json	1371	9d0caa57feb6b4369932235c713e955ddc571cbaf9bc09b01e007064f62e4101
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-30.json	1363	bfc913ceeaf86daf0cee2badecbf6bb5c781afcf71b9da9c897e7582d8110103
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-31.json	1185	c21aa5f1c10e95880ae2dc62698a25996cf45e2b07e046a2ec46451181f0d650
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-32.json	1179	6bb07966f4b6aa34f5934300f4d55ce98565edc611c5752ec2dca217cc284c3f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-33.json	1174	e443f224fd687f0b4a49bcfc10cd5aec385199e966c67ce9715a00c597ab4756
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-34.json	1198	86c0f5d6ccec2dd41b742237bcd2ca76574c415e764976fab4e4804a764bcdbf
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-35.json	1179	b2d5d22d2ec2cfe05c939ff992f4b7f2bbebb328923f8ce852e5ee40d4f87785
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-36.json	1165	a81a811ad1e341dcf964196e966d43d861c1ba8805ad53a465c8b3a157a69f2f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-37.json	1164	ab52d527a2d5fe7005d276031cd11b749aa5992686ac3e8800a18f2c43cad880
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-38.json	1179	ccd92a7242acd1078f83fd7ea595684326520ba7d1880ee238523034ad295fbb
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-39.json	1140	64770fcd4dbe23b742a4991ed75e0d5d2dc2fa66ea892eee95a6441c308a4483
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-40.json	1142	2b53fdcef5f063f18d8753da77ac4188e1f2a847161afc187d385475c98d898a
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-41.json	1166	75c73036cde3c21115df20741312aea8941f4c3fca18d5130c575c20af52023f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-42.json	1154	c79397c20a20b7b9c21bbd1ae397e556f14543b1c3c99fe1b070ee49d076b0ca
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-43.json	1154	4b243a47a3f2206d67b63fe2cc66e71076ecdcc92d0562da6ce42429e0e6ab38
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-44.json	1151	da9b7c7a20297a04f0f5c343f046b398e33f1e438f8bb041bd1f46eb2fb7f0d1
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-45.json	1587	0197ea78fb50c75511dd77077625c091b99a7b4cb332cdb4f78f610025ac2b37
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-46.json	1619	5d4e1600e8df09f925a5a8cfe2245ee9e7c8376794281d4b048cdf9540e901cf
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-47.json	1594	24094048c5b85dc9a67a1a2f5a5fdbe05b4e8d14c01d03680c41ab84ccbbb77e
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-48.json	1594	ead4b398fee7e15aa8d11c3f64211b3b9507ac75afe5df18221f4531c7a31305
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-49.json	1620	476026c9974b95c032a76238c975c5b4c625b65f1dd8856b0c998739deb97849
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-clean/syn-50.json	1592	1ecf9656061d772cd1520b7e7b24212a7b643e49ee0df83cc795d5a9557b8071
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/source-reuse.json	328	fa8ea9c2a539bbc0aa294892fa6a1ee1c642b28c01e7b864d97032f7365e4b7e
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-01.json	3062	74e8b3e8f65c198ab74c9df1f6fbf6b336e62b5ebb4a40086390c342b1e4463f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-02.json	3085	9f22f7dc6dee59d87dc0975a841dc63cee823515cc1cf1bbb1400f1142a33cb9
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-03.json	3048	2273127107c709735873fddc6a5a7a41e4f5ab8fcd4f41a7842cb8f4c13e7e64
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-04.json	2979	64bd2fe387ee0697d312a8261d78f59b5305ee66348c04c2eba54a5297de2a63
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-05.json	3083	e646f1ad791e16a076bbc91b8b397ba26f2d5be96dac29856b51691faff69ab2
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-06.json	3097	9118bb471124110b66ff069390db32b0b029473c61deb3e321bb14646834bb79
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-07.json	3064	1af17df99f71f5763460e370b3636318bc1deaa4bb7725578f98f7b89d8bd232
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-08.json	3079	67cd8b53f97a505ec787b876cffbcf59015a8c629b6d8d00b7c35bdc8ea960a1
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-09.json	3081	9b7e3cb85ae1c028e6f131391efb5e099fec5474dc1f58ed97c886d64530ae1f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-10.json	3079	c93e3e18b078d6d8020d3a77cef98401a9f6d16e82bbb792e75eed1076c6cc25
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-11.json	3060	b39cdb6b5d75ed2af576aa843063d98161bf4076de5a7b84f70359a514669d18
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-12.json	3035	78dbe9f291a6eedd82bb033427f0e1a78ba754196e3f7a4a632153607f6df49b
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-13.json	3063	812fa4e0a05b47522bcf47743b3a1a701001681d99faebb24808c4a35833e713
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-14.json	3093	e16f633e77b65d64758a7ae46be97aa3c08fa9ff37f565a24ec9e872e7673e1b
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-15.json	3069	120f3c9107d1a49d2eb9ecb3717e0181cd272a2d229094959917af52cc462495
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-16.json	3005	db472ce3ae2020403f88345970b79508a311cd758817d30c60c754d17f5aa915
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-17.json	3049	7b134567f5575d7d671bd5b3f223f7c1bdb8a2b3681b75d8f65f5721a84db323
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-18.json	3052	5884effa4b401ee14c398bc58bd3811cd0415b44a4d2b21e004b31503504377d
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-19.json	3061	0195dccb65e12f4aacdfaac31cb9608e97ef10f7b6e8412c545ddbd571c482f7
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-20.json	3092	e111f5e63d356c2c5c015fa6d9f136b321a727b783b8f19f174f8dd79a5c815c
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-21.json	2893	f66c60b436922c7bfc0dc88b8d36056d5f05267c4514c188c1eb963b3887da9c
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-22.json	2913	eb340d9e6e6e9c53c643fc7e51d64468b11c46b202d6d2294ce774385050390d
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-23.json	2831	0f5c06be97e1352a3bc6187e22a83f463d8bb72947686892b73dca947737bdec
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-24.json	2908	5ebaf8853a62a90357e54f9933544845814e9b24e988c282ab8039da3f3ff4a0
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-25.json	2851	be8dbb80472ede7e2ba1bd3608396d68a512c1ef7a00077ab00a3febe9e10e99
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-26.json	2909	362890770ffb9e30b859a660117a8380ab0794e43803d181046d2bb9be06b777
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-27.json	2904	d48370430cd0f1ecd9394d2cfea74716c2d658b52e2636df0afd17331000062e
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-28.json	2928	d7e426d9e496c31aa8f22c42a53bfc60185e29cb05e9d91f6c5c76fa724349fb
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-29.json	2905	4be486558812f69037b4e16de7a5a74527f5ef01c13938958a5588cf4ff7095d
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-30.json	2900	7db434bee8c2846a9e9443c895db149b26bde30a06b272d0e2c04a8f4b75665f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-31.json	2735	67b1e0bdacbe3ac91f97d19a6ec0c010b4fda72ea81ac1d0e509d651ecba50b0
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-32.json	2718	c9777084b777372c4b4506b63ebfbcb70fabe44918b926fc607e4401496191cc
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-33.json	2618	4c52f74b822beb2d5767283e7c4da4a5f7bd5b11a16fe56d70bf1c5fda3c2f8f
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-34.json	2739	cc1ba4a958cffde1351fa349e6a591bb96d921c4e7ecc94089b64df0dac77f4c
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-35.json	2724	8bf53dd228d7f73cf0b6ba4ca8c54dd45b463bdc2469deb6224a5fd9000ca561
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-36.json	2658	ad8b09c53fba3dccb8e2e58ef2fb75cafb29b52466531b8258e0751853ef7f25
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-37.json	2707	88b7da9ab244ad23e142bffa12f16995078541ac29c1d46851b7cf5a7a3bee62
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-38.json	2718	4bbc4231c3b70033c8881d4492217e8d1d858f993beef9ef70476cca69511238
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-39.json	2681	a887d90a132800ddccda1342fb9d731d5e8126356e2fbe233997c5806dd5a954
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-40.json	2675	1f25c505494643d7436f62120796cea36ac4c481565f81546bbbced8cc802da2
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-41.json	2715	0f7cd93442bba40b73ebb5eb8462fe7a3c37b0cd705dd40d2eae760b975f33f1
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-42.json	2708	2f63fa948f44d81e9de01337b81654a30f32d1ba9f30b25a470064a7b417a044
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-43.json	2691	460423e9614163e747a71e000e10f2f11f5145ed7378c667babf04bab21cdc7c
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-44.json	2685	a826a9388b965d82e98e84d4bdb9ed62c1a9e4c0c03ab11a027205eb3eb19c7d
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-45.json	3126	73539c7f3d87b044211d562925db515f3cf10cfb1fb409e1510c7229d295d7d6
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-46.json	3064	475c795acb83f7cb4c540e873f43999fed8428df5f23e3017154f2ed6a4299a6
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-47.json	3134	075585c82caea7fa83cc52b7274c976c89896992b162a54bc6cd8cb6deb543e9
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-48.json	3144	e01dd7041cfa2500f1fb9e4fb341cc142e0ea26db86b5b9fb9e5fee3556b21e0
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-49.json	3165	c7a8c2f661cdf000c42a7e3c547b1b430010a72d2ae9caeeafc5c38712d54254
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-noisy/syn-50.json	3130	5a7998806ba5e8320679212a52479a03147cfb1e60bbc285281f05126ef5e987
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke/smoke-address.json	889	46cca1edd618fd1491b965237e7bb00d64879aa419964901de68cd8dab5110aa
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke/smoke-long.json	974	e07c9bc19dc7376c27536a787f753349044f8ccd6dde83e27bf655c6a9fe25f9
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke/smoke-noisy.json	883	8a54fd4ca4d8d521e4f8e3d6ba92532e3243be0738a12dece6051aebe7292ec2
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke/smoke-pause.json	998	3448f3185d8a9b0f27308ea59b6708e09ab8c34538675eca7ecda647eed6d503
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke/smoke-short.json	845	f4f6bd35fcd088da8a7432d1acc357d7bd9388d1ea49e90841ac7089e7a31f92
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke-noisy/smoke-noisy.json	2505	60fe7cc9a85bbf329a141f3907eb514ebd4c6b6723f2a7ede9daea23fb3a7273
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/draft-smoke-noisy/source-reuse.json	30	854e5a7122e5315d8c57f0d91988ad175d9cfaa6a9a1e7ed5dd18b83d33e4e73
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/noise-sources/provenance.json	6305	08ebb7974d0451195c59910abae78179306065c2a9f5d21d64b9990aae0a5532
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/preset-evidence.json	834	7c770d7ce413132bbc5aa69768a6920406ba08548ab0063e314c92d163ac44ec
+3	TTS prompts/presets, augmentation settings and per-clip sidecars	final-acceptance/phase2-assets/C/prompt-candidate.json	39251	313ecb4daeb5b718da53e4b01660633326413817cd9d21d1f467b1dcfa3b86b7
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/candidate-index.json	669536	4225143cef0b30891c95117532e6e74317bfa1d0fe47d671135c86d70862ff7f
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/candidate-overlap-audit.json	788	59b58f8a4e961cbe5749f5c5a9f79c1e6fd08b3ff90c65cbbb3159878e1b448a
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/final-validator-evidence.json	214	76d5dae295a477003a3c2c43abb6d96593b0d3c76c2b614b96d685d36eb1d018
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/freeze-candidate.json	439716	8be101020cb4a10f9cab0753a5eb11c353c42f9c7644b5735f8ae996bde02ca0
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/listening/83c2e5e5aa2d7e7d/index.json	305	96754c38585ed8ade042591754f395d8098d5a8193435704301859be689a8b12
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/listening/b38f1983ae19d53f/index.json	284	f680c446675936ea57b4932e1f89ef4cd701a5f284b074fad0e5b0b4d2f1f1e4
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/listening/ef002b7164268921/index.json	305	c26a405149423b8e5468d1126667524074d9d274fde1f328daac0594feaef763
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/listening/smoke-376bc38794d524d2/index.json	240	94cb270193108007748843398d06e1a92878ae0781b207a362a32ce80c7a60c4
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/local-listening-queue.json	398451	7c4bf8a7d95fc5d52d505cf0e7101853867ee88351bfd8bfff1d8d4866b0eeb8
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/preflight-acoustic-01.json	268624	721c9d6f548d1a42d72b8598993c309c4ef0e87012034c5303a4bf7583a6f6a3
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/preflight-cost.json	345668	941a9f8257f41d454428bd21a6a1c9f55434f7486846e64d752193e9e3527895
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/preflight-precision.json	12035	ee825e2d19301ff9bc61f1edb93bd13414e12c305e011fb969a2fdf67683963b
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/run-plan-offset-repair.json	1020122	3eb34edd1ef6ed5a47bd666fbfc41ea2c0f8c423eb8f7ce2c0bef924e315738f
+3	Frozen plan, candidate, acoustic QC, labels and quotes	final-acceptance/phase2-assets/run-plan-preflight-01.json	1020122	cd1c00d85bb5419fd8d570561f52dde268c6417c1820ec13d324e0df172d3bf5
+3	Smoke/fixture and methodology evidence	final-acceptance/phase2-cost-consent.json	574	1922e2f17bf7bff59a572499af1efee71d97a879a459f33083fd75798edd1a00
+3	Specification, changes, final scope, handoff and final result	final-acceptance/phase2-listening-guide.vi.md	2677	429b0ea01c9dca3c7cb4a3531f198bc668c764805be322426e605e0a0535a1f2
+3	Smoke/fixture and methodology evidence	final-acceptance/phase2-local-smoke.json	22956	64dfa8ccd6e8c774b0977555c3b4eb4886f353539612edda0b1b387ba6ba9e60
+3	Smoke/fixture and methodology evidence	final-acceptance/phase2-loopback-evidence.json	25095	af48d82ba3864b3ff6b649d8283b4a9bbec0cb3ece2c3f673b76d9897e7c28dc
+3	Smoke/fixture and methodology evidence	final-acceptance/phase2-off-panel-speech-smoke.json	119486	eb22c803c57c9138e5fb8778e196cd409725781fc66d0a0f2a3138abe841a30f
+3	Specification, changes, final scope, handoff and final result	final-acceptance/phase2-preflight-closure.md	12297	c5675f99c680432e7441e852621b69133dd4755804660d6133d8ac0ab902db67
+3	Specification, changes, final scope, handoff and final result	final-acceptance/phase2-rights.md	5560	9bf5e9ffd1fabf18fdd442bc53d17cc309eed3be0c3c9eed7ffcd340cf12bbf1
+3	Smoke/fixture and methodology evidence	final-acceptance/phase2-test-evidence.txt	6144	16448cc5f185bcc0fd9499b914c785647384659e494eea59bbbe701c3544d503
+3	Runner, score, provenance and validation code	final-acceptance/phase2_acoustic_preflight.py	4477	73bf400a2cb8acec87c1463ddb1aac1ee8c15911028be26b015161300b007234
+3	Runner, score, provenance and validation code	final-acceptance/phase2_analysis.py	20477	745465badc74461a15c6b12bf4d20f7b30b61dfbf2c08d01944aaaf10c345a02
+3	Runner, score, provenance and validation code	final-acceptance/phase2_authorization.py	14981	c7d86b6cc5be3f081fe854567449a4a00e0369498d7c8e8e8a91748d0064c4a5
+3	Runner, score, provenance and validation code	final-acceptance/phase2_candidate.py	14690	c3fc5a3bab54116ef658814bdfcad5818d116191af723dd0616140e6362a6c5f
+3	Runner, score, provenance and validation code	final-acceptance/phase2_chirp_live.py	5405	e70ed2c081922731a63473f3fc5de4e88955188c1ece24600ed300d538c44ecc
+3	Runner, score, provenance and validation code	final-acceptance/phase2_continuation.py	16712	3bd5661e90f2e63fe3ac7f096da04ffbea87d464e0898ec4622b788bc55791e3
+3	Runner, score, provenance and validation code	final-acceptance/phase2_continuation_score.py	4949	d2adcd3bf70d8a3a838c778f355a6ff2bfbdb2cd84e91e406e6dcbadbe4f0310
+3	Runner, score, provenance and validation code	final-acceptance/phase2_corpus_c.py	10324	2c78e83448b7776edeb0fc9c8f21467139576c1d21ca911d7354dae4ea487b13
+3	Runner, score, provenance and validation code	final-acceptance/phase2_execution_figures.py	13680	a12269b082a8379c4e926782af1afe225fe05ef97aa32692218fce50a7fa70d0
+3	Runner, score, provenance and validation code	final-acceptance/phase2_execution_triage.py	2166	4598a9aba1a0208a5cab32385ab0865e1265123d49b0195cc76f2613ab4e04da
+3	Runner, score, provenance and validation code	final-acceptance/phase2_giga.py	6949	442fa28c87272c089e31718de4c7c0e0cb6a2799f233ffa42b230173f7ebbb11
+3	Runner, score, provenance and validation code	final-acceptance/phase2_grpc_fixture.py	6842	64ca2dec082724ca499a3dd10c3d6a41f2d4e407e172ad9a7e751dcb896e9908
+3	Runner, score, provenance and validation code	final-acceptance/phase2_identity.py	2731	f67cb9aefa1e1fe8f14f688047b757ca11f297906e1c4c5cb6571e8df8187438
+3	Runner, score, provenance and validation code	final-acceptance/phase2_launch.py	23793	0fdc1bab3a7e93c69caa8ed55f3e884e539af02975c0040ff1c3c22b8bfd322d
+3	Runner, score, provenance and validation code	final-acceptance/phase2_ledger.py	18663	59576a232686f3426c415221bbf18d8bda7f52fc814f26699630b00437cdce1b
+3	Runner, score, provenance and validation code	final-acceptance/phase2_listening.py	4020	0a65f1a2321209468b4f486995ea1437d2cd47cdf2fbfade90c3b516affd4358
+3	Runner, score, provenance and validation code	final-acceptance/phase2_metrics.py	14096	9803ec6fb2c8b955440b2c7df8f57c181e09368502bbabfd79e796a3371fa859
+3	Runner, score, provenance and validation code	final-acceptance/phase2_noise.py	10762	e3f80fc8fb7303812d2344032cb572883fae77324d35b629ef668fe16521c3e8
+3	Runner, score, provenance and validation code	final-acceptance/phase2_overlap.py	2258	3f6471502836f155d8806ede7e39f38c008a603f1527661ff7e9c77b2f0f4fe8
+3	Runner, score, provenance and validation code	final-acceptance/phase2_owner_real_speech.py	6942	4198e66cd4ced88a68e0951d46b0e849da1b497ab6344738da06475f83cbdc8c
+3	Runner, score, provenance and validation code	final-acceptance/phase2_owner_real_speech_score.py	7256	8cbcbebb90e72c1ae1b972539069ae1337256ac9f16c4b20628c4b45f1750b49
+3	Runner, score, provenance and validation code	final-acceptance/phase2_owner_report.py	13736	f6094e89220160bbdbb6aa436a8048b414849b9b06c370a5e1d5adc833274718
+3	Runner, score, provenance and validation code	final-acceptance/phase2_owner_results.py	16314	3cafb8610ec71600ac9fee5fb20011b8b828fe62408c785f2e8467220d31ab4d
+3	Runner, score, provenance and validation code	final-acceptance/phase2_owner_run.py	9043	55b39852a7decbc2dd86a423fa60d2f9f292314664197bf9c6a24fffc51f87ed
+3	Runner, score, provenance and validation code	final-acceptance/phase2_runner.py	20292	a9c5c68d905e2e1f944bbe7cc81f7db45f2a0eb3be6a4663dce6d12f3a891552
+3	Runner, score, provenance and validation code	final-acceptance/phase2_score.py	18895	5e5b54ec8d5f170eed49217ada1aa3d13ac13868a6412176d8176e4d53fe738a
+3	Runner, score, provenance and validation code	final-acceptance/phase2_speech_smoke.py	3594	20ce7a7150e231c69763da8e7b1338b0c11649c90285284c61cb550b7363e619
+3	Runner, score, provenance and validation code	final-acceptance/phase2_tts_assets.py	1352	79b1129d54778842c94836e663afe60e76613664bdd5e84658b102bbeae2ca3c
+3	Runner, score, provenance and validation code	final-acceptance/phase2_validate.py	6630	a394e1b2badeec6d667e433dc3d76589aa94ff600f6774ff2b87b5d374efeea2
+3	Runner, score, provenance and validation code	final-acceptance/phase2_vimd.py	10134	ad9438715636421f1aeb0b6346b5033b0468681ded5fc31d9bc68b1fba696661
+3	Runner, score, provenance and validation code	final-acceptance/phase2_vimd_viewer.py	2958	539b8d477963eccd86e471dad8456f20566899fbb1c6c1d04ff0727c7c8438e5
+3	Specification, changes, final scope, handoff and final result	final-acceptance/PLAN.md	24581	9ba9278ceb39c632a92b1570aaea7226945a0e4ee582bfd11ad93074bff1d9d4
+3	Specification, changes, final scope, handoff and final result	final-acceptance/R12-03-CONTINUATION.md	2779	39d09ad2cb8841212c5e657a73270a1bf6804e7f4216f9b6f5286ddbc6503fd8
+3	Specification, changes, final scope, handoff and final result	final-acceptance/R12-CONTINUATION-FOLLOWUP.md	5052	68317525cabeeb6b67215f6135a42457b06ed2fc0c6a2a51d45ea177ecebad87
+3	Specification, changes, final scope, handoff and final result	final-acceptance/REPORT-FINAL.vi.md	10160	b803c96453dcf7f9a1e28542bad60ecce944c7b5bb5a19df31d7e82e98d37ea6
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-01.md	5533	069669a71b6d474bac5624f04fd7ab1d9e3b3487f4d2f4d04da70aa3c2079383
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-03.md	8370	0ef6b5ae106b2e0452f3e4078ad734e024375907ab17f5e1a61255b7262de97d
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-04.md	9447	4956cd66a67a84575e94a59dc4af8f7b8727aae8a9e87a0825ccd2962ebf5e3b
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-05.md	8592	aaa7a1d2f6808f46efc179a1e9c3f27274160a6f0fe8015d726aab2d4aa18b82
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-06.md	6519	78325f1b406ee06b93bbcb07d2da2903217532ce6e4e0d322fc822ad686f0887
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-07.md	6084	68077a1b1c931e075a56a3fb22ba22dbecee9e10733fa5c785a6b3b4dbc73d2c
+3	Independent reviews and finding resolutions	final-acceptance/response-to-review-08.md	6615	cfacc7671819337fb9134dc26f0bceed0c949664f29dbd40fbf553ba0c63768e
+3	Independent reviews and finding resolutions	final-acceptance/review-00-preread.md	24357	488d2407ecf6058454543bfe9de829a0bc7b12f6c48510869d2563eddb05302f
+3	Independent reviews and finding resolutions	final-acceptance/review-01-spec.md	20289	cea9bd6832f4d077a7a08bbaa63794949c2a0f5040e5bb0e30275209bdbb00d6
+3	Independent reviews and finding resolutions	final-acceptance/review-02-spec.md	14746	23a8f5f8fa16331e5563596f2f70e9469bec1314f9a8fc7efda36053d574b12a
+3	Independent reviews and finding resolutions	final-acceptance/review-03-offline-partial.md	18146	8473b8c2b45c75e02dc6f5f4c14a994bb53d22876d14d95d534502907393efe0
+3	Independent reviews and finding resolutions	final-acceptance/review-04-offline.md	17569	632d4b3e8293509c65fffe1d966defa2efaa06ba68b91fe2f03b4b8fe429ecf2
+3	Independent reviews and finding resolutions	final-acceptance/review-05-offline.md	11012	0c2dc636907fe59281dcebbdc2ccbbd94049f5fb0e3e145fb7e89c635880710f
+3	Independent reviews and finding resolutions	final-acceptance/review-06-offline.md	7824	bbbc656fea24da88d9b1ba907db0d596b700754bfbc1c22dffcd90389dfe8b48
+3	Independent reviews and finding resolutions	final-acceptance/review-07-offline.md	7292	98120fc5c69fca4e2f90cad66fc2465882b486b4a33c26236582ebfe0d44625b
+3	Independent reviews and finding resolutions	final-acceptance/review-08-offline.md	8202	cff38219d2a96d7d01f9146a21fc8b7da779a32540af250eec972cc68786c725
+3	Independent reviews and finding resolutions	final-acceptance/review-09-offline.md	6916	7e5776585134f2f67625bca66d022050f2ded622ccff388e7ecdb3e9ec13ea82
+3	Independent reviews and finding resolutions	final-acceptance/review-10-preflight-evidence.md	14462	d0c1191dbb2de0ab10f9feafe60d4b319e4c3530fdeb42bd3482bf510af928e3
+3	Independent reviews and finding resolutions	final-acceptance/review-11-amendment.md	10107	b6b2147179d9a4a506c0e08be21d3df746f31ad292e3b2aedfdbab9d2fbafd9b
+3	Independent reviews and finding resolutions	final-acceptance/review-12-final-preflight.md	12362	f38b38b1ec4e031a156b71fbbc6f48a1ee6afda1e09492f1b8f0d9a768f261cd
+3	Independent reviews and finding resolutions	final-acceptance/review-12-r12-03-closure.md	2238	14d1ea6921239fd147fe6e1c9958a252c5809bcbbd423c961cb26c4062a63e95
+3	Independent reviews and finding resolutions	final-acceptance/REVIEW-LEDGER.md	32678	068813b5b1d81a797fcb6ec9a590b8e231e3933acfb7c705fd17d1c0ab559f26
+3	Specification, changes, final scope, handoff and final result	final-acceptance/SPEC.md	38262	340ef753690d9780be4bd90d631cb7086b87194e81956a277303af9ecfa89f3d
+3	Runner, score, provenance and validation code	final-acceptance/test_amendment01.py	15256	8b1ebb01cc703b422617710dd4251d3f1ce826a3e9406517fa38d50156b5d187
+3	Runner, score, provenance and validation code	final-acceptance/test_phase2.py	67855	9a3675cb329e8cb52968a4c9d68a8eca912e3ed02dbe35dd34234cd98adbf73a
+3	Runner, score, provenance and validation code	final-acceptance/test_phase2_continuation.py	10460	f90e22bac0a2a8546ef7dd172f71643d726b9b4aeff85cc7c0c511345bed97d9
+3	Runner, score, provenance and validation code	final-acceptance/test_phase2_continuation_score.py	6581	62ec5bfab5acef6694db8b71f97c3bd64694aec7a0c0916b1f77a016642c3972
+2	FP32 and truncation methods, report and scripts	followup-fp32/audit_chirp.py	5562	ca01121fcb31eead2da25f5431fa6957a96938eca2e2aa424cd419cf8c1f2a65
+2	FP32 and truncation methods, report and scripts	followup-fp32/CHIRP-AUDIT.vi.md	4674	0902a78913dc6c4b3255a3247855f15e9650ec8e6a32eef9bfeb142065e4ed9a
+2	FP32 raw results, timing audit and statistical outputs	followup-fp32/chirp-truncation.csv	1911	d98314bdf9a68c07f5d502488bed3e1895774c57249bca48b8d38ee7e53c2fdc
+2	FP32 and truncation methods, report and scripts	followup-fp32/compare.py	5214	277778a586a387a342c1b65db582545d2880d7653bbb421d3146d8df8b265795
+2	FP32 raw results, timing audit and statistical outputs	followup-fp32/comparison.json	2844	1996cec7dafb891e491deec24768e33cf00cea0e55226589c20941ad1ea249bc
+2	FP32 raw results, timing audit and statistical outputs	followup-fp32/evidence-fp32.jsonl	144859	5b8509f16f7646c27b92e74557d8b166e9497c90eb26b0bd7b20dd7aa2c0bff8
+2	FP32 raw results, timing audit and statistical outputs	followup-fp32/invalid-setup-attempt.jsonl	5785	8328aa822971a317cb4935be33e39abdedbbedf641e22a7fba63a24bdb5be44a
+2–3	Official FP32 model blob; reused in phase 3	followup-fp32/model/decoder.onnx	13651997	87bd71bc46a58cc9770271b1b85821410a19a95a10d6f48dae68b8d73e9175d9
+2–3	Official FP32 model blob; reused in phase 3	followup-fp32/model/encoder.onnx	261022873	7060b12ba781e34d4a8a6b9e46d7d8b77b43bad8bde8897d7eda0b8290223cea
+2–3	Official FP32 model blob; reused in phase 3	followup-fp32/model/joiner.onnx	12607956	d919ebf78fbb9dc333dd409e815d1ee56eedb5df5f86d4130967e53271dfa294
+2–3	Official FP32 model blob; reused in phase 3	followup-fp32/model/tokens.txt	77730	ddcb57e85bea2adaf7ffddaf3398ac3046eff16a44ca5b5f3d291f1558638e80
+2	FP32 raw results, timing audit and statistical outputs	followup-fp32/model-hashes.json	792	ef9987c8fe4d6a775f9760e1ed2a3bacd1698167948ceb96e4967cf4be37b843
+2	FP32 raw results, timing audit and statistical outputs	followup-fp32/paired-three.csv	87975	3f4335f9b6ceea2f19494a7f73416a6fe436285f671f2580f5f63b0a1c366b14
+2	FP32 and truncation methods, report and scripts	followup-fp32/REPORT.vi.md	5545	a247e0f43991e4cbe105aa2ef068c021729d5eac1ec90701191c9027045ac2f3
+2	FP32 and truncation methods, report and scripts	followup-fp32/run_fp32.py	2810	b5297923b7483c739316ea4fe4c219c06d0283d8adb3dc89ea5675275cca08ad
+1–2	Frozen 100-clip manifest, initial raw and aggregates	manifest.json	59899	60bdba6a298dec2dd9300b4f3f206af546cb470f1e649d6c105988fb50dd6774
+1	Specification and initial report	METHOD.md	3564	655671cd970bc30b4350ae03cc26d6bf84dd1332176760b284be1f7c2d09a974
+1–2	Frozen 100-clip manifest, initial raw and aggregates	metrics.json	783	a2e7f64cf8499e3b72455cb34720aae6c0062ac78ce19cecf4f07ab766e9b243
+1	Official INT8 model blob	model/decoder.int8.onnx	12869829	0fd78fc6dc39f1df63431e25c4f0ac2bdedce816e6ea5de6009f369be399221a
+1	Official INT8 model blob	model/encoder.int8.onnx	71186627	7fdfba7c964ee4d0c2acbe9bc83c0aafdcb7632ad7df41f51f0810b21b26c746
+1	Official INT8 model blob	model/joiner.int8.onnx	3202453	5ab3c31a61a5d12f2820f2b966a25cc90a1189e150992beaed2b89a09c7b99c5
+1	Official INT8 model blob	model/tokens.txt	77730	ddcb57e85bea2adaf7ffddaf3398ac3046eff16a44ca5b5f3d291f1558638e80
+1–2	Frozen 100-clip manifest, initial raw and aggregates	paired.csv	64928	27dc0348f28255670a322ad33a75cae72e94cdaa7193cc3b4622a9a9ab1c4c49
+1	Specification and initial report	REPORT.vi.md	5297	e2b3f8a30a9a43cfe12cbc0a607c35d6bf092bd70811dd85c5a076be39fd4613
+1–2	Runner, pinned dependencies and scorer	requirements.txt	536	a29beef39b3bc794e063f90b215803fdfd7e668531b15294b507bfd7845119de
+1–2	Runner, pinned dependencies and scorer	upstream/metrics.py	3675	d142e2e885468c9b4c4abfc89d1ce8538d22d95c33143d9a7c617a96c0753e87
+1–2	Runner, pinned dependencies and scorer	upstream/text.py	2180	d3474c3fd3d15ec79b8be4ca8caaf8d01fec92bba9959d5b1db039a37095bdcc
+1–2	Runner, pinned dependencies and scorer	upstream/vnasr/metrics.py	3675	d142e2e885468c9b4c4abfc89d1ce8538d22d95c33143d9a7c617a96c0753e87
+1–2	Runner, pinned dependencies and scorer	upstream/vnasr/numbers.py	9837	daf4a409731ee5310ebe91134bf57218d4d7276b4d9e3f240de80bcef498ca5f
+1–2	Runner, pinned dependencies and scorer	upstream/vnasr/text.py	2180	d3474c3fd3d15ec79b8be4ca8caaf8d01fec92bba9959d5b1db039a37095bdcc
+1–2	Runner, pinned dependencies and scorer	upstream-sha256.txt	646	3834e72dbbefbe4a504707b3091947f464c4aacf3580ed996f62039dcb5cc514

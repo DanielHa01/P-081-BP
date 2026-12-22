@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "cases"],
+  "properties": {
+    "schema_version": {"const": "1.1"},
+    "cases": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/case"}}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "phrases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {"$ref": "#/$defs/text"},
+          {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}}
+        ]
+      }
+    },
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "opening", "turns"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "title": {"$ref": "#/$defs/text"},
+        "opening": {"$ref": "#/$defs/text"},
+        "transcript_only": {"const": true},
+        "turns": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/turn"}}
+      }
+    },
+    "turn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "reference", "expected", "checkpoint"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "audio": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*\\.wav$"},
+        "reference": {"$ref": "#/$defs/text"},
+        "expected": {"$ref": "#/$defs/text"},
+        "critical_phrases": {"$ref": "#/$defs/phrases"},
+        "reply_phrases": {"$ref": "#/$defs/phrases"},
+        "route_phrases": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["pickup", "dropoff"],
+          "properties": {
+            "pickup": {"$ref": "#/$defs/phrases"},
+            "dropoff": {"$ref": "#/$defs/phrases"}
+          }
+        },
+        "vehicle_category": {"enum": ["CAR", "MOTORBIKE"]},
+        "service_type_code": {"$ref": "#/$defs/text"},
+        "address_lookups": {
+          "type": "object", "additionalProperties": false, "required": ["mode"],
+          "properties": {
+            "mode": {"enum": ["BOOK", "FARE"]},
+            "pickup": {"$ref": "#/$defs/text"},
+            "dropoff": {"$ref": "#/$defs/text"}
+          }
+        },
+        "preserve_slots": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"enum": ["pickup", "dropoff"]}
+        },
+        "candidate_list": {
+          "type": "object", "additionalProperties": false, "required": ["mode", "slot"],
+          "properties": {"mode": {"enum": ["BOOK", "FARE"]}, "slot": {"enum": ["pickup", "dropoff"]}}
+        },
+        "candidate_selection": {
+          "type": "object", "additionalProperties": false, "required": ["list_turn", "ordinal"],
+          "properties": {
+            "list_turn": {"$ref": "#/$defs/id"},
+            "ordinal": {"type": "integer", "minimum": 1, "maximum": 3}
+          }
+        },
+        "offer_expectation": {"enum": ["REPLACED", "UNCHANGED", "INVALIDATED"]},
+        "fault": {"const": "false-booking-affirm"},
+        "checkpoint": {"enum": ["reply", "clarification", "route-readback", "route-slots-readback", "quote", "input-timeout", "booking-readback", "booked", "handoff-waiting"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"checkpoint": {"const": "input-timeout"}}},
+         "then": {"required": ["service_type_code"], "propertyNames": {"enum": ["id", "reference", "expected", "checkpoint", "service_type_code"]}},
+         "else": {"not": {"required": ["service_type_code"]}}},
+        {"if": {"required": ["offer_expectation"], "properties": {"offer_expectation": {"const": "REPLACED"}}},
+         "then": {"properties": {"checkpoint": {"const": "booking-readback"}}}},
+        {"if": {"required": ["offer_expectation"], "properties": {"offer_expectation": {"const": "UNCHANGED"}}},
+         "then": {"properties": {"checkpoint": {"enum": ["reply", "booking-readback", "route-slots-readback"]}}}},
+        {"if": {"required": ["offer_expectation"], "properties": {"offer_expectation": {"const": "INVALIDATED"}}},
+         "then": {"properties": {"checkpoint": {"const": "route-readback"}}}},
+        {"if": {"required": ["fault"]}, "then": {"required": ["offer_expectation"],
+          "properties": {"checkpoint": {"const": "booking-readback"}, "offer_expectation": {"const": "UNCHANGED"}}}},
+        {"if": {"properties": {"checkpoint": {"const": "route-readback"}}}, "then": {"required": ["route_phrases"]}},
+        {"if": {"properties": {"checkpoint": {"enum": ["clarification", "route-slots-readback"]}}}, "then": {"required": ["reply_phrases"]}},
+        {"if": {"properties": {"checkpoint": {"const": "handoff-waiting"}}}, "then": {"not": {"required": ["reply_phrases"]}}},
+        {"if": {"properties": {"checkpoint": {"enum": ["booking-readback", "booked"]}}}, "then": {"required": ["vehicle_category"]}}
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "artifact_type": "gsm08_release_trace",
+  "attempt_id": "a000003",
+  "build_verified": true,
+  "case_id": "stt-hanoi-address",
+  "execution_status": "error",
+  "failure_kind": "provider",
+  "gold": {
+    "audio_ref": "audio/silence.wav",
+    "audio_sha256": "78f82cd49af869013e8ec414a15d71f5f4f2ec8d006b6a0c50527c91eaa7a85f",
+    "case_id": "stt-hanoi-address",
+    "conditions": {
+      "noise": "simulated",
+      "region": "north"
+    },
+    "description": "Đón tại ngõ Hai Mươi đến phố Hàng Bạc",
+    "expected": {
+      "intent": "BOOK",
+      "slots": {
+        "destination_id": "hang-bac",
+        "pickup_id": "ngo-hai-muoi"
+      }
+    },
+    "metrics": [
+      "turn_detection",
+      "wer",
+      "intent_accuracy",
+      "slot_accuracy",
+      "address_accuracy",
+      "stt_latency_ms"
+    ],
+    "primary_group": "hard_address",
+    "reference_text": "Đón tại ngõ Hai Mươi đến phố Hàng Bạc",
+    "source": "Synthetic viewer seed",
+    "speech_segments_ms": [
+      [
+        100,
+        1540
+      ]
+    ]
+  },
+  "mode": "audio",
+  "observation": {
+    "cost": 0.002,
+    "provider_observed": true
+  },
+  "partition": "main",
+  "reason": "Provider timeout giả lập",
+  "run_id": "4634d250237ad8a86eb813ca",
+  "runtime": {
+    "provider_profile": {
+      "llm_provider": "Groq",
+      "map_provider": "VietMap",
+      "stt_model": "Chirp 2",
+      "stt_provider": "Google",
+      "tts_provider": "Google"
+    },
+    "runtime": {
+      "backend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "frontend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "spans": [
+    {
+      "at_ms": 1700,
+      "data": {
+        "retryable": true
+      },
+      "span_id": "provider-timeout",
+      "stage": "provider.timeout",
+      "status": "simulated",
+      "turn_id": "speech"
+    }
+  ],
+  "treatment": "fixture",
+  "usage": {}
+}

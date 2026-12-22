@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "collected_on": "2026-11-25",
+  "note": "Thông số công bố của nhà sản xuất hoặc báo chí, dùng cho dữ liệu mô phỏng. rated_range_km là quãng đường công bố theo range_standard, không phải quãng đường thực tế. null = chưa tìm thấy nguồn đáng tin.",
+  "models": [
+    {
+      "model_code": "VF_MINIO_GREEN",
+      "display_name": "VinFast Minio Green",
+      "vehicle_category": "CAR",
+      "segment": "Minicar",
+      "seats": 4,
+      "max_passengers": 3,
+      "battery_kwh": 18.64,
+      "rated_range_km": 215,
+      "range_standard": "NEDC",
+      "top_speed_kmh": null,
+      "sources": [
+        "https://www.greensm.com/vn-vi/news/vinfast-ra-mat-dong-san-pham-green-toi-uu-cho-kinh-doanh-dich-vu-van-tai",
+        "https://www.greensm.com/vn-vi/news/vinfast-nang-cap-mien-phi-dung-luong-va-cong-nghe-pin-cho-xe-minio-green"
+      ],
+      "notes": "Bản đầu ~14,7 kWh/170 km; VinFast nâng pin lên 18,5 kWh (210 km NEDC). Trang bán hàng ghi 18,64 kWh/215 km. Thông báo ra mắt 02/2025 ghi 180 km."
+    },
+    {
+      "model_code": "VF_HERIO_GREEN",
+      "display_name": "VinFast Herio Green",
+      "vehicle_category": "CAR",
+      "segment": "A-SUV (dựa trên VF 5)",
+      "seats": 5,
+      "max_passengers": 4,
+      "battery_kwh": null,
+      "rated_range_km": 326,
+      "range_standard": "NEDC",
+      "top_speed_kmh": null,
+      "sources": [
+        "https://www.greensm.com/vn-vi/news/vinfast-ra-mat-dong-san-pham-green-toi-uu-cho-kinh-doanh-dich-vu-van-tai"
+      ],
+      "notes": "Sạc nhanh 10% → 80% trong 33 phút. Chưa tìm thấy dung lượng pin công bố cho bản Green."
+    },
+    {
+      "model_code": "VF_NERIO_GREEN",
+      "display_name": "VinFast Nerio Green",
+      "vehicle_category": "CAR",
+      "segment": "C-SUV (dựa trên VF e34)",
+      "seats": 5,
+      "max_passengers": 4,
+      "battery_kwh": 41.9,
+      "rated_range_km": 318,
+      "range_standard": "NEDC",
+      "top_speed_kmh": null,
+      "sources": [
+        "https://www.greensm.com/vn-vi/news/vinfast-ra-mat-dong-san-pham-green-toi-uu-cho-kinh-doanh-dich-vu-van-tai",
+        "https://www.greensm.com/vn-vi/news/vinfast-nerio-green"
+      ],
+      "notes": "Pin khả dụng 41,9 kWh, quãng đường 318,6 km. Sạc nhanh 10% → 70% trong 27 phút."
+    },
+    {
+      "model_code": "VF_LIMO_GREEN",
+      "display_name": "VinFast Limo Green",
+      "vehicle_category": "CAR",
+      "segment": "MPV",
+      "seats": 7,
+      "max_passengers": 6,
+      "battery_kwh": null,
+      "rated_range_km": 450,
+      "range_standard": "NEDC",
+      "top_speed_kmh": null,
+      "sources": [
+        "https://www.greensm.com/vn-vi/news/vinfast-ra-mat-dong-san-pham-green-toi-uu-cho-kinh-doanh-dich-vu-van-tai",
+        "https://bizhub.vietnamnews.vn/xanh-sm-launches-premium-7-seater-electric-taxi-service-xanh-sm-limo-post387225.html"
+      ],
+      "notes": "Pin LFP. Trang VinFast ghi 450 km NEDC; thông báo ra mắt ghi 'lên tới 470 km'. Dataset dùng số thấp hơn."
+    },
+    {
+      "model_code": "VF_FELIZ_S",
+      "display_name": "VinFast Feliz S",
+      "vehicle_category": "MOTORBIKE",
+      "segment": "Xe máy điện",
+      "seats": 2,
+      "max_passengers": 1,
+      "battery_kwh": 3.5,
+      "rated_range_km": 198,
+      "range_standard": "Điều kiện tiêu chuẩn của nhà sản xuất",
+      "top_speed_kmh": 78,
+      "sources": [
+        "https://vnreview.vn/threads/vinfast-gioi-thieu-5-mau-xe-may-dien-di-chuyen-len-den-200-km-gia-tu-22-trieu-dong.26292/latest",
+        "https://www.homecredit.vn/blog/review-xe-may-dien-vinfast-feliz-s-tw"
+      ],
+      "notes": "Pin LFP, sạc khoảng 6 giờ. Có tài xế xe ôm công nghệ dùng mẫu này; nhà vận hành không công bố danh sách mẫu xe chính thức."
+    },
+    {
+      "model_code": "VF_EVO_GRAND",
+      "display_name": "VinFast Evo Grand",
+      "vehicle_category": "MOTORBIKE",
+      "segment": "Xe máy điện",
+      "seats": 2,
+      "max_passengers": 1,
+      "battery_kwh": 2.4,
+      "battery_packs_max": 2,
+      "rated_range_km": 134,
+      "rated_range_km_two_packs": 262,
+      "range_standard": "Điều kiện tiêu chuẩn của nhà sản xuất",
+      "top_speed_kmh": 70,
+      "sources": [
+        "https://vtcnews.vn/vinfast-ra-mat-xe-may-dien-evo-grand-voi-2-pin-co-the-thao-roi-di-262km-lan-sac-ar956069.html",
+        "https://lsvn.vn/vinfast-evo-grand-tan-binh-xe-may-dien-khien-ca-tai-xe-cong-nghe-va-nguoi-dung-ca-nhan-cung-hao-huc-a161386"
+      ],
+      "notes": "Mỗi pin 2,4 kWh, tháo rời được; 1 pin 134 km, 2 pin 262 km. battery_kwh là dung lượng một pin. Ra mắt 07/2025, có ưu đãi cho tài xế công nghệ."
+    }
+  ]
+}

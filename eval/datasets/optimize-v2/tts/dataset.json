@@ -1,0 +1,616 @@
+{
+  "dataset": "tts",
+  "version": "Optimize V2",
+  "case_count": 30,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+    "eval/benchmark/readme/tts-v2.manifest.json"
+  ],
+  "notes": [
+    "The frozen synthesis input text and spoken reference are the same value.",
+    "Null text identifies an internal response whose original wording is retained in the frozen source rather than republished."
+  ],
+  "configuration": "VieNeu adapter",
+  "cases": [
+    {
+      "id": "short-01",
+      "input": {
+        "text": "Nói số, tên, hoặc địa chỉ khác để tìm lại.",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "short-01"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Nói số, tên, hoặc địa chỉ khác để tìm lại.",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "short",
+        "input_scope": "verbatim sentence suffix",
+        "history_index": 1
+      }
+    },
+    {
+      "id": "short-02",
+      "input": {
+        "text": "Bác chọn loại nào ạ?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "short-02"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Bác chọn loại nào ạ?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "short",
+        "input_scope": "verbatim sentence suffix",
+        "history_index": 5
+      }
+    },
+    {
+      "id": "short-03",
+      "input": {
+        "text": "Bác có muốn đặt chuyến này không?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "short-03"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Bác có muốn đặt chuyến này không?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "short",
+        "input_scope": "verbatim sentence suffix",
+        "history_index": 7
+      }
+    },
+    {
+      "id": "short-04",
+      "input": {
+        "text": "Đã ghi nhận chuyến.",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "short-04"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Đã ghi nhận chuyến.",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "short",
+        "input_scope": "verbatim sentence prefix",
+        "history_index": 9
+      }
+    },
+    {
+      "id": "short-05",
+      "input": {
+        "text": "Bác cho em xin tên hoặc địa chỉ điểm đón để em tìm lại nhé.",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "short-05"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Bác cho em xin tên hoặc địa chỉ điểm đón để em tìm lại nhé.",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "short",
+        "input_scope": "full",
+        "history_index": 9
+      }
+    },
+    {
+      "id": "address-01",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "address-01"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "address",
+        "input_scope": "verbatim sentence prefix",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "address-02",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "address-02"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "address",
+        "input_scope": "verbatim sentence prefix",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "address-03",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "address-03"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "address",
+        "input_scope": "verbatim sentence prefix",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "address-04",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "address-04"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "address",
+        "input_scope": "verbatim sentence prefix",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "address-05",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "address-05"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "address",
+        "input_scope": "verbatim sentence prefix",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "menu-01",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "menu-01"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "menu",
+        "input_scope": "full",
+        "history_index": 1
+      }
+    },
+    {
+      "id": "menu-02",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "menu-02"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "menu",
+        "input_scope": "full",
+        "history_index": 1
+      }
+    },
+    {
+      "id": "menu-03",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "menu-03"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "menu",
+        "input_scope": "full",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "menu-04",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "menu-04"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "menu",
+        "input_scope": "full",
+        "history_index": 1
+      }
+    },
+    {
+      "id": "menu-05",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "menu-05"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "menu",
+        "input_scope": "full",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "route-01",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "route-01"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "route",
+        "input_scope": "full",
+        "history_index": 3
+      }
+    },
+    {
+      "id": "route-02",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "route-02"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "route",
+        "input_scope": "full",
+        "history_index": 5
+      }
+    },
+    {
+      "id": "route-03",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "route-03"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "route",
+        "input_scope": "full",
+        "history_index": 5
+      }
+    },
+    {
+      "id": "route-04",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "route-04"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "route",
+        "input_scope": "full",
+        "history_index": 5
+      }
+    },
+    {
+      "id": "route-05",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "route-05"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "route",
+        "input_scope": "full",
+        "history_index": 5
+      }
+    },
+    {
+      "id": "price-01",
+      "input": {
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bốn mươi chín nghìn, đón sau 8 phút. Ô tô 5 chỗ năm mươi tám nghìn, đón sau 8 phút. Ô tô 7 chỗ bảy mươi lăm nghìn, đón sau 8 phút. Xe máy hai mươi bảy nghìn, đón sau 9 phút. Bác chọn loại nào ạ?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "price-01"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bốn mươi chín nghìn, đón sau 8 phút. Ô tô 5 chỗ năm mươi tám nghìn, đón sau 8 phút. Ô tô 7 chỗ bảy mươi lăm nghìn, đón sau 8 phút. Xe máy hai mươi bảy nghìn, đón sau 9 phút. Bác chọn loại nào ạ?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "price",
+        "input_scope": "full",
+        "history_index": 5
+      }
+    },
+    {
+      "id": "price-02",
+      "input": {
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco ba mươi bốn nghìn, đón sau 2 phút. Ô tô 5 chỗ bốn mươi nghìn, đón sau 2 phút. Ô tô 7 chỗ năm mươi hai nghìn, đón sau 2 phút. Xe máy mười tám nghìn, đón sau 2 phút. Bác chọn loại nào ạ?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "price-02"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Tổng cước khoảng: Ô tô 4 chỗ Eco ba mươi bốn nghìn, đón sau 2 phút. Ô tô 5 chỗ bốn mươi nghìn, đón sau 2 phút. Ô tô 7 chỗ năm mươi hai nghìn, đón sau 2 phút. Xe máy mười tám nghìn, đón sau 2 phút. Bác chọn loại nào ạ?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "price",
+        "input_scope": "full",
+        "history_index": 7
+      }
+    },
+    {
+      "id": "price-03",
+      "input": {
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bảy mươi mốt nghìn, đón sau 6 phút. Ô tô 5 chỗ tám mươi ba nghìn, đón sau 6 phút. Ô tô 7 chỗ một trăm lẻ tám nghìn, đón sau 6 phút. Xe máy ba mươi sáu nghìn, đón sau 6 phút. Bác chọn loại nào ạ?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "price-03"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bảy mươi mốt nghìn, đón sau 6 phút. Ô tô 5 chỗ tám mươi ba nghìn, đón sau 6 phút. Ô tô 7 chỗ một trăm lẻ tám nghìn, đón sau 6 phút. Xe máy ba mươi sáu nghìn, đón sau 6 phút. Bác chọn loại nào ạ?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "price",
+        "input_scope": "full",
+        "history_index": 7
+      }
+    },
+    {
+      "id": "price-04",
+      "input": {
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bốn mươi mốt nghìn, đón sau 8 phút. Ô tô 5 chỗ bốn mươi tám nghìn, đón sau 8 phút. Ô tô 7 chỗ sáu mươi hai nghìn, đón sau 8 phút. Xe máy hai mươi mốt nghìn, đón sau 8 phút. Bác chọn loại nào ạ?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "price-04"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bốn mươi mốt nghìn, đón sau 8 phút. Ô tô 5 chỗ bốn mươi tám nghìn, đón sau 8 phút. Ô tô 7 chỗ sáu mươi hai nghìn, đón sau 8 phút. Xe máy hai mươi mốt nghìn, đón sau 8 phút. Bác chọn loại nào ạ?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "price",
+        "input_scope": "full",
+        "history_index": 7
+      }
+    },
+    {
+      "id": "price-05",
+      "input": {
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco ba mươi nghìn, đón sau 8 phút. Ô tô 5 chỗ ba mươi sáu nghìn, đón sau 8 phút. Ô tô 7 chỗ bốn mươi sáu nghìn, đón sau 8 phút. Xe máy mười sáu nghìn, đón sau 9 phút. Bác chọn loại nào ạ?",
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "price-05"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": "Tổng cước khoảng: Ô tô 4 chỗ Eco ba mươi nghìn, đón sau 8 phút. Ô tô 5 chỗ ba mươi sáu nghìn, đón sau 8 phút. Ô tô 7 chỗ bốn mươi sáu nghìn, đón sau 8 phút. Xe máy mười sáu nghìn, đón sau 9 phút. Bác chọn loại nào ạ?",
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "verified",
+        "response_category": "price",
+        "input_scope": "full",
+        "history_index": 7
+      }
+    },
+    {
+      "id": "booking-01",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "booking-01"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "booking",
+        "input_scope": "full offer confirmation",
+        "history_index": 7
+      }
+    },
+    {
+      "id": "booking-02",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "booking-02"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "booking",
+        "input_scope": "full offer confirmation",
+        "history_index": 9
+      }
+    },
+    {
+      "id": "booking-03",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "booking-03"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "booking",
+        "input_scope": "full offer confirmation",
+        "history_index": 9
+      }
+    },
+    {
+      "id": "booking-04",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "booking-04"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "booking",
+        "input_scope": "full offer confirmation",
+        "history_index": 9
+      }
+    },
+    {
+      "id": "booking-05",
+      "input": {
+        "text": null,
+        "source_record": {
+          "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+          "id": "booking-05"
+        }
+      },
+      "ground_truth": {
+        "expected_spoken_text": null,
+        "reference_kind": "same_text_as_synthesis_input"
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "response_category": "booking",
+        "input_scope": "full offer confirmation",
+        "history_index": 9
+      }
+    }
+  ]
+}

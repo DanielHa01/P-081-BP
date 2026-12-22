@@ -1,0 +1,492 @@
+{
+  "benchmark": "voice-b3-latency",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/voice-b3.manifest.json",
+      "sha256": "2795c4e3c4cf2dab35f3bda4a1f54e4b22d990d4bf0dade88de2d1dc72493cc8"
+    }
+  ],
+  "scope": "Endpoint latency uses only on-time trials; subset differs by configuration",
+  "case_count": 35,
+  "cases": [
+    {
+      "trial_id": "EP-001",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "03778985641d178c6c116ecbdcf86400a7123bc4f450eecebf12bcc324308057",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-002",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "2255977fb7d59e1872816abc747d2fd429bcfe5edc46ccf9385c7565f74919cd",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-003",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "f28604dc19a33caac574b17a3d16a1519226e86fbdb8191fec24104ad1baa458",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-004",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "524ff94ff8e88fe6c7d3ae309f3f057643a15236eca79a76fd993e7bca6cd1c0",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-005",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "91a19830818a8b0854d291751306fc493d5592e39e7ea5890fa6db0ebe535abc",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-006",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "2749ef36d983ace44fb2d51aa666ef746b476c82f2930e68eed43557cc3c4ff1",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-007",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "8b2c568b384853375acfd6f38375ee956087e57cc847c88ce6ff217519d012ef",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-008",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "3c868006a4b93830281854c4b1301949c00c08670b1989262a37fbc013c99b55",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-009",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "ca0edda7e06480423d71535f8e80e71eb52a630d4817be09e1a0e8f7a51f5155",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-010",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "f096fe5016b3a357c895d9617836c78d3ed2ed3fb631c6a9600c81288a85b930",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-011",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "4290ad15a0c983ba2a7768e89ec6921b16ef4d5f1a24f82bef5ac799e96559a8",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-012",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "a169a863060cc3f920fc89ee89711ffe26ae8aacbd5e532ce4e01412c813eb09",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-013",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "f1ae7c44756aefe3b9a18ef40f510cd2035bea032b2fab8e529acdf01215576d",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-014",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "8c272f8c0b5e0c611febb7df4f89f0c247f11253b08bbc8915e16c02180ded27",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-015",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "e3e48c5360eec8d52f23596885dd3bdef8621e0e2f0ef9b94d17bfa59fdd8f7c",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-016",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "7a9223f59bde3be591d0836716922124db20eff23b27244a495e8a9a86a9a11e",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-017",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "0f7b5fd6080087756aef4ff1c8ce719f99ba82f4dcb3accbbd9e211321ff2163",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-018",
+      "difficulty": "easy",
+      "type": "end_of_turn",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "a8acf5d1a240cf35ff95a464cc01677cc9256d2406daf9146d0b8d5235222bbe",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-071",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "500",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "03778985641d178c6c116ecbdcf86400a7123bc4f450eecebf12bcc324308057|2255977fb7d59e1872816abc747d2fd429bcfe5edc46ccf9385c7565f74919cd",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-072",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "800",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "f28604dc19a33caac574b17a3d16a1519226e86fbdb8191fec24104ad1baa458|524ff94ff8e88fe6c7d3ae309f3f057643a15236eca79a76fd993e7bca6cd1c0",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-075",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "600",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "ca0edda7e06480423d71535f8e80e71eb52a630d4817be09e1a0e8f7a51f5155|f096fe5016b3a357c895d9617836c78d3ed2ed3fb631c6a9600c81288a85b930",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-079",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "700",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "0f7b5fd6080087756aef4ff1c8ce719f99ba82f4dcb3accbbd9e211321ff2163|a8acf5d1a240cf35ff95a464cc01677cc9256d2406daf9146d0b8d5235222bbe",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-081",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "500",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "9e0458e01821ce0a78a224afec029e6b2048fe1ee30aea0e76e99f2507c7e9d6|11fe26184bf59c21c6b6b3a901fbaf7f0daf59fbb87bee724fdbca3e1a969659",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-082",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "800",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "89a0265cd9b15c98a39a35ec663bf362c22b3ecdc913b90c8244697f6f206732|d97a12c2143379d90a23240374f87a89f00501da4f1d94819415640ada84b703",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-085",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "600",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "726783fed1970ed62096a3089b91752e586d59321a27d80ec32a19095714325a|3dbd6addc2d6021143be11492724d8352be6067ec7ea495bf510ec5bba7fac88",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-089",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "700",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "42444df3a9d7b1a1d02e878e40a8cd6d3502f1b96c4184410f5130e6808a59a4|5c20881ad9b41e35a81220eecad30c9b065f2efda071fd59792719332b5ae76f",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-091",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "500",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "a1741f82c26c9317b7dacfaa22278170ac8a49746c4a7a5daa22894ed1538e6c|1bae6f4630c9065d41c1abea1221f0b97821d35ae2835d2b874705acb94415fe",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-092",
+      "difficulty": "easy",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "800",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "2247024b02953f6821cd493de43621fdc14a1ba4fd183be4872196030d77c86b|dd8d67e0f6857ce72e1f9813971fb98e0deb7c131c68a035dedfe31362955016",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-042",
+      "difficulty": "medium",
+      "type": "end_of_turn_noisy",
+      "noise": "indoor",
+      "snr_db": "20",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "e42b0777e2cd183a454f6f0f6686762080e2df6d7e42af2645058b9b499e8135",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-043",
+      "difficulty": "medium",
+      "type": "end_of_turn_noisy",
+      "noise": "wind",
+      "snr_db": "20",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "1e56aaa3db03be1bce5bc7ff32f13e7427d16697200d42b56cd0d6978591169d",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-047",
+      "difficulty": "medium",
+      "type": "end_of_turn_noisy",
+      "noise": "indoor",
+      "snr_db": "20",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "2f7ddce9981d5416a26f465689e0304959b2b39db252a67dd220b6e1624d7d8b",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-048",
+      "difficulty": "medium",
+      "type": "end_of_turn_noisy",
+      "noise": "indoor",
+      "snr_db": "20",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "ea121439b0921144338c128c8155957a3f109a699f7df2e6dfceb878ea452a1e",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-049",
+      "difficulty": "medium",
+      "type": "end_of_turn_noisy",
+      "noise": "vehicle",
+      "snr_db": "20",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "2f411a9a95c2a50475c7a8c17eebce0c382dca359251fa05d1f14da07f97ac7a",
+      "eligible_configs": [
+        "base",
+        "opt"
+      ]
+    },
+    {
+      "trial_id": "EP-076",
+      "difficulty": "medium",
+      "type": "mid_utterance_hold",
+      "noise": "none",
+      "snr_db": "",
+      "pause_ms": "900",
+      "expected": "no endpoint during pause",
+      "component_pcm_sha256": "4290ad15a0c983ba2a7768e89ec6921b16ef4d5f1a24f82bef5ac799e96559a8|a169a863060cc3f920fc89ee89711ffe26ae8aacbd5e532ce4e01412c813eb09",
+      "eligible_configs": [
+        "base"
+      ]
+    },
+    {
+      "trial_id": "EP-044",
+      "difficulty": "challenging",
+      "type": "end_of_turn_noisy",
+      "noise": "indoor",
+      "snr_db": "5",
+      "pause_ms": "",
+      "expected": "single endpoint after speech end; none earlier",
+      "component_pcm_sha256": "41e8f6ba6b4dae351a60c9c4c5177a2328e2efcc8b272066168a07bbf36b655b",
+      "eligible_configs": [
+        "base"
+      ]
+    }
+  ],
+  "scored_per_config": {
+    "base": 35,
+    "opt": 19
+  },
+  "planned_per_config": 40
+}

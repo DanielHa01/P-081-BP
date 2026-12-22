@@ -1,0 +1,1069 @@
+{
+  "benchmark": "stt-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/A/wer.json",
+      "sha256": "8808d80511bcb46b4d2b5db615aedf46ff73fd33cc55aea35e5eeae8b54e8984"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/A/metrics.json",
+      "sha256": "f41375ff646b0d343f01d6fcfd712230625bfa1c1b0b08bdd229ff07d67e2762"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/A/wer-per-id.jsonl",
+      "sha256": "ac5bc3d5ac0178fea9de95b0a9d0ea8cf9bb5c22983dabaef3ee9a41581ad339"
+    }
+  ],
+  "configurations": {
+    "archive": "ChunkFormer archived outputs",
+    "current": "ChunkFormer Native FP32"
+  },
+  "wer": {
+    "current": {
+      "general": {
+        "clips": 70,
+        "edits": 261,
+        "ref_words": 2185,
+        "wer_pct": 11.9451
+      },
+      "primary": {
+        "clips": 100,
+        "edits": 303,
+        "ref_words": 2596,
+        "wer_pct": 11.6718
+      },
+      "domain_clean": {
+        "clips": 30,
+        "edits": 42,
+        "ref_words": 411,
+        "wer_pct": 10.219
+      }
+    },
+    "archive": {
+      "general": {
+        "clips": 70,
+        "edits": 286,
+        "ref_words": 2185,
+        "wer_pct": 13.0892
+      },
+      "primary": {
+        "clips": 100,
+        "edits": 325,
+        "ref_words": 2596,
+        "wer_pct": 12.5193
+      },
+      "domain_clean": {
+        "clips": 30,
+        "edits": 39,
+        "ref_words": 411,
+        "wer_pct": 9.4891
+      }
+    }
+  },
+  "syer_cer": {
+    "pending_ids": [],
+    "current": {
+      "n": 100,
+      "syer": {
+        "edits": 301,
+        "reference_units": 3152,
+        "pct": 9.5495
+      },
+      "cer": {
+        "edits": 862,
+        "reference_units": 13528,
+        "pct": 6.372
+      },
+      "runtime_errors": {},
+      "empty_hypothesis": 0,
+      "audio_s": 869.02,
+      "decode_s": {
+        "n": 100,
+        "p50": 2.189,
+        "p95": 10.628,
+        "max": 18.058,
+        "sum": 355.519
+      },
+      "decode_wall_s": {
+        "n": 100,
+        "p50": 2.202,
+        "p95": 10.654,
+        "max": 18.077,
+        "sum": 357.285
+      },
+      "RTF": 0.4091,
+      "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+    },
+    "archived_same_ids": {
+      "n": 100,
+      "syer": {
+        "edits": 325,
+        "reference_units": 3152,
+        "pct": 10.3109
+      },
+      "cer": {
+        "edits": 937,
+        "reference_units": 13528,
+        "pct": 6.9264
+      },
+      "runtime_errors": {},
+      "empty_hypothesis": null,
+      "audio_s": 869.02,
+      "decode_s": {
+        "n": 100,
+        "p50": 3.525,
+        "p95": 10.422,
+        "max": 24.1,
+        "sum": 455.665
+      },
+      "decode_wall_s": null,
+      "RTF": 0.5243,
+      "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+    },
+    "exact_unmodified_text_hits": 62,
+    "strata": {
+      "primary": {
+        "current": {
+          "n": 100,
+          "syer": {
+            "edits": 301,
+            "reference_units": 3152,
+            "pct": 9.5495
+          },
+          "cer": {
+            "edits": 862,
+            "reference_units": 13528,
+            "pct": 6.372
+          },
+          "runtime_errors": {},
+          "empty_hypothesis": 0,
+          "audio_s": 869.02,
+          "decode_s": {
+            "n": 100,
+            "p50": 2.189,
+            "p95": 10.628,
+            "max": 18.058,
+            "sum": 355.519
+          },
+          "decode_wall_s": {
+            "n": 100,
+            "p50": 2.202,
+            "p95": 10.654,
+            "max": 18.077,
+            "sum": 357.285
+          },
+          "RTF": 0.4091,
+          "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+        },
+        "archive": {
+          "n": 100,
+          "syer": {
+            "edits": 325,
+            "reference_units": 3152,
+            "pct": 10.3109
+          },
+          "cer": {
+            "edits": 937,
+            "reference_units": 13528,
+            "pct": 6.9264
+          },
+          "runtime_errors": {},
+          "empty_hypothesis": null,
+          "audio_s": 869.02,
+          "decode_s": {
+            "n": 100,
+            "p50": 3.525,
+            "p95": 10.422,
+            "max": 24.1,
+            "sum": 455.665
+          },
+          "decode_wall_s": null,
+          "RTF": 0.5243,
+          "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+        }
+      },
+      "general": {
+        "current": {
+          "n": 70,
+          "syer": {
+            "edits": 260,
+            "reference_units": 2715,
+            "pct": 9.5764
+          },
+          "cer": {
+            "edits": 751,
+            "reference_units": 11590,
+            "pct": 6.4797
+          },
+          "runtime_errors": {},
+          "empty_hypothesis": 0,
+          "audio_s": 765.34,
+          "decode_s": {
+            "n": 70,
+            "p50": 3.1,
+            "p95": 10.972,
+            "max": 18.058,
+            "sum": 324.025
+          },
+          "decode_wall_s": {
+            "n": 70,
+            "p50": 3.114,
+            "p95": 11.007,
+            "max": 18.077,
+            "sum": 325.389
+          },
+          "RTF": 0.4234,
+          "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+        },
+        "archive": {
+          "n": 70,
+          "syer": {
+            "edits": 287,
+            "reference_units": 2715,
+            "pct": 10.5709
+          },
+          "cer": {
+            "edits": 836,
+            "reference_units": 11590,
+            "pct": 7.2131
+          },
+          "runtime_errors": {},
+          "empty_hypothesis": null,
+          "audio_s": 765.34,
+          "decode_s": {
+            "n": 70,
+            "p50": 4.897,
+            "p95": 11.839,
+            "max": 24.1,
+            "sum": 392.702
+          },
+          "decode_wall_s": null,
+          "RTF": 0.5131,
+          "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+        }
+      },
+      "domain_clean": {
+        "current": {
+          "n": 30,
+          "syer": {
+            "edits": 41,
+            "reference_units": 437,
+            "pct": 9.3822
+          },
+          "cer": {
+            "edits": 111,
+            "reference_units": 1938,
+            "pct": 5.7276
+          },
+          "runtime_errors": {},
+          "empty_hypothesis": 0,
+          "audio_s": 103.68,
+          "decode_s": {
+            "n": 30,
+            "p50": 1.003,
+            "p95": 1.37,
+            "max": 1.721,
+            "sum": 31.494
+          },
+          "decode_wall_s": {
+            "n": 30,
+            "p50": 1.02,
+            "p95": 1.389,
+            "max": 1.737,
+            "sum": 31.896
+          },
+          "RTF": 0.3038,
+          "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+        },
+        "archive": {
+          "n": 30,
+          "syer": {
+            "edits": 38,
+            "reference_units": 437,
+            "pct": 8.6957
+          },
+          "cer": {
+            "edits": 101,
+            "reference_units": 1938,
+            "pct": 5.2116
+          },
+          "runtime_errors": {},
+          "empty_hypothesis": null,
+          "audio_s": 103.68,
+          "decode_s": {
+            "n": 30,
+            "p50": 1.823,
+            "p95": 3.553,
+            "max": 3.854,
+            "sum": 62.963
+          },
+          "decode_wall_s": null,
+          "RTF": 0.6073,
+          "ref_token_protocol": "SyER whitespace syllables. CER includes single normalized spaces."
+        }
+      }
+    },
+    "environment": {
+      "model_warm_s": 64.14670130000013,
+      "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+      "torch": "2.7.1+cpu",
+      "chunkformer": "1.2.2",
+      "threads": 2,
+      "model_revision": "9863592e00d6c02634c4ce2db8a4f3414f1ba7d6"
+    },
+    "wer": {
+      "status": "measured",
+      "versions": {
+        "pyvi": "0.1.1",
+        "scikit-learn": "1.9.1",
+        "sklearn-crfsuite": "0.5.0",
+        "python-crfsuite": "0.9.12"
+      },
+      "results": {
+        "current": {
+          "general": {
+            "clips": 70,
+            "edits": 261,
+            "ref_words": 2185,
+            "wer_pct": 11.9451
+          },
+          "primary": {
+            "clips": 100,
+            "edits": 303,
+            "ref_words": 2596,
+            "wer_pct": 11.6718
+          },
+          "domain_clean": {
+            "clips": 30,
+            "edits": 42,
+            "ref_words": 411,
+            "wer_pct": 10.219
+          }
+        },
+        "archive": {
+          "general": {
+            "clips": 70,
+            "edits": 286,
+            "ref_words": 2185,
+            "wer_pct": 13.0892
+          },
+          "primary": {
+            "clips": 100,
+            "edits": 325,
+            "ref_words": 2596,
+            "wer_pct": 12.5193
+          },
+          "domain_clean": {
+            "clips": 30,
+            "edits": 39,
+            "ref_words": 411,
+            "wer_pct": 9.4891
+          }
+        }
+      },
+      "elapsed_s": 12.593
+    }
+  },
+  "wer_cases": [
+    {
+      "id": "gs2/11-143",
+      "stratum": "general",
+      "ref_words": 26,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "gs2/11-15",
+      "stratum": "general",
+      "ref_words": 29,
+      "current_edits": 1,
+      "archive_edits": 5
+    },
+    {
+      "id": "vimd/84_0263.wav",
+      "stratum": "general",
+      "ref_words": 48,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "vimd/23_0321.wav",
+      "stratum": "general",
+      "ref_words": 58,
+      "current_edits": 12,
+      "archive_edits": 12
+    },
+    {
+      "id": "original/12-146",
+      "stratum": "general",
+      "ref_words": 23,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "original/21-50",
+      "stratum": "general",
+      "ref_words": 44,
+      "current_edits": 9,
+      "archive_edits": 9
+    },
+    {
+      "id": "gs2/9-145",
+      "stratum": "general",
+      "ref_words": 35,
+      "current_edits": 8,
+      "archive_edits": 9
+    },
+    {
+      "id": "gs2/24-7",
+      "stratum": "general",
+      "ref_words": 25,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "vimd/66_0270.wav",
+      "stratum": "general",
+      "ref_words": 72,
+      "current_edits": 14,
+      "archive_edits": 13
+    },
+    {
+      "id": "original/19-68",
+      "stratum": "general",
+      "ref_words": 23,
+      "current_edits": 5,
+      "archive_edits": 8
+    },
+    {
+      "id": "vimd/82_0303.wav",
+      "stratum": "general",
+      "ref_words": 26,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "gs2/23-74",
+      "stratum": "general",
+      "ref_words": 41,
+      "current_edits": 2,
+      "archive_edits": 1
+    },
+    {
+      "id": "original/13-53",
+      "stratum": "general",
+      "ref_words": 22,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "vimd/92_0241.wav",
+      "stratum": "general",
+      "ref_words": 53,
+      "current_edits": 12,
+      "archive_edits": 12
+    },
+    {
+      "id": "gs2/8-113",
+      "stratum": "general",
+      "ref_words": 14,
+      "current_edits": 1,
+      "archive_edits": 3
+    },
+    {
+      "id": "original/27-102",
+      "stratum": "general",
+      "ref_words": 16,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "gs2/28-139",
+      "stratum": "general",
+      "ref_words": 25,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "gs2/10-66",
+      "stratum": "general",
+      "ref_words": 21,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "original/14-87",
+      "stratum": "general",
+      "ref_words": 15,
+      "current_edits": 3,
+      "archive_edits": 2
+    },
+    {
+      "id": "vimd/21_0259.wav",
+      "stratum": "general",
+      "ref_words": 48,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "vimd/83_0265.wav",
+      "stratum": "general",
+      "ref_words": 54,
+      "current_edits": 1,
+      "archive_edits": 0
+    },
+    {
+      "id": "gs2/7-81",
+      "stratum": "general",
+      "ref_words": 23,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/6-90",
+      "stratum": "general",
+      "ref_words": 29,
+      "current_edits": 11,
+      "archive_edits": 11
+    },
+    {
+      "id": "original/22-18",
+      "stratum": "general",
+      "ref_words": 18,
+      "current_edits": 7,
+      "archive_edits": 8
+    },
+    {
+      "id": "vimd/30_0296.wav",
+      "stratum": "general",
+      "ref_words": 53,
+      "current_edits": 16,
+      "archive_edits": 16
+    },
+    {
+      "id": "vimd/82_0304.wav",
+      "stratum": "general",
+      "ref_words": 52,
+      "current_edits": 6,
+      "archive_edits": 7
+    },
+    {
+      "id": "gs2/7-52",
+      "stratum": "general",
+      "ref_words": 29,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "gs2/2-49",
+      "stratum": "general",
+      "ref_words": 19,
+      "current_edits": 3,
+      "archive_edits": 4
+    },
+    {
+      "id": "vimd/43_0309.wav",
+      "stratum": "general",
+      "ref_words": 52,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "original/1-28",
+      "stratum": "general",
+      "ref_words": 31,
+      "current_edits": 1,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/4-22",
+      "stratum": "general",
+      "ref_words": 29,
+      "current_edits": 3,
+      "archive_edits": 3
+    },
+    {
+      "id": "gs2/10-102",
+      "stratum": "general",
+      "ref_words": 24,
+      "current_edits": 1,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/11-90",
+      "stratum": "general",
+      "ref_words": 27,
+      "current_edits": 6,
+      "archive_edits": 6
+    },
+    {
+      "id": "gs2/13-16",
+      "stratum": "general",
+      "ref_words": 40,
+      "current_edits": 0,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/3-9",
+      "stratum": "general",
+      "ref_words": 35,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/4-57",
+      "stratum": "general",
+      "ref_words": 28,
+      "current_edits": 0,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/19-128",
+      "stratum": "general",
+      "ref_words": 33,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/13-121",
+      "stratum": "general",
+      "ref_words": 27,
+      "current_edits": 2,
+      "archive_edits": 4
+    },
+    {
+      "id": "original/3-77",
+      "stratum": "general",
+      "ref_words": 32,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "original/11-79",
+      "stratum": "general",
+      "ref_words": 25,
+      "current_edits": 0,
+      "archive_edits": 1
+    },
+    {
+      "id": "original/9-93",
+      "stratum": "general",
+      "ref_words": 28,
+      "current_edits": 8,
+      "archive_edits": 5
+    },
+    {
+      "id": "gs2/16-16",
+      "stratum": "general",
+      "ref_words": 20,
+      "current_edits": 3,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/29-48",
+      "stratum": "general",
+      "ref_words": 23,
+      "current_edits": 5,
+      "archive_edits": 4
+    },
+    {
+      "id": "gs2/24-73",
+      "stratum": "general",
+      "ref_words": 23,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "gs2/25-132",
+      "stratum": "general",
+      "ref_words": 16,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "gs2/12-112",
+      "stratum": "general",
+      "ref_words": 18,
+      "current_edits": 2,
+      "archive_edits": 6
+    },
+    {
+      "id": "gs2/25-133",
+      "stratum": "general",
+      "ref_words": 60,
+      "current_edits": 3,
+      "archive_edits": 5
+    },
+    {
+      "id": "gs2/2-44",
+      "stratum": "general",
+      "ref_words": 33,
+      "current_edits": 9,
+      "archive_edits": 10
+    },
+    {
+      "id": "gs2/20-136",
+      "stratum": "general",
+      "ref_words": 40,
+      "current_edits": 0,
+      "archive_edits": 1
+    },
+    {
+      "id": "gs2/2-143",
+      "stratum": "general",
+      "ref_words": 46,
+      "current_edits": 0,
+      "archive_edits": 1
+    },
+    {
+      "id": "gs2/10-64",
+      "stratum": "general",
+      "ref_words": 38,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "vimd/86_0325.wav",
+      "stratum": "general",
+      "ref_words": 47,
+      "current_edits": 6,
+      "archive_edits": 6
+    },
+    {
+      "id": "gs2/2-74",
+      "stratum": "general",
+      "ref_words": 12,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "gs2/20-139",
+      "stratum": "general",
+      "ref_words": 9,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "gs2/3-89",
+      "stratum": "general",
+      "ref_words": 21,
+      "current_edits": 7,
+      "archive_edits": 6
+    },
+    {
+      "id": "gs2/6-105",
+      "stratum": "general",
+      "ref_words": 37,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "gs2/17-102",
+      "stratum": "general",
+      "ref_words": 28,
+      "current_edits": 6,
+      "archive_edits": 6
+    },
+    {
+      "id": "gs2/5-117",
+      "stratum": "general",
+      "ref_words": 20,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "original/21-53",
+      "stratum": "general",
+      "ref_words": 26,
+      "current_edits": 7,
+      "archive_edits": 10
+    },
+    {
+      "id": "gs2/9-135",
+      "stratum": "general",
+      "ref_words": 31,
+      "current_edits": 2,
+      "archive_edits": 0
+    },
+    {
+      "id": "gs2/0-142",
+      "stratum": "general",
+      "ref_words": 30,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "gs2/29-28",
+      "stratum": "general",
+      "ref_words": 16,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "gs2/27-110",
+      "stratum": "general",
+      "ref_words": 21,
+      "current_edits": 5,
+      "archive_edits": 5
+    },
+    {
+      "id": "gs2/11-50",
+      "stratum": "general",
+      "ref_words": 52,
+      "current_edits": 6,
+      "archive_edits": 9
+    },
+    {
+      "id": "gs2/3-18",
+      "stratum": "general",
+      "ref_words": 46,
+      "current_edits": 9,
+      "archive_edits": 9
+    },
+    {
+      "id": "vimd/38_0286.wav",
+      "stratum": "general",
+      "ref_words": 36,
+      "current_edits": 5,
+      "archive_edits": 5
+    },
+    {
+      "id": "gs2/13-31",
+      "stratum": "general",
+      "ref_words": 12,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "original/27-30",
+      "stratum": "general",
+      "ref_words": 24,
+      "current_edits": 4,
+      "archive_edits": 4
+    },
+    {
+      "id": "vimd/63_0272.wav",
+      "stratum": "general",
+      "ref_words": 20,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "original/2-47",
+      "stratum": "general",
+      "ref_words": 28,
+      "current_edits": 3,
+      "archive_edits": 3
+    },
+    {
+      "id": "syn-11/clean",
+      "stratum": "domain_clean",
+      "ref_words": 15,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-33/clean",
+      "stratum": "domain_clean",
+      "ref_words": 12,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-15/clean",
+      "stratum": "domain_clean",
+      "ref_words": 16,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-46/clean",
+      "stratum": "domain_clean",
+      "ref_words": 13,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-26/clean",
+      "stratum": "domain_clean",
+      "ref_words": 9,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-42/clean",
+      "stratum": "domain_clean",
+      "ref_words": 11,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-01/clean",
+      "stratum": "domain_clean",
+      "ref_words": 16,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-34/clean",
+      "stratum": "domain_clean",
+      "ref_words": 14,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-38/clean",
+      "stratum": "domain_clean",
+      "ref_words": 12,
+      "current_edits": 4,
+      "archive_edits": 3
+    },
+    {
+      "id": "syn-36/clean",
+      "stratum": "domain_clean",
+      "ref_words": 12,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "syn-30/clean",
+      "stratum": "domain_clean",
+      "ref_words": 11,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-39/clean",
+      "stratum": "domain_clean",
+      "ref_words": 10,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-04/clean",
+      "stratum": "domain_clean",
+      "ref_words": 19,
+      "current_edits": 0,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-29/clean",
+      "stratum": "domain_clean",
+      "ref_words": 11,
+      "current_edits": 10,
+      "archive_edits": 10
+    },
+    {
+      "id": "syn-28/clean",
+      "stratum": "domain_clean",
+      "ref_words": 11,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-20/clean",
+      "stratum": "domain_clean",
+      "ref_words": 19,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "syn-18/clean",
+      "stratum": "domain_clean",
+      "ref_words": 18,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-17/clean",
+      "stratum": "domain_clean",
+      "ref_words": 16,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-37/clean",
+      "stratum": "domain_clean",
+      "ref_words": 12,
+      "current_edits": 3,
+      "archive_edits": 3
+    },
+    {
+      "id": "syn-12/clean",
+      "stratum": "domain_clean",
+      "ref_words": 19,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "syn-03/clean",
+      "stratum": "domain_clean",
+      "ref_words": 15,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-24/clean",
+      "stratum": "domain_clean",
+      "ref_words": 11,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "syn-31/clean",
+      "stratum": "domain_clean",
+      "ref_words": 11,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-25/clean",
+      "stratum": "domain_clean",
+      "ref_words": 9,
+      "current_edits": 1,
+      "archive_edits": 1
+    },
+    {
+      "id": "syn-14/clean",
+      "stratum": "domain_clean",
+      "ref_words": 18,
+      "current_edits": 2,
+      "archive_edits": 2
+    },
+    {
+      "id": "syn-13/clean",
+      "stratum": "domain_clean",
+      "ref_words": 16,
+      "current_edits": 2,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-48/clean",
+      "stratum": "domain_clean",
+      "ref_words": 13,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-43/clean",
+      "stratum": "domain_clean",
+      "ref_words": 10,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-16/clean",
+      "stratum": "domain_clean",
+      "ref_words": 20,
+      "current_edits": 0,
+      "archive_edits": 0
+    },
+    {
+      "id": "syn-32/clean",
+      "stratum": "domain_clean",
+      "ref_words": 12,
+      "current_edits": 7,
+      "archive_edits": 6
+    }
+  ]
+}

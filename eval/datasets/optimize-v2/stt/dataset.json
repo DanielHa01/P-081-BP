@@ -1,0 +1,2121 @@
+{
+  "dataset": "stt",
+  "version": "Optimize V2",
+  "case_count": 100,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/benchmark/A/freeze.json",
+    "archive:GSM-08-archives/01-benchmarks/optimized-v1/phase2-datasets-and-fixtures/A-stt/stt_585_manifest.csv",
+    "eval/benchmark/readme/stt-v2.manifest.json"
+  ],
+  "notes": [
+    "The prepared PCM inputs and exact reference text are selected using the frozen release IDs.",
+    "Audio references identify the verified local files; audio bytes are not duplicated into JSON."
+  ],
+  "configuration": "ChunkFormer Native FP32",
+  "strata": {
+    "general": 70,
+    "domain_clean": 30
+  },
+  "cases": [
+    {
+      "id": "gs2/11-143",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/11-143.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 145959
+        }
+      },
+      "ground_truth": {
+        "transcript": "NẾU TIÊU THỤ QUÁ NHIỀU TỎI SẼ GÂY RA KÍCH THÍCH DẠ DÀY ALLICIN CÓ TRONG TỎI SỐNG LÀ MẠNH NHẤT NHƯNG MÀ KÍCH THÍCH CỦA NÓ CŨNG KHÁ CAO"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/11-15",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/11-15.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 159891
+        }
+      },
+      "ground_truth": {
+        "transcript": "TỪ ĐẦU NĂM HAI NGÀN KHÔNG TRĂM HAI MƯƠI VIỆN CÔNG NGHỆ BÙI VĂN NGỌ THUỘC CÔNG TY TRÁCH NHIỆM HỮU HẠN CƠ KHÍ CÔNG NÔNG NGHIỆP BÙI VĂN NGỌ THỰC HIỆN CÁC BƯỚC THEO TIẾN ĐỘ DỰ ÁN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/84_0263.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/84_0263.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 262497
+        }
+      },
+      "ground_truth": {
+        "transcript": "Công an tỉnh chủ trì tổ chức họp rút kinh nghiệm buổi diễn tập nhằm rút ra những kết quả đạt được để phát huy khắc phục những hạn chế thiếu sót nhằm đảm bảo nếu có sự cố cháy nổ xảy ra thì kịp thời xử lý đạt hiệu quả cao nhất, hạn chế đến mức thấp nhất thiệt hại về người và tài sản."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/23_0321.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/23_0321.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 377330
+        }
+      },
+      "ground_truth": {
+        "transcript": "Công ty chúng tôi đã cố gắng nỗ lực là xây dựng và đến nay đã hoàn thiện đến gần như một trăm phần trăm rồi. Còn rất là ít thôi Các hộ kinh doanh cũng đã đi vào kinh doanh ổn định từ đầu năm hai nghìn hai ba, mà Các bà con tiểu thương ở đây cũng rất chấp hành nội quy cũng như loại mọi cái quy định của chợ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/12-146",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/12-146.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 116894
+        }
+      },
+      "ground_truth": {
+        "transcript": "NHẮC TỚI PHÚ QUỐC LÀ NHẮC TỚI NHỮNG BÃI BIỂN NƯỚC XANH TRONG VẮT NHƯ BÃI SAO VÀ BÃI DÀI THỊ TRẤN DƯƠNG ĐÔNG SẦM UẤT"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "original/21-50",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/21-50.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 196867
+        }
+      },
+      "ground_truth": {
+        "transcript": "VÀ TRONG CÁI NHÓM ĐÓ THÌ CÓ RẤT LÀ NHIỀU NGƯỜI ĐƯỢC CỦA ĐƯỢC Ờ TỰ XƯNG LÀ NHỮNG CÁI NHÀ ĐẦU TƯ CỦA TỚ NHỮNG NĂM TRƯỚC VÀ NHỮNG KHÓA TRƯỚC VÀ NHỮNG THÁNG TRƯỚC THÌ HỌ LIÊN LIÊN TỤC LÀ HỌ CHIA SẺ CÁI CÁI LỢI NHUẬN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "gs2/9-145",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/9-145.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 180753
+        }
+      },
+      "ground_truth": {
+        "transcript": "ĐO MỘT CÁCH LIÊN TỤC VÀ THEO THỜI GIAN THỰC LUÔN NHẤT LÀ NHỮNG CÁI SỐ LIỆU CHÚNG TA ĐI VÀO MÀ NHỮNG CÁI TRANG WEB CỦA NASA HAY LÀ CƠ QUAN KHÍ TƯỢNG VÀ VÀ VÀ KHÍ QUYỂN TẠI Ờ Ừ CỦA MỸ Á"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/24-7",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/24-7.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 141377
+        }
+      },
+      "ground_truth": {
+        "transcript": "BẰNG CÁCH NÀO LOÀI NGƯỜI CỔ ĐẠI CÓ THỂ KHAI THÁC VẬN CHUYỂN VÀ NÂNG NHẤC NHỮNG KHỐI ĐÁ KHỔNG LỒ NẶNG HƠN NĂM MƯƠI TẤN ĐỂ XÂY DỰNG CÁC CÔNG TRÌNH HOÀNH TRÁNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/66_0270.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/66_0270.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 292209
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cái này là bề ngang là chu vi luôn là khoảng bốn mét Mà đường đan thì ba mét Hai bên này, bên năm tấc là bốn mét. bề cao so lên là khoảng cả thước. Nếu mà sâu sâu trong nữa còn cao nữa. Đã có đê bao lẫn riêng. thành thử ra mình không có sợ tới mức độ mà nước lũ để mà tràn ngập. Mà bà con trong này rất an tâm về chuyện đó."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/19-68",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/19-68.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 107655
+        }
+      },
+      "ground_truth": {
+        "transcript": "NÊN LÀ CÁI ĐÓ LÀ MỘT CÁI MỘT CÁI LỖ HỎNG THIẾU VỀ CÁI NHÂN LỰC CHO CÁÍ NGÀNH KHÍ TƯỢNG THỦY VĂN RẤT LÀ NHIỀU"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "vimd/82_0303.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/82_0303.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 290833
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cháu thì nhớ ba cháu lắm, cháu hay thường nhắc tới ba cháu. Có những tối mà ngủ là cháu khóc nhớ ba, không có ba."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/23-74",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/23-74.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 231193
+        }
+      },
+      "ground_truth": {
+        "transcript": "NHƯ VẬY CUỘC KHỦNG HOẢNG NÀY ĐÃ LÀM NGƯỜI TA NHẬN THỨC RÕ HƠN SỰ CẦN THIẾT PHẢI CÓ MỘT HỆ THỐNG TÀI CHÍNH NGÂN HÀNG VỮNG MẠNH MINH BẠCH ĐIỀU NÀY THÔI THÚC QUỸ TIỀN TỆ QUỐC TẾ VÀ NGÂN HÀNG THANH TOÁN QUỐC TẾ ĐỔI MỚI CÁC QUY CHẾ VỀ NGÂN HÀNG VÀ CÁC TỔ CHỨC TÍN DỤNG NÓI CHUNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/13-53",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/13-53.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 102364
+        }
+      },
+      "ground_truth": {
+        "transcript": "TRƯỚC KHI CÙNG BÀN TIẾP VỀ VẤN ĐỀ NÀY MỜI QUÝ VỊ VÀ CÁC BẠN THEO DÕI MỘT PHÓNG SỰ NỮA CỦA NHÓM PHÓNG VIÊN TIÊU ĐIỂM KINH TẾ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "vimd/92_0241.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/92_0241.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 484800
+        }
+      },
+      "ground_truth": {
+        "transcript": "Người dân hưởng ứng tham gia tất cả mọi cái chủ trương của Nhà nước và của nhân dân trong thôn đưa ra. Chúng tôi sẽ hy sinh tất cả đất, tường rào, cổng ngõ, đường sá, tất cả những việc gì của ở trên đưa ra là chúng tôi sẽ hết mình và thúc đẩy nhân dân đều ủng hộ cho cái phong trào đi lên rất là mạnh mẽ."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/8-113",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/8-113.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 92299
+        }
+      },
+      "ground_truth": {
+        "transcript": "THÔNG THƯỜNG TRONG HỆ THỐNG VAC THÌ CỎ CÂY ĐƯỢC TRỒNG ĐỂ LÀM THỨC ĂN CHO GIA SÚC GIA CẦM"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/27-102",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/27-102.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 89709
+        }
+      },
+      "ground_truth": {
+        "transcript": "VÀ ĐẾN THÁNG THÁNG NĂM THÁNG SÁU VỤ HAI VÀ THÁNG CHÍN THÁNG MƯỜI VỤ BA CHẲNG HẠN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "gs2/28-139",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/28-139.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 176870
+        }
+      },
+      "ground_truth": {
+        "transcript": "TẮC NGHẼN NIÊM MẠC RUỘT PHÙ NỀ THÚC ĐẨY SỰ RÒ RỈ LÀM CHO BỆNH NHÂN TIÊU CHẢY TRỞ NÊN TỒI TỆ HƠN NẾU BẠN ĐÃ BỊ TIÊU CHẢY NÊN ĐẶC BIỆT CẨN THẬN KHI ĂN TỎI"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/10-66",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/10-66.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 91636
+        }
+      },
+      "ground_truth": {
+        "transcript": "DẠ BẨM NGỌC HOÀNG Ạ DẠ NGỌC HOÀNG ƠI SUỐT TỪ NÃY GIỜ EM HÁT NGỌC HOÀNG CÓ HIỂU GÌ KHÔNG Ạ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/14-87",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/14-87.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 89482
+        }
+      },
+      "ground_truth": {
+        "transcript": "VÀ KHÔNG PHẢI LÀ CHÚNG TA Ờ Ở ĐÂU CHÚNG TA CŨNG PHÁT TRIỂN NÓNG CHO VẤN ĐỀ DU LỊCH"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "vimd/21_0259.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/21_0259.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 305664
+        }
+      },
+      "ground_truth": {
+        "transcript": "Thì đối với thẻ gắn cước công dân có gắn chip thì có nhiều ưu điểm so với các loại giấy tờ tùy thân khác. Thẻ căn cước thì sẽ tích hợp được nhiều thông tin của bản thân tôi hơn liên thông với các thông tin khác và như về bảo hiểm y tế, về bằng lái xe, về kê khai thuế."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/83_0265.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/83_0265.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 344889
+        }
+      },
+      "ground_truth": {
+        "transcript": "Hồi xưa thì nó rất là khó khăn, trong vấn đề đi lại. Nhất là vấn đề điện thì thiếu lên thiếu xuống, đường thì lầy lội. Trường học, trạm xá thì con em mình đi học, trị bệnh thì khó khăn. Nhưng mà từ khi mà xác định được cái xây dựng nông thôn mới đó, mới đem lại cái lợi ích rất là nhiều cho cho bà con."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/7-81",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/7-81.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 139614
+        }
+      },
+      "ground_truth": {
+        "transcript": "HƠN NỮA TRONG NHIỀU NGHIÊN CỨU THÌ CHẤT XƠ HÒA TAN VÀ KHÔNG HÒA TAN TRONG HOA CHUỐI CŨNG CÓ THỂ TĂNG CƯỜNG SỨC KHỎE CỦA HỆ TIÊU HÓA CÔ BÁC"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/6-90",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/6-90.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 103227
+        }
+      },
+      "ground_truth": {
+        "transcript": "VÍ DỤ ANH MUA VỚI MÁ ANH ĐÂY NỮA HOẶC MUA VỚI ANH HAI ANH ĐÂY NỮA HAY LÀ TRONG GIA ĐÌNH ANH HAY AI CŨNG VẬY ANH PHẢI CÓ THỎA THUẬN HẾT"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/22-18",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/22-18.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 118737
+        }
+      },
+      "ground_truth": {
+        "transcript": "Ừ Ờ NGẬP LŨ CỰC ĐOAN NÓ GIA TĂNG LÊN THÌ NẾU MÀ CÁI NGÀNH MÀ MÀ DỰ BÁO THỜI TIẾT MÀ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "vimd/30_0296.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/30_0296.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 182065
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mấy bạn bảo không sợ, không sợ nhưng mà mình vừa vào làm lần đầu tiên mình sợ nó vãi mồ hôi rồi không dám làm. Túc tắc túc tắc từ từ làm cho đến lúc mình thành thói quen của mình thì mình cũng làm cũng bình thường, không thấy vấn đề như ngày xưa lúc mình vừa vào làm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/82_0304.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/82_0304.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 450720
+        }
+      },
+      "ground_truth": {
+        "transcript": "Gia đình thì cũng đang là hai vợ chồng đang làm công nhân Cạo Cao Su nên cũng còn nhiều thiếu sót. Với lại bé thì cũng đang học với lại sách vở mấy thứ đồ dùng của bé cũng cần một số tiền cũng không phải ít nữa với lại vợ chồng cũng còn một cháu nhỏ cũng đang học nữa."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/7-52",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/7-52.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 170013
+        }
+      },
+      "ground_truth": {
+        "transcript": "THEO CUỘC KHẢO SÁT MỚI ĐÂY DO CÔNG TY DỊCH VỤ BẤT ĐỘNG SẢN HÀNG ĐẦU THẾ GIỚI FIRSTMAN UNWORK FAIL VIỆT NAM LÀ ĐIỂM ĐẾN ĐẦU TƯ ƯU TIÊN NHẤT VÀ NHÌ TRONG NHÓM CÁC THỊ TRƯỜNG MỚI NỔI"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/2-49",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/2-49.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 113852
+        }
+      },
+      "ground_truth": {
+        "transcript": "HIỆN SẢN PHẨM XÚC XÍCH VEALZ CP ĐƯỢC BÀY BÁN PHỔ BIẾN TẠI NHIỀU HỆ THỐNG SIÊU THỊ THU HÚT SỰ CHÚ Ý CỦA NGƯỜI DÙNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/43_0309.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/43_0309.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 217376
+        }
+      },
+      "ground_truth": {
+        "transcript": "Từ đầu năm hai không mười tám, mình mới nghĩ ra là còn rất là nhiều việc phải làm cho các cộng đồng yếu thế để làm sao để giúp cho mọi người trong các nhóm yếu thế người ta hòa nhập tốt hơn với cộng đồng. Thì mình quyết định là mình mở một trung tâm ngay tại địa phương Đà Nẵng."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/1-28",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/1-28.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 156278
+        }
+      },
+      "ground_truth": {
+        "transcript": "TẠI QUẬN THANH KHÊ LỰC LƯỢNG CÔNG AN PHƯỜNG HÒA KHÊ ĐỘI PHÒNG CHÁY CHỮA CHÁY VÀ CỨU HỘ CỨU NẠN CÙNG CÁC LỰC LƯỢNG KHÁC ĐÃ GIẢI CỨU THÀNH CÔNG BỐN NGƯỜI DÂN BỊ MẮC KẸT DO NƯỚC LÊN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "gs2/4-22",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/4-22.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 160340
+        }
+      },
+      "ground_truth": {
+        "transcript": "TỔ CHỨC XẾP HẠNG TÍN DỤNG FITCH RATINGS ĐÃ GIẢM DỰ BÁO TĂNG TRƯỞNG KINH TẾ HAI NGHÌN KHÔNG TRĂM HAI HAI CỦA TRUNG QUỐC TỪ BỐN PHẨY TÁM PHẦN TRĂM XUỐNG BỐN PHẨY BA PHẦN TRĂM"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/10-102",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/10-102.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 147659
+        }
+      },
+      "ground_truth": {
+        "transcript": "CÁC CHÍNH SÁCH AN SINH XÃ HỘI LAO ĐỘNG VIỆC LÀM VÀ ĐƯƠNG NHIÊN LÀ KHÔNG THỂ THIẾU ĐÓ LÀ KHOẢNG MƯỜI BỐN NGÀN TỶ ĐỒNG LÀ DÀNH CHO HỆ THỐNG Y TẾ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/11-90",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/11-90.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 118027
+        }
+      },
+      "ground_truth": {
+        "transcript": "HAI SỰ VẮNG MẶT BAO GỒM MOHAMED ELNENY VÀ SMITH ROWE KHÔNG QUÁ ĐÁNG NGẠI VÌ CẢ HAI ĐỀU KHÔNG PHẢI LÀ NHỮNG NHÂN TỐ CHỦ CHỐT TRONG TAY CỦA MIKEL ARTETA"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/13-16",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/13-16.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 171345
+        }
+      },
+      "ground_truth": {
+        "transcript": "NGÀNH NÔNG NGHIỆP CŨNG PHẢI ĐẶT MỤC TIÊU CAO HƠN CHO NĂM HAI NGÀN KHÔNG TRĂM HAI MƯƠI HAI NÀY CỤ THỂ LÀ TĂNG TRƯỞNG TỪ BA PHẦN TRĂM TRỞ LÊN XUẤT KHẨU CAO HƠN NĂM NAY BỞI TRỤ ĐỠ MÀ THỤT LÙI THÌ ĐẤT NƯỚC BỊ THỤT LÙI"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/3-9",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/3-9.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 172842
+        }
+      },
+      "ground_truth": {
+        "transcript": "MỘT CÁI THỊ TRƯỜNG THÌ NẾU MÀ Ừ TẤT CẢ CÁC NGUỒN LỰC ĐỀU DỒN TẬP TRUNG VÀO MỘT CÁI MẢNG BẤT ĐỘNG SẢN THÌ NÓ SẼ NÂNG CÁI MỨC RỦI RO LÊN KHÁ CAO KHI MÀ NHỮNG HOẠT ĐỘNG SẢN XUẤT KINH DOANH HOẶC LÀ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/4-57",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/4-57.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 116463
+        }
+      },
+      "ground_truth": {
+        "transcript": "MỜI QUÝ VỊ THEO DÕI CHUYÊN MỤC GIÁO DỤC VÀ HƯỚNG NGHIỆP CHUYÊN MỤC ĐƯỢC PHÁT SÓNG VÀO LÚC MƯỜI BẢY GIỜ NĂM MƯƠI PHÚT THỨ NĂM TUẦN THỨ HAI VÀ TUẦN THỨ TƯ CỦA THÁNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/19-128",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/19-128.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 168785
+        }
+      },
+      "ground_truth": {
+        "transcript": "ĐƯỢC TRỒNG Ở NƠI KHÁC HAI MƯƠI TÁM PHẨY MƯỜI HAI ĐẾN HAI MƯƠI CHÍN PHẨY CHÍN BẢY PHẦN TRĂM VÀ CÓ HÀM LƯỢNG TRO THẤP HƠN BỐN PHẨY BẨY ĐẾN NĂM PHẨY CHÍN PHẦN TRĂM"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/13-121",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/13-121.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 135628
+        }
+      },
+      "ground_truth": {
+        "transcript": "THÌ Ờ CÁC BẠN HOÀN TOÀN CÓ THỂ LIÊN HỆ ANH DŨNG ĐỂ NHẬN ĐƯỢC THÊM TƯ VẤN BỞI VÌ ANH DŨNG ĐANG LÀ MỘT NGƯỜI Ờ ĐANG XÂY NHỮNG CÁI VIÊN GẠCH ĐẦU TIÊN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/3-77",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/3-77.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 202775
+        }
+      },
+      "ground_truth": {
+        "transcript": "NẾU LÀ MỘT NGƯỜI MÊ ĐỌC SÁCH NHƯNG BẬN RỘN BẠN CÓ THỂ TẢI ỨNG DỤNG SÁCH TINH GỌN DO NNT STUDIO SẢN XUẤT ỨNG DỤNG CUNG CẤP PHIÊN BẢN TINH GỌN CỦA HÀNG NGHÌN QUYỂN SÁCH VỚI MỖI QUYỂN SÁCH"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "original/11-79",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/11-79.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 129415
+        }
+      },
+      "ground_truth": {
+        "transcript": "CÙNG NGÀY ỦY BAN NHÂN DÂN XÃ PHÚC TRUNG HỌP VỚI BAN CHỈ HUY THÔN BAN CÔNG TÁC MẶT TRẬN THÔN PHÚC TRUNG BẮC VÀ CÁC CHỨC SẮC TÔN GIÁO CHÙA PHÚC TRUNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "original/9-93",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/9-93.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 152760
+        }
+      },
+      "ground_truth": {
+        "transcript": "THÊM MỘT THÔNG TIN HY VỌNG CHO DU LỊCH VIỆT TỔNG CỤC DU LỊCH CHO BIẾT ĐÃ LÀM VIỆC VỚI KÊNH TRUYỀN HÌNH CNN INTERNATIONAL CỦA MỸ VỀ VIỆC QUẢNG BÁ DU LỊCH VIỆT NAM TRONG THỜI GIAN TỚI"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "gs2/16-16",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/16-16.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 89578
+        }
+      },
+      "ground_truth": {
+        "transcript": "KHÔNG CHỈ CÓ VẬY TRONG ĐỘI HÌNH CỦA MAN CITY FODEN LUÔN LÀ NGƯỜI CHỦ ĐỘNG LÙI XUỐNG KHI BỊ ĐỐI PHƯƠNG PHẢN CÔNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/29-48",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/29-48.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 89283
+        }
+      },
+      "ground_truth": {
+        "transcript": "VÀ THẾ LÀ CÂU LẠC BỘ PARIS SAINT GERMAIN ĐƯỢC HƯỞNG QUẢ ĐÁ PHẠT Ở CỰ LY KHOẢNG HAI MƯƠI MÉT VỚI GÓC SÚT RẤT RỘNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/24-73",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/24-73.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 116125
+        }
+      },
+      "ground_truth": {
+        "transcript": "MỘT CẶP ĐẤU ĐÃ TỪNG CHỨNG KIẾN RẤT NHIỀU CUNG BẬC CẢM XÚC TỪ VUI BUỒN CHO TỚI CĂNG THẲNG RỒI SAU ĐÓ LÀ VỠ ÒA TRONG SUNG SƯỚNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/25-132",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/25-132.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 96558
+        }
+      },
+      "ground_truth": {
+        "transcript": "RONALDO QUYẾT ĐỊNH HỎI MUA LẠI LUÔN CÂU LẠC BỘ GOLF NÀY CHỈ ĐỂ SAU ĐÓ PHÁ HỦY NÓ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/12-112",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/12-112.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 94000
+        }
+      },
+      "ground_truth": {
+        "transcript": "CÁC ANH HUY ĐỘNG VỐN XONG RỒI BẮT ĐẦU BẢN THÂN NHỮNG CÁI NHÀ ĐẦU TƯ LÀ NHỮNG CÁI NGƯỜI CO TEAM"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/25-133",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/25-133.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 225775
+        }
+      },
+      "ground_truth": {
+        "transcript": "ĐỂ PHỐI HỢP VỚI CÁC BỘ NGÀNH TRUNG ƯƠNG VÀ GIẢI QUYẾT TỪNG VƯỚNG MẮC TỔ CÁC DỰ ÁN LỚN THÌ HIỆN NAY CHÚNG TÔI ĐÃ LỌC RA LÀ TRÊN NĂM MƯƠI HAI DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ LÀ TRÊN MỘT TRĂM TỶ TRỞ LÊN TRONG NĂM HAI KHÔNG HAI HAI THÌ CHÚNG TÔI CŨNG A SẼ BÓC TÁCH VÀ CHIA NHỎ TỪNG CÁI NĂM MƯƠI HAI DỰ ÁN ĐÓ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/2-44",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/2-44.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 133479
+        }
+      },
+      "ground_truth": {
+        "transcript": "HAI KHÔNG TÁM KHÔNG THÌ KHI DÙNG CÁI BỘ CASE PC ĐÓ THÌ DÙNG NHỮNG CÁI TÁC VỤ MEDIA NHƯ EDITS VIDEO PHOTOSHOP CÁC THỨ NÓ RẤT LÀ MƯỢT NÓ MƯỢT KINH KHỦNG LUÔN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/20-136",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/20-136.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 182908
+        }
+      },
+      "ground_truth": {
+        "transcript": "XIN ĐƯỢC KẾT THÚC CHƯƠNG TRÌNH HÔM NAY BẰNG NHỮNG HÌNH ẢNH MANG TÌNH YÊU CỦA CÁC NGHỆ SĨ NƯỚC NGOÀI VỚI NHỮNG MÓN ĂN VIỆT CẢM ƠN QUÝ VỊ ĐÃ QUAN TÂM THEO DÕI VÀ NGAY SAU GÓC NHÌN VĂN HÓA SẼ LÀ NHỮNG TIN TỨC CỦA CHUYỂN ĐỘNG HAI MƯƠI TƯ GIỜ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/2-143",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/2-143.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 238599
+        }
+      },
+      "ground_truth": {
+        "transcript": "THEO ĐÓ CÁC KHỐI BÊ TÔNG HÌNH KIM TỰ THÁP MỖI TRỤ CÁCH NHAU KHOẢNG HAI ĐẾN BA MÉT ĐÃ ĐƯỢC ĐẶT DƯỚI MẶT ĐẤT CÁC KHỐI NÀY CÓ NHIỆM VỤ NGĂN CẢN ĐÀ TIẾN CÔNG CỦA XE TĂNG VÀ XE BỌC THÉP UKRAINE NẾU XUNG ĐỘT VƯỢT NGOÀI TẦM KIỂM SOÁT VÀ LAN SANG LÃNH THỔ NGA"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/10-64",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/10-64.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 182200
+        }
+      },
+      "ground_truth": {
+        "transcript": "TỔ CHỨC CÁC BUỔI TUYÊN TRUYỀN VÀ CÁC CUỘC THI ĐIỀU KHIỂN XE ĐẠP ĐIỆN ĐỂ CÁC EM HỌC SINH NẮM ĐƯỢC VỀ LUẬT GIAO THÔNG ĐỂ TỪ ĐÓ CÁC EM NÂNG CAO Ý THỨC Ư CỦA MÌNH TRONG VIỆC Ờ TRONG KHI THAM GIA GIAO THÔNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/86_0325.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/86_0325.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 316144
+        }
+      },
+      "ground_truth": {
+        "transcript": "kết hợp với bột đô hoặc các thuốc cấp đồng để chúng ta quét lên gốc cây cách mặt đất khoảng từ tám mươi đến một mét đổ xuống thì là chúng ta là sẽ gây, phòng trừ được hạn chế đến việc con xén tóc nâu nó sẽ đến đẻ trứng và tấn công"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/2-74",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/2-74.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 80395
+        }
+      },
+      "ground_truth": {
+        "transcript": "TRƯỚC HẾT PHẢI NÓI RẰNG BITCOIN KHÔNG BỊ KIỂM SOÁT BỞI BẤT CỨ TỔ CHỨC NÀO"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/20-139",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/20-139.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 133128
+        }
+      },
+      "ground_truth": {
+        "transcript": "PHẢI NĂNG LỰC TIẾP NHẬN XỬ LÝ PHỐI HỢP XỬ LÝ CÁC CÁI VẤN ĐỀ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/3-89",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/3-89.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 161976
+        }
+      },
+      "ground_truth": {
+        "transcript": "THÌ À DO ĐIỀU KIỆN PHÒNG CHỐNG DỊCH CHO NÊN A CÁI ĐIỀU KIỆN ĐẠI HỘI THỂ THAO CHÚNG TA CŨNG PHẢI LỰA CHỌN À TÍNH ĐẾN CÁI QUY MÔ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/6-105",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/6-105.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 218340
+        }
+      },
+      "ground_truth": {
+        "transcript": "NHƯ BÚN BÒ HUẾ NỔI TIẾNG ĐƯỢC NHIỀU NGƯỜI BIẾT ĐẾN HAY NHỮNG MÓN ĂN DÂN DÃ NHƯ BÁNH BÈO BÁNH NẬM BÁNH BỘT LỌC HAY CAY XÉ MIỆNG ĂN PHẢI HÍT HÀ VỚI CƠM HẾN RẤT THÂN THUỘC GẦN GŨI VỚI NGƯỜI DÂN XỨ HUẾ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/17-102",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/17-102.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 153971
+        }
+      },
+      "ground_truth": {
+        "transcript": "THÌ Á LÀ CÁI BITCOIN Á LÀ CÁI CÁI TÀI SẢN CÁI PHÁT MINH Á MỚI NHẤT TRÊN THẾ GIỚI Á Ờ CỠ GẦN HẾT MƯỜI MƯỜI MỘT NĂM NAY ĐÓ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/5-117",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/5-117.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 133332
+        }
+      },
+      "ground_truth": {
+        "transcript": "LOẠI CÁ ĐẦU TIÊN LÀ CÁ HỒI TIẾP THEO LÀ CÁ DIẾC VÀ CUỐI CÙNG LÀ MUỐN BỔ THẬN THÌ NÊN ĂN NHIỀU THỊT CÁ CHÉP"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/21-53",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/21-53.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 121152
+        }
+      },
+      "ground_truth": {
+        "transcript": "Ở ĐÂY THÌ EM MUỐN HỎI CÁI CHỖ LÀ NHƯ VẬY LÀ NHƯ BÂY GIỜ MUỐN ĐẦU TƯ VÀO XANH VÀO CÁC À VẬT LIỆU HOẶC LÀ VỀ NĂNG LƯỢNG CHẲNG HẠN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "gs2/9-135",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/9-135.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 167614
+        }
+      },
+      "ground_truth": {
+        "transcript": "HÃNG HÀNG KHÔNG VŨ TRỤ CHÂU ÂU AIRBUS VỪA CÔNG BỐ MỘT LOẠI NĂNG LƯỢNG SẠCH MÀ HỌ THU THẬP ĐƯỢC TỪ NĂNG LƯỢNG MẶT TRỜI BIẾN NÓ THÀNH VI SÓNG VÀ CUỐI CÙNG LÀ BIẾN NÓ THÀNH ĐIỆN NĂNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/0-142",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/0-142.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 181364
+        }
+      },
+      "ground_truth": {
+        "transcript": "Ở CHỖ LÀ Ờ ĐẦU NĂM VỀ NHÀ TRƯỜNG CŨNG RÀ SOÁT CÁI PHƯƠNG TIỆN CỦA HỌC SINH ĐỂ ĐẢM BẢO LÀ HỌC SINH CỦA TỪNG KHỐI LỚP SỬ DỤNG PHƯƠNG TIỆN PHÙ HỢP VỚI ĐỘ TUỔI CỦA MÌNH"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/29-28",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/29-28.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 115787
+        }
+      },
+      "ground_truth": {
+        "transcript": "BAO QUANH THÀNH HỒ THE LAKE PALACE LÀ NHIỀU CUNG ĐIỆN ĐÃ ĐƯỢC CHUYỂN THÀNH KHÁCH SẠN SANG TRỌNG"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/27-110",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/27-110.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 141496
+        }
+      },
+      "ground_truth": {
+        "transcript": "CÁC BỘ PHẬN CHÍNH CỦA ĐÈN HỌC THƯỜNG BAO GỒM BÓNG ĐÈN CHỤP CHAO ĐÈN CÔNG TẮC ĐÈN THÂN ĐÈN ĐẾ ĐÈN VÀ DÂY NGUỒN"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/11-50",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/11-50.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 196778
+        }
+      },
+      "ground_truth": {
+        "transcript": "TẠI VÌ Á LÀ MÌNH CÓ THỂ Á NHƯ MỘT TẤN VÀNG ĐÓ TỤI EM Á ĐEM THEO KHÔNG ĐƯỢC NHƯ TỤI EM ĐEM QUA BÊN MỸ ĐI RỒI XONG TỤI EM MUỐN ĐEM THEO MỘT TẤN VÀNG CỦA EM ĐÓ TỤI EM ĐEM KHÔNG KHÔNG ĐƯỢC MÀ EM MUỐN ĐEM THEO Á"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/3-18",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/3-18.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 196304
+        }
+      },
+      "ground_truth": {
+        "transcript": "NGAY CẢ KHI TƯ DUY CHÚNG TA RẤT LÀ MUỐN LÀM NHƯNG MÀ Ở NGOÀI ĐÓ THÌ CŨNG RẤT LÀ HẰNG HÀ SA SỐ RẤT LÀ NHIỀU GIẢI PHÁP CŨNG CẦN MỘT CÁI TIẾNG NÓI HAY LÀ MỘT BÊN ĐỂ CÓ THỂ HƯỚNG DẪN MÌNH LÀ BÊN NÀO CÁI TÁC ĐỘNG MÔI TRƯỜNG ĐÓ NHƯ THẾ NÀO"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "vimd/38_0286.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/38_0286.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 310736
+        }
+      },
+      "ground_truth": {
+        "transcript": "Còn hơn bốn mươi bể bơi thuộc những cái hộ cá thể thì họ chỉ đăng ký ở những nơi mà họ sinh sống, trên địa bàn huyện nào thì huyện nấy quản lý, trên địa bàn xã nào thì xã nấy quản lý."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "gs2/13-31",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/A/13-31.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 119273
+        }
+      },
+      "ground_truth": {
+        "transcript": "RỒI DƯA LEO NÈ RỒI XÚC XÍCH NÈ Á PHẢI CHO SỐT VÔ NỮA"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "A",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/27-30",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/27-30.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 166627
+        }
+      },
+      "ground_truth": {
+        "transcript": "CÁC ĐỚI KHÍ HẬU À NGOÀI RA THÌ CÁI SỰ PHÂN HÓA KHÍ HẬU TRÊN BỀ MẶT TRÁI ĐẤT Ờ NÓ CŨNG PHỤ THUỘC VÀO NHIỀU NHÂN TỐ NHƯ LÀ VĨ ĐỘ NÈ"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "vimd/63_0272.wav",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/B/63_0272.wav.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 143104
+        }
+      },
+      "ground_truth": {
+        "transcript": "Thì vụ việc xảy ra thì phải nói rằng là cũng không phải là lớn mà cũng không phải là nhỏ."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "B",
+        "condition": null,
+        "upstream_sample_rate_hz": null
+      }
+    },
+    {
+      "id": "original/2-47",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/pcm/2-47.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 130326
+        }
+      },
+      "ground_truth": {
+        "transcript": "HÌNH THÁI THỜI TIẾT NÀY CŨNG TƯƠNG TỰ TẠI NAM BỘ NHƯNG NHIỆT ĐỘ TOÀN VÙNG TÂY NAM BỘ THÌ CÓ PHẦN NHỈNH HƠN TỪ HAI MƯƠI CHÍN TỚI BA MƯƠI HAI ĐỘ C"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "general",
+        "cohort": "original",
+        "condition": null,
+        "upstream_sample_rate_hz": 16000
+      }
+    },
+    {
+      "id": "syn-11/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-11.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 69120
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Tràng Thi, Hà Nội nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-33/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-33.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 47360
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho mình xác nhận mức giá chín mươi tám nghìn đồng trước nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-15/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-15.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 62720
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Điện Biên Phủ, Hà Nội nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-46/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-46.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 55040
+        }
+      },
+      "ground_truth": {
+        "transcript": "Đến Nhà hát Lớn Hà Nội, à không, đổi sang Đền Ngọc Sơn giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-26/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-26.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 48640
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình chọn Văn Miếu làm điểm đón, please confirm nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-42/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-42.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 46080
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình muốn đặt một chuyến xe bảy chỗ, kiểm tra giúp mình."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-01/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-01.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 55040
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Tràng Tiền, Hà Nội nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-34/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-34.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 43520
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho mình xác nhận mức giá một trăm ba mươi hai nghìn đồng trước nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-38/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-38.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 51200
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mã thử của chuyến là chín không một tám, xin đọc lại."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-36/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-36.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 46080
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mã thử của chuyến là không không sáu tư, xin đọc lại."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-30/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-30.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 48640
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình chọn Cầu Thê Húc làm điểm đón, please confirm nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-39/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-39.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 48640
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình muốn đặt một chuyến xe số, kiểm tra giúp mình."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-04/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-04.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 67840
+        }
+      },
+      "ground_truth": {
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Hàng Bài, Hà Nội giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-29/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-29.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 53760
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình chọn Cầu Thê Húc làm điểm đón, pickup point nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-28/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-28.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 43520
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình chọn Đền Ngọc Sơn làm điểm đón, please confirm nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-20/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-20.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 80640
+        }
+      },
+      "ground_truth": {
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Liễu Giai, Hà Nội giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-18/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-18.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 70400
+        }
+      },
+      "ground_truth": {
+        "transcript": "Chuyến này mình đến số chín nghìn không trăm hai mươi tám phố Kim Mã, Hà Nội giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-17/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-17.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 67840
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Kim Mã, Hà Nội nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-37/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-37.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 39680
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mã thử của chuyến là hai tám không ba, xin đọc lại."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-12/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-12.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 71680
+        }
+      },
+      "ground_truth": {
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Tràng Thi, Hà Nội giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-03/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-03.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 58880
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Hàng Bài, Hà Nội nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-24/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-24.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 53760
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình chọn Nhà hát Lớn Hà Nội làm điểm đón, please confirm nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-31/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-31.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 39680
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho mình xác nhận mức giá bốn mươi bảy nghìn đồng trước nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-25/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-25.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 39680
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình chọn Văn Miếu làm điểm đón, pickup point nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-14/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-14.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 84480
+        }
+      },
+      "ground_truth": {
+        "transcript": "Chuyến này mình đến số chín nghìn không trăm hai mươi tám phố Ngô Quyền, Hà Nội giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-13/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-13.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 53760
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Ngô Quyền, Hà Nội nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-48/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-48.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 57600
+        }
+      },
+      "ground_truth": {
+        "transcript": "Đến Đền Ngọc Sơn, à không, đổi sang Hồ Hoàn Kiếm giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-43/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-43.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 35840
+        }
+      },
+      "ground_truth": {
+        "transcript": "Mình muốn đặt một chuyến xe điện, kiểm tra giúp mình."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-16/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-16.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 69120
+        }
+      },
+      "ground_truth": {
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Điện Biên Phủ, Hà Nội giúp tôi."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    },
+    {
+      "id": "syn-32/clean",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-archives/01-benchmarks/stt-standalone/stt-feasibility-primary-evidence/final-acceptance/phase2-assets/C/draft-clean/syn-32.pcm",
+          "encoding": "PCM s16le",
+          "sample_rate_hz": 16000,
+          "samples": 48640
+        }
+      },
+      "ground_truth": {
+        "transcript": "Cho mình xác nhận mức giá sáu mươi ba nghìn đồng trước nhé."
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "stratum": "domain_clean",
+        "cohort": "C",
+        "condition": "clean",
+        "upstream_sample_rate_hz": 48000
+      }
+    }
+  ]
+}

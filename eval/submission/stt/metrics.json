@@ -1,0 +1,37 @@
+{
+  "paired": 100,
+  "engines": {
+    "chirp3": {
+      "n": 100,
+      "syllable_errors": 339,
+      "ref_syllables": 3501,
+      "char_errors": 1117,
+      "ref_chars": 14898,
+      "status": {
+        "ok": 100
+      },
+      "latency_n": 100,
+      "early_finals": 6,
+      "p50_ms": 1590.4031500012934,
+      "p95_ms": 1923.596239998733
+    },
+    "vietnote": {
+      "n": 100,
+      "syllable_errors": 412,
+      "ref_syllables": 3501,
+      "char_errors": 1113,
+      "ref_chars": 14898,
+      "status": {
+        "ok": 100
+      },
+      "latency_n": 100,
+      "early_finals": 0,
+      "p50_ms": 624.4380499992985,
+      "p95_ms": 741.5126099995177
+    }
+  },
+  "syer_gap_pp_95ci": [
+    -1.8031034347809067,
+    5.395067953689681
+  ]
+}

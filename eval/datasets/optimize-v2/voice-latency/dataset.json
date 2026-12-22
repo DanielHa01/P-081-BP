@@ -1,0 +1,1271 @@
+{
+  "dataset": "voice-latency",
+  "version": "Optimize V2",
+  "case_count": 40,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/manifest-frozen.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/report/full-40-with-stages.json",
+    "eval/benchmark/readme/ttfa-v2.manifest.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-01/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-02/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-03/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-04/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-05/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-06/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-07/fixtures.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-08/fixtures.json"
+  ],
+  "notes": [
+    "The source WAV files contain the scheduled inputs. Each record gives the exact per-call stimulus window.",
+    "Ground truth describes the scheduled dialogue label and timing event definitions. Observed timings are stored in Results."
+  ],
+  "configuration": "Optimize V2 Chromium replica",
+  "coverage": {
+    "scheduled": 40,
+    "scoreable": 15,
+    "connection_failures": 25,
+    "unscored_setup_slots": 8
+  },
+  "cases": [
+    {
+      "id": "C01-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-01/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-01",
+        "scored_ordinal": 1
+      }
+    },
+    {
+      "id": "C01-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-01/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-01",
+        "scored_ordinal": 2
+      }
+    },
+    {
+      "id": "C01-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-01/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-01",
+        "scored_ordinal": 3
+      }
+    },
+    {
+      "id": "C01-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-01/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-01",
+        "scored_ordinal": 4
+      }
+    },
+    {
+      "id": "C01-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-01/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-01",
+        "scored_ordinal": 5
+      }
+    },
+    {
+      "id": "C02-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-02/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-02",
+        "scored_ordinal": 6
+      }
+    },
+    {
+      "id": "C02-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-02/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-02",
+        "scored_ordinal": 7
+      }
+    },
+    {
+      "id": "C02-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-02/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-02",
+        "scored_ordinal": 8
+      }
+    },
+    {
+      "id": "C02-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-02/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-02",
+        "scored_ordinal": 9
+      }
+    },
+    {
+      "id": "C02-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-02/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-02",
+        "scored_ordinal": 10
+      }
+    },
+    {
+      "id": "C03-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-03/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-03",
+        "scored_ordinal": 11
+      }
+    },
+    {
+      "id": "C03-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-03/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-03",
+        "scored_ordinal": 12
+      }
+    },
+    {
+      "id": "C03-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-03/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-03",
+        "scored_ordinal": 13
+      }
+    },
+    {
+      "id": "C03-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-03/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-03",
+        "scored_ordinal": 14
+      }
+    },
+    {
+      "id": "C03-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-03/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-03",
+        "scored_ordinal": 15
+      }
+    },
+    {
+      "id": "C04-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-04/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-04",
+        "scored_ordinal": 16
+      }
+    },
+    {
+      "id": "C04-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-04/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-04",
+        "scored_ordinal": 17
+      }
+    },
+    {
+      "id": "C04-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-04/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-04",
+        "scored_ordinal": 18
+      }
+    },
+    {
+      "id": "C04-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-04/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-04",
+        "scored_ordinal": 19
+      }
+    },
+    {
+      "id": "C04-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-04/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-04",
+        "scored_ordinal": 20
+      }
+    },
+    {
+      "id": "C05-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-05/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-05",
+        "scored_ordinal": 21
+      }
+    },
+    {
+      "id": "C05-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-05/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-05",
+        "scored_ordinal": 22
+      }
+    },
+    {
+      "id": "C05-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-05/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-05",
+        "scored_ordinal": 23
+      }
+    },
+    {
+      "id": "C05-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-05/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-05",
+        "scored_ordinal": 24
+      }
+    },
+    {
+      "id": "C05-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-05/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-05",
+        "scored_ordinal": 25
+      }
+    },
+    {
+      "id": "C06-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-06/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-06",
+        "scored_ordinal": 26
+      }
+    },
+    {
+      "id": "C06-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-06/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-06",
+        "scored_ordinal": 27
+      }
+    },
+    {
+      "id": "C06-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-06/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-06",
+        "scored_ordinal": 28
+      }
+    },
+    {
+      "id": "C06-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-06/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-06",
+        "scored_ordinal": 29
+      }
+    },
+    {
+      "id": "C06-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-06/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-06",
+        "scored_ordinal": 30
+      }
+    },
+    {
+      "id": "C07-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-07/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-07",
+        "scored_ordinal": 31
+      }
+    },
+    {
+      "id": "C07-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-07/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-07",
+        "scored_ordinal": 32
+      }
+    },
+    {
+      "id": "C07-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-07/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-07",
+        "scored_ordinal": 33
+      }
+    },
+    {
+      "id": "C07-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-07/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-07",
+        "scored_ordinal": 34
+      }
+    },
+    {
+      "id": "C07-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-07/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-07",
+        "scored_ordinal": 35
+      }
+    },
+    {
+      "id": "C08-S1",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-08/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "r2-book-03",
+          "start_s": 8,
+          "file_end_s": 10.8
+        },
+        "planned_stage": "route_entry",
+        "ordinal_in_call": 1
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_entry"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-08",
+        "scored_ordinal": 36
+      }
+    },
+    {
+      "id": "C08-S2",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-08/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "first",
+          "start_s": 32,
+          "file_end_s": 33.06
+        },
+        "planned_stage": "address_select_1",
+        "ordinal_in_call": 2
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "address_select_1"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-08",
+        "scored_ordinal": 37
+      }
+    },
+    {
+      "id": "C08-S4",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-08/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "yes",
+          "start_s": 80,
+          "file_end_s": 81.52
+        },
+        "planned_stage": "route_confirm",
+        "ordinal_in_call": 4
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "route_confirm"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-08",
+        "scored_ordinal": 38
+      }
+    },
+    {
+      "id": "C08-S5",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-08/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "motorbike",
+          "start_s": 107,
+          "file_end_s": 108.17
+        },
+        "planned_stage": "vehicle_price",
+        "ordinal_in_call": 5
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "vehicle_price"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-08",
+        "scored_ordinal": 39
+      }
+    },
+    {
+      "id": "C08-S6",
+      "input": {
+        "audio": {
+          "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/call-08/fake-microphone.wav",
+          "encoding": "WAV",
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "sample_width_bytes": 2
+        },
+        "fixture": {
+          "fixture": "refusal",
+          "start_s": 132,
+          "file_end_s": 134.49
+        },
+        "planned_stage": "booking_offer_refusal",
+        "ordinal_in_call": 6
+      },
+      "ground_truth": {
+        "reference_events": {
+          "t1": "end_of_customer_speech",
+          "t11": "first_audible_client_output"
+        },
+        "dialogue_stage": "booking_offer_refusal"
+      },
+      "metadata": {
+        "input_status": "verified_local_audio",
+        "call": "full/call-08",
+        "scored_ordinal": 40
+      }
+    }
+  ]
+}

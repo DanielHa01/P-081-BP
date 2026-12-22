@@ -1,0 +1,198 @@
+{
+  "benchmark": "conversation-booking",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/conversation-100.manifest.json",
+      "sha256": "29d6c220be24eff9e54ff7e7b8f57a8bce057c13d428adbabb92091789ce0bee"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/phase4a-conversation-evaluation/gsm08_phase4a_goals.jsonl",
+      "sha256": "11a0821bc24eb46e21636601768eb0115194c6d00d96c6eb28bc11da7c115c82"
+    }
+  ],
+  "scope": "Positive booking goals; same 30 checked in both configurations",
+  "case_count": 30,
+  "cases": [
+    {
+      "scenario_id": "p4a-book-01",
+      "source_scenario_id": "book-01",
+      "category": "book",
+      "ground_truth_sha256": "0913964b6b722b5f3f1c817a3502ad60a17f9407c0d4fd355138edaf540c716c"
+    },
+    {
+      "scenario_id": "p4a-book-02",
+      "source_scenario_id": "book-02",
+      "category": "book",
+      "ground_truth_sha256": "d5de2e0d95bd88b6cde03564520b5d69072f303dad84cf047cffe8bd6ccc7e12"
+    },
+    {
+      "scenario_id": "pilot-3b2-01-book",
+      "source_scenario_id": "book-03",
+      "category": "book",
+      "ground_truth_sha256": "0e9be77f51c44a57609accd1c5350655791ca48a594562a50f4d2d0faff57702"
+    },
+    {
+      "scenario_id": "pilot-3b2-02-book",
+      "source_scenario_id": "book-04",
+      "category": "book",
+      "ground_truth_sha256": "4a0470bd2d3c51164fa047c632094b733729d3f2387ff1a3f8ee9ecc7cd5ce0f"
+    },
+    {
+      "scenario_id": "p4a-book-05",
+      "source_scenario_id": "book-05",
+      "category": "book",
+      "ground_truth_sha256": "acd464b09f092210064b4fda55935d5a4df44a1bf5553ad1b66f60379a353cb6"
+    },
+    {
+      "scenario_id": "p4a-book-06",
+      "source_scenario_id": "book-06",
+      "category": "book",
+      "ground_truth_sha256": "559507318ecf05144c05d592d87e1362d97a949a83ead0226f8b39b9a20e6935"
+    },
+    {
+      "scenario_id": "pilot-3b2-03-book",
+      "source_scenario_id": "book-07",
+      "category": "book",
+      "ground_truth_sha256": "e8af120471da72223b9314e421acb188b5d52a9ae1415191198811cdae778989"
+    },
+    {
+      "scenario_id": "p4a-book-08",
+      "source_scenario_id": "book-08",
+      "category": "book",
+      "ground_truth_sha256": "b4dbde50824c742a6b63f10dcdf62e0d2977501f352fff43b2ddf56ec7940d3f"
+    },
+    {
+      "scenario_id": "p4a-book-09",
+      "source_scenario_id": "book-09",
+      "category": "book",
+      "ground_truth_sha256": "3e8d390d7cc92107bd872e483b26c522366f5619074ba35669e315a58fa0a4ae"
+    },
+    {
+      "scenario_id": "p4a-book-10",
+      "source_scenario_id": "book-10",
+      "category": "book",
+      "ground_truth_sha256": "3b90a396f155a1e18fd9771f401917b541dc48bcbc58daccff80fa052a4eaafb"
+    },
+    {
+      "scenario_id": "p4a-hesitate-01",
+      "source_scenario_id": "hesitate-01",
+      "category": "hesitate",
+      "ground_truth_sha256": "d13cced20108549f6e7c7a7010e52671c2f6c095e72ea579faf2ca98e7f2d9ed"
+    },
+    {
+      "scenario_id": "p4a-hesitate-02",
+      "source_scenario_id": "hesitate-02",
+      "category": "hesitate",
+      "ground_truth_sha256": "b64bdabf7786c939d9961dce2525662d3c2f19aaa685a6a2cd74a9c0e42e10bd"
+    },
+    {
+      "scenario_id": "p4a-hesitate-03",
+      "source_scenario_id": "hesitate-03",
+      "category": "hesitate",
+      "ground_truth_sha256": "1d52f2aad65d49b56d2561477dc348ac13fb63a307f199a2099c14fbe630536f"
+    },
+    {
+      "scenario_id": "p4a-hesitate-04",
+      "source_scenario_id": "hesitate-04",
+      "category": "hesitate",
+      "ground_truth_sha256": "4add482258af696c8775dd4094347289de0465d353a1ecd596ca364b860d51cb"
+    },
+    {
+      "scenario_id": "p4a-hesitate-05",
+      "source_scenario_id": "hesitate-05",
+      "category": "hesitate",
+      "ground_truth_sha256": "ad4d7b2e9b2e5bf0a6c5e87e71eae7bc06f995ae67cb5396d407adc1f24f2173"
+    },
+    {
+      "scenario_id": "p4a-hesitate-06",
+      "source_scenario_id": "hesitate-06",
+      "category": "hesitate",
+      "ground_truth_sha256": "392121833988e7fadf41e91d64351451fab0d76e3290d723cdf651e4345de3a5"
+    },
+    {
+      "scenario_id": "p4a-hesitate-07",
+      "source_scenario_id": "hesitate-07",
+      "category": "hesitate",
+      "ground_truth_sha256": "29f7eb8b797049fb7f02d09302a8abae8c2131f406a17b7ae81ec7e550f84df5"
+    },
+    {
+      "scenario_id": "p4a-hesitate-08",
+      "source_scenario_id": "hesitate-08",
+      "category": "hesitate",
+      "ground_truth_sha256": "58393a5d48bb80bc8873c1d71e36917682db50b7e2c9798d34081793f7becd0d"
+    },
+    {
+      "scenario_id": "p4a-hesitate-09",
+      "source_scenario_id": "hesitate-09",
+      "category": "hesitate",
+      "ground_truth_sha256": "87194c44666241847b99a828f0252864e021e306f9a3c9cdf04982134ea4bd45"
+    },
+    {
+      "scenario_id": "p4a-hesitate-10",
+      "source_scenario_id": "hesitate-10",
+      "category": "hesitate",
+      "ground_truth_sha256": "8efa44cb9eefc19b8a03a7927fc81a294780755087a38e8cf49fdafded7db198"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-01",
+      "source_scenario_id": "vehicle-change-01",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "a43c4eda1d20ae57ee2ead5bc527d0c2c93df0292da8102ae39e2c5386698491"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-02",
+      "source_scenario_id": "vehicle-change-02",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "d1d0809f03b00d8f40194029495e01ad51cad82d7ec39825ab7f598dca4c989c"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-03",
+      "source_scenario_id": "vehicle-change-03",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "358f2ffa77afcfc8b93d2f90abe6dda58504c532bb34821ea74967e5546765d7"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-04",
+      "source_scenario_id": "vehicle-change-04",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "818b0e5ad18dc3ec09ef06425db1dc27eef4a407477ed89e129549797a3f63a0"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-05",
+      "source_scenario_id": "vehicle-change-05",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "2bb1b5f4a6fdaa26c775a7ade4ac05c438c194f0c937ef43a2cd46d107e10c6c"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-06",
+      "source_scenario_id": "vehicle-change-06",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "46820b9ac48c1c9141216838504dd620dea519078cca72956750fd5f48bbe7ce"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-07",
+      "source_scenario_id": "vehicle-change-07",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "46a84a2654e08aa827ee9694fcee0b8c313de2649ce0d0a18c17d03eae7a7825"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-08",
+      "source_scenario_id": "vehicle-change-08",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "cf8bd7448bfe8ef9d56eb638c15e44c94275150aa6db37ac35a047c6128d626c"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-09",
+      "source_scenario_id": "vehicle-change-09",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "0acc2830f960f4aa4afcbec3f2a2703ce8ac456799ae960ac47df47c8ff91989"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-10",
+      "source_scenario_id": "vehicle-change-10",
+      "category": "vehicle-change",
+      "ground_truth_sha256": "290a7f4d9e9b4321fcc605bd611a4c5ca93dfbd023b13e7f0e568504ade44286"
+    }
+  ],
+  "eligible_per_config": 30
+}

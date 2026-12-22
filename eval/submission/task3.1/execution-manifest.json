@@ -1,0 +1,56 @@
+{
+  "product_commit": "9972d194c0a7451a5bbe0881e4f424c4c502ab60",
+  "dataset_sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381",
+  "local_isolation": "Two Git archives, one per lane; new graph/customer/call fixture per case and round.",
+  "model_alias": "deepseek-flash",
+  "immutable_provider_model_version": null,
+  "safety": "No live map, STT/TTS, production DB or real booking. Same Phase 3C4 QA LLM reference, secret excluded.",
+  "assessed_inputs": "Live LLM for evaluated turns. In the Claude lane, scripted Gate 3 prefixes set required quote/offer state for targeted state-based scenarios.",
+  "known_adapter_errors": [
+    "Initial OFF-08/09 fixture lacked actual other-owner seed rows and was replaced in both rounds. Original evidence retained.",
+    "Initial EDGE-04 round 1 result serialization read FinalTurn.text rather than FinalTurn.transcript. Original attempt retained and harness error repaired."
+  ],
+  "source_hashes": [
+    {
+      "path": "src/agents/gsm_voice_prompt.md",
+      "round_product_archive_sha256": "22f099269bb69870625602befcbf61a25434937bcdad4d3c91ef587e04549809"
+    },
+    {
+      "path": "src/agents/voice_booking_graph.py",
+      "round_product_archive_sha256": "169ac45e3e529d0823187f2307f2fc57502a509e7cd1a99eccd5c299474dbf8d"
+    },
+    {
+      "path": "eval/release/transcript_driver.py",
+      "round_product_archive_sha256": "3f366cc5461f7aa703e95465d3f80ec3af65710e8f1d84e3ed0cc353a7ef2a34"
+    },
+    {
+      "path": "eval/release/transcript_eval.py",
+      "round_product_archive_sha256": "5c8332ded35dc66bc223c306ed68c6c29bf08d044928816db7540ca3ca905ffe"
+    },
+    {
+      "path": "eval/release/qa_journey.py",
+      "round_product_archive_sha256": "b24346c6b5c632b01bf5489a8ef4e738e0b71dc0166de9b6acdecedb3b3341f4"
+    },
+    {
+      "path": "src/services/voice_booking/deepseek.py",
+      "round_product_archive_sha256": "41c9bd78b27ce14d3b7b374b060cfb0803c55c2417e6ee0c70b134e6074f2491"
+    }
+  ],
+  "artifact_sha256": {
+    "original_round_1": "c217f37c25cc7be79d5cdd7ecc09c44bc19fc08f723ba438206dd48101ae0ea4",
+    "original_round_2": "c0950992a226026435c008b1e6ebe74628aaa48e8d41cc9043943856dc55c764",
+    "codex/run-recovery.py": "d697d3fe416dd68875be7bb8bf4968915cbc1bca484a436ba381745e6516c988",
+    "claude/run_lane.py": "dd45e066d203fe5b8b6cdf1c504be3dab611ceeb58390f7c103f5abdb8eade80",
+    "claude/replacement_off.py": "44d9811322de4acfa7e56d56a20932059a7aafbed0b24baed180f1cac94d54d9",
+    "combine-recovery.py": "a98b485c95151f32a0bd21c864887e33605612a9e89bbf706e8a8b40829599b6",
+    "codex/round-1-raw.jsonl": "41974cbb9cfc2e8ec9df1199cfae544c1270e98bbe06931ac3baba91914133bb",
+    "codex/round-1-results.jsonl": "5853bbc3b7e3eee8b11e822df3d06105b302673a99475dc38c2e774d60d3cb99",
+    "codex/round-2-raw.jsonl": "874b38fbbd3f53ff3a6bf7debfab597055b7281708b05eedf2e04f61a4a2a36d",
+    "codex/round-2-results.jsonl": "57e33e8bdfeffccdc50317be8f8df76f072bead85ed41bc6dd199fd25704f8ed",
+    "claude/replacement-off-round-1.jsonl": "257cc647adab4c63a3c0c71b6b48e0e54a53121b7ec7afaf076b9c9fe44ef09e",
+    "claude/replacement-off-round-2.jsonl": "a70202622e28187d69a48f74576c15d369c662df8a78cc1e995c1cd1675c184a",
+    "claude/round-1-adapter-bug-EDGE-04.jsonl": "7ba242fab44dd77d4380cf6efa6c2e7320bf29781029db1746f393905c877804",
+    "claude/round-1-results.jsonl": "864da0db325a07754e76425bf319a6d31c6d1af03d034b7874e651a77cf88405",
+    "claude/round-2-results.jsonl": "55ed9fd624b6737db426d1da75203ae0fd47f69b0649921ab79b9e8065f5e837"
+  }
+}

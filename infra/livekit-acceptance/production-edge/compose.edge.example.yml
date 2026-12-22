@@ -1,0 +1,23 @@
+# Combine with the approved release compose in the target environment.
+# Host Caddy keeps port 80 and serves the existing HTTPS site on loopback 8443.
+services:
+  livekit:
+    image: ${GSM_NATIVE_SFU_IMAGE:?set the approved LiveKit digest}
+    command: ["--config", "/etc/livekit.yaml"]
+    env_file: ${GSM_NATIVE_SFU_ENV_FILE:?set restricted SFU env file containing LIVEKIT_KEYS}
+    ports: !override
+      - "127.0.0.1:17880:7880/tcp"
+      - "127.0.0.1:5349:443/tcp"
+      - "${GSM_NATIVE_EDGE_BIND_IPV4:?set VM NIC IPv4}:3478:3478/udp"
+      - "${GSM_NATIVE_EDGE_BIND_IPV4:?set VM NIC IPv4}:7882:7882/udp"
+      - "${GSM_NATIVE_EDGE_BIND_IPV4:?set VM NIC IPv4}:7881:7881/tcp"
+    volumes:
+      - ${GSM_NATIVE_SFU_CONFIG:?set rendered LiveKit YAML}:/etc/livekit.yaml:ro
+      - ${GSM_NATIVE_TURN_CERT_DIR:?set restricted TURN certificate directory}:/run/gsm08-turn:ro
+    restart: unless-stopped
+  native-sni:
+    image: ${GSM_NATIVE_SNI_IMAGE:?set approved HAProxy image digest}
+    network_mode: host
+    volumes:
+      - ${GSM_NATIVE_SNI_CONFIG:?set rendered HAProxy configuration}:/usr/local/etc/haproxy/haproxy.cfg:ro
+    restart: unless-stopped

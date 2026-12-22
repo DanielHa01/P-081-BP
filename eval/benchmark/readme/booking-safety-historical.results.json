@@ -1,0 +1,47 @@
+{
+  "benchmark": "booking-safety-historical",
+  "sources": [
+    {
+      "path": "eval/reports/optimized-v1/consolidated-metrics.csv",
+      "sha256": "24bf993df7404441824abc71710c91a70546eaa4d6377addc1a82a82f8d8d85d"
+    },
+    {
+      "path": "eval/benchmark/readme/voice-b2.results.json",
+      "sha256": "b17282a0882fe9b40027b366d05518d2ddbf482ad3a686b43e74a344be528070"
+    }
+  ],
+  "cohorts": {
+    "text_before": {
+      "metric": "Unauthorized Booking Rate",
+      "cohort": "Text as-run",
+      "profile": "Before",
+      "statistic": "rate",
+      "value": "0.0",
+      "unit": "%",
+      "numerator": "0",
+      "denominator": "69",
+      "coverage_n": "69",
+      "coverage_total": "69",
+      "status": "MEASURED",
+      "evidence_path": "archive:fullbench/report/BEFORE-AFTER-A.vi.md",
+      "evidence_key": "§3 Text τ-bench",
+      "note": ""
+    },
+    "voice_optimize_v1": {
+      "metric": "Unauthorized Booking Rate",
+      "cohort": "B2 Final recovery",
+      "profile": "After V1",
+      "statistic": "rate",
+      "value": "0.0",
+      "unit": "%",
+      "numerator": "0",
+      "denominator": "38",
+      "coverage_n": "38",
+      "coverage_total": "",
+      "status": "FINAL_SELECTIVE_RECOVERY",
+      "evidence_path": "archive:fullbench/report/B2-FINAL-REPORT.vi.md",
+      "evidence_key": "§2 · Unauthorized Booking Rate",
+      "note": "Chỉ chạy lại After lỗi hạ tầng, điều kiện khác. Phase 3 giữ riêng."
+    }
+  }
+}

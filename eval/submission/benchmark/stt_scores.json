@@ -1,0 +1,176 @@
+{
+ "production": {
+  "agg_all": {
+   "n": 585,
+   "syer_num": 1642,
+   "syer_den": 22014,
+   "syer": 7.46,
+   "cer_num": 4496,
+   "cer_den": 93745,
+   "cer": 4.8,
+   "failed_or_empty": 0
+  },
+  "cohorts": {
+   "A": {
+    "n": 300,
+    "syer_num": 710,
+    "syer_den": 10754,
+    "syer": 6.6,
+    "cer_num": 1849,
+    "cer_den": 45641,
+    "cer": 4.05,
+    "failed_or_empty": 0
+   },
+   "B": {
+    "n": 100,
+    "syer_num": 584,
+    "syer_den": 6525,
+    "syer": 8.95,
+    "cer_num": 1842,
+    "cer_den": 27747,
+    "cer": 6.64,
+    "failed_or_empty": 0
+   },
+   "C/clean": {
+    "n": 50,
+    "syer_num": 60,
+    "syer_den": 732,
+    "syer": 8.2,
+    "cer_num": 118,
+    "cer_den": 3236,
+    "cer": 3.65,
+    "failed_or_empty": 0
+   },
+   "C/noisy": {
+    "n": 35,
+    "syer_num": 56,
+    "syer_den": 502,
+    "syer": 11.16,
+    "cer_num": 104,
+    "cer_den": 2223,
+    "cer": 4.68,
+    "failed_or_empty": 0
+   },
+   "original": {
+    "n": 100,
+    "syer_num": 232,
+    "syer_den": 3501,
+    "syer": 6.63,
+    "cer_num": 583,
+    "cer_den": 14898,
+    "cer": 3.91,
+    "failed_or_empty": 0
+   }
+  },
+  "address": {
+   "ALL": {
+    "num": 23,
+    "den": 34,
+    "pct": 67.65
+   },
+   "CLEAN": {
+    "num": 14,
+    "den": 20,
+    "pct": 70.0
+   },
+   "NOISY": {
+    "num": 9,
+    "den": 14,
+    "pct": 64.29
+   }
+  },
+  "failures": {},
+  "lat_ms": {
+   "n": 585,
+   "p50": 1057.7,
+   "p95": 2013.5
+  }
+ },
+ "native": {
+  "agg_all": {
+   "n": 585,
+   "syer_num": 2218,
+   "syer_den": 22014,
+   "syer": 10.08,
+   "cer_num": 5945,
+   "cer_den": 93745,
+   "cer": 6.34,
+   "failed_or_empty": 0
+  },
+  "cohorts": {
+   "A": {
+    "n": 300,
+    "syer_num": 1040,
+    "syer_den": 10754,
+    "syer": 9.67,
+    "cer_num": 2620,
+    "cer_den": 45641,
+    "cer": 5.74,
+    "failed_or_empty": 0
+   },
+   "B": {
+    "n": 100,
+    "syer_num": 637,
+    "syer_den": 6525,
+    "syer": 9.76,
+    "cer_num": 2006,
+    "cer_den": 27747,
+    "cer": 7.23,
+    "failed_or_empty": 0
+   },
+   "C/clean": {
+    "n": 50,
+    "syer_num": 82,
+    "syer_den": 732,
+    "syer": 11.2,
+    "cer_num": 160,
+    "cer_den": 3236,
+    "cer": 4.94,
+    "failed_or_empty": 0
+   },
+   "C/noisy": {
+    "n": 35,
+    "syer_num": 83,
+    "syer_den": 502,
+    "syer": 16.53,
+    "cer_num": 198,
+    "cer_den": 2223,
+    "cer": 8.91,
+    "failed_or_empty": 0
+   },
+   "original": {
+    "n": 100,
+    "syer_num": 376,
+    "syer_den": 3501,
+    "syer": 10.74,
+    "cer_num": 961,
+    "cer_den": 14898,
+    "cer": 6.45,
+    "failed_or_empty": 0
+   }
+  },
+  "address": {
+   "ALL": {
+    "num": 17,
+    "den": 34,
+    "pct": 50.0
+   },
+   "CLEAN": {
+    "num": 11,
+    "den": 20,
+    "pct": 55.0
+   },
+   "NOISY": {
+    "num": 6,
+    "den": 14,
+    "pct": 42.86
+   }
+  },
+  "failures": {},
+  "lat_ms": {
+   "n": 585,
+   "p50": 49.7,
+   "p95": 68.4
+  }
+ }
+}

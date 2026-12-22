@@ -1,0 +1,24 @@
+{
+  "benchmark": "rtp-cancel",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/LIVE-RTP-VALIDATION.md",
+      "sha256": "c56079ce460a7186cf16eda35b64cb140c65bbe73385dd40e30fd1eb9def5175"
+    }
+  ],
+  "scope": "One pilot per arm on replica; same motorbike WAV overlap over ANSWER reply",
+  "case_count": 2,
+  "cases": [
+    {
+      "config": "Frozen V4",
+      "run": "rtp-control/r2-book-03-2026-12-13T17-45-51-595Z"
+    },
+    {
+      "config": "RTP cancel overlay",
+      "run": "rtp-cancel/r2-book-03-2026-12-13T17-49-26-702Z"
+    }
+  ],
+  "planned_per_config": 1,
+  "scored_per_config": 1,
+  "oracle": "STT final and ASK_BOOKING/AWAITING_CONFIRMATION; worker sink-stop marker"
+}

@@ -1,0 +1,26 @@
+{
+  "benchmark": "provider-cost-baseline",
+  "sources": [
+    {
+      "path": "eval/reports/performance-cost-baseline/gsm08-baseline-metrics.csv",
+      "sha256": "c4088b4eb011c8448c5951f99d77af34c95953c7e8de15dd95fd48fbb4735786"
+    }
+  ],
+  "scope": "Historical QA; denominator is observed session minutes",
+  "case_count": 2,
+  "cases": [
+    {
+      "column": "replay_1",
+      "run_label": "qa1-singlesession-replay-20261207-dirname-qa5-20261207",
+      "concurrent_sessions": 1
+    },
+    {
+      "column": "concurrency_5",
+      "run_label": "qa5b-20261207",
+      "concurrent_sessions": 5
+    }
+  ],
+  "observed_runs": 2,
+  "oracle": "Spend and pricing ledger cited by the AI Processing Cost per Minute row",
+  "unavailable": "Utterance-level manifest not located; run labels are from the cited result rows"
+}

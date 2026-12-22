@@ -1,0 +1,37 @@
+#cloud-config
+package_update: true
+packages:
+  - caddy
+  - docker.io
+  - docker-buildx
+  - docker-compose-v2
+  - git
+
+write_files:
+  - path: /etc/caddy/Caddyfile
+    owner: root:root
+    permissions: "0644"
+    defer: true
+    content: |
+      ${hostname} {
+          @backend path /api/v1 /api/v1/* /ready /openapi.json
+          handle @backend {
+              reverse_proxy 127.0.0.1:8000
+          }
+
+          handle {
+              root * /srv/gsm08
+              try_files {path} /index.html
+              file_server
+          }
+      }
+
+runcmd:
+  - |
+    set -eu
+    install -d -m 0755 /srv/gsm08
+    systemctl enable --now docker.service
+    docker compose version
+    caddy validate --config /etc/caddy/Caddyfile
+    systemctl enable caddy.service
+    systemctl restart caddy.service

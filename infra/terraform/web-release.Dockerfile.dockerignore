@@ -1,0 +1,14 @@
+**
+!frontend/
+!frontend/**
+!docs/
+!docs/contracts/
+!docs/contracts/reference/
+!docs/contracts/reference/*.json
+!compose.pilot.yml
+!compose.production.yml
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+frontend/test-results/
+frontend/playwright-report/

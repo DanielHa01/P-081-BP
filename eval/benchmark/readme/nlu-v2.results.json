@@ -1,0 +1,550 @@
+{
+  "benchmark": "nlu-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/B/nlu-current/nlu-projected-summary.json",
+      "sha256": "d5ce1bb28b24d562b4ddad6d4279cb41e8637f1d7cb3b02e5b0ad0a8cc6364ea"
+    }
+  ],
+  "configuration": "Optimize V2 Interpret with projected schema",
+  "results": {
+    "source_shapes": {
+      "route_fields_each_role": {
+        "evidence,menu_number,name,number,operation,query,resolution": 100
+      },
+      "route_operations_each_role": {
+        "KEEP": 69,
+        "SET": 25,
+        "UNCLEAR": 3,
+        "SELECT": 3
+      }
+    },
+    "intent": {
+      "correct": 49,
+      "n": 50
+    },
+    "slot_pooled": {
+      "correct": 286,
+      "n": 300
+    },
+    "by_slot": {
+      "pickup": {
+        "n": 50,
+        "correct": 50,
+        "invalid": 0
+      },
+      "dropoff": {
+        "n": 50,
+        "correct": 50,
+        "invalid": 0
+      },
+      "vehicle": {
+        "n": 50,
+        "correct": 49,
+        "invalid": 0
+      },
+      "booking_code": {
+        "n": 50,
+        "correct": 50,
+        "invalid": 0
+      },
+      "booking_for": {
+        "n": 50,
+        "correct": 40,
+        "invalid": 0
+      },
+      "rider_effective": {
+        "n": 50,
+        "correct": 47,
+        "invalid": 0
+      }
+    },
+    "route_span_f1_all_annotated_roles": {
+      "tp": 25,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "route_span_f1_eligible_only": {
+      "cases": 14,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "legacy_f1": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "joint": {
+      "n": 50,
+      "correct": 38,
+      "rider_only": 10
+    },
+    "pilot_role_text_exact_f1": {
+      "cases": 14,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "pilot_role_text_by_case": {
+      "G22-0156": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0052": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0178": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0144": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0036": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0124": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0008": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0146": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0061": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0092": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0119": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0020": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0041": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "G22-0079": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "per_id": {
+      "G22-0156": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0155": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0052": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0178": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0144": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0036": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0124": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0107": {
+        "expected": "BOOK",
+        "predicted": "BOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0008": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0146": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0061": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0084": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0140": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0010": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0169": {
+        "expected": "CONTINUE",
+        "predicted": "CONTINUE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0092": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0119": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0076": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0020": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0041": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0079": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0100": {
+        "expected": "FARE",
+        "predicted": "FARE",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0033": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0093": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0085": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0121": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0173": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0150": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [
+          "vehicle"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0183": {
+        "expected": "HANDOFF",
+        "predicted": "HANDOFF",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0015": {
+        "expected": "LOOKUP",
+        "predicted": "LOOKUP",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0148": {
+        "expected": "LOOKUP",
+        "predicted": "LOOKUP",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0145": {
+        "expected": "LOOKUP",
+        "predicted": "LOOKUP",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0143": {
+        "expected": "LOOKUP",
+        "predicted": "LOOKUP",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0055": {
+        "expected": "LOOKUP",
+        "predicted": "LOOKUP",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0026": {
+        "expected": "LOOKUP",
+        "predicted": "LOOKUP",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0176": {
+        "expected": "LOOKUP",
+        "predicted": "HANDOFF",
+        "errors": [
+          "intent"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0018": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0012": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0103": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0153": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0070": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0159": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0027": {
+        "expected": "OTHER",
+        "predicted": "OTHER",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0031": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0142": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0066": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0090": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0114": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0075": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [],
+        "invalid_slots": [],
+        "error": null
+      },
+      "G22-0181": {
+        "expected": "REBOOK",
+        "predicted": "REBOOK",
+        "errors": [
+          "booking_for"
+        ],
+        "invalid_slots": [],
+        "error": null
+      }
+    }
+  }
+}

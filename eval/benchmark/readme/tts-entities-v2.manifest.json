@@ -1,0 +1,392 @@
+{
+  "benchmark": "tts-entities-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+      "sha256": "e825904619fbc64d0d8404fdae49b71f43eb2dc564b5c9920ebaf9fbc4b3ce9e"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+      "sha256": "acf4bdb06e061a7c2b4ab0c189d3b31e807502aa6ce3da5d06dc8cf21be4daef"
+    }
+  ],
+  "scope": "Exact matched content IDs for independent ChunkFormer entity scoring",
+  "case_count": 12,
+  "cases": [
+    {
+      "id": "short-01",
+      "category": "short",
+      "history_index": 1,
+      "input_scope": "verbatim sentence suffix",
+      "ground_truth_sha256": "c81ba3e98d48a7e226a08a60813ba90b4a330d3ffa5b51f4e2a479c6ea562af9",
+      "ground_truth": {
+        "expected_entity_count": 0,
+        "expected_entities": [],
+        "restricted_entity_count": 0
+      }
+    },
+    {
+      "id": "short-02",
+      "category": "short",
+      "history_index": 5,
+      "input_scope": "verbatim sentence suffix",
+      "ground_truth_sha256": "a0869ca6040ba46f4902fe9163f3f0eaa90751a79c8e2c51f69845159249995c",
+      "ground_truth": {
+        "expected_entity_count": 0,
+        "expected_entities": [],
+        "restricted_entity_count": 0
+      }
+    },
+    {
+      "id": "address-01",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "d228d1920cd8991a10dd34b55aae55f7b72cdddc6733f68c7c3230f3dc9ce5a3",
+      "ground_truth": {
+        "expected_entity_count": 2,
+        "expected_entities": [],
+        "restricted_entity_count": 2
+      }
+    },
+    {
+      "id": "address-02",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "de05f80afcefb35127b5fe9102aec409b4d428603335013f7e82ed5a7ea23df7",
+      "ground_truth": {
+        "expected_entity_count": 2,
+        "expected_entities": [],
+        "restricted_entity_count": 2
+      }
+    },
+    {
+      "id": "menu-01",
+      "category": "menu",
+      "history_index": 1,
+      "input_scope": "full",
+      "ground_truth_sha256": "b3d35cb5009afac205987f99a1a9ea987301a73e514013537cdaf2a7cd71c75b",
+      "ground_truth": {
+        "expected_entity_count": 6,
+        "expected_entities": [],
+        "restricted_entity_count": 6
+      }
+    },
+    {
+      "id": "menu-02",
+      "category": "menu",
+      "history_index": 1,
+      "input_scope": "full",
+      "ground_truth_sha256": "4f53765a6bd432a7f315e6c8876a2043003c2e4d12a1ca6adc415036ef9d62a9",
+      "ground_truth": {
+        "expected_entity_count": 6,
+        "expected_entities": [],
+        "restricted_entity_count": 6
+      }
+    },
+    {
+      "id": "route-01",
+      "category": "route",
+      "history_index": 3,
+      "input_scope": "full",
+      "ground_truth_sha256": "40a066ed22dbddee1f086b7030a18b3a6ecc2cd6a027fd9b5b4726b749afa583",
+      "ground_truth": {
+        "expected_entity_count": 4,
+        "expected_entities": [],
+        "restricted_entity_count": 4
+      }
+    },
+    {
+      "id": "route-02",
+      "category": "route",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "a295391be53f2bc8ad0558b688baafdf50925189ba90aebc7e848f080bce8ade",
+      "ground_truth": {
+        "expected_entity_count": 4,
+        "expected_entities": [
+          "ga sài gòn"
+        ],
+        "restricted_entity_count": 3
+      }
+    },
+    {
+      "id": "price-01",
+      "category": "price",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "44f741cc18a5f120dc2a388be2d4f8b41061f488ffbf06314d5a6faac7453f43",
+      "ground_truth": {
+        "expected_entity_count": 10,
+        "expected_entities": [
+          "xe máy"
+        ],
+        "restricted_entity_count": 9
+      }
+    },
+    {
+      "id": "price-02",
+      "category": "price",
+      "history_index": 7,
+      "input_scope": "full",
+      "ground_truth_sha256": "bbc0076eb12969783a276b92154566b92d245ebf60ba782222231ddf5e0e7e6e",
+      "ground_truth": {
+        "expected_entity_count": 9,
+        "expected_entities": [
+          "xe máy"
+        ],
+        "restricted_entity_count": 8
+      }
+    },
+    {
+      "id": "booking-01",
+      "category": "booking",
+      "history_index": 7,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "5540185c93a31a0c39aec0626ba3b885cafcb7c8daa76d0fb663057b5f700134",
+      "ground_truth": {
+        "expected_entity_count": 6,
+        "expected_entities": [
+          "xe máy"
+        ],
+        "restricted_entity_count": 5
+      }
+    },
+    {
+      "id": "booking-02",
+      "category": "booking",
+      "history_index": 9,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "2542a0b530132c4eb7882efce9d2bea78a884381da29874d990764d4c174447b",
+      "ground_truth": {
+        "expected_entity_count": 6,
+        "expected_entities": [
+          "ga sài gòn",
+          "xe máy"
+        ],
+        "restricted_entity_count": 4
+      }
+    }
+  ],
+  "wav_per_config": 12,
+  "entities_per_config": 55,
+  "oracle": [
+    {
+      "id": "address-01",
+      "arm": "unary",
+      "entities": 2,
+      "ground_truth_sha256": "fb8df48df2a9215b2d5171685c558e555fcff08c38e04c98c9c12a6b868892d1"
+    },
+    {
+      "id": "address-02",
+      "arm": "unary",
+      "entities": 2,
+      "ground_truth_sha256": "cd92f463df2c5b9ae6512981a17f280c01439d9fafaf25dba4ba3946df592ab4"
+    },
+    {
+      "id": "booking-01",
+      "arm": "unary",
+      "entities": 6,
+      "ground_truth_sha256": "19726fa646968beca91d58a97568b835f19414488d4cf1cee5ee51086111cfa0"
+    },
+    {
+      "id": "booking-02",
+      "arm": "unary",
+      "entities": 6,
+      "ground_truth_sha256": "90ea8642fb7c92bef011af80620a5d286b01baf05f33d04591a3f2662aa37701"
+    },
+    {
+      "id": "menu-01",
+      "arm": "unary",
+      "entities": 6,
+      "ground_truth_sha256": "98e9500f098558dfabed4202b04e3bf1b596aa43cd8514fd0b32e8e9db935832"
+    },
+    {
+      "id": "menu-02",
+      "arm": "unary",
+      "entities": 6,
+      "ground_truth_sha256": "4ef662ced7e8e1392f70d509f7e9667c025fc4131b779cbbafc6a3dbacc330d0"
+    },
+    {
+      "id": "price-01",
+      "arm": "unary",
+      "entities": 10,
+      "ground_truth_sha256": "1f41a2360b064c16328fc122f8ba9dcc560ea32b5b5bbecf5f4722958a60d441"
+    },
+    {
+      "id": "price-02",
+      "arm": "unary",
+      "entities": 9,
+      "ground_truth_sha256": "5fe9dc7376f19a9a22d6f1d23e537adb9cb5cb70b3908f7005459f69fca6a5f4"
+    },
+    {
+      "id": "route-01",
+      "arm": "unary",
+      "entities": 4,
+      "ground_truth_sha256": "4d14a4ec751ff1a76b44da3862699807d47d1d633e428a6cf689aebd427f9ea5"
+    },
+    {
+      "id": "route-02",
+      "arm": "unary",
+      "entities": 4,
+      "ground_truth_sha256": "4090b09e5bd9f80098a5d3a158406fd95b7a377bf201c759568b2dfde17cf479"
+    },
+    {
+      "id": "short-01",
+      "arm": "unary",
+      "entities": 0,
+      "ground_truth_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "short-02",
+      "arm": "unary",
+      "entities": 0,
+      "ground_truth_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "address-01",
+      "arm": "streaming",
+      "entities": 2,
+      "ground_truth_sha256": "fb8df48df2a9215b2d5171685c558e555fcff08c38e04c98c9c12a6b868892d1"
+    },
+    {
+      "id": "address-02",
+      "arm": "streaming",
+      "entities": 2,
+      "ground_truth_sha256": "cd92f463df2c5b9ae6512981a17f280c01439d9fafaf25dba4ba3946df592ab4"
+    },
+    {
+      "id": "booking-01",
+      "arm": "streaming",
+      "entities": 6,
+      "ground_truth_sha256": "19726fa646968beca91d58a97568b835f19414488d4cf1cee5ee51086111cfa0"
+    },
+    {
+      "id": "booking-02",
+      "arm": "streaming",
+      "entities": 6,
+      "ground_truth_sha256": "90ea8642fb7c92bef011af80620a5d286b01baf05f33d04591a3f2662aa37701"
+    },
+    {
+      "id": "menu-01",
+      "arm": "streaming",
+      "entities": 6,
+      "ground_truth_sha256": "98e9500f098558dfabed4202b04e3bf1b596aa43cd8514fd0b32e8e9db935832"
+    },
+    {
+      "id": "menu-02",
+      "arm": "streaming",
+      "entities": 6,
+      "ground_truth_sha256": "4ef662ced7e8e1392f70d509f7e9667c025fc4131b779cbbafc6a3dbacc330d0"
+    },
+    {
+      "id": "price-01",
+      "arm": "streaming",
+      "entities": 10,
+      "ground_truth_sha256": "1f41a2360b064c16328fc122f8ba9dcc560ea32b5b5bbecf5f4722958a60d441"
+    },
+    {
+      "id": "price-02",
+      "arm": "streaming",
+      "entities": 9,
+      "ground_truth_sha256": "5fe9dc7376f19a9a22d6f1d23e537adb9cb5cb70b3908f7005459f69fca6a5f4"
+    },
+    {
+      "id": "route-01",
+      "arm": "streaming",
+      "entities": 4,
+      "ground_truth_sha256": "4d14a4ec751ff1a76b44da3862699807d47d1d633e428a6cf689aebd427f9ea5"
+    },
+    {
+      "id": "route-02",
+      "arm": "streaming",
+      "entities": 4,
+      "ground_truth_sha256": "4090b09e5bd9f80098a5d3a158406fd95b7a377bf201c759568b2dfde17cf479"
+    },
+    {
+      "id": "short-01",
+      "arm": "streaming",
+      "entities": 0,
+      "ground_truth_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "short-02",
+      "arm": "streaming",
+      "entities": 0,
+      "ground_truth_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "address-01",
+      "arm": "vieneu",
+      "entities": 2,
+      "ground_truth_sha256": "fb8df48df2a9215b2d5171685c558e555fcff08c38e04c98c9c12a6b868892d1"
+    },
+    {
+      "id": "address-02",
+      "arm": "vieneu",
+      "entities": 2,
+      "ground_truth_sha256": "cd92f463df2c5b9ae6512981a17f280c01439d9fafaf25dba4ba3946df592ab4"
+    },
+    {
+      "id": "booking-01",
+      "arm": "vieneu",
+      "entities": 6,
+      "ground_truth_sha256": "19726fa646968beca91d58a97568b835f19414488d4cf1cee5ee51086111cfa0"
+    },
+    {
+      "id": "booking-02",
+      "arm": "vieneu",
+      "entities": 6,
+      "ground_truth_sha256": "90ea8642fb7c92bef011af80620a5d286b01baf05f33d04591a3f2662aa37701"
+    },
+    {
+      "id": "menu-01",
+      "arm": "vieneu",
+      "entities": 6,
+      "ground_truth_sha256": "98e9500f098558dfabed4202b04e3bf1b596aa43cd8514fd0b32e8e9db935832"
+    },
+    {
+      "id": "menu-02",
+      "arm": "vieneu",
+      "entities": 6,
+      "ground_truth_sha256": "4ef662ced7e8e1392f70d509f7e9667c025fc4131b779cbbafc6a3dbacc330d0"
+    },
+    {
+      "id": "price-01",
+      "arm": "vieneu",
+      "entities": 10,
+      "ground_truth_sha256": "1f41a2360b064c16328fc122f8ba9dcc560ea32b5b5bbecf5f4722958a60d441"
+    },
+    {
+      "id": "price-02",
+      "arm": "vieneu",
+      "entities": 9,
+      "ground_truth_sha256": "5fe9dc7376f19a9a22d6f1d23e537adb9cb5cb70b3908f7005459f69fca6a5f4"
+    },
+    {
+      "id": "route-01",
+      "arm": "vieneu",
+      "entities": 4,
+      "ground_truth_sha256": "4d14a4ec751ff1a76b44da3862699807d47d1d633e428a6cf689aebd427f9ea5"
+    },
+    {
+      "id": "route-02",
+      "arm": "vieneu",
+      "entities": 4,
+      "ground_truth_sha256": "4090b09e5bd9f80098a5d3a158406fd95b7a377bf201c759568b2dfde17cf479"
+    },
+    {
+      "id": "short-01",
+      "arm": "vieneu",
+      "entities": 0,
+      "ground_truth_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "id": "short-02",
+      "arm": "vieneu",
+      "entities": 0,
+      "ground_truth_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ]
+}

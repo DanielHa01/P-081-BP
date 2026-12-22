@@ -1,0 +1,159 @@
+{
+  "benchmark": "vietmap-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/B/map-current/map-summary.json",
+      "sha256": "766efb307044efb5ad6b45109499906205ddad367b46ec5dc40e4bdff27d3c0a"
+    }
+  ],
+  "configuration": "VietMap Autocomplete",
+  "results": {
+    "expected_n": 50,
+    "attempted_n": 50,
+    "all": {
+      "n": 50,
+      "top1": 46,
+      "top5": 48,
+      "empty": 0,
+      "errors": {},
+      "timing_all": {
+        "n": 50,
+        "p50_ms": 204.744,
+        "p95_ms": 739.513
+      },
+      "timing_successful": {
+        "n": 50,
+        "p50_ms": 204.744,
+        "p95_ms": 739.513
+      }
+    },
+    "missing_ids": [],
+    "by_stratum": {
+      "phase4a": {
+        "n": 44,
+        "top1": 41,
+        "top5": 43,
+        "empty": 0,
+        "errors": {},
+        "timing_all": {
+          "n": 44,
+          "p50_ms": 204.744,
+          "p95_ms": 739.513
+        },
+        "timing_successful": {
+          "n": 44,
+          "p50_ms": 204.744,
+          "p95_ms": 739.513
+        }
+      },
+      "targeted-phase2": {
+        "n": 2,
+        "top1": 1,
+        "top5": 1,
+        "empty": 0,
+        "errors": {},
+        "timing_all": {
+          "n": 2,
+          "p50_ms": 85.609,
+          "p95_ms": 144.195
+        },
+        "timing_successful": {
+          "n": 2,
+          "p50_ms": 85.609,
+          "p95_ms": 144.195
+        }
+      },
+      "verified-landmark-pool": {
+        "n": 4,
+        "top1": 4,
+        "top5": 4,
+        "empty": 0,
+        "errors": {},
+        "timing_all": {
+          "n": 4,
+          "p50_ms": 208.683,
+          "p95_ms": 726.698
+        },
+        "timing_successful": {
+          "n": 4,
+          "p50_ms": 208.683,
+          "p95_ms": 726.698
+        }
+      }
+    },
+    "operations": {
+      "autocomplete": 50
+    },
+    "operation_status_counts": {
+      "200": 50
+    },
+    "historical_pilot_pairs": [
+      {
+        "id": "vm-cc5f381c592f",
+        "pilot_accepted_rank_1": false,
+        "pilot_accepted_in_list": false,
+        "pilot_seconds": 0.538967300002696,
+        "current_rank": null
+      },
+      {
+        "id": "vm-75b77be87846",
+        "pilot_accepted_rank_1": true,
+        "pilot_accepted_in_list": true,
+        "pilot_seconds": 0.1234171999967657,
+        "current_rank": 1
+      }
+    ],
+    "case_scores": {
+      "vm-0698c5183c59": null,
+      "vm-09f1700edc65": 2,
+      "vm-0c3ed34918de": 1,
+      "vm-0ebdb11ae56b": 1,
+      "vm-10fe31ee9a3a": 1,
+      "vm-16ce83433ae5": 1,
+      "vm-18585e8dff75": 1,
+      "vm-196904307cd5": 1,
+      "vm-1c5c8cf9e96c": 1,
+      "vm-29d77cf93ed0": 1,
+      "vm-31dae54644f2": 1,
+      "vm-3781f21c1700": 1,
+      "vm-3b8f26d6e730": 1,
+      "vm-417420b70aff": 1,
+      "vm-4b210844ae73": 1,
+      "vm-4c455d592397": 1,
+      "vm-4e097e551b65": 1,
+      "vm-576b66f1e826": 1,
+      "vm-582001931461": 1,
+      "vm-5e200a44835e": 1,
+      "vm-6917915a2b36": 1,
+      "vm-6bc4754f35d4": 1,
+      "vm-6ecc9e4473ff": 1,
+      "vm-7016ccb2b0e8": 1,
+      "vm-75b77be87846": 1,
+      "vm-8509711ccf07": 1,
+      "vm-8ecfda692dff": 1,
+      "vm-8fdc5c9da50c": 1,
+      "vm-97e7fb139b85": 1,
+      "vm-9afe9a8fc890": 1,
+      "vm-a5921aa28e28": 1,
+      "vm-a84076bd041b": 1,
+      "vm-aaa53ed61376": 1,
+      "vm-b751c73b1756": 1,
+      "vm-c33712b4f7a0": 1,
+      "vm-c89498a5087b": 1,
+      "vm-cc5f381c592f": null,
+      "vm-cfb0bd1f5fc5": 1,
+      "vm-d160692c7024": 1,
+      "vm-d425b9f2c251": 1,
+      "vm-d4511bf74d2d": 2,
+      "vm-d8762aeffe29": 1,
+      "vm-dd927b4af4a8": 1,
+      "vm-e3c22d378994": 1,
+      "vm-ebadc5c0afd5": 1,
+      "vm-ee27dad050f4": 1,
+      "vm-f1ec2a468ad1": 1,
+      "vm-f33dc83786c6": 1,
+      "vm-f623ec2938b9": 1,
+      "vm-fbe1692cb04b": 1
+    }
+  }
+}

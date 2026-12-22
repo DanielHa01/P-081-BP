@@ -1,0 +1,4514 @@
+{
+  "dataset": "nlu",
+  "version": "Optimize V2",
+  "case_count": 50,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/benchmark/B/nlu-dev.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/B/nlu-freeze.json",
+    "eval/benchmark/readme/nlu-v2.manifest.json"
+  ],
+  "notes": [
+    "Actual frozen synthetic utterances, input context and prior turns, with redaction only of protected route labels and booking identifiers.",
+    "The original file retains full values; masked values are not substitute ground truth."
+  ],
+  "configuration": "Optimize V2 Interpret",
+  "split": "dev",
+  "cases": [
+    {
+      "id": "G22-0156",
+      "input": {
+        "utterance": "Xe máy mắc hơn hả? Mà thôi cứ gọi cho tôi một xe máy tới [REDACTED_DROPOFF].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 53,
+              "end": 68,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 57,
+              "end": 68,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 30,
+              "end": 52,
+              "text": "gọi cho tôi một xe máy"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "dropoff",
+            "start": 57,
+            "end": 68,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0155",
+      "input": {
+        "utterance": "Anh cần một chuyến xe ngay bây giờ.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0052",
+      "input": {
+        "utterance": "Đặt giúp cô ô tô đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 20,
+              "end": 31,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 23,
+              "end": 31,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 32,
+              "end": 63,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 36,
+              "end": 63,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 12,
+              "end": 16,
+              "text": "ô tô"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 23,
+            "end": 31,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 36,
+            "end": 63,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0178",
+      "input": {
+        "utterance": "Em đặt xe máy đi từ [REDACTED_PICKUP] qua [REDACTED_DROPOFF] nha.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 17,
+              "end": 38,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 20,
+              "end": 38,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 39,
+              "end": 59,
+              "text": "qua [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 43,
+              "end": 59,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 7,
+              "end": 13,
+              "text": "xe máy"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 20,
+            "end": 38,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 43,
+            "end": 59,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0144",
+      "input": {
+        "utterance": "Đặt xe đi từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF], bé nhà tôi đi còn tôi ở lại.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 10,
+              "end": 33,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 13,
+              "end": 33,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 34,
+              "end": 59,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 38,
+              "end": 59,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "OTHER",
+            "evidence_span": {
+              "start": 61,
+              "end": 88,
+              "text": "bé nhà tôi đi còn tôi ở lại"
+            },
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 13,
+            "end": 33,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 38,
+            "end": 59,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0036",
+      "input": {
+        "utterance": "Đặt giùm chuyến tới [REDACTED_DROPOFF] với.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 16,
+              "end": 35,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 20,
+              "end": 35,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "dropoff",
+            "start": 20,
+            "end": 35,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0124",
+      "input": {
+        "utterance": "Đặt xe cho chính tôi đi từ [REDACTED_PICKUP] qua [REDACTED_DROPOFF].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 24,
+              "end": 40,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 27,
+              "end": 40,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 41,
+              "end": 58,
+              "text": "qua [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 45,
+              "end": 58,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "SELF",
+            "evidence_span": {
+              "start": 7,
+              "end": 23,
+              "text": "cho chính tôi đi"
+            },
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 27,
+            "end": 40,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 45,
+            "end": 58,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0107",
+      "input": {
+        "utterance": "Đặt em một xe, đón ở [REDACTED_PICKUP], điểm xuống là Cung An Định hay Ga Huế thì em đang phân vân.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 15,
+              "end": 32,
+              "text": "đón ở [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 21,
+              "end": 32,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "ambiguous",
+            "operation": "UNCLEAR",
+            "value": null,
+            "evidence_span": {
+              "start": 34,
+              "end": 92,
+              "text": "điểm xuống là Cung An Định hay Ga Huế thì em đang phân vân"
+            },
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "BOOK",
+        "scenario_family": "new_ride",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến có operation ngoài phép chiếu SET/KEEP hoặc thiếu nhãn đầy đủ."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0008",
+      "input": {
+        "utterance": "[REDACTED_PICKUP] nha chị.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": "pickup",
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Bác muốn đón ở đâu ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 0,
+              "end": 24,
+              "text": "[REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 0,
+              "end": 24,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 0,
+            "end": 24,
+            "text": "[REDACTED_PICKUP]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "active_route_fare_or_scope",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0146",
+      "input": {
+        "utterance": "Giữ nguyên điểm đón nhé, chỗ xuống cho sang [REDACTED_DROPOFF].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": "ROUTE",
+          "question": "Hai điểm này đúng không?",
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Em xin xác nhận điểm đón ở Ga Thanh Hóa và điểm đến là Bảo tàng tỉnh Thanh Hóa. Hai địa điểm vậy đúng chưa ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "unchanged",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": {
+              "start": 0,
+              "end": 23,
+              "text": "Giữ nguyên điểm đón nhé"
+            },
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 25,
+              "end": 67,
+              "text": "chỗ xuống cho sang [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 44,
+              "end": 67,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "dropoff",
+            "start": 44,
+            "end": 67,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "active_route_fare_or_scope",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0061",
+      "input": {
+        "utterance": "Chỗ đón là [REDACTED_PICKUP], không phải chỗ xuống.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": "ROUTE_SLOTS",
+          "question": "Bác cho em xin điểm đón và điểm đến nhé.",
+          "clarification": "route_slots",
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Bác cho em xin điểm đón và điểm đến nhé."
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 0,
+              "end": 28,
+              "text": "Chỗ đón là [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 11,
+              "end": 28,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 11,
+            "end": 28,
+            "text": "[REDACTED_PICKUP]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "active_route_fare_or_scope",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0084",
+      "input": {
+        "utterance": "Bác lấy địa chỉ số ba, [REDACTED_CANDIDATE_LABEL].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": "pickup",
+          "current_offer": null,
+          "candidate_choices": [
+            {
+              "number": 1,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            {
+              "number": 2,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            {
+              "number": 3,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            }
+          ],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Điểm đón số một là [REDACTED_CANDIDATE_LABEL], số hai là [REDACTED_CANDIDATE_LABEL], số ba là [REDACTED_CANDIDATE_LABEL]. Bác chọn điểm nào ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SELECT",
+            "value": {
+              "number": 3,
+              "name": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            "evidence_span": {
+              "start": 4,
+              "end": 38,
+              "text": "lấy địa chỉ số ba, [REDACTED_CANDIDATE_LABEL]"
+            },
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "candidate_list",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến có operation ngoài phép chiếu SET/KEEP hoặc thiếu nhãn đầy đủ."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0140",
+      "input": {
+        "utterance": "Chuyển người đi thành tôi nhé, đừng để là người được đặt hộ nữa.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "OTHER",
+          "waiting_for": "BOOKING",
+          "question": "Bác có muốn đặt chuyến này không?",
+          "clarification": null,
+          "current_offer": {
+            "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+            "service_name": "Phổ thông",
+            "vehicle_category": "CAR"
+          },
+          "candidate_choices": [],
+          "options": [
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Phổ thông",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Yên Tĩnh",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Tiết Kiệm",
+              "vehicle_category": "MOTORBIKE"
+            }
+          ]
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Em đang hỏi về chuyến Phổ thông đặt cho người đi hộ. Bác muốn đặt chuyến này không ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "SELF",
+            "evidence_span": {
+              "start": 0,
+              "end": 25,
+              "text": "Chuyển người đi thành tôi"
+            },
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "active_offer",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0010",
+      "input": {
+        "utterance": "Bác đồng ý giá đó, còn đặt hay không thì bác chưa quyết.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": "BOOKING",
+          "question": "Bác có muốn đặt chuyến này không?",
+          "clarification": null,
+          "current_offer": {
+            "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+            "service_name": "Phổ thông",
+            "vehicle_category": "CAR"
+          },
+          "candidate_choices": [],
+          "options": [
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Phổ thông",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Yên Tĩnh",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Tiết Kiệm",
+              "vehicle_category": "MOTORBIKE"
+            }
+          ]
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Em đã báo giá xe Phổ thông. Bác có muốn đặt chuyến này không ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "active_offer",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0169",
+      "input": {
+        "utterance": "Dạ, cả hai điểm đều đúng rồi em.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": "ROUTE",
+          "question": "Hai điểm này đúng không?",
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Em xin xác nhận điểm đón ở Ga Thanh Hóa và điểm đến là Bảo tàng tỉnh Thanh Hóa. Hai địa điểm vậy đúng chưa ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "CONTINUE",
+        "scenario_family": "active_route_fare_or_scope",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0092",
+      "input": {
+        "utterance": "Cước ô tô từ [REDACTED_PICKUP] về [REDACTED_DROPOFF] tính thế nào ạ?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 10,
+              "end": 31,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 13,
+              "end": 31,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 32,
+              "end": 49,
+              "text": "về [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 35,
+              "end": 49,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 5,
+              "end": 9,
+              "text": "ô tô"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 13,
+            "end": 31,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 35,
+            "end": 49,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0119",
+      "input": {
+        "utterance": "Có thể ước lượng giá cho chuyến ô tô từ [REDACTED_PICKUP] tới [REDACTED_DROPOFF] không ạ?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 37,
+              "end": 48,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 40,
+              "end": 48,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 49,
+              "end": 62,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 53,
+              "end": 62,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 32,
+              "end": 36,
+              "text": "ô tô"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 40,
+            "end": 48,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 53,
+            "end": 62,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0076",
+      "input": {
+        "utterance": "Báo giá giúp em nếu rước ở Ga Đồng Hới hay Chợ Đồng Hới, em chưa chọn chỗ, rồi tới [REDACTED_DROPOFF].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "ambiguous",
+            "operation": "UNCLEAR",
+            "value": null,
+            "evidence_span": {
+              "start": 20,
+              "end": 73,
+              "text": "rước ở Ga Đồng Hới hay Chợ Đồng Hới, em chưa chọn chỗ"
+            },
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 79,
+              "end": 99,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 83,
+              "end": 99,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến có operation ngoài phép chiếu SET/KEEP hoặc thiếu nhãn đầy đủ."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0020",
+      "input": {
+        "utterance": "Anh không lấy xe máy. Đi ô tô từ [REDACTED_PICKUP] qua [REDACTED_DROPOFF] thì giá thế nào?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 30,
+              "end": 50,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 33,
+              "end": 50,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 51,
+              "end": 68,
+              "text": "qua [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 55,
+              "end": 68,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 22,
+              "end": 29,
+              "text": "Đi ô tô"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 33,
+            "end": 50,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 55,
+            "end": 68,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0041",
+      "input": {
+        "utterance": "Xe máy tới [REDACTED_DROPOFF] giá sao em, để bác liệu tiền đã.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 7,
+              "end": 19,
+              "text": "tới [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 11,
+              "end": 19,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 0,
+              "end": 6,
+              "text": "Xe máy"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "dropoff",
+            "start": 11,
+            "end": 19,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0079",
+      "input": {
+        "utterance": "Rứa đi từ [REDACTED_PICKUP] ra [REDACTED_DROPOFF] tốn cỡ mô tiền?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 7,
+              "end": 20,
+              "text": "từ [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 10,
+              "end": 20,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_DROPOFF]",
+            "evidence_span": {
+              "start": 21,
+              "end": 50,
+              "text": "ra [REDACTED_DROPOFF]"
+            },
+            "value_span": {
+              "start": 24,
+              "end": 50,
+              "text": "[REDACTED_DROPOFF]"
+            }
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": [
+          {
+            "role": "pickup",
+            "start": 10,
+            "end": 20,
+            "text": "[REDACTED_PICKUP]"
+          },
+          {
+            "role": "dropoff",
+            "start": 24,
+            "end": 50,
+            "text": "[REDACTED_DROPOFF]"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": true,
+          "joint_exact_route": true,
+          "route_limit": null
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0100",
+      "input": {
+        "utterance": "Báo thử giá xe máy đi đến chỗ làm của tôi, đón trên [REDACTED_PICKUP].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_PICKUP]",
+            "evidence_span": {
+              "start": 43,
+              "end": 67,
+              "text": "đón trên [REDACTED_PICKUP]"
+            },
+            "value_span": {
+              "start": 52,
+              "end": 67,
+              "text": "[REDACTED_PICKUP]"
+            }
+          },
+          "dropoff": {
+            "state": "unknown",
+            "operation": "UNCLEAR",
+            "value": null,
+            "evidence_span": {
+              "start": 22,
+              "end": 41,
+              "text": "đến chỗ làm của tôi"
+            },
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            },
+            "evidence_span": {
+              "start": 12,
+              "end": 18,
+              "text": "xe máy"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "FARE",
+        "scenario_family": "estimate_only",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến có operation ngoài phép chiếu SET/KEEP hoặc thiếu nhãn đầy đủ."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0033",
+      "input": {
+        "utterance": "Nối máy cho tôi gặp tổng đài viên nhé.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "request_human",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0093",
+      "input": {
+        "utterance": "Tôi có vấn đề với giá đang nghe, nối để tôi hỏi một nhân viên cho rõ.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": "BOOKING",
+          "question": "Bác có muốn đặt chuyến này không?",
+          "clarification": null,
+          "current_offer": {
+            "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+            "service_name": "Phổ thông",
+            "vehicle_category": "CAR"
+          },
+          "candidate_choices": [],
+          "options": [
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Phổ thông",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Yên Tĩnh",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Tiết Kiệm",
+              "vehicle_category": "MOTORBIKE"
+            }
+          ]
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Em đã báo giá xe Phổ thông. Bác có muốn đặt chuyến này không ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "active_offer",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0085",
+      "input": {
+        "utterance": "Em lấy mục số ba cho chỗ đón, sau đó cho gặp nhân viên nhé.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": "pickup",
+          "current_offer": null,
+          "candidate_choices": [
+            {
+              "number": 1,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            {
+              "number": 2,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            {
+              "number": 3,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            }
+          ],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Điểm đón số một là [REDACTED_CANDIDATE_LABEL], số hai là [REDACTED_CANDIDATE_LABEL], số ba là [REDACTED_CANDIDATE_LABEL]. Bác chọn điểm nào ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SELECT",
+            "value": {
+              "number": 3,
+              "name": null
+            },
+            "evidence_span": {
+              "start": 3,
+              "end": 28,
+              "text": "lấy mục số ba cho chỗ đón"
+            },
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "candidate_list",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến có operation ngoài phép chiếu SET/KEEP hoặc thiếu nhãn đầy đủ."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0121",
+      "input": {
+        "utterance": "Xin chuyển tới người xử lý giúp tôi, chuyến có mã [REDACTED_BOOKING_CODE].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 50,
+              "end": 56,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 50,
+              "end": 56,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "request_human",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0173",
+      "input": {
+        "utterance": "Mục số hai, [REDACTED_CANDIDATE_LABEL], em chọn làm điểm đón. Cho em nối máy nói với tổng đài viên.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": "pickup",
+          "current_offer": null,
+          "candidate_choices": [
+            {
+              "number": 1,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            {
+              "number": 2,
+              "spoken_label": "[REDACTED_CANDIDATE_LABEL]",
+              "label": "[REDACTED_CANDIDATE_LABEL]"
+            }
+          ],
+          "options": []
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Bác chọn chỗ đón số một là [REDACTED_CANDIDATE_LABEL] hay số hai là [REDACTED_CANDIDATE_LABEL] ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SELECT",
+            "value": {
+              "number": 2,
+              "name": "[REDACTED_CANDIDATE_LABEL]"
+            },
+            "evidence_span": {
+              "start": 0,
+              "end": 56,
+              "text": "Mục số hai, [REDACTED_CANDIDATE_LABEL], em chọn làm điểm đón"
+            },
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "candidate_list",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến có operation ngoài phép chiếu SET/KEEP hoặc thiếu nhãn đầy đủ."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0150",
+      "input": {
+        "utterance": "Vẫn lấy xe ô tô Phổ thông đang báo đây, mà nối người trực giúp cô trao đổi trước.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": "BOOKING",
+          "question": "Bác có muốn đặt chuyến này không?",
+          "clarification": null,
+          "current_offer": {
+            "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+            "service_name": "Phổ thông",
+            "vehicle_category": "CAR"
+          },
+          "candidate_choices": [],
+          "options": [
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Phổ thông",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Yên Tĩnh",
+              "vehicle_category": "CAR"
+            },
+            {
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]",
+              "service_name": "Tiết Kiệm",
+              "vehicle_category": "MOTORBIKE"
+            }
+          ]
+        },
+        "prior_turns": [
+          {
+            "role": "assistant",
+            "text": "Em đã báo giá xe Phổ thông. Bác có muốn đặt chuyến này không ạ?"
+          }
+        ]
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": "8e000000-4f22-4910-8000-[REDACTED_PERSONAL_IDENTIFIER]"
+            },
+            "evidence_span": {
+              "start": 0,
+              "end": 38,
+              "text": "Vẫn lấy xe ô tô Phổ thông đang báo đây"
+            },
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "active_offer",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0183",
+      "input": {
+        "utterance": "Chưa cần tra cuốc xe đâu, chị muốn nối gặp người hỗ trợ trước.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "HANDOFF",
+        "scenario_family": "request_human",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0015",
+      "input": {
+        "utterance": "Mở lịch sử đi xe của tôi lên với.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0148",
+      "input": {
+        "utterance": "Coi dùm chị chuyến mã [REDACTED_BOOKING_CODE] của chị đã hoàn tất chưa nghen.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 22,
+              "end": 28,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 22,
+              "end": 28,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0145",
+      "input": {
+        "utterance": "Mình muốn xem lại cả giờ đón lẫn giờ trả của chuyến hôm kia.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0143",
+      "input": {
+        "utterance": "Chuyến gần đây nhất tôi đi bị tính bao nhiêu tiền vậy?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0055",
+      "input": {
+        "utterance": "Cuốc tối hôm qua mình không đặt lại đâu, mình chỉ muốn coi đường đã đi.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0026",
+      "input": {
+        "utterance": "Tra chuyến cuối tuần của tôi xem dùng loại xe gì nhé.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0176",
+      "input": {
+        "utterance": "Mở bản ghi chuyến [REDACTED_BOOKING_CODE] cho em chụp lại thông tin thanh toán.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 18,
+              "end": 24,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 18,
+              "end": 24,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "LOOKUP",
+        "scenario_family": "trip_lookup",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0018",
+      "input": {
+        "utterance": "Tôi muốn biết tổng đài viên cần học những kỹ năng nào trước khi trực máy.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_domain_adjacent",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0012",
+      "input": {
+        "utterance": "Ô tô trước mặt tôi có tem đăng kiểm màu vàng thì ý nghĩa là gì?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_domain_adjacent",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0103",
+      "input": {
+        "utterance": "Có quy định chung nào về số vali đem theo khi đi taxi không em?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_domain_adjacent",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0153",
+      "input": {
+        "utterance": "Bến xe Miền Tây mở cửa bán vé lúc mấy giờ?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_domain_adjacent",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0070",
+      "input": {
+        "utterance": "Biển nào báo cấm xe máy đi vào đường một chiều?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_domain_adjacent",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0159",
+      "input": {
+        "utterance": "Khu vực Chợ Đông Hà giờ còn đường nào ngập không?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_domain_adjacent",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0027",
+      "input": {
+        "utterance": "Đặt xe với đặt chỗ trên tàu khác nhau chỗ nào về mặt từ vựng?",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "OTHER",
+        "scenario_family": "other_general",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0031",
+      "input": {
+        "utterance": "Cuốc liền trước ấy, chị muốn đi lần nữa, em đặt lại giúp chị.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "SELF",
+            "evidence_span": {
+              "start": 20,
+              "end": 39,
+              "text": "chị muốn đi lần nữa"
+            },
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0142",
+      "input": {
+        "utterance": "Tôi hỏi mã không phải để xem, tôi muốn đặt lại cuốc [REDACTED_BOOKING_CODE] ngay.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 52,
+              "end": 58,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 52,
+              "end": 58,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0066",
+      "input": {
+        "utterance": "Tui muốn chạy lại cuốc cuối cùng trên lịch sử của tui, gọi giùm nghen.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0090",
+      "input": {
+        "utterance": "Không phải hỏi lại giá, cho cháu đặt lại chuyến mã [REDACTED_BOOKING_CODE].",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 51,
+              "end": 57,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 51,
+              "end": 57,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0114",
+      "input": {
+        "utterance": "Bữa ni có việc đi lại đúng cuốc hôm rồi, lấy cuốc mới nhất trên tài khoản của tôi mà đặt lại.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0075",
+      "input": {
+        "utterance": "Mã [REDACTED_BOOKING_CODE] là chuyến của mình lần trước, đặt lại y như vậy.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 3,
+              "end": 9,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 3,
+              "end": 9,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    },
+    {
+      "id": "G22-0181",
+      "input": {
+        "utterance": "Lấy nguyên chuyến mã [REDACTED_BOOKING_CODE] hồi bữa mà đặt thêm một lượt nữa cho bác.",
+        "context": {
+          "intent": "BOOK",
+          "booking_for": "SELF",
+          "waiting_for": null,
+          "question": null,
+          "clarification": null,
+          "current_offer": null,
+          "candidate_choices": [],
+          "options": []
+        },
+        "prior_turns": []
+      },
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value": "[REDACTED_BOOKING_CODE]",
+            "evidence_span": {
+              "start": 21,
+              "end": 27,
+              "text": "[REDACTED_BOOKING_CODE]"
+            },
+            "value_span": {
+              "start": 21,
+              "end": 27,
+              "text": "[REDACTED_BOOKING_CODE]"
+            }
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null,
+            "evidence_span": null,
+            "value_span": null
+          }
+        },
+        "gold_slots": null
+      },
+      "metadata": {
+        "input_status": "redacted",
+        "split": "dev",
+        "source_intent": "REBOOK",
+        "scenario_family": "repeat_trip",
+        "eligibility": {
+          "intent": true,
+          "slot_exact_route": false,
+          "joint_exact_route": false,
+          "route_limit": "Frame tuyến rỗng đã chú giải, scorer hiện hành yêu cầu ít nhất một SET."
+        },
+        "provenance": {
+          "kind": "synthetic",
+          "dataset_revision": "gsm08-domain-nlu-v1.1",
+          "authoring": "agent_authored_blind_dual_annotation",
+          "product_commit": "55e15d63767efd5b7cc95b8cf992a5210f503384"
+        }
+      }
+    }
+  ]
+}

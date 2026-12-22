@@ -1,0 +1,59 @@
+{
+  "benchmark": "pilot",
+  "sources": [
+    {
+      "path": "docs/pilot/results.md",
+      "sha256": "00224335fa2e3ac8113e090da1ba760eeb75523e468c188a5cb0104a966e8fc7"
+    },
+    {
+      "path": "docs/pilot/tasks.md",
+      "sha256": "15d6f745b73249f32123bedeb413b858c4cf9a1aa99e46935b3de23c39bd1640"
+    }
+  ],
+  "scope": "Two pre-LiveKit field pilot sessions",
+  "case_count": 10,
+  "cases": [
+    {
+      "id": "P01",
+      "date": "04/12/2026"
+    },
+    {
+      "id": "P02",
+      "date": "04/12/2026"
+    },
+    {
+      "id": "P03",
+      "date": "04/12/2026"
+    },
+    {
+      "id": "P04",
+      "date": "04/12/2026"
+    },
+    {
+      "id": "P05",
+      "date": "04/12/2026"
+    },
+    {
+      "id": "P06",
+      "date": "06/12/2026"
+    },
+    {
+      "id": "P07",
+      "date": "06/12/2026"
+    },
+    {
+      "id": "P08",
+      "date": "06/12/2026"
+    },
+    {
+      "id": "P09",
+      "date": "06/12/2026"
+    },
+    {
+      "id": "P10",
+      "date": "06/12/2026"
+    }
+  ],
+  "observed": 10,
+  "oracle": "NV2 booking task: ? independent, H assisted; CSAT question 10, scale 1?5"
+}

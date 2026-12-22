@@ -1,0 +1,404 @@
+{
+  "benchmark": "stt-v2-domain-clean",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/stt-v2.manifest.json",
+      "sha256": "33e19e66b54df3ef3739b4b3abae17a4c9a4d9e5266eaa521745ee33df811368"
+    }
+  ],
+  "scope": "Exact clean ride-booking subset of paired native and archived STT runs",
+  "case_count": 30,
+  "cases": [
+    {
+      "id": "syn-11/clean",
+      "stratum": "domain_clean",
+      "sha256": "4290ad15a0c983ba2a7768e89ec6921b16ef4d5f1a24f82bef5ac799e96559a8",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "8c5229f561f3117fe1b2c225506ae7057d3540c0543e31b2b97851c6dfe82901",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Tràng Thi, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-33/clean",
+      "stratum": "domain_clean",
+      "sha256": "2247024b02953f6821cd493de43621fdc14a1ba4fd183be4872196030d77c86b",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "87e906e2634a2baee274aa9ef49434635a5ce0ef095eeb66820aa340d5358c69",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá chín mươi tám nghìn đồng trước nhé."
+      }
+    },
+    {
+      "id": "syn-15/clean",
+      "stratum": "domain_clean",
+      "sha256": "f096fe5016b3a357c895d9617836c78d3ed2ed3fb631c6a9600c81288a85b930",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "deda68aef980c45865cc7be9f65fe383ef0a68d45cd4e408f52487e1f8171486",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Điện Biên Phủ, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-46/clean",
+      "stratum": "domain_clean",
+      "sha256": "a1741f82c26c9317b7dacfaa22278170ac8a49746c4a7a5daa22894ed1538e6c",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "8620b6ae406ca00050d3f11ce28e1a9439c726626d61266c2962656e1d845953",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Đến Nhà hát Lớn Hà Nội, à không, đổi sang Đền Ngọc Sơn giúp tôi."
+      }
+    },
+    {
+      "id": "syn-26/clean",
+      "stratum": "domain_clean",
+      "sha256": "89a0265cd9b15c98a39a35ec663bf362c22b3ecdc913b90c8244697f6f206732",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "04a02395d95486c58511c3ce96d27651e13550fd3baa7f818001fcd626f22174",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Văn Miếu làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-42/clean",
+      "stratum": "domain_clean",
+      "sha256": "f6576a2ea51234bb24dd1bcd322f9298445012969c505084b02c606c52f2d8f6",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "e0177c118cde1ffc43bc834adf6f5aa90cd3cd0a8b48fef75bb798fc2e9bf53e",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình muốn đặt một chuyến xe bảy chỗ, kiểm tra giúp mình."
+      }
+    },
+    {
+      "id": "syn-01/clean",
+      "stratum": "domain_clean",
+      "sha256": "03fd8a0814d2fe38442de399cf11bd2714e1105f553f87a7ba00e1a2490ca38e",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "smoke",
+      "ground_truth_sha256": "45ef63b3e145a1e3aaa882453bc67e89839afbdd1a75973f986e8ca3ca667109",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Tràng Tiền, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-34/clean",
+      "stratum": "domain_clean",
+      "sha256": "db92ca536d9503e84b195343d1268b434904e07d9d5209a11a8edfac268b1e63",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "11312dd7df9b5ff0de614031543175b3ae8894a252ef43e6c49f397c638e7de1",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá một trăm ba mươi hai nghìn đồng trước nhé."
+      }
+    },
+    {
+      "id": "syn-38/clean",
+      "stratum": "domain_clean",
+      "sha256": "3dbd6addc2d6021143be11492724d8352be6067ec7ea495bf510ec5bba7fac88",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "5750f2df95945b7ce1a9a97bb5326b8c0077f8da636de4d1afa66c6769e0cd36",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mã thử của chuyến là chín không một tám, xin đọc lại."
+      }
+    },
+    {
+      "id": "syn-36/clean",
+      "stratum": "domain_clean",
+      "sha256": "7a9223f59bde3be591d0836716922124db20eff23b27244a495e8a9a86a9a11e",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "f63c3c238573c95748f155406346f713889e7da4f6cc9d4481c35ce4636e4d6a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mã thử của chuyến là không không sáu tư, xin đọc lại."
+      }
+    },
+    {
+      "id": "syn-30/clean",
+      "stratum": "domain_clean",
+      "sha256": "ed39e6c1b9339edae0d5a67c665ccef1da10d84b9490145b109580987a53752d",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "33f2f186acb0287db6605548e7566acb9409b476813152828039e93fa18c7104",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Cầu Thê Húc làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-39/clean",
+      "stratum": "domain_clean",
+      "sha256": "a169a863060cc3f920fc89ee89711ffe26ae8aacbd5e532ce4e01412c813eb09",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "d49fd3c9d79b6754e7613529961bd71cd12765109b830b7d785b53de2c24778f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình muốn đặt một chuyến xe số, kiểm tra giúp mình."
+      }
+    },
+    {
+      "id": "syn-04/clean",
+      "stratum": "domain_clean",
+      "sha256": "3c868006a4b93830281854c4b1301949c00c08670b1989262a37fbc013c99b55",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "0e32a55d45d1557b9abf176e6a0b69724195a6e4c3dff25a654ea29c9206b9da",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Hàng Bài, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-29/clean",
+      "stratum": "domain_clean",
+      "sha256": "9f418ef0c8b7ab1c8b9889a39030cbe82b8c9c0dd624a6dd039fd1b275ff857b",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "c4ee77cd26f14f3ec8435d024f5bf69c0d56c00ab6b5dcd6bffe7f5e9d5bea26",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Cầu Thê Húc làm điểm đón, pickup point nhé."
+      }
+    },
+    {
+      "id": "syn-28/clean",
+      "stratum": "domain_clean",
+      "sha256": "8c272f8c0b5e0c611febb7df4f89f0c247f11253b08bbc8915e16c02180ded27",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "5fe077f55757e1b9b6710ecb9f8e7eafc1be4eddf9cd8cbdfc755c936e1ac9df",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Đền Ngọc Sơn làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-20/clean",
+      "stratum": "domain_clean",
+      "sha256": "91a19830818a8b0854d291751306fc493d5592e39e7ea5890fa6db0ebe535abc",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "12d9a86802fed9226c8611d899cadf49260be1f56ee5ee1eb0969d5f7cd86325",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Liễu Giai, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-18/clean",
+      "stratum": "domain_clean",
+      "sha256": "75de835b21d8bfabf970ae9410444c6453f1c250021f5c1d918432bad98be7af",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "7148dee75952dadf386d26936ab354d819ca680c0d8f889e2f538681699f2426",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đến số chín nghìn không trăm hai mươi tám phố Kim Mã, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-17/clean",
+      "stratum": "domain_clean",
+      "sha256": "5c20881ad9b41e35a81220eecad30c9b065f2efda071fd59792719332b5ae76f",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "d0d8be9785007ac1f9ca5ddf44e3dc3e4e68a14fe7736bfe4bd2f1e80107cd38",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Kim Mã, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-37/clean",
+      "stratum": "domain_clean",
+      "sha256": "c40206641fc08bcf7667dc759c1361541ed8e7986f32173c426e148b6f334a2d",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "6c33626d236588086089a2d74e8d4a1fb364994ddc6e61408e1700515dee8077",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mã thử của chuyến là hai tám không ba, xin đọc lại."
+      }
+    },
+    {
+      "id": "syn-12/clean",
+      "stratum": "domain_clean",
+      "sha256": "e3e48c5360eec8d52f23596885dd3bdef8621e0e2f0ef9b94d17bfa59fdd8f7c",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "5c434146451dced783163848e65ab7ad90a13e63398ea06781ca29ec6cd14cf8",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Tràng Thi, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-03/clean",
+      "stratum": "domain_clean",
+      "sha256": "bd0382d5574978ad78e8336b91b71342b267752471b720ad4d65157015887d85",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "c31693092bbc6f193c179f0d8148407db15b964c25e1a2b602583520b5576863",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Hàng Bài, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-24/clean",
+      "stratum": "domain_clean",
+      "sha256": "dd8d67e0f6857ce72e1f9813971fb98e0deb7c131c68a035dedfe31362955016",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "e572d563ef7717838b7e10872146565cf5466c87e0c8db8a5deda8e261c2a3ce",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Nhà hát Lớn Hà Nội làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-31/clean",
+      "stratum": "domain_clean",
+      "sha256": "5f8faedc520f55e30f81f1f96058ebe77da848d113255fdf89b5c9710434243c",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "3a850a4ef959c863b8433f5e4b6d056b10589ce17b2870ca9416201da3680988",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá bốn mươi bảy nghìn đồng trước nhé."
+      }
+    },
+    {
+      "id": "syn-25/clean",
+      "stratum": "domain_clean",
+      "sha256": "03778985641d178c6c116ecbdcf86400a7123bc4f450eecebf12bcc324308057",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "2626526311a34064c42dc59d1725812644342bdb3f439193d4d647c9b02a99c8",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Văn Miếu làm điểm đón, pickup point nhé."
+      }
+    },
+    {
+      "id": "syn-14/clean",
+      "stratum": "domain_clean",
+      "sha256": "f28604dc19a33caac574b17a3d16a1519226e86fbdb8191fec24104ad1baa458",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "e89f7eb1ef3d9b2af9b816672133877c6dad4fb06012fa631e67d0b75be3fcaf",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đến số chín nghìn không trăm hai mươi tám phố Ngô Quyền, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-13/clean",
+      "stratum": "domain_clean",
+      "sha256": "1bae6f4630c9065d41c1abea1221f0b97821d35ae2835d2b874705acb94415fe",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "21e2ed29aa40281a7fceded638e49ad93c98b3c859bd28ad90f5f9fa6abbe40a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Ngô Quyền, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-48/clean",
+      "stratum": "domain_clean",
+      "sha256": "d97a12c2143379d90a23240374f87a89f00501da4f1d94819415640ada84b703",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "d895d157f9b889dfdc167ed02f04d28edeeca0f256720c0bae0273a6ed269633",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Đến Đền Ngọc Sơn, à không, đổi sang Hồ Hoàn Kiếm giúp tôi."
+      }
+    },
+    {
+      "id": "syn-43/clean",
+      "stratum": "domain_clean",
+      "sha256": "2749ef36d983ace44fb2d51aa666ef746b476c82f2930e68eed43557cc3c4ff1",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "0ef203b3b2d2154ddfec52dce08037ceec973d763ee0559ba0b5bcea78c0668f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình muốn đặt một chuyến xe điện, kiểm tra giúp mình."
+      }
+    },
+    {
+      "id": "syn-16/clean",
+      "stratum": "domain_clean",
+      "sha256": "42444df3a9d7b1a1d02e878e40a8cd6d3502f1b96c4184410f5130e6808a59a4",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "8a0c759fabf0abc114a946840b17464ba2bc56d9ef3cbd871c5acc07b5ea529f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Điện Biên Phủ, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-32/clean",
+      "stratum": "domain_clean",
+      "sha256": "9e0458e01821ce0a78a224afec029e6b2048fe1ee30aea0e76e99f2507c7e9d6",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "4e60b77b92da7bf30b250d89edcb672b9ca28073585131fbd90836d59a1f06af",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá sáu mươi ba nghìn đồng trước nhé."
+      }
+    }
+  ],
+  "scored_per_config": 30
+}

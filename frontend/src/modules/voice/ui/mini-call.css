@@ -1,0 +1,70 @@
+@import "tailwindcss/theme.css" layer(theme) prefix(gsm);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(gsm) source(none);
+@source "./MiniCallControl.tsx";
+
+.mini-call-anchor { position: absolute; inset: 0; pointer-events: none; }
+.mini-call-floating {
+  position: fixed;
+  inset: auto 16px 12px auto;
+  z-index: 22;
+  width: min(390px, calc(100vw - 32px));
+  height: 52px;
+  pointer-events: none;
+}
+.mini-call {
+  --mini-duration: 240ms;
+  --mini-delay: 0ms;
+  width: 114px;
+  container: mini-call / inline-size;
+  color: white;
+  background: linear-gradient(125deg,#06313d,#075461);
+  border: 1px solid #70c4c9;
+  box-shadow: 0 5px 18px #07314336;
+  pointer-events: auto;
+}
+.mini-call[data-open='true'] {
+  width: 100%;
+  color: var(--call-ink);
+  background: var(--call-form);
+  border-color: var(--call-line);
+}
+.mini-call-anchor .mini-call {
+  --mini-duration: var(--mini-expand-time), var(--mini-slide-time);
+  --mini-delay: 0ms, var(--mini-expand-time);
+}
+.mini-call-anchor .mini-call[data-open='true'] {
+  --mini-delay: var(--mini-slide-time), 0ms;
+  translate: 0 var(--mini-drop);
+}
+.mini-call-row { --mini-columns: minmax(0, 1fr); }
+.mini-call .mini-call-detail, .mini-call .mini-call-chevron { display: none; }
+.mini-call .mini-call-status { grid-area: 1 / 1; font-size: 11px; line-height: 1.2; overflow-wrap: anywhere; }
+.mini-call :is(.mini-call-toggle, .mini-call-icon) {
+  border: 0; font-weight: 650;
+}
+.mini-call .mini-call-toggle { grid-area: 1 / -2; justify-self: end; width: 96px; background: transparent; color: inherit; font-size: 13px; }
+.mini-call .mini-call-toggle:hover, .mini-call .mini-call-icon:not(:disabled):hover { filter: brightness(1.12); }
+/* The content needs one 44px mic, the 44px and 72px actions, and two 10px gaps. */
+@container mini-call (width >= 180px) {
+  .mini-call[data-open='true'] .mini-call-row { --mini-columns: minmax(0, 1fr) 44px 72px; }
+  .mini-call[data-open='true'] .mini-call-detail { display: grid; }
+  .mini-call[data-open='true'] .mini-call-wave { grid-area: 1 / 1; }
+  .mini-call[data-open='true'] .mini-call-end { grid-area: 1 / 2; }
+  .mini-call[data-open='true'] .mini-call-toggle { width: 72px; }
+  .mini-call[data-open='true'] .mini-call-chevron { display: block; }
+  .mini-call[data-open='true'] .mini-call-label { display: none; }
+}
+.mini-call .mini-call-icon:disabled { opacity: .55; }
+.mini-call .mini-call-mic { color: var(--call-ink); background: var(--call-selected); }
+.mini-call .mini-call-mic[aria-pressed='true'] { background: #076daf; color: #fff; }
+.mini-call .mini-call-end { color: var(--call-end); background: var(--call-end-hover); }
+.mini-call .mini-call-wave {
+  background: transparent; padding: 0;
+  --ai-wave-start: #1557a6; --ai-wave-middle: #0079bc; --ai-wave-end: #244fcb;
+}
+[data-theme='dark'] .mini-call .mini-call-wave { --ai-wave-start: #60a5fa; --ai-wave-middle: #7dd3fc; --ai-wave-end: #93aaff; }
+.mini-call .mini-call-wave .support-mic-waves { inset: 50% 0 auto; translate: 0 -50%; width: 100%; height: 28px; }
+.mini-call .mini-call-wave[data-wave-source='idle'] .support-mic-waves { color: var(--call-accent); opacity: .4; transform: scaleY(.24); }
+@media (prefers-reduced-motion: reduce) {
+  .mini-call .mini-call-wave[data-wave-source]:not([data-wave-source='idle']) .support-mic-waves { transform: scaleY(.62); }
+}

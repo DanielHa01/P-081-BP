@@ -1,0 +1,11 @@
+**Các KPI chính khớp khi tính lại từ dữ liệu gốc.** Cả **5 phiên người dùng tổng hợp** ở stage5 dùng cùng một kịch bản đặt xe Cần Thơ và cùng bộ WAV, với tài khoản và mã cuộc gọi riêng. Kết quả 2/5 là tỷ lệ booking mô phỏng của lần chạy QA này. [Nhật ký chạy QA](evidence/stage5-summary.md)
+
+**Các điểm cần sửa trong báo cáo**
+
+- **Chi phí TTS.** Ghi rõ 3.606 là số ký tự yêu cầu trên các bản ghi `reserved`. Tổng này đã gồm 42 ký tự có bản ghi giữ chỗ nhưng thiếu bản ghi kết thúc, tương đương 0,00126 USD theo đơn giá. Mô tả 0,10818 USD là ước tính từ ledger QA, với số tiền thực tính cho yêu cầu này chưa được xác nhận. Ledger Google (archive:rapid-performance-cost/stage5/qa5b-20261207/usage/google-usage.jsonl)
+- **Hình 2 và kết luận LangGraph.** Đổi nhãn `TTS` thành `voice.tts` và ghi rõ stage5 có 21 span xử lý TTS, trong đó 20 có RPC Google. Thay câu “LangGraph đóng góp phần thời gian đáng kể” bằng kết quả đo trực tiếp: p95 của span LangGraph tăng từ 2,64 lên 3,95 giây. Các span lồng nhau nên không thể dùng chênh lệch phân vị để quy phần tăng E2E cho LangGraph. Trace gốc (archive:rapid-performance-cost/stage5-spans/traces.json)
+- **Hình 5.** Ghi rõ cả ba mức lưu lượng dùng chung dự phóng 262,19 USD/tháng, gồm cả phần sử dụng biến đổi ngoại suy từ 128 lên 730 giờ. Mức giảm USD/phút đến từ việc chia cùng khoản hạ tầng cho nhiều phút hơn. [Bảng dự phóng](evidence/monthly-projection.csv)
+
+Tôi đã đối chiếu HTML, CSV và nhãn của cả 5 hình Figure4Paper. Tính lại từ wire cho E2E p50/p95 **4,558/5,396 → 5,013/6,426 giây**, từ lúc gửi hết WAV đến khung PCM đầu tiên ở client, trên **4/4 → 15/16** lượt có audio. Thông lượng **2,55 → 9,42 lượt/phút** dùng cửa sổ hoạt động chung. Tôi cũng kiểm booking **1/1 → 2/5** qua wire, runner và DB, đỉnh CPU/RAM qua mẫu Docker, cùng phân vị và số mẫu từ trace gốc. Tổng AI **0,03139 → 0,12799 USD** khớp theo đơn giá lưu trữ. Các mẫu số chi phí là tổng phút quan sát của mọi phiên, số phiên bắt đầu và số booking thành công. Dự phóng gộp khớp ở **0,28270 / 0,07295 / 0,04673 USD/phút**. [HTML baseline](gsm08-performance-cost-baseline.vi.html) · [CSV số đo](gsm08-baseline-metrics.csv)
+
+Rà soát chỉ đọc, không chạy benchmark, không gọi dịch vụ tính phí và không thay đổi cloud.

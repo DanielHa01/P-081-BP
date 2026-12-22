@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>GSM-08 | Release benchmark</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="demo/data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="#overview"><span aria-hidden="true" class="brand-mark"><i></i><i></i><i></i><i></i></span> GSM-08 <span class="brand-divider"></span><span class="brand-context">Evaluation</span></a>
+      <nav aria-label="Khu vực báo cáo" class="navigation">
+        <a href="#overview">Tổng quan</a>
+        <a id="metrics-link" href="#metrics">Chỉ số</a>
+        <a href="#cost-performance">Chi phí &amp; hiệu năng</a>
+        <a href="#cases">Ca kiểm thử</a>
+      </nav>
+      <div class="source-actions">
+        <label class="button button-subtle upload">Mở thư mục run
+          <input class="visually-hidden" type="file" id="run-folder" webkitdirectory multiple>
+        </label>
+        <button class="button button-subtle" type="button" id="demo-button">Mở Seed</button>
+        <label class="button button-primary upload" for="comparison-input">
+          <span aria-hidden="true" class="upload-icon">↥</span> Mở JSON
+          <input class="visually-hidden" type="file" id="comparison-input" accept=".json,application/json" aria-describedby="comparison-status">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="frame" id="overview">
+    <div class="page-heading">
+      <div>
+        <h1>Release benchmark</h1>
+        <p>Đối chiếu chất lượng và truy lại bằng chứng của từng lần thử.</p>
+      </div>
+      <p id="comparison-status" class="source-status" role="status">Mở evaluation.json hoặc comparison.json để xem kết quả.</p>
+    </div>
+
+    <div id="results" hidden>
+      <section id="single-run" class="report-section" hidden></section>
+      <section id="diagnostics" class="report-section" hidden></section>
+      <section class="overview-band" aria-label="Hai release và kết luận">
+        <div class="comparison-panel">
+          <div class="overview-heading"><h2>Hai bản đối chiếu</h2><span id="source-badge" class="source-badge" hidden></span></div>
+          <div class="two-columns" id="releases"></div>
+        </div>
+        <div class="verdict">
+          <div class="verdict-line">
+            <h2>Release gate</h2>
+            <div id="verdict"></div>
+          </div>
+          <p id="compatibility" class="muted" hidden>Hai release không đủ điều kiện so sánh trực tiếp.</p>
+          <ul id="verdict-reasons" hidden></ul>
+        </div>
+      </section>
+
+      <section id="metrics" class="report-section" aria-labelledby="metric-title">
+        <div class="section-heading">
+          <div><h2 id="metric-title">Chỉ số so sánh</h2><p id="metric-summary" class="muted"></p></div>
+          <ul class="legend" aria-label="Chú giải chỉ số">
+            <li><i class="baseline-key"></i>Baseline</li>
+            <li><i class="candidate-key"></i>Candidate</li>
+          </ul>
+        </div>
+        <div id="metric-highlights" class="metric-highlights"></div>
+        <div id="cost-performance" class="operational-summary">
+          <section aria-labelledby="cost-title">
+            <h3 id="cost-title">Chi phí</h3>
+            <div id="cost-card"></div>
+          </section>
+          <section aria-labelledby="performance-title">
+            <h3 id="performance-title">Hiệu năng</h3>
+            <div class="table-scroll performance-table" role="region" aria-labelledby="performance-title" tabindex="0">
+              <table>
+                <thead><tr>
+                  <th scope="col">Chỉ số</th>
+                  <th scope="col">Baseline</th>
+                  <th scope="col">Candidate</th>
+                  <th scope="col">Chênh lệch</th>
+                </tr></thead>
+                <tbody id="performance-rows"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+        <details id="metric-details" class="metric-details">
+          <summary>Xem bảng chỉ số <span id="metric-total"></span></summary>
+          <div class="metric-toolbar">
+            <div id="metric-categories" class="segmented" role="group" aria-label="Nhóm chỉ số"></div>
+            <label class="checkbox"><input type="checkbox" id="measured-only" checked> Chỉ số đã đo</label>
+          </div>
+          <div class="table-scroll" role="region" aria-labelledby="metric-title" tabindex="0">
+            <table>
+              <thead><tr>
+                <th scope="col">Metric</th>
+                <th scope="col">Baseline</th>
+                <th scope="col">Candidate</th>
+                <th scope="col">Chênh lệch</th>
+                <th scope="col">Số mẫu</th>
+              </tr></thead>
+              <tbody id="metric-rows"></tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+
+      <section id="cases" class="report-section" aria-labelledby="cases-title">
+        <div class="section-heading">
+          <div><h2 id="cases-title" tabindex="-1">Ca kiểm thử</h2><p class="muted" id="case-count" role="status"></p></div>
+          <button id="clear-filters" class="button button-subtle" type="button">Xóa lọc</button>
+        </div>
+        <div class="case-workspace">
+          <div class="case-browser">
+            <div class="filters">
+              <label class="case-search" for="case-filter">Tìm ca
+                <input id="case-filter" type="search" placeholder="Tên hoặc mã ca">
+              </label>
+              <label for="metric-filter">Chỉ số
+                <select id="metric-filter"></select>
+              </label>
+              <label for="mode-filter">Chế độ
+                <select id="mode-filter"></select>
+              </label>
+              <label for="status-filter">Kết quả candidate
+                <select id="status-filter"></select>
+              </label>
+              <label class="checkbox changed-control"><input type="checkbox" id="changed-only"> Chỉ ca đổi kết quả hoặc lần thử</label>
+            </div>
+            <ul id="case-rows" class="case-list" aria-label="Ca phù hợp"></ul>
+          </div>
+          <div class="case-inspector">
+            <p id="case-empty" class="muted" hidden>Chọn một ca để xem bằng chứng.</p>
+            <section id="case-details" aria-labelledby="case-title" hidden>
+              <h3 id="case-title" tabindex="-1"></h3>
+              <p id="case-description" class="muted"></p>
+              <div class="two-columns" id="case-panels"></div>
+            </section>
+            <section class="trace-panel" id="trace-details" aria-labelledby="trace-title" hidden>
+              <div class="trace-heading">
+                <h4 id="trace-title" tabindex="-1"></h4>
+                <button class="button button-subtle" type="button" id="close-trace">Đóng trace</button>
+              </div>
+              <p class="mono muted" id="trace-reference"></p>
+              <div class="trace-file" id="trace-file">
+                <label class="button button-subtle upload" for="trace-input">Chọn tệp trace
+                  <input class="visually-hidden" type="file" id="trace-input" accept=".json,application/json" aria-describedby="trace-status">
+                </label>
+              </div>
+              <p id="trace-status" class="muted" role="status"></p>
+              <div id="trace-turns"></div>
+              <details id="trace-raw" hidden>
+                <summary>Trace JSON đầy đủ</summary>
+                <pre id="trace-output"></pre>
+              </details>
+            </section>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,259 @@
+{
+  "architecture": "Deepgram Nova-3 -> conservative rules -> Groq openai/gpt-oss-20b fallback -> validator",
+  "decision": "User selected Hybrid and assessed STT as meeting POC expectations by manual UI testing; no new audio benchmark implied.",
+  "frozen_sources_before_cleanup": {
+    "eval/voice/evaluate_voice_understanding.py": {
+      "sha256": "0071829bd7014e8413259cabfd9f8122231ef7b1aaefef92b221b3d00370d635",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    },
+    "eval/voice/voice_understanding.py": {
+      "sha256": "180e6fea066c498f9e0687ee2d48f7d15a7605b3206b0f207c6160390078f576",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    },
+    "eval/voice/llm_understanding.py": {
+      "sha256": "a84ed28d5862d9e0dc451c2bb56df36fbe5052a942718ddeade511e9e8292fcb",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    },
+    "scripts/voice_poc.py": {
+      "sha256": "364b490fe18b4e5ef158883d1be1085bcda2f109067cccd2925a0285f26b2c9e",
+      "note": "Historical source hash retained. Obsolete source snapshots removed by user request; consult Git history for previously committed code.",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    },
+    "eval/voice/stt_benchmark.py": {
+      "sha256": "84280d072443e9dd8b919b7c660331c46aa61893557fb7bbc504e51e854d63d7",
+      "note": "Historical source hash retained. Obsolete source snapshots removed by user request; consult Git history for previously committed code.",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    },
+    "eval/voice/voice_poc_eval.py": {
+      "sha256": "ff7a1846e2a472f8ef7890cbe5ff034cf600b90058a709b0d304caa85d2bbd46",
+      "note": "Historical source hash retained. Obsolete source snapshots removed by user request; consult Git history for previously committed code.",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    },
+    "eval/voice/deepgram_stt.py": {
+      "sha256": "1c2020e46a9b8155e2a75832a53cac3e8640ffea42288702dab3523fc13d7191",
+      "source_recovery": "Git history before runtime cleanup; no archived source retained"
+    }
+  },
+  "evidence_path_mapping": [
+    {
+      "original_path": "eval/results/stt-phase-1/demo-ver3-stt-hybrid.png",
+      "current_path": "eval/results/poc/demo-ver3-stt-hybrid.png",
+      "sha256": "35584cbec58c821b615ea88f622b79647069cded47504ba22ed7f72380f52fd7"
+    },
+    {
+      "original_path": "eval/results/stt-phase-1/hybrid_groq_v2_development_environment.json",
+      "current_path": "eval/results/poc/hybrid_groq_v2_development_environment.json",
+      "sha256": "723a09e750216929a5aa74a03ce8496b254fed94b82dae173879009a642207e7",
+      "original_sha256": "477ebcfae71a806b48b23519d1a289f15e8fe67f297075939f30bfa758918043",
+      "original_archive_path": ".archive/voice-poc-legacy/private-metadata/eval/results/hybrid/hybrid_groq_v2_development_environment.json",
+      "published_derivative": true,
+      "transformation": "Only manifest changes from absolute workspace path to repo-relative path; all other JSON values unchanged."
+    },
+    {
+      "original_path": "eval/results/stt-phase-1/hybrid_groq_v2_development_runs.jsonl",
+      "current_path": "eval/results/poc/hybrid_groq_v2_development_runs.jsonl",
+      "sha256": "8475a46da56dfdec21eb43ab8cfe95ac9d4706718d329305662dbfb800997f98"
+    },
+    {
+      "original_path": "eval/results/stt-phase-1/hybrid_groq_v2_development_summary.json",
+      "current_path": "eval/results/poc/hybrid_groq_v2_development_summary.json",
+      "sha256": "b27b5c4a497f2ab62a502f546dde385ca9e4201c307c191935ae8bff050c4d0c",
+      "original_sha256": "cee98e415bb96b99e00d1bd3cc21670dffca8b1f1ba4e2047e3c4eb94c44244e",
+      "original_archive_path": ".archive/voice-poc-legacy/private-metadata/eval/results/hybrid/hybrid_groq_v2_development_summary.json",
+      "published_derivative": true,
+      "transformation": "Only manifest changes from absolute workspace path to repo-relative path; all other JSON values unchanged."
+    },
+    {
+      "original_path": "eval/results/stt-phase-1/hybrid_groq_v2_evaluation_environment.json",
+      "current_path": "eval/results/poc/hybrid_groq_v2_evaluation_environment.json",
+      "sha256": "839dd885b6c75ee6498b6de365cdab455dd53c507e11f37c5ee5bab712ffa374",
+      "original_sha256": "7d6734e864e8752cafec82010268563ee8c7c143c6b7c54936e2c2a741e1f66c",
+      "original_archive_path": ".archive/voice-poc-legacy/private-metadata/eval/results/hybrid/hybrid_groq_v2_evaluation_environment.json",
+      "published_derivative": true,
+      "transformation": "Only manifest changes from absolute workspace path to repo-relative path; all other JSON values unchanged."
+    },
+    {
+      "original_path": "eval/results/stt-phase-1/hybrid_groq_v2_evaluation_runs.jsonl",
+      "current_path": "eval/results/poc/hybrid_groq_v2_evaluation_runs.jsonl",
+      "sha256": "a5599b1b30cda29e2a00c03d5a1aa3e6bd5a28604be726c6dc6c8b807ff00bf8"
+    },
+    {
+      "original_path": "eval/results/stt-phase-1/hybrid_groq_v2_evaluation_summary.json",
+      "current_path": "eval/results/poc/hybrid_groq_v2_evaluation_summary.json",
+      "sha256": "638caf34a417e9c1fc00fe9da089ff36d4a7433511f957fd791d9464ece6109c",
+      "original_sha256": "20f108e237c8191d0fe586400c3a29eb986771ec7d702ebe1b67277f8c54f689",
+      "original_archive_path": ".archive/voice-poc-legacy/private-metadata/eval/results/hybrid/hybrid_groq_v2_evaluation_summary.json",
+      "published_derivative": true,
+      "transformation": "Only manifest changes from absolute workspace path to repo-relative path; all other JSON values unchanged."
+    }
+  ],
+  "archive": {
+    "path": ".archive/voice-poc-legacy",
+    "ignored": true,
+    "not_in_next_commit": true,
+    "files": 125,
+    "status": "Historical mapping; non-result artifacts removed by user request. See ignored .archive/eval/results/cleanup-inventory.json."
+  },
+  "notes": [
+    "Raw prediction JSONL and screenshot retain original bytes. Four published metadata JSON files replace only the manifest path with a repository-relative path; original hashes/bytes are preserved in ignored archive.",
+    "Source refactor does not rerun benchmarks. Shared function ASTs preserved.",
+    "Gold labels remain proposed; architecture approval is separate from annotation review.",
+    "Personal home cache paths removed from active manifest; obsolete full source snapshots removed by user request. Published environment/summary files now use a repository-relative manifest path; original private metadata stays in ignored archive."
+  ],
+  "portable_manifest": {
+    "path": "eval/datasets/poc/speech_massive_vi_reviewed.jsonl",
+    "original_sha256": "b6394fb9a6a920289269fb770148eb732cb794b8fa0c9098d3726b61fc15e1e0",
+    "current_sha256": "d6c65fb7f12f57b458b2ba474006ab3d57ccae736afa39c905a032ef4d1ea8b1",
+    "change": "Only audio_path home prefix becomes ~; original manifest retained in ignored .archive/eval/results/stt-poc-experiments/source-manifests/. Labels and audio hashes unchanged.",
+    "previous_path": "eval/datasets/slu/speech_massive_vi_reviewed.jsonl",
+    "original_audit_path": ".archive/eval/results/stt-poc-experiments/source-manifests/speech_massive_vi_reviewed.jsonl"
+  },
+  "source_cleanup": {
+    "original_provenance_sha256": "0793aa6f741841a0a08a675ba84ed7fb2c3a5ab17f4986e828785080dcc445e6",
+    "reason": "Removed embedded obsolete source only; measurements and source hashes retained. Archive now contains evaluation results only.",
+    "retained_archive_results": 91
+  },
+  "directory_relocation": {
+    "reason": "Group retired Hybrid architecture separately from the current Google STT/TTS + LLM flow.",
+    "previous_directory": "eval/results/hybrid",
+    "current_directory": "eval/results/legacy-architectures/hybrid",
+    "previous_provenance_sha256": "573e6be14a48381f550627192eb9e979b9e0df13d502f66a48eae35127f7643d",
+    "files": [
+      {
+        "name": "demo-ver3-stt-hybrid.png",
+        "before_sha256": "35584cbec58c821b615ea88f622b79647069cded47504ba22ed7f72380f52fd7",
+        "after_sha256": "35584cbec58c821b615ea88f622b79647069cded47504ba22ed7f72380f52fd7",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "hybrid_groq_v2_development_environment.json",
+        "before_sha256": "723a09e750216929a5aa74a03ce8496b254fed94b82dae173879009a642207e7",
+        "after_sha256": "723a09e750216929a5aa74a03ce8496b254fed94b82dae173879009a642207e7",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "hybrid_groq_v2_development_runs.jsonl",
+        "before_sha256": "8475a46da56dfdec21eb43ab8cfe95ac9d4706718d329305662dbfb800997f98",
+        "after_sha256": "8475a46da56dfdec21eb43ab8cfe95ac9d4706718d329305662dbfb800997f98",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "hybrid_groq_v2_development_summary.json",
+        "before_sha256": "b27b5c4a497f2ab62a502f546dde385ca9e4201c307c191935ae8bff050c4d0c",
+        "after_sha256": "b27b5c4a497f2ab62a502f546dde385ca9e4201c307c191935ae8bff050c4d0c",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "hybrid_groq_v2_evaluation_environment.json",
+        "before_sha256": "839dd885b6c75ee6498b6de365cdab455dd53c507e11f37c5ee5bab712ffa374",
+        "after_sha256": "839dd885b6c75ee6498b6de365cdab455dd53c507e11f37c5ee5bab712ffa374",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "hybrid_groq_v2_evaluation_runs.jsonl",
+        "before_sha256": "a5599b1b30cda29e2a00c03d5a1aa3e6bd5a28604be726c6dc6c8b807ff00bf8",
+        "after_sha256": "a5599b1b30cda29e2a00c03d5a1aa3e6bd5a28604be726c6dc6c8b807ff00bf8",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "hybrid_groq_v2_evaluation_summary.json",
+        "before_sha256": "638caf34a417e9c1fc00fe9da089ff36d4a7433511f957fd791d9464ece6109c",
+        "after_sha256": "638caf34a417e9c1fc00fe9da089ff36d4a7433511f957fd791d9464ece6109c",
+        "change": "Path only; bytes unchanged"
+      },
+      {
+        "name": "poc-checklist.md",
+        "before_sha256": "827e49a5c94440e670fc360ccfcc3d204587f2636e88c5030847df32995a3c68",
+        "after_sha256": "65c936facf329954126390f3855cd2fb1da0b7e02b4a54d731c1e93cfe26d6bf",
+        "change": "Markdown link rebasing only"
+      },
+      {
+        "name": "report.md",
+        "before_sha256": "b56bf51962f952f10c7c6751f353a19faef993df0b2df58fe0918cf426e43fd5",
+        "after_sha256": "9e21d2b8e752dadb06f9d1ce6db6a12eb8dfb05dc0ba033d2095bf12eea22754",
+        "change": "Markdown link rebasing only"
+      }
+    ]
+  },
+  "layout_migration": {
+    "reason": "Use matching dataset/result architecture names; retired designs live in docs/history.",
+    "path_mapping": {
+      "docs/specs/legacy-architectures/hybrid-pipeline-spec.md": "docs/history/hybrid/spec.md",
+      "docs/plans/legacy-architectures/hybrid-pipeline-plan.md": "docs/history/hybrid/plan.md",
+      "docs/legacy-architectures/hybrid-label-review.md": "docs/history/hybrid/label-review.md",
+      "eval/datasets/slu/ride_booking_hybrid_text.jsonl": "eval/datasets/hybrid/ride_booking_hybrid_text.jsonl",
+      "eval/datasets/slu/speech_massive_vi_reviewed.jsonl": "eval/datasets/hybrid/speech_massive_vi_reviewed.jsonl",
+      "eval/results/report.md": "eval/results/template/report.md",
+      "eval/results/legacy-architectures/hybrid/demo-ver3-stt-hybrid.png": "eval/results/hybrid/demo-ver3-stt-hybrid.png",
+      "eval/results/legacy-architectures/hybrid/hybrid_groq_v2_development_environment.json": "eval/results/hybrid/hybrid_groq_v2_development_environment.json",
+      "eval/results/legacy-architectures/hybrid/hybrid_groq_v2_development_runs.jsonl": "eval/results/hybrid/hybrid_groq_v2_development_runs.jsonl",
+      "eval/results/legacy-architectures/hybrid/hybrid_groq_v2_development_summary.json": "eval/results/hybrid/hybrid_groq_v2_development_summary.json",
+      "eval/results/legacy-architectures/hybrid/hybrid_groq_v2_evaluation_environment.json": "eval/results/hybrid/hybrid_groq_v2_evaluation_environment.json",
+      "eval/results/legacy-architectures/hybrid/hybrid_groq_v2_evaluation_runs.jsonl": "eval/results/hybrid/hybrid_groq_v2_evaluation_runs.jsonl",
+      "eval/results/legacy-architectures/hybrid/hybrid_groq_v2_evaluation_summary.json": "eval/results/hybrid/hybrid_groq_v2_evaluation_summary.json",
+      "eval/results/legacy-architectures/hybrid/poc-checklist.md": "eval/results/hybrid/poc-checklist.md",
+      "eval/results/legacy-architectures/hybrid/provenance.json": "eval/results/hybrid/provenance.json",
+      "eval/results/legacy-architectures/hybrid/report.md": "eval/results/hybrid/report.md",
+      "eval/datasets/historical/voice-poc-legacy/eval/datasets/asr/fleurs_vi.jsonl": "eval/datasets/stt-baselines/private/fleurs_vi.jsonl",
+      "eval/datasets/historical/voice-poc-legacy/eval/datasets/slu/ride_booking_text.jsonl": "eval/datasets/stt-baselines/private/ride_booking_text.jsonl",
+      "eval/datasets/historical/voice-poc-legacy/eval/datasets/slu/speech_massive_vi_original.jsonl": "eval/datasets/stt-baselines/private/speech_massive_vi_original.jsonl",
+      "eval/datasets/historical/voice-poc-legacy/eval/datasets/slu/speech_massive_vi_reviewed.jsonl": "eval/datasets/stt-baselines/private/speech_massive_vi_reviewed.jsonl"
+    },
+    "raw_measurements_and_labels_unchanged": true,
+    "historical_mapping_note": "Mapping records the earlier move; later manifest_publication_mapping supersedes its private manifest destinations."
+  },
+  "manifest_publication_mapping": {
+    "eval/datasets/stt-baselines/private/fleurs_vi.jsonl": "eval/datasets/stt-poc-experiments/fleurs_vi.jsonl",
+    "eval/datasets/stt-baselines/private/ride_booking_text.jsonl": "eval/datasets/stt-poc-experiments/ride_booking_text.jsonl",
+    "eval/datasets/stt-baselines/private/speech_massive_vi_original.jsonl": "eval/datasets/stt-poc-experiments/speech_massive_vi_original.jsonl",
+    "eval/datasets/stt-baselines/private/speech_massive_vi_reviewed.jsonl": "eval/datasets/stt-poc-experiments/speech_massive_vi_reviewed.jsonl"
+  },
+  "poc_consolidation": {
+    "group": "poc",
+    "architecture": "Deepgram STT -> conservative rules/NLU -> Groq fallback -> validator",
+    "path_mapping": {
+      "eval/datasets/hybrid": "eval/datasets/poc",
+      "eval/results/hybrid": "eval/results/poc",
+      "docs/history/hybrid": "docs/history/poc"
+    },
+    "pre_hybrid_archived_files": [
+      {
+        "original_path": "eval/datasets/stt-poc-experiments/fleurs_vi.jsonl",
+        "archive_path": ".archive/eval/results/pre-hybrid/datasets/stt-poc-experiments/fleurs_vi.jsonl",
+        "sha256": "e2dce6472c3da5b6a60aee1c5d5116f94695d14c00791db299b36a647d55f51f"
+      },
+      {
+        "original_path": "eval/datasets/stt-poc-experiments/README.md",
+        "archive_path": ".archive/eval/results/pre-hybrid/datasets/stt-poc-experiments/README.md",
+        "sha256": "ed9ef644fe3e2a653cfce06042cbc18bd76e72eefa3bcd27dd99b2220036c6f7"
+      },
+      {
+        "original_path": "eval/datasets/stt-poc-experiments/ride_booking_text.jsonl",
+        "archive_path": ".archive/eval/results/pre-hybrid/datasets/stt-poc-experiments/ride_booking_text.jsonl",
+        "sha256": "d4276aa30dce7bbaea3f918368b8fcbe06231a7a7aab3c13fba039b2b0050e73"
+      },
+      {
+        "original_path": "eval/datasets/stt-poc-experiments/speech_massive_vi_original.jsonl",
+        "archive_path": ".archive/eval/results/pre-hybrid/datasets/stt-poc-experiments/speech_massive_vi_original.jsonl",
+        "sha256": "522422a6831337f2af281b2ab6dc63340ea946ff6bf44530ec83478f0e3af482"
+      },
+      {
+        "original_path": "eval/datasets/stt-poc-experiments/speech_massive_vi_reviewed.jsonl",
+        "archive_path": ".archive/eval/results/pre-hybrid/datasets/stt-poc-experiments/speech_massive_vi_reviewed.jsonl",
+        "sha256": "d6c65fb7f12f57b458b2ba474006ab3d57ccae736afa39c905a032ef4d1ea8b1"
+      },
+      {
+        "original_path": "eval/results/stt-poc-experiments/provenance.json",
+        "archive_path": ".archive/eval/results/pre-hybrid/results/stt-poc-experiments/provenance.json",
+        "sha256": "cbd4803a72c6d693ef86ee96c79f83a9ce25c1f932b7882c5120015a81d33aca"
+      },
+      {
+        "original_path": "eval/results/stt-poc-experiments/README.md",
+        "archive_path": ".archive/eval/results/pre-hybrid/results/stt-poc-experiments/README.md",
+        "sha256": "3acc418bed062b4c8c02e84b1d9ded8f77a51e85d66e1d7e659dc11593f89619"
+      }
+    ],
+    "raw_measurements_and_labels_unchanged": true,
+    "note": "Earlier layout/publication mappings are historical; pre-Hybrid manifests/results now reside only in ignored archive."
+  }
+}

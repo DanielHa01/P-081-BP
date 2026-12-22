@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theo dõi lượt thoại</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.55 system-ui, sans-serif;
+      color: #17312d;
+      background: #f3f7f5;
+      --surface: #fff;
+      --border: #dbe5e0;
+      --muted: #4a625c;
+      --accent: #146654;
+      --danger: #992d3b;
+      --private: #6b3473;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 73rem; padding: 2.25rem 1.5rem 4rem; margin: auto; }
+    header { margin-bottom: 1.35rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(1.85rem, 4vw, 2.55rem); letter-spacing: -.045em; }
+    h2 { font-size: 1.1rem; }
+    p + p { margin-top: .35rem; }
+    .intro, .muted { color: var(--muted); }
+    section { background: var(--surface); border: 1px solid var(--border); border-radius: .85rem; }
+    .statuses { display: flex; flex-wrap: wrap; gap: .5rem; }
+    button, select { min-height: 2.55rem; font: inherit; border-radius: .5rem; }
+    button { padding: .45rem .8rem; border: 1px solid transparent; cursor: pointer; font-weight: 650; }
+    button:disabled { opacity: .55; cursor: default; }
+    button:focus-visible, select:focus-visible { outline: 2px solid #266eaa; outline-offset: 2px; }
+    .timeline-heading { padding: 1rem 1.2rem; }
+    .filters { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: .6rem 0; }
+    label { display: grid; gap: .2rem; font-size: .85rem; font-weight: 650; min-width: min(100%, 10rem); }
+    select { color: #17312d; background: #f6f9f7; border: 1px solid var(--border); padding: .3rem .6rem; max-width: 100%; }
+    .statuses, time { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .85rem; }
+    .chip { border-radius: 1rem; padding: .05rem .43rem; background: #edf2ef; font-size: .8rem; }
+    .private { background: #f5edf7; color: var(--private); }
+    #rows { list-style: none; margin: 0; padding: 0; }
+    #rows li { border-top: 1px solid var(--border); padding: .45rem 1.2rem; }
+    #rows summary { cursor: pointer; padding: .3rem 0; overflow-wrap: anywhere; }
+    #rows summary:focus-visible { outline: 2px solid #266eaa; }
+    #rows summary strong, #rows summary time { margin-right: .7rem; }
+    .outcome { color: var(--muted); }
+    .issue { color: var(--danger); }
+    .turn-body { padding: .25rem 0 .55rem 1rem; }
+    .interpretation { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .25rem .8rem; margin: .5rem 0; }
+    .interpretation dt { font-weight: 650; }
+    .interpretation dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+    .milestones { margin: .25rem 0; color: var(--muted); }
+    pre { margin: .4rem 0; padding: .8rem; max-height: 23rem; overflow: auto; background: #f3f7f5; font: .82rem/1.45 ui-monospace, monospace; }
+    #session-json { margin: 0 1.2rem 1rem; }
+    #empty { padding: .85rem 1.2rem; border-top: 1px solid var(--border); }
+    @media (max-width: 41rem) {
+      main { padding: 1.2rem .75rem 2rem; }
+      .interpretation { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Theo dõi lượt thoại</h1>
+      <p class="intro">Chọn một phiên, rồi mở từng lượt để xem thời gian xử lý và JSON.</p>
+      <p id="capture-status" class="statuses" role="status">Đang kết nối…</p>
+    </header>
+    <section aria-labelledby="timeline-title">
+      <div class="timeline-heading">
+        <h2 id="timeline-title">Dòng thời gian</h2>
+        <div class="filters">
+          <label>Phiên thoại
+            <select id="call">
+              <option value="">Phiên mới nhất</option>
+            </select>
+          </label>
+          <label>Giai đoạn
+            <select id="stage">
+              <option value="">Tất cả giai đoạn</option>
+              <option value="stt">Nhận dạng (STT)</option>
+              <option value="nlu">Hiểu yêu cầu (NLU)</option>
+              <option value="graph">Luồng đặt xe (Graph)</option>
+              <option value="tool">Công cụ</option>
+              <option value="tts">Tổng hợp (TTS)</option>
+              <option value="playback">Phát, ACK và hủy</option>
+              <option value="session">Phiên và thu âm</option>
+            </select>
+          </label>
+          <label>Hiển thị
+            <select id="view"><option value="turns">Tóm tắt theo lượt</option><option value="json">JSON</option></select>
+          </label>
+        </div>
+        <p id="summary" class="statuses">Đang tải dữ liệu</p>
+      </div>
+      <pre id="session-json" tabindex="0" aria-label="JSON của các mốc đang lọc" hidden></pre>
+      <p id="empty" class="muted" hidden></p>
+      <ol id="rows" aria-label="Các mốc của phiên, mới nhất trước"></ol>
+    </section>
+  </main>
+  <script>
+    'use strict';
+    const endpoint = '/local-voice-inspector';
+    const byId = (id) => document.getElementById(id);
+    const captureStatus = byId('capture-status');
+    const callSelect = byId('call');
+    const stageSelect = byId('stage');
+    const list = byId('rows');
+    const empty = byId('empty');
+    const summary = byId('summary');
+    const initialized = { rows: [], peerOnline: null };
+    const timestamp = new Intl.DateTimeFormat('vi-VN', {
+      hour: '2-digit', minute: '2-digit', second: '2-digit', fractionalSecondDigits: 3, hour12: false,
+    });
+    const labels = {
+      'voice.session.ready': 'Phiên sẵn sàng',
+      'voice.session.closed': 'Phiên đã đóng',
+      'voice.capture.start': 'Bắt đầu thu âm',
+      'voice.input.started': 'Khách bắt đầu nói',
+      'voice.error.voice_turn_failed': 'Không xử lý được lượt nói',
+      'voice.turn.submitted': 'Đã gửi lượt nói',
+      'voice.turn.processing': 'Bắt đầu xử lý lượt',
+      'voice.stt': 'Nhận dạng lời nói',
+      'voice.stt_detail': 'Transcript nhận dạng',
+      'voice.text_detail': 'Văn bản đầu vào',
+      'google.stt.reserve': 'Kiểm tra hạn mức STT',
+      'google.stt.rpc': 'Yêu cầu Google STT',
+      'groq.request': 'Yêu cầu Groq',
+      'groq.parse': 'Đọc cấu trúc kết quả Groq',
+      'graph.decision_detail': 'Quyết định và slot NLU',
+      'graph.state_detail': 'Trạng thái trước diễn giải',
+      'voice.graph': 'Xử lý Graph MVP',
+      'graph.route_slot_check': 'Kiểm tra vai trò điểm đón và đến',
+      'graph.slot_detail': 'Quyết định slot trước tra cứu',
+      'graph.selection_detail': 'Cách chọn ứng viên',
+      'graph.reply_state': 'Trạng thái câu trả lời',
+      'graph.reply_detail': 'Câu trả lời của Graph',
+      'voice.reply_detail': 'Câu trả lời trước tổng hợp',
+      'voice.tts': 'Tổng hợp lời đáp',
+      'google.tts.reserve': 'Kiểm tra hạn mức TTS',
+      'google.tts.rpc': 'Yêu cầu Google TTS',
+      'voice.wav_to_pcm': 'Đổi âm thanh sang PCM',
+      'voice.response.started': 'Bắt đầu lời đáp',
+      'voice.first_chunk': 'Máy chủ gửi gói âm thanh đầu',
+      'voice.response.finished': 'Máy chủ gửi xong âm thanh',
+      'voice.playback.ack': 'Trình duyệt xác nhận phát xong',
+      'voice.playback.slot_prompt_ack': 'ACK cho câu hỏi xác nhận điểm',
+      'voice.playback.receipt': 'Ghi nhận ACK phát lời đáp',
+      'voice.reply.suppressed': 'Lời đáp đã bị chặn',
+    };
+    const durationStages = new Map([
+      ['voice.stt', 'Nhận dạng'], ['voice.graph', 'Xử lý yêu cầu'], ['voice.tts', 'Tổng hợp tiếng'],
+    ]);
+    let state = initialized;
+    let connected = false;
+    let currentRequest;
+    let timer;
+    let lastOptions = '';
+    let lastRows = '';
+
+    function element(tag, contents, className) {
+      const node = document.createElement(tag);
+      if (contents !== undefined) node.textContent = contents;
+      if (className) node.className = className;
+      return node;
+    }
+
+
+
+    function stageGroup(stage) {
+      if (stage.startsWith('graph.tool.') || stage.startsWith('vietmap.') || stage.startsWith('graph.db.')
+          || stage.startsWith('graph.search.') || stage.startsWith('graph.candidates.') || stage.startsWith('map.')) return 'tool';
+      if (stage.startsWith('google.stt.') || stage.startsWith('voice.stt') || stage === 'voice.text_detail') return 'stt';
+      if (stage.startsWith('groq.') || stage.startsWith('graph.decision')) return 'nlu';
+      if (stage === 'voice.graph' || stage.startsWith('graph.')) return 'graph';
+      if (stage.startsWith('voice.tts') || stage.startsWith('google.tts.') || stage === 'voice.wav_to_pcm'
+          || stage === 'voice.reply_detail') return 'tts';
+      if (stage.startsWith('voice.response.') || stage.startsWith('voice.playback.') || stage.startsWith('voice.cancel.')
+          || stage.startsWith('browser.') || stage === 'voice.first_chunk' || stage === 'voice.reply.suppressed') return 'playback';
+      return 'session';
+    }
+
+    function stageLabel(stage) {
+      if (Object.hasOwn(labels, stage)) return labels[stage];
+      if (stage.startsWith('graph.tool.')) return 'Công cụ ' + stage.slice('graph.tool.'.length);
+      if (stage.startsWith('voice.cancel.')) return 'Hủy lời đáp';
+      if (stage.startsWith('voice.endpoint.')) return 'Kết thúc lượt nói';
+      if (stage.startsWith('graph.slot_check.')) return 'Kết quả kiểm tra vai trò điểm';
+      if (stage.startsWith('graph.reply.')) return 'Nhánh trả lời của Graph';
+      return stage;
+    }
+
+    function formatTime(ms) {
+      const date = new Date(ms);
+      return Number.isNaN(date.valueOf()) ? 'Chưa có giờ' : timestamp.format(date);
+    }
+
+    function short(id) {
+      return id.length > 8 ? id.slice(0, 8) + '…' : id;
+    }
+
+    function hasDetails(row) {
+      return row.details && typeof row.details === 'object' && !Array.isArray(row.details);
+    }
+
+    function sessionsByLastActivity(rows) {
+      const sessions = [];
+      const open = new Map();
+      // Rows arrive here in timestamp order. A reconnect can reuse the same call ID.
+      for (const row of rows) {
+        if (typeof row.call_id !== 'string' || !row.call_id || typeof row.stage !== 'string'
+            || !Number.isFinite(row.at_unix_ms)) continue;
+        const stream = JSON.stringify([row.profile || '', row.call_id]);
+        let session = open.get(stream);
+        if (!session || row.stage === 'voice.session.ready') {
+          session = {
+            key: JSON.stringify([stream, row.at_unix_ms]),
+            call: row.call_id, profile: row.profile || '', start: row.at_unix_ms, rows: [],
+          };
+          sessions.push(session);
+          open.set(stream, session);
+        }
+        session.rows.push(row);
+        if (row.stage === 'voice.session.closed') open.delete(stream);
+      }
+      return sessions.sort((a, b) => b.rows.at(-1).at_unix_ms - a.rows.at(-1).at_unix_ms);
+    }
+
+    function groupTurns(rows, stage) {
+      // A response may also appear on an interrupting input. Only response.started
+      // identifies the owning turn; keep unlinked playback in its own group.
+      const responseTurns = new Map();
+      const turnNumbers = new Map();
+      for (const row of rows) {
+        if (row.turn_id && !turnNumbers.has(row.turn_id)) turnNumbers.set(row.turn_id, turnNumbers.size + 1);
+        if (row.stage === 'voice.response.started' && row.response_id && row.turn_id) {
+          responseTurns.set(row.response_id, row.turn_id);
+        }
+      }
+      const groups = new Map();
+      for (const row of rows.slice().reverse()) {
+        const turn = row.turn_id || responseTurns.get(row.response_id);
+        const key = turn ? 'turn/' + turn : row.response_id ? 'response/' + row.response_id : 'session';
+        if (!groups.has(key)) {
+          const title = turn ? 'Lượt ' + turnNumbers.get(turn) : row.response_id ? 'Lời đáp ' + short(row.response_id) : 'Sự kiện phiên';
+          groups.set(key, { key, title, context: [], rows: [] });
+        }
+        const group = groups.get(key);
+        group.context.push(row);
+        if (!stage || stageGroup(row.stage) === stage) group.rows.push(row);
+      }
+      return [...groups.values()].filter((group) => group.rows.length)
+        .sort((a, b) => b.rows[0].at_unix_ms - a.rows[0].at_unix_ms);
+    }
+
+    const intents = { BOOK: 'Đặt xe', FARE: 'Hỏi giá', LOOKUP: 'Tra chuyến', REBOOK: 'Đặt lại',
+      HANDOFF: 'Gặp tổng đài viên', CONTINUE: 'Tiếp tục yêu cầu', OTHER: 'Yêu cầu khác', ABSENT: 'Chưa có ý định' };
+    const actions = { CONFIRM: 'Xác nhận', REJECT: 'Từ chối', CONTINUE: 'Tiếp tục', UNCLEAR: 'Chưa rõ', ABSENT: 'Chưa có hành động' };
+
+    function interpretation(rows) {
+      const panel = element('dl', undefined, 'interpretation');
+      function field(label, value) { panel.append(element('dt', label), element('dd', value)); }
+      const input = rows.find((r) => r.stage === 'voice.stt_detail' || r.stage === 'voice.text_detail');
+      const stt = rows.find((r) => r.stage === 'voice.stt');
+      const state = rows.find((r) => r.stage === 'graph.state_detail')?.details;
+      const validated = rows.find((r) => r.stage === 'graph.decision_detail')?.details;
+      const metric = rows.find((r) => /^graph\.decision\.\w+\.\w+$/.test(r.stage));
+      const codes = metric?.stage.split('.') || [];
+      const intent = validated?.intent ?? codes[2];
+      const action = validated?.action ?? codes[3];
+      const accepted = validated?.accepted ?? metric?.accepted;
+      field(input?.stage === 'voice.text_detail' ? 'Văn bản nhập' : 'Transcript STT',
+        input?.details ? input.details.transcript || '(chuỗi rỗng)' : stt?.ok === false ? 'Nhận dạng thất bại.'
+          : !stt ? 'Chưa có mốc nhận dạng trong lượt này.'
+          : 'Lượt này chỉ còn số đo STT.');
+      field('State trước NLU', state ? JSON.stringify(state, null, 2) : 'Lượt này chưa có snapshot state.');
+      field('Intent → Action', intent && action
+        ? (intents[intent] || intent) + ' (' + intent + ') → ' + (actions[action] || action) + ' (' + action + ')'
+        : 'Chưa có kết quả phân loại cho lượt này.');
+      if (typeof accepted === 'boolean') field('Kiểm tra đầu ra NLU', accepted ? 'Đầu ra hợp lệ' : 'Đầu ra bị loại; graph dùng UNCLEAR');
+      if (validated) {
+        const slots = Object.fromEntries(Object.entries(validated).filter(([key]) => !['intent', 'action', 'accepted'].includes(key)));
+        if (Object.keys(slots).length) field('Slot từ NLU', JSON.stringify(slots, null, 2));
+      }
+      const branch = rows.find((r) => r.stage.startsWith('graph.reply.'));
+      if (branch) field('Nhánh trả lời', branch.stage.slice('graph.reply.'.length));
+      return panel;
+    }
+
+    function isFailure(row) {
+      return row.ok === false || row.stage.includes('.failure.') || row.stage.startsWith('voice.error.');
+    }
+
+    function turnItem(group, open) {
+      const rows = group.rows;
+      const latest = rows[0];
+      const failure = rows.find(isFailure);
+      const status = failure && failure.stage !== 'voice.error.voice_turn_failed'
+        ? 'Có lỗi · ' + stageLabel(failure.stage) : stageLabel((failure || latest).stage);
+      const item = element('li');
+      const details = element('details');
+      details.dataset.group = group.key;
+      details.open = open;
+      const heading = element('summary');
+      heading.append(element('strong', group.title), element('time', formatTime(latest.at_unix_ms)),
+        element('span', status, failure ? 'issue' : 'outcome'));
+      details.append(heading);
+      const body = element('div', undefined, 'turn-body');
+      if (group.key.startsWith('turn/')) body.append(interpretation(group.context));
+      const times = rows.filter((row) => durationStages.has(row.stage) && Number.isFinite(row.elapsed_ms))
+        .map((row) => durationStages.get(row.stage) + ' ' + row.elapsed_ms + ' ms');
+      if (times.length) body.append(element('p', times.join(' · '), 'milestones'));
+      body.append(element('p', 'JSON · ' + rows.length + ' mốc, mới nhất trước', 'statuses'));
+      const json = element('pre');
+      json.tabIndex = 0;
+      const fillJson = () => { json.textContent = details.open ? JSON.stringify(rows, null, 2) : ''; };
+      details.addEventListener('toggle', fillJson);
+      if (open) fillJson();
+      body.append(json);
+      details.append(body);
+      item.append(details);
+      return item;
+    }
+
+    function render() {
+      captureStatus.textContent = !connected ? 'Mất kết nối với inspector' : 'Tự động thu trace · Lưu trong RAM' + (state.peerOnline === false ? ' · Chưa kết nối profile 5177' : '');
+
+      const sessions = sessionsByLastActivity(state.rows);
+      const optionsKey = JSON.stringify(sessions.map((session) => [session.key, session.start]));
+      const selection = callSelect.value;
+      if (lastOptions !== optionsKey) {
+        lastOptions = optionsKey;
+        callSelect.replaceChildren();
+        const latest = element('option', 'Phiên mới nhất');
+        latest.value = '';
+        callSelect.append(latest);
+        for (const session of sessions) {
+          const option = element('option', [formatTime(session.start), short(session.call), session.profile].filter(Boolean).join(' · '));
+          option.value = session.key;
+          callSelect.append(option);
+        }
+        callSelect.value = sessions.some((session) => session.key === selection) ? selection : '';
+      }
+      const session = sessions.find((entry) => entry.key === callSelect.value) || sessions[0];
+      const visible = session?.rows || [];
+      const stage = stageSelect.value;
+      const filtered = visible.filter((row) => !stage || stageGroup(row.stage) === stage).reverse();
+      const scopedDetails = visible.some(hasDetails);
+      summary.textContent = filtered.length + ' mốc'
+        + (session ? ' · Phiên ' + formatTime(session.start) + ' · Cuộc gọi ' + short(session.call) + ' · Mới nhất trước' : '')
+        + (scopedDetails ? ' · Có nội dung riêng từ lượt thu này' : ' · Chưa có nội dung riêng');
+      empty.hidden = filtered.length !== 0;
+      empty.textContent = session && stage ? 'Chưa thấy mốc ở giai đoạn đã chọn.' : 'Chưa có mốc của phiên thoại.';
+      const raw = byId('view').value === 'json';
+      const rawPanel = byId('session-json');
+      const rowsKey = JSON.stringify([session?.key, stage, raw, visible]);
+      if (rowsKey !== lastRows) {
+        lastRows = rowsKey;
+        const open = new Set();
+        if (list.dataset.session === session?.key) {
+          for (const node of list.querySelectorAll('details[open]')) open.add(node.dataset.group);
+        }
+        list.dataset.session = session?.key || '';
+        list.hidden = raw;
+        rawPanel.hidden = !raw || !filtered.length;
+        rawPanel.textContent = raw && filtered.length ? JSON.stringify(filtered, null, 2) : '';
+        list.replaceChildren(...(raw ? [] : groupTurns(visible, stage).map((group) => turnItem(group, open.has(group.key)))));
+      }
+    }
+
+    async function refresh() {
+      const request = new AbortController();
+      currentRequest = request;
+      try {
+        const result = await fetch(endpoint + '/state', { cache: 'no-store', credentials: 'same-origin', signal: request.signal });
+        if (!result.ok) throw new Error('State unavailable');
+        const next = await result.json();
+        if (request.signal.aborted) return;
+        if (!next || !Array.isArray(next.rows)) throw new Error('Invalid state');
+        state = {
+          rows: next.rows.filter(Boolean)
+            .sort((left, right) => left.at_unix_ms - right.at_unix_ms),
+          peerOnline: next.peer_online,
+        };
+        connected = true;
+      } catch {
+        if (request.signal.aborted) return;
+        connected = false;
+        state = initialized;
+      } finally {
+        if (currentRequest === request && !request.signal.aborted) {
+          render();
+          timer = setTimeout(refresh, 1250);
+        }
+      }
+    }
+
+    callSelect.addEventListener('change', render);
+    stageSelect.addEventListener('change', render);
+    byId('view').addEventListener('change', render);
+    addEventListener('pagehide', () => {
+      clearTimeout(timer);
+      currentRequest?.abort();
+      state = initialized;
+      render();
+    });
+    addEventListener('pageshow', (event) => { if (event.persisted) void refresh(); });
+    void refresh();
+  </script>
+</body>
+</html>

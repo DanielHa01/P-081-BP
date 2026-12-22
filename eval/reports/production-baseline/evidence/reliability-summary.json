@@ -1,0 +1,123 @@
+{
+  "replay_1": {
+    "stt": {
+      "success": 4,
+      "attempts": 4
+    },
+    "llm": {
+      "success": 7,
+      "attempts": 7
+    },
+    "tts": {
+      "success": 5,
+      "attempts": 5
+    },
+    "vietmap_traced_calls": 6,
+    "qa": {
+      "committed_turns": 4,
+      "voice_error_codes": {},
+      "timeout_exits": 0,
+      "turn_wait_deadline_s": 50,
+      "voice_error_events": 0,
+      "runner_outcomes": [
+        {
+          "runner": "runner-1.out",
+          "exit": 0,
+          "outcome": "finished"
+        }
+      ],
+      "wire_tts_audio": 5
+    },
+    "source_sha256": {
+      "stage5-spans/traces.json": "9035c60875ee13e5689367e89755fe61df38fe815eb69f18381f4536184f5abc",
+      "stage1-replay/qa1-singlesession-replay-20261207-dirname-qa5-20261207/usage/google-usage.jsonl": "f68e6eaca75f0c99689665d0174d5dab5afb2752de8cb459c03c10466aa11573",
+      "stage1-replay/qa1-singlesession-replay-20261207-dirname-qa5-20261207/usage/deepseek-responses.jsonl": "7ae3c666a02034ec96914435231949035d1fa0f3a014e379aa76cf71138da1fe",
+      "stage1-replay/qa1-singlesession-replay-20261207-dirname-qa5-20261207/s1-qa-wire.jsonl": "6f114512cfc22bd11dd3a5d2a1ac8594c5ddb60058c672d4eac3d1f6cc3dd41c",
+      "stage1-replay/qa1-singlesession-replay-20261207-dirname-qa5-20261207/runner-1.out": "53fd875ab1019f2a332e563824c6a6958fff2fac999742e71b29d3c9026f0c5d"
+    }
+  },
+  "stage_5": {
+    "stt": {
+      "success": 16,
+      "attempts": 16
+    },
+    "llm": {
+      "success": 29,
+      "attempts": 29
+    },
+    "tts": {
+      "success": 20,
+      "attempts": 20
+    },
+    "vietmap_traced_calls": 28,
+    "qa": {
+      "committed_turns": 16,
+      "voice_error_codes": {
+        "omitted_in_wire": 1
+      },
+      "timeout_exits": 0,
+      "turn_wait_deadline_s": 50,
+      "voice_error_events": 1,
+      "runner_outcomes": [
+        {
+          "runner": "runner-1.out",
+          "exit": 1,
+          "outcome": "application_tts_failed"
+        },
+        {
+          "runner": "runner-2.out",
+          "exit": 0,
+          "outcome": "finished"
+        },
+        {
+          "runner": "runner-3.out",
+          "exit": 1,
+          "outcome": "runner_assertion"
+        },
+        {
+          "runner": "runner-4.out",
+          "exit": 1,
+          "outcome": "runner_assertion"
+        },
+        {
+          "runner": "runner-5.out",
+          "exit": 0,
+          "outcome": "finished"
+        }
+      ],
+      "wire_tts_audio": 20
+    },
+    "source_sha256": {
+      "stage5-spans/traces.json": "9035c60875ee13e5689367e89755fe61df38fe815eb69f18381f4536184f5abc",
+      "stage5/qa5b-20261207/usage/google-usage.jsonl": "29c1562a87f3e9d7004195b88d8629ab63d4108e8157376ca92f522e52e54827",
+      "stage5/qa5b-20261207/usage/deepseek-responses.jsonl": "0a81cfc1fc3b1df71ddf3479376e96a405786ee51a7c32f54a376dfc19e10397",
+      "stage5/qa5b-20261207/s1-qa-wire.jsonl": "8f511b5469eea51a758d0ee90d7d1e6eb1118deaa9b6c91a25c473cd2683663c",
+      "stage5/qa5b-20261207/s2-qa-wire.jsonl": "11210c059fcf4e822100e2b950ef07817dad2b529218faa9e71a42fb9c679709",
+      "stage5/qa5b-20261207/s3-qa-wire.jsonl": "3ade8a8dbad67f99d948572999f876ed74b71640f94c2daf186aad255cd6918e",
+      "stage5/qa5b-20261207/s4-qa-wire.jsonl": "6c0d98b409c9d1d61ac443283bb63a0196ed49d29ca31125a37303efb929dcd8",
+      "stage5/qa5b-20261207/s5-qa-wire.jsonl": "6facb638b61c01567e769dc0514d7a81f1dc40a961e45830302db427c791b2ee",
+      "stage5/qa5b-20261207/runner-1.out": "eb8498a0d9e6692641cb3530cbc1a53375055583efd71e23c772f11a6f15401a",
+      "stage5/qa5b-20261207/runner-2.out": "ceb7ec19bb19b5db2884f11b643b7a5c5f6b5dd09f1e27d160f9a0b7d384f795",
+      "stage5/qa5b-20261207/runner-3.out": "faae8bb2847b2a9d0f27af8ca4cf43e5151146074848252d552f164e12f9ba35",
+      "stage5/qa5b-20261207/runner-4.out": "24894bde156ff89ce19d1996c58275593d6d42423d663167558ef90e16ef0da3",
+      "stage5/qa5b-20261207/runner-5.out": "0063b3d6648eb83e017f114b8d235f065e28ec03174db0d03741bdc202276dc4"
+    }
+  },
+  "phase4b": {
+    "vietmap_success": 734,
+    "vietmap_attempts": 734,
+    "vietmap_timeouts": 0,
+    "agent_error_events": 0,
+    "conversations_attempted": 100,
+    "customer_simulator_http_503": 1,
+    "customer_simulator_calls": 644,
+    "product_llm_provider_outcome": "not observed",
+    "registry_refs": [
+      "REL.VIETMAP_SUCCESS.ALL",
+      "REL.AGENT_ERROR_EVENTS.ALL",
+      "REL.SIM_PROVIDER_FAILURE.DEEPSEEK",
+      "REL.NLU_HTTP.UNOBSERVED"
+    ]
+  },
+  "scope_note": "QA voice timeout counts only explicit runner timeouts among committed turns; no denominator for unrun turns or general product timeouts. VietMap HTTP outcomes are taken from Phase 4B registry; voice QA traces only show call presence."
+}

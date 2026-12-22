@@ -1,0 +1,1017 @@
+{
+  "dataset": "vietmap",
+  "version": "Optimize V2",
+  "case_count": 50,
+  "sources": [
+    "archive:GSM-08-runs/optimization-next/benchmark/B/map-cases.json",
+    "archive:GSM-08-runs/optimization-next/benchmark/B/map-freeze.json",
+    "eval/benchmark/readme/vietmap-v2.manifest.json",
+    "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench-B/revised/LOCATION-POOL-R.json",
+    "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench-B/revised/vietmap_pool_raw_R.json",
+    "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench-B/revised/vietmap_pool_raw_R2.json"
+  ],
+  "notes": [
+    "Visible queries are copied from the frozen Autocomplete input. Null query values are withheld where public presentation was not confirmed.",
+    "The accepted opaque references are copied as they appeared in the frozen scorer input; they are not derived from query text.",
+    "Public names and addresses are included only where the entire accepted set was verified against the original public POI pool. Raw provider Place IDs remain withheld."
+  ],
+  "configuration": "VietMap Autocomplete",
+  "cases": [
+    {
+      "id": "vm-0698c5183c59",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5ed78b7247a05d35f60e6d7ba7a595feaf6323f9520ec9d412c97023d627246f",
+          "vietmap:sha256:7b40ecbf20321cd9a6346bf48e5b7a5aeec6a050fe0e4b17836a4be76d169b6a"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-09f1700edc65",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:49576fc8bdfb109dd3b937ab97226da682b47e6a996162653fb9a6f0f3279287",
+          "vietmap:sha256:dd3044f401301730f9119382efafe065ea6d515d3f0d13cfc85c75a17082cefa"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-0c3ed34918de",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:c007050696ad2d7ca27c42c250eb147a0caa19825e7c80eb9057b52dce1a094f"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-0ebdb11ae56b",
+      "input": {
+        "query": "Bến xe Gia Lâm"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:6b72bb5e213f0e77635d08247e37267107c44221a6c6f51dedf7ae05f955617d",
+          "vietmap:sha256:76b489c1bdece7941d01fc0a1609d6f53b53e3a7c89913eda1fef2a5b2cca1e0",
+          "vietmap:sha256:abee5275c85ce641a9dddb3c49b2ac43edb865c2164ccd5867048ba911bf4294",
+          "vietmap:sha256:c28aec4e55d487a054e02b899a08fe04561769ad260300403bfc61891ba30fcb"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-10fe31ee9a3a",
+      "input": {
+        "query": "Bảo tàng Mỹ thuật"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2b4a8c18b82ebc21bdb78be4a6cdfc1fab9733c348299557fde0d9dd7bf2298a"
+        ],
+        "accepted_places": [
+          {
+            "name": "Bảo Tàng Mỹ Thuật Thành Phố Hồ Chí Minh Phó Đức Chính",
+            "address": "Phường Bến Thành, Thành phố Hồ Chí Minh"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "verified-landmark-pool",
+        "source_label_version": null,
+        "accepted_places_status": "verified_public_name_and_address"
+      }
+    },
+    {
+      "id": "vm-16ce83433ae5",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1a1e7d5f1b3f65e1d773a73426bd01667f25ebbe2e5ebdc5abd4abc197e001be",
+          "vietmap:sha256:560a6dc4a382534fca217090e17842ea47a3756ad3252425d8c5a4da8af8a73c",
+          "vietmap:sha256:6210f6765c4badbe5c0b63b07fe644bfc2ca3ddbb372dfdcff2e41b410b94a2c"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-18585e8dff75",
+      "input": {
+        "query": "Bảo tàng Chứng tích Chiến tranh"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5eb6fe4648c9f326d5d10f782f4a7d2ae2db5481722f40dc17cd86261537e565",
+          "vietmap:sha256:7976a5f8115c023fb956791136adc6d684d33203ba6900458100f37ff72d520e",
+          "vietmap:sha256:8541a86f88dc097e5b85751fdde6a3a48594ee687fbbbd927efa0781bc012f8e"
+        ],
+        "accepted_places": [
+          {
+            "name": "Bảo Tàng Chứng Tích Chiến Tranh",
+            "address": "Phường Xuân Hòa, Thành phố Hồ Chí Minh"
+          },
+          {
+            "name": "Bảo Tàng Chứng Tích Chiến Tranh Cổng Chính Đường Võ Văn Tần",
+            "address": "Phường Xuân Hòa, Thành phố Hồ Chí Minh"
+          },
+          {
+            "name": "Bảo Tàng Chứng Tích Chiến Tranh Cổng Phụ Đường Lê Quý Đôn",
+            "address": "Phường Xuân Hòa, Thành phố Hồ Chí Minh"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "verified-landmark-pool",
+        "source_label_version": null,
+        "accepted_places_status": "verified_public_name_and_address"
+      }
+    },
+    {
+      "id": "vm-196904307cd5",
+      "input": {
+        "query": "Bến xe Lương Yên"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:c7e5497ecae9f8ee44a6df71e6ed4b4bca377d9be4c62647e38ec005483475bf"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-1c5c8cf9e96c",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:032a8b5844ac5ca773de7e44b67d287290c23adb2f47ab3fee67e5591449ad75",
+          "vietmap:sha256:d0a49d77269c598f815c2c2533b529673cbfc8a3dd81900863032387b7ea2a8e"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-29d77cf93ed0",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1c002861ae30cd924ed383b89b2ac35a78d62d780210b2fc8eb6b2b12c1ff8a2",
+          "vietmap:sha256:d47b48fe07ed3d502a2a16e67aa322f476639d0b28e1fe054b4ad5cbd1c3ff12",
+          "vietmap:sha256:ee6e5a87f414c8bfcc8ba8811c30c9b3abcbd757f553f3dcb1613272a012234a"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-31dae54644f2",
+      "input": {
+        "query": "Sân vận động Mỹ Đình"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:0ef75d5778c8d5d472b223ed2fcf30989f5f18a5f1d034fe496d06c6cd9bad9e",
+          "vietmap:sha256:51d068263130c42e1e69343b333cb1353339c04b7fa668f6b3db03512dfc3035",
+          "vietmap:sha256:a33dc2e6f4af12166bc9ee04cf624c96c35014bb51f0834db38a7bc70ba8462b"
+        ],
+        "accepted_places": [
+          {
+            "name": "Sân Vận Động Mỹ Đình Cổng Đón Trả Khách Đường Lê Đức Thọ",
+            "address": "Phường Từ Liêm, Thành phố Hà Nội"
+          },
+          {
+            "name": "Sân Vận Động Mỹ Đình Cổng Phụ Đường Lê Đức Thọ",
+            "address": "Phường Từ Liêm, Thành phố Hà Nội"
+          },
+          {
+            "name": "Sân Vận Động Mỹ Đình Cửa Khán Đài A Phố Nguyễn Cơ Thạch",
+            "address": "Phường Từ Liêm, Thành phố Hà Nội"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "verified-landmark-pool",
+        "source_label_version": null,
+        "accepted_places_status": "verified_public_name_and_address"
+      }
+    },
+    {
+      "id": "vm-3781f21c1700",
+      "input": {
+        "query": "Bảo tàng Dân tộc học Việt Nam"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2751cf18bb77dcaa3476335ba39ee9869a2abce24a995ede82d36ba270faa878",
+          "vietmap:sha256:6d56c5ce9c9f99cf1398b587b073f1b25bdb14604fd6d150113c8bfc51a438f1"
+        ],
+        "accepted_places": [
+          {
+            "name": "Bảo Tàng Dân Tộc Học Việt Nam Đường Nguyễn Văn Huyên",
+            "address": "Phường Nghĩa Đô, Thành phố Hà Nội"
+          },
+          {
+            "name": "Bảo Tàng Dân Tộc Học Việt Nam Đường Nguyễn Văn Huyên",
+            "address": "Phường Nghĩa Đô, Thành phố Hà Nội"
+          }
+        ]
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "verified-landmark-pool",
+        "source_label_version": null,
+        "accepted_places_status": "verified_public_name_and_address"
+      }
+    },
+    {
+      "id": "vm-3b8f26d6e730",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:22a33c847462ca8db4fd8fa8519cf8d44b31f0624e491cb62025b07da64a8f89"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-417420b70aff",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:97736b51b3aa8c4f3ea07a5189f87253e88bff2ca84038ae47dff3a732e7cce4",
+          "vietmap:sha256:c0cf86643ce17d1e2a2f3bd34ff349497d1267cedae7d1c2a382d8f755ec93f0"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-4b210844ae73",
+      "input": {
+        "query": "Bệnh viện Hoàn Mỹ Đà Nẵng"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:25cf9f2c04063f38440f7aa237a9de65cc83c70108813b5797f5d9e0d09424b2",
+          "vietmap:sha256:e7d8b5dc5db42a95604ae72ae09d1dbbb5b3aae5faf0a315233df989b00b0ebb"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-4c455d592397",
+      "input": {
+        "query": "Bệnh viện Đa khoa Trung ương Cần Thơ"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:8bce533fde647927541d2934d6fb222198626abf8533da90ea5b66b89b1fab46",
+          "vietmap:sha256:d034f43e982bb0437509b1c19dad1b69a21ca380fb939de0f4b06da245bdabcf"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-4e097e551b65",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:527b065c2a6903ee1be3c1d848e04df0ae9c35ad63330f83f2617478ec0d6dbf",
+          "vietmap:sha256:b7d1baefd9cd7f4c22f718a8031d2aa2cfcc8bb7e56a3ac6a1e53261394b0d5e"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-576b66f1e826",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1bf754485cfde9b37687124c258cffba5fbde2b868cbb3775d35095d4c55ef1a",
+          "vietmap:sha256:4933f4b30d3f213cde117891d81c9f07c8b4ca24998814d811d3fb374f199e5a"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-582001931461",
+      "input": {
+        "query": "Sân bay Cát Bi"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2507c775b64130d831bcd5399b30137bcea727b85c81f24013a3e1a4ead577bc",
+          "vietmap:sha256:dff1a6077e71fd5f5e9858f4d2038a7a1dfda3b927db7b2b5c04c31b2b7e6b21"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-5e200a44835e",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:349e6f01ffa975a92b8406474de1d7b3bdae0c2f7305d374417d7f5255cbb70f",
+          "vietmap:sha256:3cbcfb7c1eea7067b61aab09e993616af74629a1c9bd002f83e3a314243cd951",
+          "vietmap:sha256:f14505a4933462104f593182dd52c387eec9d4f98ae547f6bd720c70c6d6e194"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-6917915a2b36",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:287fd781e8aaf65bb870b4bb76aae17798d91e4e944ec0b43a4f6b58cfa556ad",
+          "vietmap:sha256:6dce34e0a02fe6748c7ba8527b4aa774beda296cd5c06e8c32294d901aba6608"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-6bc4754f35d4",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:303431f30b80fcd948b307078f3d9d353ee3feea3ee3faa8dda9b05b5b96b20c",
+          "vietmap:sha256:8be0ced8e09d1dcc20a0516a632175e72e9c6c11f309a12d33c171e539094240"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-6ecc9e4473ff",
+      "input": {
+        "query": "Bệnh viện Xanh Pôn"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:25d66a0b70906d971eae2085ce39c935dcce403724044d04d8654f5920148447",
+          "vietmap:sha256:86f9ee5bf4f63de1f089052658aabd886b67e2e04cdef4f1878e84d449d72054"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-7016ccb2b0e8",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:7b418c116d672f8ac1ba6ff4d5e979e3014832a92bb06d642ac0f350c95a0730",
+          "vietmap:sha256:cfe66074e125294cac5ecce3724dc0af7dc744d23e6661d9b94337a29014d464",
+          "vietmap:sha256:d67fe602c2110371fccc890ad4b8bfa4ed8ad91d8f544fda8fcd8c22c1df4cea",
+          "vietmap:sha256:dd4e360a548d6fed5704b12c50afea85556ee12bb1c9eae89cbe2ad30121c09e"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-75b77be87846",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2477c6c97ba6ae905322404df0588383ccd734ddfb9f644af1005fba5eb00637",
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327",
+          "vietmap:sha256:49d99810f46f09cb44037d4842e35c0bd912d0646f1b292ab6e724caf62721ec",
+          "vietmap:sha256:a6c6784493b11389e5b4a10d02f32f8327ad8d9949eb2e37ca1258cb30d3461f",
+          "vietmap:sha256:c2bf2e2998e94513739cf63a7979f1da37c02c5bbd020f67723205d500431202"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "targeted-phase2",
+        "source_label_version": null,
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-8509711ccf07",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:981351179b9b95b04a960a49bd7b7e24cbd91324333c6dd03e8b8ae064e2e9b6"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-8ecfda692dff",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:74118ec43a8d96f405e9eb80b4caef9718bc02d5792a5b72ca47524dd485f27c",
+          "vietmap:sha256:767a45d8227c957fbd7fc1f97cfc917c527b0e8cab32f3035a21c5ce02833d18"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-8fdc5c9da50c",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:70a6bda8a20a07849f0ba3fe852f4d446a9dd197be97ffdb59c21cc2f3462db5"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-97e7fb139b85",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:7fcc3c0fd7ae4b37c9121232d1b810156aba0868b84b1a0ceff7c92e297c3db1",
+          "vietmap:sha256:b448f9d52d2995a0da1f0531de74564af02a354802f1d1e7bee6d4633695fddf"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-9afe9a8fc890",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:0e008292cd28961055861d7b6b22bba1dc7181fd6a2c8ff9bcdd4a2bffa9777d"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-a5921aa28e28",
+      "input": {
+        "query": "Bệnh viện Thống Nhất"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:b4ed1e7dcb09aebce0c9749a4fcd8a664d6a6f7a70219afee0734e37d53e49bb",
+          "vietmap:sha256:dd9be8ec8ee4514a540311dd66a8d223809df5296d891807b701d2cd7eae2799",
+          "vietmap:sha256:ed96201475040856be502002f2f66204db06bb5ae0c6e2797d85a477a57bdfe2"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-a84076bd041b",
+      "input": {
+        "query": "Sân bay Tân Sơn Nhất"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:54ef7b6cbfd5dab0dc484d297f78e132a312f267a5a4540f660bdbdf6b54d062",
+          "vietmap:sha256:eecb95d5542e3010194e40e4f6af415d6d60c23dd192362058fcec45503c0a69"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-aaa53ed61376",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:96a3896ccf9873fc7f61f34a8fca9269e7c4ad17e6ae78ab33f729c9bfbf5d10"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-b751c73b1756",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:52401fa666e9ac3a5fc64906d69b3813149f628cecd2a7af466a2e6051a16a94",
+          "vietmap:sha256:956eec08f06b5173be279c604494633c6b76d8a51d1c1fb3599407cb9b659cb4"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-c33712b4f7a0",
+      "input": {
+        "query": "Bệnh viện Phụ sản Cần Thơ"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5fec6389e405a773afeb77bb67576782eec6a63ea30d832d1f46bdad5eb04f37",
+          "vietmap:sha256:a0738cb0a338dcea97f3ac22e23f42b22c59bb5b50175f93d5f92d4541a768e4"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-c89498a5087b",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2d3fbcb20d2e9ccb165fc0ec048e8662919f2f3200418c29b1b3db2609aa45d6",
+          "vietmap:sha256:d560a1b2cc3e1ba8936412c6d5027f21cedc067d3b94bdeb944eff0e688196e2"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-cc5f381c592f",
+      "input": {
+        "query": "Bệnh viện Từ Dũ"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "targeted-phase2",
+        "source_label_version": null,
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-cfb0bd1f5fc5",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:7e9307664d508769dbda2436a92846bed7244900362ca750f9eac8297fe8e4a5",
+          "vietmap:sha256:8b4895d52c43e99b18d0559a5065f5ba44f28519dd870fd8b8051c6c01704121"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-d160692c7024",
+      "input": {
+        "query": "Bến xe Giáp Bát"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:4620fa0220158c6b6434b41e5f62293a53a7f8fb883c30f31d3337cd0e5f1190",
+          "vietmap:sha256:4f7e798a8b8d684249676132d81648a00999abe7e73dfae953c6961127812ebf"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-d425b9f2c251",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:338f59ad825549bbc9e633fadfc8e62e1c7f0afe887d3a814af796ffe7fd5ef8",
+          "vietmap:sha256:b7d56769c159ea2e28d2a68740dabcd1bfdabbf421dbce33f9b47d7ae0f5879b"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-d4511bf74d2d",
+      "input": {
+        "query": "Nhà hát Hải Phòng"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:51abb4f9e06edf3c8588cb6ffc963ab038422f9688120f6043e3253e6d1d9b3c",
+          "vietmap:sha256:774a886e826c6cedab29f99059a74319071b4e50363328401df30d1198b460f6",
+          "vietmap:sha256:de2041a2bf89a6662fa31ec00c418021602b0333d4d37bce44a7020145c2d8db"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-d8762aeffe29",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:56395eba4643d43cf7d2f7db5e9c9188f0da8c1e0ee73aa237116134294e117f"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-dd927b4af4a8",
+      "input": {
+        "query": "Bến xe Niệm Nghĩa"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:29d4e5ac60ef56eb450812dcc6f3003056ee1ecd62aba227ef6c9bee86cac482",
+          "vietmap:sha256:ac55eb9d15a11114bd22959c58672b4c395605bc1af77c0d14c7446f7594ba45"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-e3c22d378994",
+      "input": {
+        "query": "Bệnh viện Nhi đồng Cần Thơ"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:a13f56e5963f60d642e5de3da346ae33471bbca1b58ca61fb4803e497c3cc29e",
+          "vietmap:sha256:d5310136e1203550e2c3557945effbb3a92bdddeddd16da5e6a89e1c84ea9bbb"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-ebadc5c0afd5",
+      "input": {
+        "query": "Bến xe An Sương"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1b4521689cad5e13c428835bec142259e44519a4897e00695a36ff8721f5b16b",
+          "vietmap:sha256:938e9c1fc0de1cda221712e55ffa9eb2b9f8f747cbfc46f333072ed6c4868a2d",
+          "vietmap:sha256:c089a33013a521b461e842daab09e5ec9509a67c96478092c4f94683ad153af4"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-ee27dad050f4",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:152f6895860b97edc60d6c7977fe488c86cb4b5b60fed4fc6ad34d383ccb811a",
+          "vietmap:sha256:4f61e157b00672d2a79962ba0478b2af858e43f6f5bc03e499ce9896d6286704"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-f1ec2a468ad1",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:0c6028662d754a1b77e0e33fd1e69854b36e84da597564d3e295f79714d8e2b6",
+          "vietmap:sha256:3ef59d3d36513eea2b27bfd5ded4429453baede9c278554e1a67bf39b99e0e6a",
+          "vietmap:sha256:c5c6a920ffd8ab5afd798f2840f717917c53da1270861281f5c097275dff8a31"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-f33dc83786c6",
+      "input": {
+        "query": null
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:882dd52e7b32195f09e2cff7353b3016180e0aa3956bf09a7930638cbc61c809",
+          "vietmap:sha256:8c8d6e63942c36ccb4008cf56ddbd6bc6ef96edabe182692507734b0b44aff0f"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "restricted",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-f623ec2938b9",
+      "input": {
+        "query": "Bệnh viện Thanh Nhàn"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5638a948d8ae81e0974305300f171b9fc4b40c42ae5cf327a4dfe67567c7b8cb",
+          "vietmap:sha256:580dca871c8f0a0a2e863c67d073942eb5393167ff043808b6c5cf7d96f8b068"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    },
+    {
+      "id": "vm-fbe1692cb04b",
+      "input": {
+        "query": "Bệnh viện C Đà Nẵng"
+      },
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:070b17cca7215a6f96341adb1efd8487521058b95bb000b986589b8fe6e2db73",
+          "vietmap:sha256:baed5f1867a75eabf9090cf5843a3ba4f840b1cb5b2b66a89db899b87b4a03ab"
+        ],
+        "accepted_places": null
+      },
+      "metadata": {
+        "input_status": "verified",
+        "stratum": "phase4a",
+        "source_label_version": "gsm08-accepted-set/3c.2",
+        "accepted_places_status": "public_labels_not_verified_for_full_set"
+      }
+    }
+  ]
+}

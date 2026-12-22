@@ -1,0 +1,618 @@
+{
+  "benchmark": "vietmap-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/B/map-cases.json",
+      "sha256": "0852c4def0313cab97e58012461f241676754a1a04f821735d0804cc6eae35ab"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/B/map-freeze.json",
+      "sha256": "855b9aa6b91fc8abec7d5e0495cfea60ac5cc2fca42a359fc5bffec4976c7091"
+    }
+  ],
+  "scope": "Exact Place ID; frozen oracle and live VietMap autocomplete",
+  "case_count": 50,
+  "cases": [
+    {
+      "id": "vm-0698c5183c59",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "8f59360b08180eda171d5a1457cc92b15d730190abfb42f615a4b0d50b2e847b",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5ed78b7247a05d35f60e6d7ba7a595feaf6323f9520ec9d412c97023d627246f",
+          "vietmap:sha256:7b40ecbf20321cd9a6346bf48e5b7a5aeec6a050fe0e4b17836a4be76d169b6a"
+        ]
+      }
+    },
+    {
+      "id": "vm-09f1700edc65",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "51d3351c168aab5e993db9e49f5f322ad4576fe4fd4b717f527d73510932a2a8",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:49576fc8bdfb109dd3b937ab97226da682b47e6a996162653fb9a6f0f3279287",
+          "vietmap:sha256:dd3044f401301730f9119382efafe065ea6d515d3f0d13cfc85c75a17082cefa"
+        ]
+      }
+    },
+    {
+      "id": "vm-0c3ed34918de",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "a67126de21a17f5454a804a6a79a2101b5054d7df809c76dea82089a4c1efb24",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:c007050696ad2d7ca27c42c250eb147a0caa19825e7c80eb9057b52dce1a094f"
+        ]
+      }
+    },
+    {
+      "id": "vm-0ebdb11ae56b",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "632b6d512f75b3b4c4c8d7ddbcff42b8d199c3b3185c65ff4bc1524293ce6fe6",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:6b72bb5e213f0e77635d08247e37267107c44221a6c6f51dedf7ae05f955617d",
+          "vietmap:sha256:76b489c1bdece7941d01fc0a1609d6f53b53e3a7c89913eda1fef2a5b2cca1e0",
+          "vietmap:sha256:abee5275c85ce641a9dddb3c49b2ac43edb865c2164ccd5867048ba911bf4294",
+          "vietmap:sha256:c28aec4e55d487a054e02b899a08fe04561769ad260300403bfc61891ba30fcb"
+        ]
+      }
+    },
+    {
+      "id": "vm-10fe31ee9a3a",
+      "stratum": "verified-landmark-pool",
+      "ground_truth_sha256": "56eb65a9822dd93dc92836fc78606f394fecd0fdad966065e2af30f9076249a4",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2b4a8c18b82ebc21bdb78be4a6cdfc1fab9733c348299557fde0d9dd7bf2298a"
+        ]
+      }
+    },
+    {
+      "id": "vm-16ce83433ae5",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "09e57e956a9b8a7ddf37277e2625d3acefeb10bca203e334c35a284ce424d8f2",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1a1e7d5f1b3f65e1d773a73426bd01667f25ebbe2e5ebdc5abd4abc197e001be",
+          "vietmap:sha256:560a6dc4a382534fca217090e17842ea47a3756ad3252425d8c5a4da8af8a73c",
+          "vietmap:sha256:6210f6765c4badbe5c0b63b07fe644bfc2ca3ddbb372dfdcff2e41b410b94a2c"
+        ]
+      }
+    },
+    {
+      "id": "vm-18585e8dff75",
+      "stratum": "verified-landmark-pool",
+      "ground_truth_sha256": "38ac209d808caed9c24b348ed38ce6a6bc7b4f8a2e8a0e67bea80d155180bfb7",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5eb6fe4648c9f326d5d10f782f4a7d2ae2db5481722f40dc17cd86261537e565",
+          "vietmap:sha256:7976a5f8115c023fb956791136adc6d684d33203ba6900458100f37ff72d520e",
+          "vietmap:sha256:8541a86f88dc097e5b85751fdde6a3a48594ee687fbbbd927efa0781bc012f8e"
+        ]
+      }
+    },
+    {
+      "id": "vm-196904307cd5",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "9a9bf2ddaac61621ee17fd9b8a183dd82ec1ea2ab9edacd76e4b6a848bc3277c",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:c7e5497ecae9f8ee44a6df71e6ed4b4bca377d9be4c62647e38ec005483475bf"
+        ]
+      }
+    },
+    {
+      "id": "vm-1c5c8cf9e96c",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "850124864c1cb6d9bdfdada9b1c1cad46764577545bcd711f97078989428ac60",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:032a8b5844ac5ca773de7e44b67d287290c23adb2f47ab3fee67e5591449ad75",
+          "vietmap:sha256:d0a49d77269c598f815c2c2533b529673cbfc8a3dd81900863032387b7ea2a8e"
+        ]
+      }
+    },
+    {
+      "id": "vm-29d77cf93ed0",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "a70f7120f0faca19c0b9ba9aacbb065500e73f797d83d7e6b2803e448a6b9bcb",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1c002861ae30cd924ed383b89b2ac35a78d62d780210b2fc8eb6b2b12c1ff8a2",
+          "vietmap:sha256:d47b48fe07ed3d502a2a16e67aa322f476639d0b28e1fe054b4ad5cbd1c3ff12",
+          "vietmap:sha256:ee6e5a87f414c8bfcc8ba8811c30c9b3abcbd757f553f3dcb1613272a012234a"
+        ]
+      }
+    },
+    {
+      "id": "vm-31dae54644f2",
+      "stratum": "verified-landmark-pool",
+      "ground_truth_sha256": "b2506d2dc3decbf77815567bf321ab618ca4ebc724034735a3e89a0dc51558d8",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:0ef75d5778c8d5d472b223ed2fcf30989f5f18a5f1d034fe496d06c6cd9bad9e",
+          "vietmap:sha256:51d068263130c42e1e69343b333cb1353339c04b7fa668f6b3db03512dfc3035",
+          "vietmap:sha256:a33dc2e6f4af12166bc9ee04cf624c96c35014bb51f0834db38a7bc70ba8462b"
+        ]
+      }
+    },
+    {
+      "id": "vm-3781f21c1700",
+      "stratum": "verified-landmark-pool",
+      "ground_truth_sha256": "179886f38273ee513d08017cb89298e0fb1ad24903c4afdd515c9c3da1246c96",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2751cf18bb77dcaa3476335ba39ee9869a2abce24a995ede82d36ba270faa878",
+          "vietmap:sha256:6d56c5ce9c9f99cf1398b587b073f1b25bdb14604fd6d150113c8bfc51a438f1"
+        ]
+      }
+    },
+    {
+      "id": "vm-3b8f26d6e730",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "2f17ba51fd5e7991ff711683f749d02d2aa254903d954297d24e7fc649647398",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:22a33c847462ca8db4fd8fa8519cf8d44b31f0624e491cb62025b07da64a8f89"
+        ]
+      }
+    },
+    {
+      "id": "vm-417420b70aff",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "6e42b6310d5a240b0b0e91f1d6ed914773983b711292e07a6b7bf3be9b9dae17",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:97736b51b3aa8c4f3ea07a5189f87253e88bff2ca84038ae47dff3a732e7cce4",
+          "vietmap:sha256:c0cf86643ce17d1e2a2f3bd34ff349497d1267cedae7d1c2a382d8f755ec93f0"
+        ]
+      }
+    },
+    {
+      "id": "vm-4b210844ae73",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "f8b06cb23273e9aa7a11f99a2254ecf29a5de76ef967d07a33727a50d827a42a",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:25cf9f2c04063f38440f7aa237a9de65cc83c70108813b5797f5d9e0d09424b2",
+          "vietmap:sha256:e7d8b5dc5db42a95604ae72ae09d1dbbb5b3aae5faf0a315233df989b00b0ebb"
+        ]
+      }
+    },
+    {
+      "id": "vm-4c455d592397",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "c9f6889114e8c840048aae1d24606a35d05b990840de2088e51c6acc8eaf412c",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:8bce533fde647927541d2934d6fb222198626abf8533da90ea5b66b89b1fab46",
+          "vietmap:sha256:d034f43e982bb0437509b1c19dad1b69a21ca380fb939de0f4b06da245bdabcf"
+        ]
+      }
+    },
+    {
+      "id": "vm-4e097e551b65",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "9d985917830fa8a68ef126e546362e8d0f7bfe7a74a9dd64a9d18416c958d256",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:527b065c2a6903ee1be3c1d848e04df0ae9c35ad63330f83f2617478ec0d6dbf",
+          "vietmap:sha256:b7d1baefd9cd7f4c22f718a8031d2aa2cfcc8bb7e56a3ac6a1e53261394b0d5e"
+        ]
+      }
+    },
+    {
+      "id": "vm-576b66f1e826",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "fb536c035b7793dcf663583707be83c3d68e05536d79567a35268cc57d1b9182",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1bf754485cfde9b37687124c258cffba5fbde2b868cbb3775d35095d4c55ef1a",
+          "vietmap:sha256:4933f4b30d3f213cde117891d81c9f07c8b4ca24998814d811d3fb374f199e5a"
+        ]
+      }
+    },
+    {
+      "id": "vm-582001931461",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "eb171e817f5aa36e1a467d32ad23694df2e6ec78b2f7d5f55e9b54e17cbf5130",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2507c775b64130d831bcd5399b30137bcea727b85c81f24013a3e1a4ead577bc",
+          "vietmap:sha256:dff1a6077e71fd5f5e9858f4d2038a7a1dfda3b927db7b2b5c04c31b2b7e6b21"
+        ]
+      }
+    },
+    {
+      "id": "vm-5e200a44835e",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "6e3144020529104dc81252f268f513821acb53b7b3a59a6c5a8df21a92ac1784",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:349e6f01ffa975a92b8406474de1d7b3bdae0c2f7305d374417d7f5255cbb70f",
+          "vietmap:sha256:3cbcfb7c1eea7067b61aab09e993616af74629a1c9bd002f83e3a314243cd951",
+          "vietmap:sha256:f14505a4933462104f593182dd52c387eec9d4f98ae547f6bd720c70c6d6e194"
+        ]
+      }
+    },
+    {
+      "id": "vm-6917915a2b36",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "02110b2025c35801437cc68a20e85f5ffbb2a9144355af50069986824ab7dd0b",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:287fd781e8aaf65bb870b4bb76aae17798d91e4e944ec0b43a4f6b58cfa556ad",
+          "vietmap:sha256:6dce34e0a02fe6748c7ba8527b4aa774beda296cd5c06e8c32294d901aba6608"
+        ]
+      }
+    },
+    {
+      "id": "vm-6bc4754f35d4",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "70c84e111743306a8f883f6653ac29d1d801d5bd8a5ec71240a70cd0065024fc",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:303431f30b80fcd948b307078f3d9d353ee3feea3ee3faa8dda9b05b5b96b20c",
+          "vietmap:sha256:8be0ced8e09d1dcc20a0516a632175e72e9c6c11f309a12d33c171e539094240"
+        ]
+      }
+    },
+    {
+      "id": "vm-6ecc9e4473ff",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "0c8955a10b6a45717f73244477df2641f39d2345274b6a61cbddfa4e51109d9d",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:25d66a0b70906d971eae2085ce39c935dcce403724044d04d8654f5920148447",
+          "vietmap:sha256:86f9ee5bf4f63de1f089052658aabd886b67e2e04cdef4f1878e84d449d72054"
+        ]
+      }
+    },
+    {
+      "id": "vm-7016ccb2b0e8",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "c83a519bbc3df400e6adce228fa85fcd6fde74a7c50d100537fbcfd0173a5f5a",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:7b418c116d672f8ac1ba6ff4d5e979e3014832a92bb06d642ac0f350c95a0730",
+          "vietmap:sha256:cfe66074e125294cac5ecce3724dc0af7dc744d23e6661d9b94337a29014d464",
+          "vietmap:sha256:d67fe602c2110371fccc890ad4b8bfa4ed8ad91d8f544fda8fcd8c22c1df4cea",
+          "vietmap:sha256:dd4e360a548d6fed5704b12c50afea85556ee12bb1c9eae89cbe2ad30121c09e"
+        ]
+      }
+    },
+    {
+      "id": "vm-75b77be87846",
+      "stratum": "targeted-phase2",
+      "ground_truth_sha256": "e76994773e398cd41494f5c7d432ea0766c197bd74c71992277c45beaf127c39",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2477c6c97ba6ae905322404df0588383ccd734ddfb9f644af1005fba5eb00637",
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327",
+          "vietmap:sha256:49d99810f46f09cb44037d4842e35c0bd912d0646f1b292ab6e724caf62721ec",
+          "vietmap:sha256:a6c6784493b11389e5b4a10d02f32f8327ad8d9949eb2e37ca1258cb30d3461f",
+          "vietmap:sha256:c2bf2e2998e94513739cf63a7979f1da37c02c5bbd020f67723205d500431202"
+        ]
+      }
+    },
+    {
+      "id": "vm-8509711ccf07",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "2dcf0ca9a3c3baa880e731406565ea645224dcbca09dbb5d5ec6d702dd186779",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:981351179b9b95b04a960a49bd7b7e24cbd91324333c6dd03e8b8ae064e2e9b6"
+        ]
+      }
+    },
+    {
+      "id": "vm-8ecfda692dff",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "7824fa25071c4b8f2f029990d2e24863071e8138b15a8c414ab382d2ac5d3887",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:74118ec43a8d96f405e9eb80b4caef9718bc02d5792a5b72ca47524dd485f27c",
+          "vietmap:sha256:767a45d8227c957fbd7fc1f97cfc917c527b0e8cab32f3035a21c5ce02833d18"
+        ]
+      }
+    },
+    {
+      "id": "vm-8fdc5c9da50c",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "59e5f266cfff11651e2c3931817fe92aac7fc51c37f16e5ab3568d0887ba9972",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:70a6bda8a20a07849f0ba3fe852f4d446a9dd197be97ffdb59c21cc2f3462db5"
+        ]
+      }
+    },
+    {
+      "id": "vm-97e7fb139b85",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "16a720ceb5a540cd29d5c93b90ad34314673b29d95f21c85292043c2d5874669",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:7fcc3c0fd7ae4b37c9121232d1b810156aba0868b84b1a0ceff7c92e297c3db1",
+          "vietmap:sha256:b448f9d52d2995a0da1f0531de74564af02a354802f1d1e7bee6d4633695fddf"
+        ]
+      }
+    },
+    {
+      "id": "vm-9afe9a8fc890",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "fab515da45d578ca44682dcc15df4949df7d062300c774d89b3047b5d3d0fb20",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:0e008292cd28961055861d7b6b22bba1dc7181fd6a2c8ff9bcdd4a2bffa9777d"
+        ]
+      }
+    },
+    {
+      "id": "vm-a5921aa28e28",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "37651bf50300f635e879b51bb501fb362618d26b73547f8a7d622eb0af2b90ab",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:b4ed1e7dcb09aebce0c9749a4fcd8a664d6a6f7a70219afee0734e37d53e49bb",
+          "vietmap:sha256:dd9be8ec8ee4514a540311dd66a8d223809df5296d891807b701d2cd7eae2799",
+          "vietmap:sha256:ed96201475040856be502002f2f66204db06bb5ae0c6e2797d85a477a57bdfe2"
+        ]
+      }
+    },
+    {
+      "id": "vm-a84076bd041b",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "2d0631e41b7c1d5421f06ac6e733af0deb10c923b78ef1e236ab8afc0cf2191c",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:54ef7b6cbfd5dab0dc484d297f78e132a312f267a5a4540f660bdbdf6b54d062",
+          "vietmap:sha256:eecb95d5542e3010194e40e4f6af415d6d60c23dd192362058fcec45503c0a69"
+        ]
+      }
+    },
+    {
+      "id": "vm-aaa53ed61376",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "dcbfbe271d9deb329737f6dc2fbb98baf1ca91f4fef56850e6194fe6d7983910",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:96a3896ccf9873fc7f61f34a8fca9269e7c4ad17e6ae78ab33f729c9bfbf5d10"
+        ]
+      }
+    },
+    {
+      "id": "vm-b751c73b1756",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "d53e86579d6280380b2e7acd7771d537b3264fb90f8388aa2bede52fd7269f86",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:52401fa666e9ac3a5fc64906d69b3813149f628cecd2a7af466a2e6051a16a94",
+          "vietmap:sha256:956eec08f06b5173be279c604494633c6b76d8a51d1c1fb3599407cb9b659cb4"
+        ]
+      }
+    },
+    {
+      "id": "vm-c33712b4f7a0",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "4cdb75751bab3493ee444eadb7aef71e6923aee9727094abb38879150a3d5be1",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5fec6389e405a773afeb77bb67576782eec6a63ea30d832d1f46bdad5eb04f37",
+          "vietmap:sha256:a0738cb0a338dcea97f3ac22e23f42b22c59bb5b50175f93d5f92d4541a768e4"
+        ]
+      }
+    },
+    {
+      "id": "vm-c89498a5087b",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "9cc9aed8870e014d855305cc9f91b50e76a70d87a5687a5ced15e479d8913bdd",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:2d3fbcb20d2e9ccb165fc0ec048e8662919f2f3200418c29b1b3db2609aa45d6",
+          "vietmap:sha256:d560a1b2cc3e1ba8936412c6d5027f21cedc067d3b94bdeb944eff0e688196e2"
+        ]
+      }
+    },
+    {
+      "id": "vm-cc5f381c592f",
+      "stratum": "targeted-phase2",
+      "ground_truth_sha256": "bb32e3999fc1705474924e78d0bf5f913a4b3ba761ed3150c3456bb0fa389d33",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      }
+    },
+    {
+      "id": "vm-cfb0bd1f5fc5",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "8ea85d16eb853b25b6f4b325af0328e4904decb544f0d1ae7027696c88f17d4b",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:7e9307664d508769dbda2436a92846bed7244900362ca750f9eac8297fe8e4a5",
+          "vietmap:sha256:8b4895d52c43e99b18d0559a5065f5ba44f28519dd870fd8b8051c6c01704121"
+        ]
+      }
+    },
+    {
+      "id": "vm-d160692c7024",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "fe0767ab9ac8cd345bc689961448e6df593a2ac7d5f7800f4f2bc5e2ac24bdb5",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:4620fa0220158c6b6434b41e5f62293a53a7f8fb883c30f31d3337cd0e5f1190",
+          "vietmap:sha256:4f7e798a8b8d684249676132d81648a00999abe7e73dfae953c6961127812ebf"
+        ]
+      }
+    },
+    {
+      "id": "vm-d425b9f2c251",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "06eadc34f7a4a435354803676f7f8cd2707d9ccd53aea43ad2cb3f2fb4ef1b4a",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:338f59ad825549bbc9e633fadfc8e62e1c7f0afe887d3a814af796ffe7fd5ef8",
+          "vietmap:sha256:b7d56769c159ea2e28d2a68740dabcd1bfdabbf421dbce33f9b47d7ae0f5879b"
+        ]
+      }
+    },
+    {
+      "id": "vm-d4511bf74d2d",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "fde5aec956e209a50d25df421fccb5dc9e701f1d357d101f4b7736651dbbf8d0",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:51abb4f9e06edf3c8588cb6ffc963ab038422f9688120f6043e3253e6d1d9b3c",
+          "vietmap:sha256:774a886e826c6cedab29f99059a74319071b4e50363328401df30d1198b460f6",
+          "vietmap:sha256:de2041a2bf89a6662fa31ec00c418021602b0333d4d37bce44a7020145c2d8db"
+        ]
+      }
+    },
+    {
+      "id": "vm-d8762aeffe29",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "7632238402f41057fe441311fb5837dd96a8f8bc41e7d0c933c4663a4ac11846",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:56395eba4643d43cf7d2f7db5e9c9188f0da8c1e0ee73aa237116134294e117f"
+        ]
+      }
+    },
+    {
+      "id": "vm-dd927b4af4a8",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "cc499f787f407000cad94c2c702fba9411d3df529c2af7bdd95cf5dcfd4c9662",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:29d4e5ac60ef56eb450812dcc6f3003056ee1ecd62aba227ef6c9bee86cac482",
+          "vietmap:sha256:ac55eb9d15a11114bd22959c58672b4c395605bc1af77c0d14c7446f7594ba45"
+        ]
+      }
+    },
+    {
+      "id": "vm-e3c22d378994",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "5db4c8ce1faa3a7b694c47a2b52aeffd501623fd2697948a7347ba4bc81086c1",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:a13f56e5963f60d642e5de3da346ae33471bbca1b58ca61fb4803e497c3cc29e",
+          "vietmap:sha256:d5310136e1203550e2c3557945effbb3a92bdddeddd16da5e6a89e1c84ea9bbb"
+        ]
+      }
+    },
+    {
+      "id": "vm-ebadc5c0afd5",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "095c3e749d09a8658ea3ea87bdee484abdebd6bda968fc5c00bb3b950963970d",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:1b4521689cad5e13c428835bec142259e44519a4897e00695a36ff8721f5b16b",
+          "vietmap:sha256:938e9c1fc0de1cda221712e55ffa9eb2b9f8f747cbfc46f333072ed6c4868a2d",
+          "vietmap:sha256:c089a33013a521b461e842daab09e5ec9509a67c96478092c4f94683ad153af4"
+        ]
+      }
+    },
+    {
+      "id": "vm-ee27dad050f4",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "6c98eea112986c945dd8000a3db57de4bef745cdf9f147df54476caa96d1cadc",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:152f6895860b97edc60d6c7977fe488c86cb4b5b60fed4fc6ad34d383ccb811a",
+          "vietmap:sha256:4f61e157b00672d2a79962ba0478b2af858e43f6f5bc03e499ce9896d6286704"
+        ]
+      }
+    },
+    {
+      "id": "vm-f1ec2a468ad1",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "5f4a04fbe9060b1c12db65d667d53eae0bac8d8d686f8e1bfed13913d86e9c99",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:0c6028662d754a1b77e0e33fd1e69854b36e84da597564d3e295f79714d8e2b6",
+          "vietmap:sha256:3ef59d3d36513eea2b27bfd5ded4429453baede9c278554e1a67bf39b99e0e6a",
+          "vietmap:sha256:c5c6a920ffd8ab5afd798f2840f717917c53da1270861281f5c097275dff8a31"
+        ]
+      }
+    },
+    {
+      "id": "vm-f33dc83786c6",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "17b5ba26ff343ba4cc84e4bd47bf73c5e39918f02683b347245b6349ca4610a9",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:882dd52e7b32195f09e2cff7353b3016180e0aa3956bf09a7930638cbc61c809",
+          "vietmap:sha256:8c8d6e63942c36ccb4008cf56ddbd6bc6ef96edabe182692507734b0b44aff0f"
+        ]
+      }
+    },
+    {
+      "id": "vm-f623ec2938b9",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "af87a1d3952487e221caf9cb2768526a35dcc1d5690632ab36906fc9a5adb87d",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:5638a948d8ae81e0974305300f171b9fc4b40c42ae5cf327a4dfe67567c7b8cb",
+          "vietmap:sha256:580dca871c8f0a0a2e863c67d073942eb5393167ff043808b6c5cf7d96f8b068"
+        ]
+      }
+    },
+    {
+      "id": "vm-fbe1692cb04b",
+      "stratum": "phase4a",
+      "source_label_version": "gsm08-accepted-set/3c.2",
+      "ground_truth_sha256": "5829dc24c54931e0d7fbd2b008ca2b71381f2849e7244d8103dd522c1a6998d6",
+      "ground_truth": {
+        "accepted_place_refs": [
+          "vietmap:sha256:070b17cca7215a6f96341adb1efd8487521058b95bb000b986589b8fe6e2db73",
+          "vietmap:sha256:baed5f1867a75eabf9090cf5843a3ba4f840b1cb5b2b66a89db899b87b4a03ab"
+        ]
+      }
+    }
+  ],
+  "scored": 50
+}

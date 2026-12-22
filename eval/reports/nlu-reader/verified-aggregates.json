@@ -1,0 +1,299 @@
+{
+  "poc_test": {
+    "n": 28,
+    "correct": 26,
+    "macro_f1": 0.9442970822281167,
+    "error": 0,
+    "labels": [
+      "BOOK",
+      "OTHER"
+    ]
+  },
+  "massive": {
+    "official_test": {
+      "n": 50,
+      "correct": 48,
+      "macro_f1": 0.9546891464699684,
+      "error": 0,
+      "labels": [
+        "BOOK",
+        "OTHER"
+      ],
+      "legacy": {
+        "frames": 1,
+        "joint": 1,
+        "tp": 1,
+        "predicted": 1,
+        "gold": 1
+      }
+    },
+    "train_supplement": {
+      "n": 50,
+      "correct": 48,
+      "macro_f1": 0.9523809523809523,
+      "error": 0,
+      "labels": [
+        "BOOK",
+        "OTHER"
+      ],
+      "legacy": {
+        "frames": 6,
+        "joint": 4,
+        "tp": 5,
+        "predicted": 5,
+        "gold": 7
+      }
+    }
+  },
+  "vnslu": {
+    "fresh_dev_smoke": {
+      "n": 16,
+      "correct": 16,
+      "macro_f1": 1.0,
+      "error": 0,
+      "labels": [
+        "BOOK",
+        "OTHER"
+      ],
+      "legacy": {
+        "frames": 11,
+        "joint": 10,
+        "tp": 14,
+        "predicted": 15,
+        "gold": 14
+      }
+    },
+    "official_test": {
+      "n": 126,
+      "correct": 121,
+      "macro_f1": 0.9678637731259203,
+      "error": 0,
+      "labels": [
+        "BOOK",
+        "OTHER"
+      ],
+      "legacy": {
+        "frames": 12,
+        "joint": 11,
+        "tp": 14,
+        "predicted": 15,
+        "gold": 15
+      }
+    },
+    "train_supplement": {
+      "n": 170,
+      "correct": 167,
+      "macro_f1": 0.9910179640718563,
+      "error": 1,
+      "labels": [
+        "BOOK",
+        "OTHER"
+      ],
+      "legacy": {
+        "frames": 31,
+        "joint": 31,
+        "tp": 43,
+        "predicted": 43,
+        "gold": 43
+      }
+    }
+  },
+  "domain": {
+    "n": 205,
+    "correct": 200,
+    "macro_f1": 0.9761678238317462,
+    "error": 0,
+    "labels": [
+      "BOOK",
+      "CONTINUE",
+      "FARE",
+      "HANDOFF",
+      "LOOKUP",
+      "OTHER",
+      "REBOOK"
+    ],
+    "legacy": {
+      "frames": 60,
+      "joint": 58,
+      "tp": 91,
+      "predicted": 92,
+      "gold": 92
+    },
+    "matrix": {
+      "CONTINUE": {
+        "CONTINUE": 29,
+        "BOOK": 0,
+        "FARE": 0,
+        "LOOKUP": 0,
+        "REBOOK": 0,
+        "HANDOFF": 0,
+        "OTHER": 0
+      },
+      "BOOK": {
+        "CONTINUE": 0,
+        "BOOK": 29,
+        "FARE": 0,
+        "LOOKUP": 0,
+        "REBOOK": 0,
+        "HANDOFF": 0,
+        "OTHER": 1
+      },
+      "FARE": {
+        "CONTINUE": 0,
+        "BOOK": 1,
+        "FARE": 28,
+        "LOOKUP": 0,
+        "REBOOK": 0,
+        "HANDOFF": 0,
+        "OTHER": 0
+      },
+      "LOOKUP": {
+        "CONTINUE": 0,
+        "BOOK": 0,
+        "FARE": 0,
+        "LOOKUP": 28,
+        "REBOOK": 0,
+        "HANDOFF": 0,
+        "OTHER": 2
+      },
+      "REBOOK": {
+        "CONTINUE": 0,
+        "BOOK": 0,
+        "FARE": 0,
+        "LOOKUP": 0,
+        "REBOOK": 28,
+        "HANDOFF": 0,
+        "OTHER": 0
+      },
+      "HANDOFF": {
+        "CONTINUE": 0,
+        "BOOK": 0,
+        "FARE": 0,
+        "LOOKUP": 0,
+        "REBOOK": 0,
+        "HANDOFF": 29,
+        "OTHER": 0
+      },
+      "OTHER": {
+        "CONTINUE": 1,
+        "BOOK": 0,
+        "FARE": 0,
+        "LOOKUP": 0,
+        "REBOOK": 0,
+        "HANDOFF": 0,
+        "OTHER": 29
+      },
+      "EXECUTION_ERROR": {
+        "CONTINUE": 0,
+        "BOOK": 0,
+        "FARE": 0,
+        "LOOKUP": 0,
+        "REBOOK": 0,
+        "HANDOFF": 0,
+        "OTHER": 0
+      }
+    },
+    "structured_joint": {
+      "correct": 169,
+      "eligible": 204,
+      "accuracy": 0.8284313725490197
+    },
+    "route_spans": {
+      "counts": {
+        "tp": 101,
+        "fp": 1,
+        "fn": 1
+      },
+      "precision": 0.9901960784313726,
+      "recall": 0.9901960784313726,
+      "f1": 0.9901960784313726,
+      "per_role": {
+        "pickup": {
+          "counts": {
+            "tp": 48,
+            "fp": 1,
+            "fn": 1
+          },
+          "precision": 0.9795918367346939,
+          "recall": 0.9795918367346939,
+          "f1": 0.9795918367346939
+        },
+        "dropoff": {
+          "counts": {
+            "tp": 53,
+            "fp": 0,
+            "fn": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    "empty_route_frames": {
+      "frames": 127,
+      "set_fp_frames": 0,
+      "operation_fp_frames": 0,
+      "invalid_or_unobserved_frames": 1,
+      "clean_frames": 126
+    },
+    "booking_for": {
+      "correct": 183,
+      "eligible": 204,
+      "invalid": 0,
+      "accuracy": 0.8970588235294118
+    },
+    "booking_for_effective": {
+      "correct": 198,
+      "eligible": 204,
+      "invalid": 0,
+      "accuracy": 0.9705882352941176
+    },
+    "mismatch_fields": [
+      {
+        "fields": [
+          "booking_for"
+        ],
+        "count": 20
+      },
+      {
+        "fields": [
+          "vehicle"
+        ],
+        "count": 5
+      },
+      {
+        "fields": [
+          "intent"
+        ],
+        "count": 5
+      },
+      {
+        "fields": [
+          "pickup"
+        ],
+        "count": 3
+      },
+      {
+        "fields": [
+          "dropoff"
+        ],
+        "count": 1
+      },
+      {
+        "fields": [
+          "booking_for",
+          "pickup"
+        ],
+        "count": 1
+      }
+    ],
+    "rider": {
+      "tp": 6,
+      "fp": 6,
+      "fn": 0,
+      "null_raw_correct": 186,
+      "null_effective_correct": 198
+    }
+  }
+}

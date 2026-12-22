@@ -1,0 +1,44 @@
+# Serve the compiled release behind the host's HTTPS ingress.
+services:
+  api:
+    environment:
+      FORWARDED_ALLOW_IPS: 127.0.0.1
+    ports:
+      - "127.0.0.1:${GSM_RELEASE_WEB_PORT:-8080}:80"
+    networks:
+      default: {}
+      otp_private: {}
+      web_edge:
+        aliases: [gsm08-web]
+  web:
+    image: nginx:1.28-alpine
+    network_mode: service:api
+    depends_on:
+      api:
+        condition: service_healthy
+        restart: true
+    environment:
+      GSM_API_UPSTREAM: 127.0.0.1:8000
+      NGINX_ENVSUBST_FILTER: "^GSM_API_UPSTREAM$$"
+    volumes:
+      - type: bind
+        source: ./frontend/dist
+        target: /usr/share/nginx/html
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./scripts/docker/nginx.conf
+        target: /etc/nginx/templates/default.conf.template
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/login && wget -q -O /dev/null http://127.0.0.1/ready"]
+      interval: 5s
+      timeout: 8s
+      retries: 12
+
+networks:
+  web_edge:
+    internal: true

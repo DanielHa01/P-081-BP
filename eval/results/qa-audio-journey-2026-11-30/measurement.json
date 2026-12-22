@@ -1,0 +1,396 @@
+﻿{
+  "historical": {
+    "confirmed": true,
+    "db_counts_after_turns": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "deepseek_calls": 5,
+    "google": [
+      {
+        "generated_audio_seconds": 3.16,
+        "latency_ms": 6705.6469,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 151724,
+        "requested": 42,
+        "reserved": 42,
+        "result": "success",
+        "service": "tts"
+      },
+      {
+        "billed_audio_seconds": 5.0,
+        "latency_ms": 2795.21,
+        "model": "chirp_3",
+        "requested": 4.48,
+        "reserved": 5,
+        "result": "success",
+        "service": "stt"
+      },
+      {
+        "generated_audio_seconds": 5.68,
+        "latency_ms": 918.7558,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 272684,
+        "requested": 86,
+        "reserved": 86,
+        "result": "success",
+        "service": "tts"
+      },
+      {
+        "billed_audio_seconds": 2.0,
+        "latency_ms": 1668.06,
+        "model": "chirp_3",
+        "requested": 1.152,
+        "reserved": 2,
+        "result": "success",
+        "service": "stt"
+      },
+      {
+        "generated_audio_seconds": 27.0,
+        "latency_ms": 3735.7125,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 1296044,
+        "requested": 384,
+        "reserved": 384,
+        "result": "success",
+        "service": "tts"
+      },
+      {
+        "billed_audio_seconds": 2.0,
+        "latency_ms": 1887.1711,
+        "model": "chirp_3",
+        "requested": 1.856,
+        "reserved": 2,
+        "result": "success",
+        "service": "stt"
+      },
+      {
+        "generated_audio_seconds": 13.0,
+        "latency_ms": 1938.4324,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 624044,
+        "requested": 185,
+        "reserved": 185,
+        "result": "success",
+        "service": "tts"
+      },
+      {
+        "billed_audio_seconds": 2.0,
+        "latency_ms": 1921.8878,
+        "model": "chirp_3",
+        "requested": 1.856,
+        "reserved": 2,
+        "result": "success",
+        "service": "stt"
+      },
+      {
+        "generated_audio_seconds": 12.52,
+        "latency_ms": 1828.4698,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 601004,
+        "requested": 74,
+        "reserved": 74,
+        "result": "success",
+        "service": "tts"
+      }
+    ],
+    "ledger_sha256": "aab30dadacc25435c62b5c7fbedeb952d4156d71c7eb4d93842430659f8bc300",
+    "map_requests": 6,
+    "profile": {
+      "llm": "deepseek-flash",
+      "llm_provider": "deepseek",
+      "map": "VIETMAP",
+      "stt": {
+        "model": "chirp_3",
+        "region": "us"
+      },
+      "tts": "vi-VN-Chirp3-HD-Aoede"
+    },
+    "rates_estimate_assuming_six_single_unit_maps": {
+      "combined_usd": 0.0267448193,
+      "deepseek_usd": 0.000681486,
+      "maps_vnd": 300,
+      "stt_usd": 0.0029333333,
+      "tts_usd": 0.02313
+    },
+    "run_sha256": "250a683f18bbf8c477abfc93ee33b84eb8008a59d90efd335e978de6d024fc5b",
+    "runtime_sha256": "f87189c17518f336fcc2164fcbf04f182b2602d90261b7f753befc60910e2a80",
+    "stt_billed_s": 11.0,
+    "tokens": {
+      "hit": 16512,
+      "miss": 1121,
+      "out": 773
+    },
+    "tts_characters": 771
+  },
+  "new": {
+    "archive_commits": {
+      "harness": "7de37367301f49e77f3c7b3a7b884475231331e7",
+      "source": "ebf4c3f316c187325f7eb46895d3acfc60777dcd"
+    },
+    "booking_count": 0,
+    "booking_status": null,
+    "branches": [],
+    "client_confirmed_events": 0,
+    "counts": {
+      "maps": 7,
+      "model": 3,
+      "stt": 2,
+      "tts": 3
+    },
+    "deepseek": [
+      {
+        "h": 4224,
+        "i": 4446,
+        "model": "deepseek-flash",
+        "o": 200,
+        "seq": 1,
+        "stage": "gsm_voice_turn",
+        "status": 200,
+        "utc": "2026-11-30T12:56:19.433867+00:00"
+      },
+      {
+        "h": 768,
+        "i": 1554,
+        "model": "deepseek-flash",
+        "o": 114,
+        "seq": 2,
+        "stage": "map_candidate_judgment",
+        "status": 200,
+        "utc": "2026-11-30T12:56:21.313309+00:00"
+      },
+      {
+        "h": 640,
+        "i": 1326,
+        "model": "deepseek-flash",
+        "o": 89,
+        "seq": 3,
+        "stage": "map_candidate_judgment",
+        "status": 200,
+        "utc": "2026-11-30T12:56:22.401678+00:00"
+      }
+    ],
+    "end_reason": "no_matching_frozen_next_turn",
+    "first_request_utc": "2026-11-30T12:56:08.072645+00:00",
+    "first_sent_to_DB_outcome_ms": 55088.743,
+    "google": [
+      {
+        "generated_audio_seconds": 3.16,
+        "latency_ms": 1098.5825,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 151724,
+        "requested": 42,
+        "reserved": 42,
+        "result": "success",
+        "service": "tts"
+      },
+      {
+        "billed_audio_seconds": 4.0,
+        "latency_ms": 2608.0357,
+        "model": "chirp_3",
+        "requested": 3.5,
+        "reserved": 4,
+        "result": "success",
+        "service": "stt"
+      },
+      {
+        "generated_audio_seconds": 19.76,
+        "latency_ms": 2787.0661,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 948524,
+        "requested": 286,
+        "reserved": 286,
+        "result": "success",
+        "service": "tts"
+      },
+      {
+        "billed_audio_seconds": 2.0,
+        "latency_ms": 1754.6492,
+        "model": "chirp_3",
+        "requested": 1.06,
+        "reserved": 2,
+        "result": "success",
+        "service": "stt"
+      },
+      {
+        "generated_audio_seconds": 17.12,
+        "latency_ms": 2562.7997,
+        "model": "vi-VN-Chirp3-HD-Aoede",
+        "output_bytes": 821804,
+        "requested": 263,
+        "reserved": 263,
+        "result": "success",
+        "service": "tts"
+      }
+    ],
+    "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+    "last_receipt_utc": "2026-11-30T12:56:51.343497+00:00",
+    "map_operations": {
+      "autocomplete": 2,
+      "place": 5
+    },
+    "map_receipts": [
+      {
+        "operation": "autocomplete",
+        "seq": 1,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:20.577668+00:00"
+      },
+      {
+        "operation": "place",
+        "seq": 2,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:21.378295+00:00"
+      },
+      {
+        "operation": "place",
+        "seq": 3,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:21.555505+00:00"
+      },
+      {
+        "operation": "place",
+        "seq": 4,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:21.623519+00:00"
+      },
+      {
+        "operation": "autocomplete",
+        "seq": 5,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:21.689210+00:00"
+      },
+      {
+        "operation": "place",
+        "seq": 6,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:22.455280+00:00"
+      },
+      {
+        "operation": "place",
+        "seq": 7,
+        "status": 200,
+        "trans": 1,
+        "utc": "2026-11-30T12:56:22.511242+00:00"
+      }
+    ],
+    "map_statuses": {
+      "200": 7
+    },
+    "opening_balance": {
+      "caps": {
+        "input": 175000,
+        "maps": 30,
+        "model": 12,
+        "output": 24576,
+        "stt": 6,
+        "stt_seconds": 45,
+        "tts": 14,
+        "tts_chars": 2000
+      },
+      "counters": {
+        "input": 0,
+        "maps": 0,
+        "model": 0,
+        "output": 0,
+        "stt": 0,
+        "stt_seconds": 0,
+        "tts": 0,
+        "tts_chars": 0
+      },
+      "kind": "opening_balance",
+      "utc": "2026-11-30T12:56:02.854808+00:00"
+    },
+    "preflight": {
+      "app_image": "sha256:c0ba52ca4e684f74fdbb4969955a7a87cec6b76a41db41b9d7e802b0df5c9e6c",
+      "caps": {
+        "attempts": 1,
+        "automatic_retries": 0,
+        "maps_transactions": 30,
+        "max_output_per_request": 2048,
+        "model_calls": 12,
+        "model_input_tokens": 175000,
+        "model_output_tokens": 24576,
+        "stt_calls": 6,
+        "stt_rounded_seconds": 45,
+        "tts_calls": 14,
+        "tts_chars": 2000
+      },
+      "client_sha256": "9aea7e7b133577d89612276d076191516fa5a4d2eea7cdcd75e2afc0ad5e6ed3",
+      "graph_sha256": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+      "initial_calls": 0,
+      "pg_image": "sha256:3950ad7c3148ca2175ef1b6c36c9efbf78957ae8fbe8b3a5d7c35af50500382f",
+      "plan_sha256": "28aa6a6e8ed98d763428da8614115b5d787a80060e4ddedbae3a8168acfb4441",
+      "server_sha256": "a7e8630d04ccd4b34cd201eda619c5d1effb5466b08f5915d28c37f81e2a8b73"
+    },
+    "rates_estimate": {
+      "combined_usd": 0.019842796,
+      "deepseek_usd": 0.000512796,
+      "maps_vnd": 350,
+      "stt_usd": 0.0016,
+      "tts_usd": 0.01773
+    },
+    "timing": [
+      {
+        "active_in_to_active_received_ms": 9765.719,
+        "active_in_to_first_received_ms": 9753.34,
+        "active_output_index": 14,
+        "booked": false,
+        "case": "route",
+        "client_event_offsets_ns": {
+          "commit_sent": 3659136953,
+          "first_active_pcm_received": 13353166882,
+          "first_input_frame_sent": 0,
+          "first_pcm_received": 13340787777,
+          "last_active_input_frame_sent": 3587447945,
+          "reply": 32735085315
+        },
+        "client_response_frames": 988,
+        "commit_to_active_received_ms": 9694.03,
+        "commit_to_first_received_ms": 9681.651,
+        "first_output_index": 0,
+        "input_active_last_index": 172,
+        "input_oracle": true,
+        "offer": false,
+        "prompt_scope": "numbered_pickup_options_at_requested_airport",
+        "quote": false,
+        "turn": 1,
+        "workflow": "CONFIRMING_ROUTE"
+      },
+      {
+        "active_in_to_active_received_ms": 4505.592,
+        "active_in_to_first_received_ms": 4489.601,
+        "active_output_index": 13,
+        "booked": false,
+        "case": "pickup_choice",
+        "client_event_offsets_ns": {
+          "commit_sent": 1134746809,
+          "first_active_pcm_received": 5568741899,
+          "first_input_frame_sent": 0,
+          "first_pcm_received": 5552750278,
+          "last_active_input_frame_sent": 1063149755,
+          "reply": 22294667681
+        },
+        "client_response_frames": 856,
+        "commit_to_active_received_ms": 4433.995,
+        "commit_to_first_received_ms": 4418.003,
+        "first_output_index": 0,
+        "input_active_last_index": 50,
+        "input_oracle": true,
+        "offer": false,
+        "prompt_scope": "pickup_acknowledged_and_numbered_destination_options_at_requested_university",
+        "quote": false,
+        "turn": 2,
+        "workflow": "COLLECTING_ROUTE"
+      }
+    ]
+  }
+}

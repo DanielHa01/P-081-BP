@@ -1,0 +1,12 @@
+{
+  "area": "Danh mục demo TP.HCM — chỉ các địa điểm liệt kê",
+  "source": "project_authored_seed_not_google_verified",
+  "places": [
+    {"id": "seed:ben-thanh", "label": "Chợ Bến Thành, TP. Hồ Chí Minh", "aliases": ["chợ Bến Thành", "Bến Thành"]},
+    {"id": "seed:buu-dien", "label": "Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh", "aliases": ["bưu điện trung tâm", "bưu điện thành phố", "bưu điện Sài Gòn"]},
+    {"id": "seed:nha-tho", "label": "Nhà thờ Đức Bà Sài Gòn, TP. Hồ Chí Minh", "aliases": ["nhà thờ Đức Bà", "nhà thờ Đức Bà Sài Gòn"]},
+    {"id": "seed:bach-dang", "label": "Bến Bạch Đằng, TP. Hồ Chí Minh", "aliases": ["bến Bạch Đằng", "công viên bến Bạch Đằng"]},
+    {"id": "seed:vincom-dong-khoi", "label": "Vincom Đồng Khởi, TP. Hồ Chí Minh", "aliases": ["Vincom", "Vincom Đồng Khởi"]},
+    {"id": "seed:vincom-thao-dien", "label": "Vincom Thảo Điền, TP. Hồ Chí Minh", "aliases": ["Vincom", "Vincom Thảo Điền"]}
+  ]
+}

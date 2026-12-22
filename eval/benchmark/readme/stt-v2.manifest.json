@@ -1,0 +1,1319 @@
+{
+  "benchmark": "stt-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/A/freeze.json",
+      "sha256": "30585e6bb902af1e63f47c78f7a4ca3657a6ab87b77fd455139f1b3949ba1460"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/phase2-datasets-and-fixtures/A-stt/stt_585_manifest.csv",
+      "sha256": "84bf27aadddb1ac435e43e7bf46a672980f62e3e446ad3b7e93b321ccc074ed5"
+    }
+  ],
+  "scope": "Same frozen clips/scorer; archived outputs and native ChunkFormer",
+  "case_count": 100,
+  "cases": [
+    {
+      "id": "gs2/11-143",
+      "stratum": "general",
+      "sha256": "580ee23c7c950ae48cdd0ac3d9e19f135823cf84cf4500b2efd440efba7bbe53",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "0551392a725d225209576972ea6dbf824a640497bc6ed62479b86cad85a4a504",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NẾU TIÊU THỤ QUÁ NHIỀU TỎI SẼ GÂY RA KÍCH THÍCH DẠ DÀY ALLICIN CÓ TRONG TỎI SỐNG LÀ MẠNH NHẤT NHƯNG MÀ KÍCH THÍCH CỦA NÓ CŨNG KHÁ CAO"
+      }
+    },
+    {
+      "id": "gs2/11-15",
+      "stratum": "general",
+      "sha256": "d8d30c9501a2a1ff0b5497bf055986990ab81cc11cb55a9ec979bcaac6632319",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "c8deaf47f149afc99564bab636b4fe6d7bb2ec99b5182978fe0299f242a1afba",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TỪ ĐẦU NĂM HAI NGÀN KHÔNG TRĂM HAI MƯƠI VIỆN CÔNG NGHỆ BÙI VĂN NGỌ THUỘC CÔNG TY TRÁCH NHIỆM HỮU HẠN CƠ KHÍ CÔNG NÔNG NGHIỆP BÙI VĂN NGỌ THỰC HIỆN CÁC BƯỚC THEO TIẾN ĐỘ DỰ ÁN"
+      }
+    },
+    {
+      "id": "vimd/84_0263.wav",
+      "stratum": "general",
+      "sha256": "f9779115024ed22d7efe9247956bdb0ffcabe4dc89041dcf6f6fdf8d5040bbba",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "3bf34d21c960af51de6ae6bf20d6c8e5e74226452f71bdffe1a0705cb8cd9ea2",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Công an tỉnh chủ trì tổ chức họp rút kinh nghiệm buổi diễn tập nhằm rút ra những kết quả đạt được để phát huy khắc phục những hạn chế thiếu sót nhằm đảm bảo nếu có sự cố cháy nổ xảy ra thì kịp thời xử lý đạt hiệu quả cao nhất, hạn chế đến mức thấp nhất thiệt hại về người và tài sản."
+      }
+    },
+    {
+      "id": "vimd/23_0321.wav",
+      "stratum": "general",
+      "sha256": "d236f5c8bcb9f8027e931e8e2dc95c2bed3d8952c62ce908fde0521a0c671c49",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "5174926811f984be08866fb17fbf26f7600200c6868d5434e368134a40430439",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Công ty chúng tôi đã cố gắng nỗ lực là xây dựng và đến nay đã hoàn thiện đến gần như một trăm phần trăm rồi. Còn rất là ít thôi Các hộ kinh doanh cũng đã đi vào kinh doanh ổn định từ đầu năm hai nghìn hai ba, mà Các bà con tiểu thương ở đây cũng rất chấp hành nội quy cũng như loại mọi cái quy định của chợ"
+      }
+    },
+    {
+      "id": "original/12-146",
+      "stratum": "general",
+      "sha256": "9332b8edc35ecc0ecc8285eb5551ec3a6dbf018939f5af6d8e46b162ca789fe7",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "8633576c1baa2a27cba3f5656b63216450242c9c3a739d603c9ff84d01723b2a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NHẮC TỚI PHÚ QUỐC LÀ NHẮC TỚI NHỮNG BÃI BIỂN NƯỚC XANH TRONG VẮT NHƯ BÃI SAO VÀ BÃI DÀI THỊ TRẤN DƯƠNG ĐÔNG SẦM UẤT"
+      }
+    },
+    {
+      "id": "original/21-50",
+      "stratum": "general",
+      "sha256": "1d6755436296604a2ed5d1e2cc0425e2c9e7908c56fa360694e2efe3fde9eeef",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "e40aae4e1d56acb2e14d5418b594236be9c037b6de808307e577547fd30597ae",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "VÀ TRONG CÁI NHÓM ĐÓ THÌ CÓ RẤT LÀ NHIỀU NGƯỜI ĐƯỢC CỦA ĐƯỢC Ờ TỰ XƯNG LÀ NHỮNG CÁI NHÀ ĐẦU TƯ CỦA TỚ NHỮNG NĂM TRƯỚC VÀ NHỮNG KHÓA TRƯỚC VÀ NHỮNG THÁNG TRƯỚC THÌ HỌ LIÊN LIÊN TỤC LÀ HỌ CHIA SẺ CÁI CÁI LỢI NHUẬN"
+      }
+    },
+    {
+      "id": "gs2/9-145",
+      "stratum": "general",
+      "sha256": "f71dc8ac598323902e8c9488de3958ed8927309117c7e0807af4bb6a77bdc409",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "26d9f70ed604c941650882fd8348906607bff3bfb274b517061895ae24032c98",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "ĐO MỘT CÁCH LIÊN TỤC VÀ THEO THỜI GIAN THỰC LUÔN NHẤT LÀ NHỮNG CÁI SỐ LIỆU CHÚNG TA ĐI VÀO MÀ NHỮNG CÁI TRANG WEB CỦA NASA HAY LÀ CƠ QUAN KHÍ TƯỢNG VÀ VÀ VÀ KHÍ QUYỂN TẠI Ờ Ừ CỦA MỸ Á"
+      }
+    },
+    {
+      "id": "gs2/24-7",
+      "stratum": "general",
+      "sha256": "8d3f98ba132931660220fcda819cfe0f79b4b66bafe90200d5d98f36007d6b94",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "8a20a9d5ead984a6ba9c48b48b394c71569cd2b4f96e68ced8c534534520bcb1",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "BẰNG CÁCH NÀO LOÀI NGƯỜI CỔ ĐẠI CÓ THỂ KHAI THÁC VẬN CHUYỂN VÀ NÂNG NHẤC NHỮNG KHỐI ĐÁ KHỔNG LỒ NẶNG HƠN NĂM MƯƠI TẤN ĐỂ XÂY DỰNG CÁC CÔNG TRÌNH HOÀNH TRÁNG"
+      }
+    },
+    {
+      "id": "vimd/66_0270.wav",
+      "stratum": "general",
+      "sha256": "01f5f42e310e789b205ad8b59a85203f29caa823b6af01acc884912b4d17368d",
+      "cohort": "B",
+      "condition": "",
+      "subset": "panel50",
+      "ground_truth_sha256": "040c18fc5c57b0c7da5faa2314c5f38b084d4acd70cef9cfdf54a5d1014f7c31",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cái này là bề ngang là chu vi luôn là khoảng bốn mét Mà đường đan thì ba mét Hai bên này, bên năm tấc là bốn mét. bề cao so lên là khoảng cả thước. Nếu mà sâu sâu trong nữa còn cao nữa. Đã có đê bao lẫn riêng. thành thử ra mình không có sợ tới mức độ mà nước lũ để mà tràn ngập. Mà bà con trong này rất an tâm về chuyện đó."
+      }
+    },
+    {
+      "id": "original/19-68",
+      "stratum": "general",
+      "sha256": "2ed9365a2f345e611da719d8f454e36def0ed5627722f9ab04337905d6c45617",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "2b5c613fa84edfcc855f9c956b784ec6a5455d7f83bf3e0b43d08427a846918c",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NÊN LÀ CÁI ĐÓ LÀ MỘT CÁI MỘT CÁI LỖ HỎNG THIẾU VỀ CÁI NHÂN LỰC CHO CÁÍ NGÀNH KHÍ TƯỢNG THỦY VĂN RẤT LÀ NHIỀU"
+      }
+    },
+    {
+      "id": "vimd/82_0303.wav",
+      "stratum": "general",
+      "sha256": "7e1f49f19c5e0314beae20d2f27f72db383dd75060d1d7eb77d4608a0293757a",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "6e600609ab43b82bcacba0193b1669422d99d6147dd3ee02bab29a04aac3d29b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cháu thì nhớ ba cháu lắm, cháu hay thường nhắc tới ba cháu. Có những tối mà ngủ là cháu khóc nhớ ba, không có ba."
+      }
+    },
+    {
+      "id": "gs2/23-74",
+      "stratum": "general",
+      "sha256": "bab39d1befc0b1a107d9d2d3ad541a77c9b6522a0145561a3a3b872ac052587f",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "c6cec74425f09cf360196e2b028bf1c2a3fc8cea5f3e0fba458aeadb68758140",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NHƯ VẬY CUỘC KHỦNG HOẢNG NÀY ĐÃ LÀM NGƯỜI TA NHẬN THỨC RÕ HƠN SỰ CẦN THIẾT PHẢI CÓ MỘT HỆ THỐNG TÀI CHÍNH NGÂN HÀNG VỮNG MẠNH MINH BẠCH ĐIỀU NÀY THÔI THÚC QUỸ TIỀN TỆ QUỐC TẾ VÀ NGÂN HÀNG THANH TOÁN QUỐC TẾ ĐỔI MỚI CÁC QUY CHẾ VỀ NGÂN HÀNG VÀ CÁC TỔ CHỨC TÍN DỤNG NÓI CHUNG"
+      }
+    },
+    {
+      "id": "original/13-53",
+      "stratum": "general",
+      "sha256": "ae99573d27c0db96c7ffbc687204f0d82e4af685b9ac857bd96090640d6d3f9f",
+      "cohort": "original",
+      "condition": "",
+      "subset": "panel50",
+      "ground_truth_sha256": "a48ba5b8faa582041929dccf90b38d0310da5b622830f39bcc4a8c8b1a5ce4bf",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TRƯỚC KHI CÙNG BÀN TIẾP VỀ VẤN ĐỀ NÀY MỜI QUÝ VỊ VÀ CÁC BẠN THEO DÕI MỘT PHÓNG SỰ NỮA CỦA NHÓM PHÓNG VIÊN TIÊU ĐIỂM KINH TẾ"
+      }
+    },
+    {
+      "id": "vimd/92_0241.wav",
+      "stratum": "general",
+      "sha256": "6338ce2a9e90c275dfac7c246961dd89fda27c166eea005297190619bb3f7bb6",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "ff0cdae6214c90675d9b1d053dd892d293ff6a5411336ed30c45199b9c3a38fc",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Người dân hưởng ứng tham gia tất cả mọi cái chủ trương của Nhà nước và của nhân dân trong thôn đưa ra. Chúng tôi sẽ hy sinh tất cả đất, tường rào, cổng ngõ, đường sá, tất cả những việc gì của ở trên đưa ra là chúng tôi sẽ hết mình và thúc đẩy nhân dân đều ủng hộ cho cái phong trào đi lên rất là mạnh mẽ."
+      }
+    },
+    {
+      "id": "gs2/8-113",
+      "stratum": "general",
+      "sha256": "72aec315ccb0a6488e765dd7d97a7448a3624633519f915570d0d01afa79aafa",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "e7edf5ad2e257a57925e0160de6f882439adeacdb34b96244cb23b2812cad66b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THÔNG THƯỜNG TRONG HỆ THỐNG VAC THÌ CỎ CÂY ĐƯỢC TRỒNG ĐỂ LÀM THỨC ĂN CHO GIA SÚC GIA CẦM"
+      }
+    },
+    {
+      "id": "original/27-102",
+      "stratum": "general",
+      "sha256": "20c2a253f7e71cd3bf6cd8cad92fcd8fa19dab817f970fc14fd2e8b98761840d",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "84e023b538d96d858c189a9c50adcc728f6ba7571a8056963c5e0b846e074905",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "VÀ ĐẾN THÁNG THÁNG NĂM THÁNG SÁU VỤ HAI VÀ THÁNG CHÍN THÁNG MƯỜI VỤ BA CHẲNG HẠN"
+      }
+    },
+    {
+      "id": "gs2/28-139",
+      "stratum": "general",
+      "sha256": "b0b6879427fa8c466dd896b90e9fe6aea65d509a303c9593ddf3e0ffb26c54b5",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "702f350fb8666fc3caf9803b311476e03a3d417d29600dd3a32c68252b577d73",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TẮC NGHẼN NIÊM MẠC RUỘT PHÙ NỀ THÚC ĐẨY SỰ RÒ RỈ LÀM CHO BỆNH NHÂN TIÊU CHẢY TRỞ NÊN TỒI TỆ HƠN NẾU BẠN ĐÃ BỊ TIÊU CHẢY NÊN ĐẶC BIỆT CẨN THẬN KHI ĂN TỎI"
+      }
+    },
+    {
+      "id": "gs2/10-66",
+      "stratum": "general",
+      "sha256": "9d9cc3cd7e0ab9b1c417d600b87ff3592722b8e9e8675ee04d543d9ec0361bff",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "ec5891711a841598a39ef99bd99cdce11faf117c857aa244cfa7856e36038854",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "DẠ BẨM NGỌC HOÀNG Ạ DẠ NGỌC HOÀNG ƠI SUỐT TỪ NÃY GIỜ EM HÁT NGỌC HOÀNG CÓ HIỂU GÌ KHÔNG Ạ"
+      }
+    },
+    {
+      "id": "original/14-87",
+      "stratum": "general",
+      "sha256": "fc03873a8568a56f6f084c77736f3cb56c121f08ec212bb4dd0662b266f07f48",
+      "cohort": "original",
+      "condition": "",
+      "subset": "panel50",
+      "ground_truth_sha256": "66c73dcaa92a772056ac9bd095d6ff2bacf7b07d2f77c57632efb9a2e77a0300",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "VÀ KHÔNG PHẢI LÀ CHÚNG TA Ờ Ở ĐÂU CHÚNG TA CŨNG PHÁT TRIỂN NÓNG CHO VẤN ĐỀ DU LỊCH"
+      }
+    },
+    {
+      "id": "vimd/21_0259.wav",
+      "stratum": "general",
+      "sha256": "987e155f32a4d9a8cba16ca1a94321978e0e6553a1f95632e7802ccd29691fed",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "923053b528acdcf7c833de61a6d2422be25e6b8cf0f050f44b0103348d4d5912",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Thì đối với thẻ gắn cước công dân có gắn chip thì có nhiều ưu điểm so với các loại giấy tờ tùy thân khác. Thẻ căn cước thì sẽ tích hợp được nhiều thông tin của bản thân tôi hơn liên thông với các thông tin khác và như về bảo hiểm y tế, về bằng lái xe, về kê khai thuế."
+      }
+    },
+    {
+      "id": "vimd/83_0265.wav",
+      "stratum": "general",
+      "sha256": "11c54683658fc7c8b3d4569a4ad85392f6fd3a5e412280d16bf3f864bd2fed3d",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "64e8013356f8a37f85b4b58953819c10616d4d5fb1f3c2ec89687b933c783d5e",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Hồi xưa thì nó rất là khó khăn, trong vấn đề đi lại. Nhất là vấn đề điện thì thiếu lên thiếu xuống, đường thì lầy lội. Trường học, trạm xá thì con em mình đi học, trị bệnh thì khó khăn. Nhưng mà từ khi mà xác định được cái xây dựng nông thôn mới đó, mới đem lại cái lợi ích rất là nhiều cho cho bà con."
+      }
+    },
+    {
+      "id": "gs2/7-81",
+      "stratum": "general",
+      "sha256": "1fae6b5581c275105795868044d68976be56e8307b6e035c40a44cb5a636d34d",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "6c004ce77ba1ac00ba6dfd03abc8fd5d70c8a4f722a7e86470b9277ccd3cd689",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "HƠN NỮA TRONG NHIỀU NGHIÊN CỨU THÌ CHẤT XƠ HÒA TAN VÀ KHÔNG HÒA TAN TRONG HOA CHUỐI CŨNG CÓ THỂ TĂNG CƯỜNG SỨC KHỎE CỦA HỆ TIÊU HÓA CÔ BÁC"
+      }
+    },
+    {
+      "id": "gs2/6-90",
+      "stratum": "general",
+      "sha256": "225b5b6d0ddc2f31e71b9cd18324b47f44a008d1ffe172e826dc615cf895e435",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "00ae32936889b735842792b4eb0147e7ad2546681ee435167e9831018fcf02b5",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "VÍ DỤ ANH MUA VỚI MÁ ANH ĐÂY NỮA HOẶC MUA VỚI ANH HAI ANH ĐÂY NỮA HAY LÀ TRONG GIA ĐÌNH ANH HAY AI CŨNG VẬY ANH PHẢI CÓ THỎA THUẬN HẾT"
+      }
+    },
+    {
+      "id": "original/22-18",
+      "stratum": "general",
+      "sha256": "be44863f1258aed6252b1dd1d80f29feda9b371100cebccbe05cefd24cff034b",
+      "cohort": "original",
+      "condition": "",
+      "subset": "panel50",
+      "ground_truth_sha256": "dde36042755a89138bac938bbcd93afece59903e21bc254aa92da9acd8eeb642",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Ừ Ờ NGẬP LŨ CỰC ĐOAN NÓ GIA TĂNG LÊN THÌ NẾU MÀ CÁI NGÀNH MÀ MÀ DỰ BÁO THỜI TIẾT MÀ"
+      }
+    },
+    {
+      "id": "vimd/30_0296.wav",
+      "stratum": "general",
+      "sha256": "43115aa9ef58a35ba01924670b53999ba3a9ddd1cfe1cf53be71c1e27165cc38",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "334c1b9d5e6fcc8cbb12f5dd1163e38a9eba9d536da8832386b30422deba5ad4",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mấy bạn bảo không sợ, không sợ nhưng mà mình vừa vào làm lần đầu tiên mình sợ nó vãi mồ hôi rồi không dám làm. Túc tắc túc tắc từ từ làm cho đến lúc mình thành thói quen của mình thì mình cũng làm cũng bình thường, không thấy vấn đề như ngày xưa lúc mình vừa vào làm"
+      }
+    },
+    {
+      "id": "vimd/82_0304.wav",
+      "stratum": "general",
+      "sha256": "f31c71508fb2083e249a6cbaf235d8b2e4f784a378074ef1e2af98974d32a17b",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "bad37e70537c4b2208eb5667c7e4e6710486caa7f23b3c831738dcae30860e2b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Gia đình thì cũng đang là hai vợ chồng đang làm công nhân Cạo Cao Su nên cũng còn nhiều thiếu sót. Với lại bé thì cũng đang học với lại sách vở mấy thứ đồ dùng của bé cũng cần một số tiền cũng không phải ít nữa với lại vợ chồng cũng còn một cháu nhỏ cũng đang học nữa."
+      }
+    },
+    {
+      "id": "gs2/7-52",
+      "stratum": "general",
+      "sha256": "4f509d58f3f8bb9908a7fc21c90d5ec3d8289fa5655642d44a510c7d6c6ff75e",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "fbaf3ca9441f7606ba5a33276cf1d0e351433923f1a861e69d309212c0eee92c",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THEO CUỘC KHẢO SÁT MỚI ĐÂY DO CÔNG TY DỊCH VỤ BẤT ĐỘNG SẢN HÀNG ĐẦU THẾ GIỚI FIRSTMAN UNWORK FAIL VIỆT NAM LÀ ĐIỂM ĐẾN ĐẦU TƯ ƯU TIÊN NHẤT VÀ NHÌ TRONG NHÓM CÁC THỊ TRƯỜNG MỚI NỔI"
+      }
+    },
+    {
+      "id": "gs2/2-49",
+      "stratum": "general",
+      "sha256": "c81b647d06e635a5709b0c3bd0b2d53d097b526eced6601921b70aebca3a93c9",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "fb8c676d60df11677eded5e89044b896690a46432c9934b6bbe64f4c5d339945",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "HIỆN SẢN PHẨM XÚC XÍCH VEALZ CP ĐƯỢC BÀY BÁN PHỔ BIẾN TẠI NHIỀU HỆ THỐNG SIÊU THỊ THU HÚT SỰ CHÚ Ý CỦA NGƯỜI DÙNG"
+      }
+    },
+    {
+      "id": "vimd/43_0309.wav",
+      "stratum": "general",
+      "sha256": "97e408509077ef4c074997853617a510d25b79c973317cde5c7a5d1f02f9bb45",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "d70a591dd80ecfab03bf8232c073c2cf35024374a4d932f380221d92706eef9b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Từ đầu năm hai không mười tám, mình mới nghĩ ra là còn rất là nhiều việc phải làm cho các cộng đồng yếu thế để làm sao để giúp cho mọi người trong các nhóm yếu thế người ta hòa nhập tốt hơn với cộng đồng. Thì mình quyết định là mình mở một trung tâm ngay tại địa phương Đà Nẵng."
+      }
+    },
+    {
+      "id": "original/1-28",
+      "stratum": "general",
+      "sha256": "62ff45a6b0feef03f2e9c23257d604250e8cf3c9f7b639906791a4397b15bd40",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "9aaee18f2c77a5401a5ab966a54f98f5a387c2aadaf157b94b37ec27d2cdd095",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TẠI QUẬN THANH KHÊ LỰC LƯỢNG CÔNG AN PHƯỜNG HÒA KHÊ ĐỘI PHÒNG CHÁY CHỮA CHÁY VÀ CỨU HỘ CỨU NẠN CÙNG CÁC LỰC LƯỢNG KHÁC ĐÃ GIẢI CỨU THÀNH CÔNG BỐN NGƯỜI DÂN BỊ MẮC KẸT DO NƯỚC LÊN"
+      }
+    },
+    {
+      "id": "gs2/4-22",
+      "stratum": "general",
+      "sha256": "88f1d58750e1d9fcb18266f4603d74752cee5a1671fcc43e48fbfeaec0298ad2",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "2471c133fe681067b8138fc40eaf9ac9df8c007250f41eacbb2eb9fc040ac2eb",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TỔ CHỨC XẾP HẠNG TÍN DỤNG FITCH RATINGS ĐÃ GIẢM DỰ BÁO TĂNG TRƯỞNG KINH TẾ HAI NGHÌN KHÔNG TRĂM HAI HAI CỦA TRUNG QUỐC TỪ BỐN PHẨY TÁM PHẦN TRĂM XUỐNG BỐN PHẨY BA PHẦN TRĂM"
+      }
+    },
+    {
+      "id": "gs2/10-102",
+      "stratum": "general",
+      "sha256": "cd434a5ae270fee6a9700ec626479417a8b3ad45a963b4f35a64ae0a107923e3",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "36ed1deee719581240a28b8ff198cfd125a6bf07351c3979a80dbf0e1a709078",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "CÁC CHÍNH SÁCH AN SINH XÃ HỘI LAO ĐỘNG VIỆC LÀM VÀ ĐƯƠNG NHIÊN LÀ KHÔNG THỂ THIẾU ĐÓ LÀ KHOẢNG MƯỜI BỐN NGÀN TỶ ĐỒNG LÀ DÀNH CHO HỆ THỐNG Y TẾ"
+      }
+    },
+    {
+      "id": "gs2/11-90",
+      "stratum": "general",
+      "sha256": "39b6807efdf5321efe49da541287b50a55eb0b9cb36ff8da34574811504887f2",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "f449576f827e580909bcfcbd07da8a06d767eab3396fceafadcdcc1cc10f14ac",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "HAI SỰ VẮNG MẶT BAO GỒM MOHAMED ELNENY VÀ SMITH ROWE KHÔNG QUÁ ĐÁNG NGẠI VÌ CẢ HAI ĐỀU KHÔNG PHẢI LÀ NHỮNG NHÂN TỐ CHỦ CHỐT TRONG TAY CỦA MIKEL ARTETA"
+      }
+    },
+    {
+      "id": "gs2/13-16",
+      "stratum": "general",
+      "sha256": "970d926539dda21d6e9eb3845d7a611682bd4f705bb8adcdc785e05e1b12ae0e",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "8fe4315ffe3fc911b3e285377e0a5121b32f426c1f16f463e7d2aabc31f73633",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NGÀNH NÔNG NGHIỆP CŨNG PHẢI ĐẶT MỤC TIÊU CAO HƠN CHO NĂM HAI NGÀN KHÔNG TRĂM HAI MƯƠI HAI NÀY CỤ THỂ LÀ TĂNG TRƯỞNG TỪ BA PHẦN TRĂM TRỞ LÊN XUẤT KHẨU CAO HƠN NĂM NAY BỞI TRỤ ĐỠ MÀ THỤT LÙI THÌ ĐẤT NƯỚC BỊ THỤT LÙI"
+      }
+    },
+    {
+      "id": "gs2/3-9",
+      "stratum": "general",
+      "sha256": "476906a30c8b9104639eb398053b4a40272ee3d52599d4c6fd0d340a5f2fadd3",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "c34574f446ef3b2dee438f916b32d90d48a16ef8bfbd9b4771636b9ba66891bd",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "MỘT CÁI THỊ TRƯỜNG THÌ NẾU MÀ Ừ TẤT CẢ CÁC NGUỒN LỰC ĐỀU DỒN TẬP TRUNG VÀO MỘT CÁI MẢNG BẤT ĐỘNG SẢN THÌ NÓ SẼ NÂNG CÁI MỨC RỦI RO LÊN KHÁ CAO KHI MÀ NHỮNG HOẠT ĐỘNG SẢN XUẤT KINH DOANH HOẶC LÀ"
+      }
+    },
+    {
+      "id": "gs2/4-57",
+      "stratum": "general",
+      "sha256": "7a4dd1c48eb34e70edbed23ebdc93e457963f2a76ea2cc1050902676f3dd6742",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "45a46bf49bb504847b279c37a6e77db59adca80586e02e1e6d282ddc8a7d814b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "MỜI QUÝ VỊ THEO DÕI CHUYÊN MỤC GIÁO DỤC VÀ HƯỚNG NGHIỆP CHUYÊN MỤC ĐƯỢC PHÁT SÓNG VÀO LÚC MƯỜI BẢY GIỜ NĂM MƯƠI PHÚT THỨ NĂM TUẦN THỨ HAI VÀ TUẦN THỨ TƯ CỦA THÁNG"
+      }
+    },
+    {
+      "id": "gs2/19-128",
+      "stratum": "general",
+      "sha256": "61f98f7e946e27c851ada6f8474e65059ccde98d9f9711ec659a34be56318efe",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "cb79be9707280c8ce80c02cf91518c50f1cae0d342d1bc6a5132fd728a010fd9",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "ĐƯỢC TRỒNG Ở NƠI KHÁC HAI MƯƠI TÁM PHẨY MƯỜI HAI ĐẾN HAI MƯƠI CHÍN PHẨY CHÍN BẢY PHẦN TRĂM VÀ CÓ HÀM LƯỢNG TRO THẤP HƠN BỐN PHẨY BẨY ĐẾN NĂM PHẨY CHÍN PHẦN TRĂM"
+      }
+    },
+    {
+      "id": "gs2/13-121",
+      "stratum": "general",
+      "sha256": "0c0703a0156c91dba0935b3770c608c0e7a05ac60e6d88a328f53c52c0a4f2c9",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "df51ac3d18d0c0c0448973635c84acaca8729a1d42033464d4bc3aaf352fd5a8",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THÌ Ờ CÁC BẠN HOÀN TOÀN CÓ THỂ LIÊN HỆ ANH DŨNG ĐỂ NHẬN ĐƯỢC THÊM TƯ VẤN BỞI VÌ ANH DŨNG ĐANG LÀ MỘT NGƯỜI Ờ ĐANG XÂY NHỮNG CÁI VIÊN GẠCH ĐẦU TIÊN"
+      }
+    },
+    {
+      "id": "original/3-77",
+      "stratum": "general",
+      "sha256": "6923fa5c24a50d93adcea73961b1ee2b23fdfb2e3b9c19d257302a080b07a872",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "310b1b170f6811a3869a266525f06dd53c0629556f1437905ea1feb3b20dc66b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NẾU LÀ MỘT NGƯỜI MÊ ĐỌC SÁCH NHƯNG BẬN RỘN BẠN CÓ THỂ TẢI ỨNG DỤNG SÁCH TINH GỌN DO NNT STUDIO SẢN XUẤT ỨNG DỤNG CUNG CẤP PHIÊN BẢN TINH GỌN CỦA HÀNG NGHÌN QUYỂN SÁCH VỚI MỖI QUYỂN SÁCH"
+      }
+    },
+    {
+      "id": "original/11-79",
+      "stratum": "general",
+      "sha256": "4278cce4f9ae88d6f55835a5c6680b4fe2b329e137fdea8e209620c53095ae51",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "8143993f3eba3c7a13461554999c43e8a21d990c8879c23fca2ffd04e11a4552",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "CÙNG NGÀY ỦY BAN NHÂN DÂN XÃ PHÚC TRUNG HỌP VỚI BAN CHỈ HUY THÔN BAN CÔNG TÁC MẶT TRẬN THÔN PHÚC TRUNG BẮC VÀ CÁC CHỨC SẮC TÔN GIÁO CHÙA PHÚC TRUNG"
+      }
+    },
+    {
+      "id": "original/9-93",
+      "stratum": "general",
+      "sha256": "1c3c1b794611dbfcdfd1bffb9cc8136cb9ddae1d2a958f957c2e63ee021ba5e7",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "1f4011ded446631b294f7f40b61f83a9eb82bb83501141922f322fcc71b6666a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THÊM MỘT THÔNG TIN HY VỌNG CHO DU LỊCH VIỆT TỔNG CỤC DU LỊCH CHO BIẾT ĐÃ LÀM VIỆC VỚI KÊNH TRUYỀN HÌNH CNN INTERNATIONAL CỦA MỸ VỀ VIỆC QUẢNG BÁ DU LỊCH VIỆT NAM TRONG THỜI GIAN TỚI"
+      }
+    },
+    {
+      "id": "gs2/16-16",
+      "stratum": "general",
+      "sha256": "2edaac2c419aae06a9ff21265bdd4b03a1996b548494e5d9b22fa10d448ea4fe",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "d1fae4a9d1acdd0e3dddc266945c2cc3e5c7e69e0fdd20343cddcb95959c3cec",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "KHÔNG CHỈ CÓ VẬY TRONG ĐỘI HÌNH CỦA MAN CITY FODEN LUÔN LÀ NGƯỜI CHỦ ĐỘNG LÙI XUỐNG KHI BỊ ĐỐI PHƯƠNG PHẢN CÔNG"
+      }
+    },
+    {
+      "id": "gs2/29-48",
+      "stratum": "general",
+      "sha256": "fe79ee94ef2011b3f47e41c948f13898e34b273efa1dad4616319eb7d70863f1",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "c6998f502eead913e6f1a0173174fa57c68cf1834a2c5c65bdb8c0375f47828b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "VÀ THẾ LÀ CÂU LẠC BỘ PARIS SAINT GERMAIN ĐƯỢC HƯỞNG QUẢ ĐÁ PHẠT Ở CỰ LY KHOẢNG HAI MƯƠI MÉT VỚI GÓC SÚT RẤT RỘNG"
+      }
+    },
+    {
+      "id": "gs2/24-73",
+      "stratum": "general",
+      "sha256": "3807c06df8ed0ef12ba88a7bf78173d8116f71713f19d43ebd2be17d7d7e89a6",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "fd7506338ecff7f8bb24f30257fb9d9579e8e17e0e112fa8ca3e65d61771a64a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "MỘT CẶP ĐẤU ĐÃ TỪNG CHỨNG KIẾN RẤT NHIỀU CUNG BẬC CẢM XÚC TỪ VUI BUỒN CHO TỚI CĂNG THẲNG RỒI SAU ĐÓ LÀ VỠ ÒA TRONG SUNG SƯỚNG"
+      }
+    },
+    {
+      "id": "gs2/25-132",
+      "stratum": "general",
+      "sha256": "b3aa23b18d38e904afdea148767cedbdbf9e687e140b8508e3b2b36fa35d0b45",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "0939ca1eb77798f240cd65a000a9dd33552cbbb16b1fb2dfcefb02c86b0c99b7",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "RONALDO QUYẾT ĐỊNH HỎI MUA LẠI LUÔN CÂU LẠC BỘ GOLF NÀY CHỈ ĐỂ SAU ĐÓ PHÁ HỦY NÓ"
+      }
+    },
+    {
+      "id": "gs2/12-112",
+      "stratum": "general",
+      "sha256": "9b08d3294b251879f46c5a4e42e7fe36146e87f27bd10ade6124cb95602f53da",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "372c20eb72ebedd892173c760c423b520f8d76e6b57b1f6991881d21578f49f4",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "CÁC ANH HUY ĐỘNG VỐN XONG RỒI BẮT ĐẦU BẢN THÂN NHỮNG CÁI NHÀ ĐẦU TƯ LÀ NHỮNG CÁI NGƯỜI CO TEAM"
+      }
+    },
+    {
+      "id": "gs2/25-133",
+      "stratum": "general",
+      "sha256": "68ea16742380d5ae859e8c31790b13329277218286c3ec827e257e16a355e337",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "add1280fc86d003f86e7faa8827f63836558759c6dada615f174fe453d9f9bea",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "ĐỂ PHỐI HỢP VỚI CÁC BỘ NGÀNH TRUNG ƯƠNG VÀ GIẢI QUYẾT TỪNG VƯỚNG MẮC TỔ CÁC DỰ ÁN LỚN THÌ HIỆN NAY CHÚNG TÔI ĐÃ LỌC RA LÀ TRÊN NĂM MƯƠI HAI DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ LÀ TRÊN MỘT TRĂM TỶ TRỞ LÊN TRONG NĂM HAI KHÔNG HAI HAI THÌ CHÚNG TÔI CŨNG A SẼ BÓC TÁCH VÀ CHIA NHỎ TỪNG CÁI NĂM MƯƠI HAI DỰ ÁN ĐÓ"
+      }
+    },
+    {
+      "id": "gs2/2-44",
+      "stratum": "general",
+      "sha256": "2e05fd6edd2b657f7cf76d1815c1a9880d1079f9b1dac1028b0ff333cb36a9c3",
+      "cohort": "A",
+      "condition": "",
+      "subset": "panel50",
+      "ground_truth_sha256": "fa89df80cc62940818ebbdb1ab69a6355ae608f245cddc24d2c1fce64619db84",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "HAI KHÔNG TÁM KHÔNG THÌ KHI DÙNG CÁI BỘ CASE PC ĐÓ THÌ DÙNG NHỮNG CÁI TÁC VỤ MEDIA NHƯ EDITS VIDEO PHOTOSHOP CÁC THỨ NÓ RẤT LÀ MƯỢT NÓ MƯỢT KINH KHỦNG LUÔN"
+      }
+    },
+    {
+      "id": "gs2/20-136",
+      "stratum": "general",
+      "sha256": "c588b16192fcc9e11938640dc66d86a8fdbcf1a77a22477cb3de067a8264e1ef",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "3d85f4247305a3e38e0e957fab7a0b3c0724bd2eadee12658f9eab404f81f355",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "XIN ĐƯỢC KẾT THÚC CHƯƠNG TRÌNH HÔM NAY BẰNG NHỮNG HÌNH ẢNH MANG TÌNH YÊU CỦA CÁC NGHỆ SĨ NƯỚC NGOÀI VỚI NHỮNG MÓN ĂN VIỆT CẢM ƠN QUÝ VỊ ĐÃ QUAN TÂM THEO DÕI VÀ NGAY SAU GÓC NHÌN VĂN HÓA SẼ LÀ NHỮNG TIN TỨC CỦA CHUYỂN ĐỘNG HAI MƯƠI TƯ GIỜ"
+      }
+    },
+    {
+      "id": "gs2/2-143",
+      "stratum": "general",
+      "sha256": "0eb7d0343e77ab743b4d62326f120c836c95ec503b81abd9504181499afa028b",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "e7da874840e7848058fa0b81be334706ce7e8f9d6dad26d8046b34e7b0d4a084",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THEO ĐÓ CÁC KHỐI BÊ TÔNG HÌNH KIM TỰ THÁP MỖI TRỤ CÁCH NHAU KHOẢNG HAI ĐẾN BA MÉT ĐÃ ĐƯỢC ĐẶT DƯỚI MẶT ĐẤT CÁC KHỐI NÀY CÓ NHIỆM VỤ NGĂN CẢN ĐÀ TIẾN CÔNG CỦA XE TĂNG VÀ XE BỌC THÉP UKRAINE NẾU XUNG ĐỘT VƯỢT NGOÀI TẦM KIỂM SOÁT VÀ LAN SANG LÃNH THỔ NGA"
+      }
+    },
+    {
+      "id": "gs2/10-64",
+      "stratum": "general",
+      "sha256": "41e392f4ad41a1936947cec75da4e3462754ddee5ac03a23a07431b06be4278f",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "527ad6272dfe21ec317e71ee74ce6bc341d370f45332ba6da648279345114fc3",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TỔ CHỨC CÁC BUỔI TUYÊN TRUYỀN VÀ CÁC CUỘC THI ĐIỀU KHIỂN XE ĐẠP ĐIỆN ĐỂ CÁC EM HỌC SINH NẮM ĐƯỢC VỀ LUẬT GIAO THÔNG ĐỂ TỪ ĐÓ CÁC EM NÂNG CAO Ý THỨC Ư CỦA MÌNH TRONG VIỆC Ờ TRONG KHI THAM GIA GIAO THÔNG"
+      }
+    },
+    {
+      "id": "vimd/86_0325.wav",
+      "stratum": "general",
+      "sha256": "8ad7c98a6fb7880619355290d3391172063cafeefafd706a4a35efc9b7f669e0",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "159707dfdff9396a65ad678960f6ba21c5d4a4c33cde5cd1da414588c79bbee0",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "kết hợp với bột đô hoặc các thuốc cấp đồng để chúng ta quét lên gốc cây cách mặt đất khoảng từ tám mươi đến một mét đổ xuống thì là chúng ta là sẽ gây, phòng trừ được hạn chế đến việc con xén tóc nâu nó sẽ đến đẻ trứng và tấn công"
+      }
+    },
+    {
+      "id": "gs2/2-74",
+      "stratum": "general",
+      "sha256": "a54490e6ddb7d00485143f6a461ecc57a43784376fd8670e2be3941d095bee8b",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "5eb37b2ff77c3dcf67f1b79e3536cb7416cf5b767d23c35e4d6b5cc414bee926",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TRƯỚC HẾT PHẢI NÓI RẰNG BITCOIN KHÔNG BỊ KIỂM SOÁT BỞI BẤT CỨ TỔ CHỨC NÀO"
+      }
+    },
+    {
+      "id": "gs2/20-139",
+      "stratum": "general",
+      "sha256": "6ae761189b978f4fbfdc087135d59daa2daff64f099dbede5090b97814a5143d",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "54f1ebd8a08975df84c81995dc230ecb6520d3603c914d11809ad7c29f46e074",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "PHẢI NĂNG LỰC TIẾP NHẬN XỬ LÝ PHỐI HỢP XỬ LÝ CÁC CÁI VẤN ĐỀ"
+      }
+    },
+    {
+      "id": "gs2/3-89",
+      "stratum": "general",
+      "sha256": "68499e1c3500b286a939355a4ce6076b663f877d8a7a6451276315a667c4fa4f",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "d8ba2772f3f735f87c34c18a4388101aa218d8ccf2d8017cd18805c44367a27b",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THÌ À DO ĐIỀU KIỆN PHÒNG CHỐNG DỊCH CHO NÊN A CÁI ĐIỀU KIỆN ĐẠI HỘI THỂ THAO CHÚNG TA CŨNG PHẢI LỰA CHỌN À TÍNH ĐẾN CÁI QUY MÔ"
+      }
+    },
+    {
+      "id": "gs2/6-105",
+      "stratum": "general",
+      "sha256": "a740482f63a264cb5fec7db455d300c9a4713eda28e038356d7c8cb0e424972a",
+      "cohort": "A",
+      "condition": "",
+      "subset": "panel50",
+      "ground_truth_sha256": "7b07967aafb11b2c81d269e71a547d7c9d096e7ded0ee9ddeb751acac718595c",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NHƯ BÚN BÒ HUẾ NỔI TIẾNG ĐƯỢC NHIỀU NGƯỜI BIẾT ĐẾN HAY NHỮNG MÓN ĂN DÂN DÃ NHƯ BÁNH BÈO BÁNH NẬM BÁNH BỘT LỌC HAY CAY XÉ MIỆNG ĂN PHẢI HÍT HÀ VỚI CƠM HẾN RẤT THÂN THUỘC GẦN GŨI VỚI NGƯỜI DÂN XỨ HUẾ"
+      }
+    },
+    {
+      "id": "gs2/17-102",
+      "stratum": "general",
+      "sha256": "350e8dbbe4b6d6175ba62111f757c0005592180b1aaff0f5512036a44dac4563",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "12864dd84d200a76ce3e79bf0b099386303a3c71f8ae86aae8d3a328c6220998",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "THÌ Á LÀ CÁI BITCOIN Á LÀ CÁI CÁI TÀI SẢN CÁI PHÁT MINH Á MỚI NHẤT TRÊN THẾ GIỚI Á Ờ CỠ GẦN HẾT MƯỜI MƯỜI MỘT NĂM NAY ĐÓ"
+      }
+    },
+    {
+      "id": "gs2/5-117",
+      "stratum": "general",
+      "sha256": "56385cda2d019b6852d435c704f6e58b2c327b91f15d4d06eb46e1697d5e3c32",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "a8fa194e5e2b4cbebfabec709e8b4fa1df41847f12fd26a3d8f53c5e9281c6be",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "LOẠI CÁ ĐẦU TIÊN LÀ CÁ HỒI TIẾP THEO LÀ CÁ DIẾC VÀ CUỐI CÙNG LÀ MUỐN BỔ THẬN THÌ NÊN ĂN NHIỀU THỊT CÁ CHÉP"
+      }
+    },
+    {
+      "id": "original/21-53",
+      "stratum": "general",
+      "sha256": "1c5325b2eb9290a515494908fc4af4cae72dbae95800ec33e1dcdfad25e8669a",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "eccee0f637c82ad92b55612abdb30f4d77f06ca23cf60339168b68481a3d7ec1",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Ở ĐÂY THÌ EM MUỐN HỎI CÁI CHỖ LÀ NHƯ VẬY LÀ NHƯ BÂY GIỜ MUỐN ĐẦU TƯ VÀO XANH VÀO CÁC À VẬT LIỆU HOẶC LÀ VỀ NĂNG LƯỢNG CHẲNG HẠN"
+      }
+    },
+    {
+      "id": "gs2/9-135",
+      "stratum": "general",
+      "sha256": "666ffd1520649a86ec923e928fd7b617cb0acb152be2c5659e711c3da015e050",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "054abc777a038d1f16f6816d0b2a072ed2754b8387465321e5ee1d0c2bb011e4",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "HÃNG HÀNG KHÔNG VŨ TRỤ CHÂU ÂU AIRBUS VỪA CÔNG BỐ MỘT LOẠI NĂNG LƯỢNG SẠCH MÀ HỌ THU THẬP ĐƯỢC TỪ NĂNG LƯỢNG MẶT TRỜI BIẾN NÓ THÀNH VI SÓNG VÀ CUỐI CÙNG LÀ BIẾN NÓ THÀNH ĐIỆN NĂNG"
+      }
+    },
+    {
+      "id": "gs2/0-142",
+      "stratum": "general",
+      "sha256": "3ec3cb9cf0fb0c304c0c7f0f07eda68190de8aeffec7bea75528cf886c5f7f8d",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "9b1a26f55a3ceeae537fe27356a11d8d0493d4aea2c38285148c950283027889",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Ở CHỖ LÀ Ờ ĐẦU NĂM VỀ NHÀ TRƯỜNG CŨNG RÀ SOÁT CÁI PHƯƠNG TIỆN CỦA HỌC SINH ĐỂ ĐẢM BẢO LÀ HỌC SINH CỦA TỪNG KHỐI LỚP SỬ DỤNG PHƯƠNG TIỆN PHÙ HỢP VỚI ĐỘ TUỔI CỦA MÌNH"
+      }
+    },
+    {
+      "id": "gs2/29-28",
+      "stratum": "general",
+      "sha256": "2d433e69d917e0c5d72fd9e15fa91f8e2a8497a1af2b38b2ad9a80daff9bfcfd",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "f32ffe04e08d03c2e3e5cfc483850aa263a5d8389c0c0f186fb608dce218c589",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "BAO QUANH THÀNH HỒ THE LAKE PALACE LÀ NHIỀU CUNG ĐIỆN ĐÃ ĐƯỢC CHUYỂN THÀNH KHÁCH SẠN SANG TRỌNG"
+      }
+    },
+    {
+      "id": "gs2/27-110",
+      "stratum": "general",
+      "sha256": "7329b8ed3723f5ab53ce1545c1a326fe503c1cfedfd10ab7adb1d303794f4593",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "82c9d6a1fdb54581839ba18a975269c61ed109656e097442bc7f4091cad99be3",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "CÁC BỘ PHẬN CHÍNH CỦA ĐÈN HỌC THƯỜNG BAO GỒM BÓNG ĐÈN CHỤP CHAO ĐÈN CÔNG TẮC ĐÈN THÂN ĐÈN ĐẾ ĐÈN VÀ DÂY NGUỒN"
+      }
+    },
+    {
+      "id": "gs2/11-50",
+      "stratum": "general",
+      "sha256": "3595c40f80ee81a179a1e9eacd7a1e9937a13b476705a28f77339347230f5475",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "4a52410d5b0ecc1f0968465a15d3be3354b1ad059d13520026e98db9d1cdfa21",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "TẠI VÌ Á LÀ MÌNH CÓ THỂ Á NHƯ MỘT TẤN VÀNG ĐÓ TỤI EM Á ĐEM THEO KHÔNG ĐƯỢC NHƯ TỤI EM ĐEM QUA BÊN MỸ ĐI RỒI XONG TỤI EM MUỐN ĐEM THEO MỘT TẤN VÀNG CỦA EM ĐÓ TỤI EM ĐEM KHÔNG KHÔNG ĐƯỢC MÀ EM MUỐN ĐEM THEO Á"
+      }
+    },
+    {
+      "id": "gs2/3-18",
+      "stratum": "general",
+      "sha256": "c8b4f4620e5093f5b6fe262d5fe34249ff05d64470e7f978f3046af12d91cfb9",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "9fe1c1eadc8708395c49f3a1dc1567557f8899c412410456be62aae5c1aafa28",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "NGAY CẢ KHI TƯ DUY CHÚNG TA RẤT LÀ MUỐN LÀM NHƯNG MÀ Ở NGOÀI ĐÓ THÌ CŨNG RẤT LÀ HẰNG HÀ SA SỐ RẤT LÀ NHIỀU GIẢI PHÁP CŨNG CẦN MỘT CÁI TIẾNG NÓI HAY LÀ MỘT BÊN ĐỂ CÓ THỂ HƯỚNG DẪN MÌNH LÀ BÊN NÀO CÁI TÁC ĐỘNG MÔI TRƯỜNG ĐÓ NHƯ THẾ NÀO"
+      }
+    },
+    {
+      "id": "vimd/38_0286.wav",
+      "stratum": "general",
+      "sha256": "b6aea213023efe3063543902cc053eadea451190f7bd2990e62749b63e358442",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "17c0736a0d729ee33e8f0a6ccbc321fb74fe7ddb99e6f209a0c0cf7fc9d54a87",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Còn hơn bốn mươi bể bơi thuộc những cái hộ cá thể thì họ chỉ đăng ký ở những nơi mà họ sinh sống, trên địa bàn huyện nào thì huyện nấy quản lý, trên địa bàn xã nào thì xã nấy quản lý."
+      }
+    },
+    {
+      "id": "gs2/13-31",
+      "stratum": "general",
+      "sha256": "96a7469edb0f7aa5079115027bb74be516b55256b7e1f9a7049510ca8dae4617",
+      "cohort": "A",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "9283855713dc2fc057e61e84de2ae367da6c0a4559b15e89f5fc2b7030da0a1f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "RỒI DƯA LEO NÈ RỒI XÚC XÍCH NÈ Á PHẢI CHO SỐT VÔ NỮA"
+      }
+    },
+    {
+      "id": "original/27-30",
+      "stratum": "general",
+      "sha256": "21421d7a43116fd1387e67344370a5c8a38f580c5c1f42ae6e338e318cbb6fa0",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "e9b8a63efa7b67eb3c1930e443fd7b0d8eba5a02f55fb3070ad6faf29724ddb8",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "CÁC ĐỚI KHÍ HẬU À NGOÀI RA THÌ CÁI SỰ PHÂN HÓA KHÍ HẬU TRÊN BỀ MẶT TRÁI ĐẤT Ờ NÓ CŨNG PHỤ THUỘC VÀO NHIỀU NHÂN TỐ NHƯ LÀ VĨ ĐỘ NÈ"
+      }
+    },
+    {
+      "id": "vimd/63_0272.wav",
+      "stratum": "general",
+      "sha256": "48ca7531c4eb098207b07ac0c2cfa33551df80bd5a44064479af1cdc7fceb3b9",
+      "cohort": "B",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "bf11f2c925753f775559a0657cffae5249f233c34f10bfc878042cf96bbe47e7",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Thì vụ việc xảy ra thì phải nói rằng là cũng không phải là lớn mà cũng không phải là nhỏ."
+      }
+    },
+    {
+      "id": "original/2-47",
+      "stratum": "general",
+      "sha256": "76854dea043af3464663c3fcc91da91b556807212e2a17280195398021fc8127",
+      "cohort": "original",
+      "condition": "",
+      "subset": "extended",
+      "ground_truth_sha256": "f51a026082d25eff74d025a6f223fd9e190fb8d54f73a58b61c2645de0e3ebe5",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "HÌNH THÁI THỜI TIẾT NÀY CŨNG TƯƠNG TỰ TẠI NAM BỘ NHƯNG NHIỆT ĐỘ TOÀN VÙNG TÂY NAM BỘ THÌ CÓ PHẦN NHỈNH HƠN TỪ HAI MƯƠI CHÍN TỚI BA MƯƠI HAI ĐỘ C"
+      }
+    },
+    {
+      "id": "syn-11/clean",
+      "stratum": "domain_clean",
+      "sha256": "4290ad15a0c983ba2a7768e89ec6921b16ef4d5f1a24f82bef5ac799e96559a8",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "8c5229f561f3117fe1b2c225506ae7057d3540c0543e31b2b97851c6dfe82901",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Tràng Thi, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-33/clean",
+      "stratum": "domain_clean",
+      "sha256": "2247024b02953f6821cd493de43621fdc14a1ba4fd183be4872196030d77c86b",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "87e906e2634a2baee274aa9ef49434635a5ce0ef095eeb66820aa340d5358c69",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá chín mươi tám nghìn đồng trước nhé."
+      }
+    },
+    {
+      "id": "syn-15/clean",
+      "stratum": "domain_clean",
+      "sha256": "f096fe5016b3a357c895d9617836c78d3ed2ed3fb631c6a9600c81288a85b930",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "deda68aef980c45865cc7be9f65fe383ef0a68d45cd4e408f52487e1f8171486",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Điện Biên Phủ, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-46/clean",
+      "stratum": "domain_clean",
+      "sha256": "a1741f82c26c9317b7dacfaa22278170ac8a49746c4a7a5daa22894ed1538e6c",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "8620b6ae406ca00050d3f11ce28e1a9439c726626d61266c2962656e1d845953",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Đến Nhà hát Lớn Hà Nội, à không, đổi sang Đền Ngọc Sơn giúp tôi."
+      }
+    },
+    {
+      "id": "syn-26/clean",
+      "stratum": "domain_clean",
+      "sha256": "89a0265cd9b15c98a39a35ec663bf362c22b3ecdc913b90c8244697f6f206732",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "04a02395d95486c58511c3ce96d27651e13550fd3baa7f818001fcd626f22174",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Văn Miếu làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-42/clean",
+      "stratum": "domain_clean",
+      "sha256": "f6576a2ea51234bb24dd1bcd322f9298445012969c505084b02c606c52f2d8f6",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "e0177c118cde1ffc43bc834adf6f5aa90cd3cd0a8b48fef75bb798fc2e9bf53e",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình muốn đặt một chuyến xe bảy chỗ, kiểm tra giúp mình."
+      }
+    },
+    {
+      "id": "syn-01/clean",
+      "stratum": "domain_clean",
+      "sha256": "03fd8a0814d2fe38442de399cf11bd2714e1105f553f87a7ba00e1a2490ca38e",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "smoke",
+      "ground_truth_sha256": "45ef63b3e145a1e3aaa882453bc67e89839afbdd1a75973f986e8ca3ca667109",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Tràng Tiền, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-34/clean",
+      "stratum": "domain_clean",
+      "sha256": "db92ca536d9503e84b195343d1268b434904e07d9d5209a11a8edfac268b1e63",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "11312dd7df9b5ff0de614031543175b3ae8894a252ef43e6c49f397c638e7de1",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá một trăm ba mươi hai nghìn đồng trước nhé."
+      }
+    },
+    {
+      "id": "syn-38/clean",
+      "stratum": "domain_clean",
+      "sha256": "3dbd6addc2d6021143be11492724d8352be6067ec7ea495bf510ec5bba7fac88",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "5750f2df95945b7ce1a9a97bb5326b8c0077f8da636de4d1afa66c6769e0cd36",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mã thử của chuyến là chín không một tám, xin đọc lại."
+      }
+    },
+    {
+      "id": "syn-36/clean",
+      "stratum": "domain_clean",
+      "sha256": "7a9223f59bde3be591d0836716922124db20eff23b27244a495e8a9a86a9a11e",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "f63c3c238573c95748f155406346f713889e7da4f6cc9d4481c35ce4636e4d6a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mã thử của chuyến là không không sáu tư, xin đọc lại."
+      }
+    },
+    {
+      "id": "syn-30/clean",
+      "stratum": "domain_clean",
+      "sha256": "ed39e6c1b9339edae0d5a67c665ccef1da10d84b9490145b109580987a53752d",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "33f2f186acb0287db6605548e7566acb9409b476813152828039e93fa18c7104",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Cầu Thê Húc làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-39/clean",
+      "stratum": "domain_clean",
+      "sha256": "a169a863060cc3f920fc89ee89711ffe26ae8aacbd5e532ce4e01412c813eb09",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "d49fd3c9d79b6754e7613529961bd71cd12765109b830b7d785b53de2c24778f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình muốn đặt một chuyến xe số, kiểm tra giúp mình."
+      }
+    },
+    {
+      "id": "syn-04/clean",
+      "stratum": "domain_clean",
+      "sha256": "3c868006a4b93830281854c4b1301949c00c08670b1989262a37fbc013c99b55",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "0e32a55d45d1557b9abf176e6a0b69724195a6e4c3dff25a654ea29c9206b9da",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Hàng Bài, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-29/clean",
+      "stratum": "domain_clean",
+      "sha256": "9f418ef0c8b7ab1c8b9889a39030cbe82b8c9c0dd624a6dd039fd1b275ff857b",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "c4ee77cd26f14f3ec8435d024f5bf69c0d56c00ab6b5dcd6bffe7f5e9d5bea26",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Cầu Thê Húc làm điểm đón, pickup point nhé."
+      }
+    },
+    {
+      "id": "syn-28/clean",
+      "stratum": "domain_clean",
+      "sha256": "8c272f8c0b5e0c611febb7df4f89f0c247f11253b08bbc8915e16c02180ded27",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "5fe077f55757e1b9b6710ecb9f8e7eafc1be4eddf9cd8cbdfc755c936e1ac9df",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Đền Ngọc Sơn làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-20/clean",
+      "stratum": "domain_clean",
+      "sha256": "91a19830818a8b0854d291751306fc493d5592e39e7ea5890fa6db0ebe535abc",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "12d9a86802fed9226c8611d899cadf49260be1f56ee5ee1eb0969d5f7cd86325",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Liễu Giai, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-18/clean",
+      "stratum": "domain_clean",
+      "sha256": "75de835b21d8bfabf970ae9410444c6453f1c250021f5c1d918432bad98be7af",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "7148dee75952dadf386d26936ab354d819ca680c0d8f889e2f538681699f2426",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đến số chín nghìn không trăm hai mươi tám phố Kim Mã, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-17/clean",
+      "stratum": "domain_clean",
+      "sha256": "5c20881ad9b41e35a81220eecad30c9b065f2efda071fd59792719332b5ae76f",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "d0d8be9785007ac1f9ca5ddf44e3dc3e4e68a14fe7736bfe4bd2f1e80107cd38",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Kim Mã, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-37/clean",
+      "stratum": "domain_clean",
+      "sha256": "c40206641fc08bcf7667dc759c1361541ed8e7986f32173c426e148b6f334a2d",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "6c33626d236588086089a2d74e8d4a1fb364994ddc6e61408e1700515dee8077",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mã thử của chuyến là hai tám không ba, xin đọc lại."
+      }
+    },
+    {
+      "id": "syn-12/clean",
+      "stratum": "domain_clean",
+      "sha256": "e3e48c5360eec8d52f23596885dd3bdef8621e0e2f0ef9b94d17bfa59fdd8f7c",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "5c434146451dced783163848e65ab7ad90a13e63398ea06781ca29ec6cd14cf8",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Tràng Thi, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-03/clean",
+      "stratum": "domain_clean",
+      "sha256": "bd0382d5574978ad78e8336b91b71342b267752471b720ad4d65157015887d85",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "c31693092bbc6f193c179f0d8148407db15b964c25e1a2b602583520b5576863",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đến số chín nghìn không trăm mười bảy phố Hàng Bài, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-24/clean",
+      "stratum": "domain_clean",
+      "sha256": "dd8d67e0f6857ce72e1f9813971fb98e0deb7c131c68a035dedfe31362955016",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "e572d563ef7717838b7e10872146565cf5466c87e0c8db8a5deda8e261c2a3ce",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Nhà hát Lớn Hà Nội làm điểm đón, please confirm nhé."
+      }
+    },
+    {
+      "id": "syn-31/clean",
+      "stratum": "domain_clean",
+      "sha256": "5f8faedc520f55e30f81f1f96058ebe77da848d113255fdf89b5c9710434243c",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "3a850a4ef959c863b8433f5e4b6d056b10589ce17b2870ca9416201da3680988",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá bốn mươi bảy nghìn đồng trước nhé."
+      }
+    },
+    {
+      "id": "syn-25/clean",
+      "stratum": "domain_clean",
+      "sha256": "03778985641d178c6c116ecbdcf86400a7123bc4f450eecebf12bcc324308057",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "panel50",
+      "ground_truth_sha256": "2626526311a34064c42dc59d1725812644342bdb3f439193d4d647c9b02a99c8",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình chọn Văn Miếu làm điểm đón, pickup point nhé."
+      }
+    },
+    {
+      "id": "syn-14/clean",
+      "stratum": "domain_clean",
+      "sha256": "f28604dc19a33caac574b17a3d16a1519226e86fbdb8191fec24104ad1baa458",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "e89f7eb1ef3d9b2af9b816672133877c6dad4fb06012fa631e67d0b75be3fcaf",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đến số chín nghìn không trăm hai mươi tám phố Ngô Quyền, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-13/clean",
+      "stratum": "domain_clean",
+      "sha256": "1bae6f4630c9065d41c1abea1221f0b97821d35ae2835d2b874705acb94415fe",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "21e2ed29aa40281a7fceded638e49ad93c98b3c859bd28ad90f5f9fa6abbe40a",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho tôi đón ở số chín nghìn không trăm mười bảy phố Ngô Quyền, Hà Nội nhé."
+      }
+    },
+    {
+      "id": "syn-48/clean",
+      "stratum": "domain_clean",
+      "sha256": "d97a12c2143379d90a23240374f87a89f00501da4f1d94819415640ada84b703",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "d895d157f9b889dfdc167ed02f04d28edeeca0f256720c0bae0273a6ed269633",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Đến Đền Ngọc Sơn, à không, đổi sang Hồ Hoàn Kiếm giúp tôi."
+      }
+    },
+    {
+      "id": "syn-43/clean",
+      "stratum": "domain_clean",
+      "sha256": "2749ef36d983ace44fb2d51aa666ef746b476c82f2930e68eed43557cc3c4ff1",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "0ef203b3b2d2154ddfec52dce08037ceec973d763ee0559ba0b5bcea78c0668f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Mình muốn đặt một chuyến xe điện, kiểm tra giúp mình."
+      }
+    },
+    {
+      "id": "syn-16/clean",
+      "stratum": "domain_clean",
+      "sha256": "42444df3a9d7b1a1d02e878e40a8cd6d3502f1b96c4184410f5130e6808a59a4",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "8a0c759fabf0abc114a946840b17464ba2bc56d9ef3cbd871c5acc07b5ea529f",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Chuyến này mình đón ở số chín nghìn không trăm hai mươi tám phố Điện Biên Phủ, Hà Nội giúp tôi."
+      }
+    },
+    {
+      "id": "syn-32/clean",
+      "stratum": "domain_clean",
+      "sha256": "9e0458e01821ce0a78a224afec029e6b2048fe1ee30aea0e76e99f2507c7e9d6",
+      "cohort": "C",
+      "condition": "clean",
+      "subset": "extended",
+      "ground_truth_sha256": "4e60b77b92da7bf30b250d89edcb672b9ca28073585131fbd90836d59a1f06af",
+      "ground_truth": {
+        "type": "reference_transcript",
+        "transcript": "Cho mình xác nhận mức giá sáu mươi ba nghìn đồng trước nhé."
+      }
+    }
+  ],
+  "scored_per_config": 100,
+  "domain_clean": 30
+}

@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "regional_comparison": {"type": "array", "items": {"type": "object"}},
+    "schema_version": {
+      "const": "1.0"
+    },
+    "artifact_type": {
+      "const": "gsm08_release_comparison"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "diagnostics": {"type": "object"},
+        "release": {
+          "$ref": "urn:gsm08:release:common:1#/$defs/release"
+        },
+        "sample": {
+          "$ref": "urn:gsm08:release:common:1#/$defs/sample"
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:gsm08:release:common:1#/$defs/case"
+          }
+        },
+        "traces": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "urn:gsm08:release:common:1#/$defs/trace_ref"
+          }
+        }
+      },
+      "required": [
+        "release",
+        "sample",
+        "cases",
+        "traces"
+      ],
+      "additionalProperties": false
+    },
+    "candidate": {
+      "type": "object",
+      "properties": {
+        "diagnostics": {"type": "object"},
+        "release": {
+          "$ref": "urn:gsm08:release:common:1#/$defs/release"
+        },
+        "sample": {
+          "$ref": "urn:gsm08:release:common:1#/$defs/sample"
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:gsm08:release:common:1#/$defs/case"
+          }
+        },
+        "traces": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "urn:gsm08:release:common:1#/$defs/trace_ref"
+          }
+        }
+      },
+      "required": [
+        "release",
+        "sample",
+        "cases",
+        "traces"
+      ],
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "baseline": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "candidate": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "delta": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "urn:gsm08:release:common:1#/$defs/case_mode"
+            }
+          },
+          "paired_cases": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "baseline_samples": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "candidate_samples": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "baseline",
+          "candidate",
+          "delta",
+          "unit",
+          "description",
+          "evidence",
+          "paired_cases",
+          "baseline_samples",
+          "candidate_samples"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "verdict": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/verdict"
+    },
+    "comparable": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "description",
+    "baseline",
+    "candidate",
+    "metrics",
+    "verdict",
+    "comparable"
+  ],
+  "additionalProperties": false
+}

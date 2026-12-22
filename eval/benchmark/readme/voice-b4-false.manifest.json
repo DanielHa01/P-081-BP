@@ -1,0 +1,69 @@
+{
+  "benchmark": "voice-b4-false",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/voice-b4.manifest.json",
+      "sha256": "5bc5224dba0db686c4f15b0579fd80b06b66fe2d66c7151546d2c6c50552e161"
+    }
+  ],
+  "scope": "B4b: eligible Optimize V1 trials for this measurement",
+  "case_count": 6,
+  "cases": [
+    {
+      "split": "B4b",
+      "trial_id": "FI-002",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "b758ef4d3cb2fa7f3f75a69e822030981a491cc47520322dfb78395b8089d464"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-004",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "4eb4e12572e699671b174a2efb3ce9b59ab5bb5b961b16a8ac5c79f1234052b4"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-085",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "a5b13d0bfe055b451fc58f5f8a34de5337fc60122f16a9fd1b7e976d93cd6a68"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-092",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "ebf2155841d5fa543f8690dfe2254e8a0b65c285783741e62fc74d360d890bb0"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-093",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "635f9431f41831b8b4c8fb66068b47f82ab731a343af0708e55e27db55dbff9e"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-037",
+      "difficulty": "challenging",
+      "category": "real_far_end_echo",
+      "augmentation": "offline_aec_processed_0ms",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "27163ca1eae34ba2cd1bab746bb6bd14857561db9acdeaf531c31f1ac0504b7f"
+    }
+  ],
+  "eligible": 6,
+  "planned": 40
+}

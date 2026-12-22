@@ -1,0 +1,269 @@
+{
+  "benchmark": "ttfa-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/full/manifest-frozen.json",
+      "sha256": "980a6c008af51a9fa5db154a929f0a35a38a9bc4892e90ab1d31e4e1c0501dfa"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/report/full-40-with-stages.json",
+      "sha256": "32c974a5809fce09def0cc328873167206aad409fdcbc05ce4e86cd501d22801"
+    }
+  ],
+  "scope": "Frozen scoring slots. Eight unscored setup slots are outside this cohort.",
+  "case_count": 15,
+  "cases": [
+    {
+      "slot_id": "C01-S1",
+      "ordinal_in_call": 1,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "scored_ordinal": 1,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C01-S2",
+      "ordinal_in_call": 2,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "scored_ordinal": 2,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C01-S4",
+      "ordinal_in_call": 4,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "scored_ordinal": 3,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C01-S5",
+      "ordinal_in_call": 5,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "scored_ordinal": 4,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C01-S6",
+      "ordinal_in_call": 6,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "scored_ordinal": 5,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C02-S1",
+      "ordinal_in_call": 1,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "scored_ordinal": 6,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C02-S2",
+      "ordinal_in_call": 2,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "scored_ordinal": 7,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C02-S4",
+      "ordinal_in_call": 4,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "scored_ordinal": 8,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C02-S5",
+      "ordinal_in_call": 5,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "scored_ordinal": 9,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C02-S6",
+      "ordinal_in_call": 6,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "scored_ordinal": 10,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C03-S1",
+      "ordinal_in_call": 1,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "scored_ordinal": 11,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C03-S2",
+      "ordinal_in_call": 2,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "scored_ordinal": 12,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C03-S4",
+      "ordinal_in_call": 4,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "scored_ordinal": 13,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C03-S5",
+      "ordinal_in_call": 5,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "scored_ordinal": 14,
+      "outcome": "valid"
+    },
+    {
+      "slot_id": "C03-S6",
+      "ordinal_in_call": 6,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "scored_ordinal": 15,
+      "outcome": "valid"
+    }
+  ],
+  "planned": 40,
+  "attempted": 40,
+  "valid": 15,
+  "connection_failures": 25,
+  "ground_truth": "Fixture and planned stage; validated timing requires speech end and playback onset",
+  "excluded": [
+    {
+      "slot_id": "C04-S1",
+      "fixture": "r2-book-03",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C04-S2",
+      "fixture": "first",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C04-S4",
+      "fixture": "yes",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C04-S5",
+      "fixture": "motorbike",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C04-S6",
+      "fixture": "refusal",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C05-S1",
+      "fixture": "r2-book-03",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C05-S2",
+      "fixture": "first",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C05-S4",
+      "fixture": "yes",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C05-S5",
+      "fixture": "motorbike",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C05-S6",
+      "fixture": "refusal",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C06-S1",
+      "fixture": "r2-book-03",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C06-S2",
+      "fixture": "first",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C06-S4",
+      "fixture": "yes",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C06-S5",
+      "fixture": "motorbike",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C06-S6",
+      "fixture": "refusal",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C07-S1",
+      "fixture": "r2-book-03",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C07-S2",
+      "fixture": "first",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C07-S4",
+      "fixture": "yes",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C07-S5",
+      "fixture": "motorbike",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C07-S6",
+      "fixture": "refusal",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C08-S1",
+      "fixture": "r2-book-03",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C08-S2",
+      "fixture": "first",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C08-S4",
+      "fixture": "yes",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C08-S5",
+      "fixture": "motorbike",
+      "outcome": "connection_timeout"
+    },
+    {
+      "slot_id": "C08-S6",
+      "fixture": "refusal",
+      "outcome": "connection_timeout"
+    }
+  ]
+}

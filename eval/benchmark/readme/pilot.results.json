@@ -1,0 +1,81 @@
+{
+  "benchmark": "pilot",
+  "sources": [
+    {
+      "path": "docs/pilot/results.md",
+      "sha256": "00224335fa2e3ac8113e090da1ba760eeb75523e468c188a5cb0104a966e8fc7"
+    },
+    {
+      "path": "docs/pilot/tasks.md",
+      "sha256": "15d6f745b73249f32123bedeb413b858c4cf9a1aa99e46935b3de23c39bd1640"
+    }
+  ],
+  "configuration": "Pre-LiveKit field pilot",
+  "participants": 10,
+  "booking_success_including_assistance": 10,
+  "booking_success_unassisted": 4,
+  "csat_mean": 3.9,
+  "csat_scale_max": 5,
+  "cases": [
+    {
+      "id": "P01",
+      "date": "04/12/2026",
+      "nv2_verdict": "Đ",
+      "csat": 3
+    },
+    {
+      "id": "P02",
+      "date": "04/12/2026",
+      "nv2_verdict": "Đ",
+      "csat": 4
+    },
+    {
+      "id": "P03",
+      "date": "04/12/2026",
+      "nv2_verdict": "H",
+      "csat": 4
+    },
+    {
+      "id": "P04",
+      "date": "04/12/2026",
+      "nv2_verdict": "H",
+      "csat": 4
+    },
+    {
+      "id": "P05",
+      "date": "04/12/2026",
+      "nv2_verdict": "H",
+      "csat": 4
+    },
+    {
+      "id": "P06",
+      "date": "06/12/2026",
+      "nv2_verdict": "Đ",
+      "csat": 5
+    },
+    {
+      "id": "P07",
+      "date": "06/12/2026",
+      "nv2_verdict": "Đ",
+      "csat": 4
+    },
+    {
+      "id": "P08",
+      "date": "06/12/2026",
+      "nv2_verdict": "H",
+      "csat": 3
+    },
+    {
+      "id": "P09",
+      "date": "06/12/2026",
+      "nv2_verdict": "H",
+      "csat": 4
+    },
+    {
+      "id": "P10",
+      "date": "06/12/2026",
+      "nv2_verdict": "H",
+      "csat": 4
+    }
+  ]
+}

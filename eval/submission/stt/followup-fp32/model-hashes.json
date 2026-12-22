@@ -1,0 +1,26 @@
+﻿[
+    {
+        "name":  "decoder.onnx",
+        "sha256":  "87bd71bc46a58cc9770271b1b85821410a19a95a10d6f48dae68b8d73e9175d9",
+        "bytes":  13651997,
+        "lfs_verified":  true
+    },
+    {
+        "name":  "encoder.onnx",
+        "sha256":  "7060b12ba781e34d4a8a6b9e46d7d8b77b43bad8bde8897d7eda0b8290223cea",
+        "bytes":  261022873,
+        "lfs_verified":  true
+    },
+    {
+        "name":  "joiner.onnx",
+        "sha256":  "d919ebf78fbb9dc333dd409e815d1ee56eedb5df5f86d4130967e53271dfa294",
+        "bytes":  12607956,
+        "lfs_verified":  true
+    },
+    {
+        "name":  "tokens.txt",
+        "sha256":  "ddcb57e85bea2adaf7ffddaf3398ac3046eff16a44ca5b5f3d291f1558638e80",
+        "bytes":  77730,
+        "lfs_verified":  false
+    }
+]

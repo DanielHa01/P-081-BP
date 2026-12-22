@@ -1,0 +1,1167 @@
+{
+  "benchmark": "ttfa-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/report/final/ttfa-summary.json",
+      "sha256": "bd26895d08cee9945e70a6bd7c17b801300eec0c5cf7acc86f1eaec65a2ab42a"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/ttfa-v5-execution/report/full-40-with-stages.json",
+      "sha256": "32c974a5809fce09def0cc328873167206aad409fdcbc05ce4e86cd501d22801"
+    }
+  ],
+  "configuration": "Optimize V2 Chromium replica",
+  "summary": {
+    "rates_vs_scheduled": {
+      "valid": {
+        "count": 15,
+        "rate": 0.375
+      },
+      "timeout": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "no_response": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "connection_timeout": {
+        "count": 25,
+        "rate": 0.625
+      }
+    },
+    "external_tool": {
+      "true": {
+        "n": 5,
+        "mean_ms": 3894.146240234375,
+        "p50_ms": 3778.02734375,
+        "p95_ms": 4987.852783203125,
+        "min_ms": 2879.9384765625,
+        "max_ms": 4987.852783203125,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": ">2,5 s",
+            "count": 5,
+            "share": 1.0
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 0,
+            "share": 0.0
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      },
+      "false": {
+        "n": 10,
+        "mean_ms": 2769.3846923828123,
+        "p50_ms": 2626.314208984375,
+        "p95_ms": 3580.816162109375,
+        "min_ms": 2339.794677734375,
+        "max_ms": 3580.816162109375,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 2,
+            "share": 0.2
+          },
+          {
+            "label": ">2,5 s",
+            "count": 8,
+            "share": 0.8
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 2,
+            "share": 0.2
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      }
+    },
+    "scheduled": 40,
+    "attempts": 40,
+    "valid": 15,
+    "status_counts": {
+      "valid": 15,
+      "censored": 0,
+      "missed_gate": 0,
+      "no_response": 0,
+      "timeout": 0,
+      "connection_timeout": 25,
+      "error": 0,
+      "unexecuted": 0
+    },
+    "overall": {
+      "n": 15,
+      "mean_ms": 3144.305208333333,
+      "p50_ms": 2879.9384765625,
+      "p95_ms": 4987.852783203125,
+      "min_ms": 2339.794677734375,
+      "max_ms": 4987.852783203125,
+      "p95_underpowered": true,
+      "bands": [
+        {
+          "label": "≤1,0 s",
+          "count": 0,
+          "share": 0.0
+        },
+        {
+          "label": "1,0–1,5 s",
+          "count": 0,
+          "share": 0.0
+        },
+        {
+          "label": "1,5–2,5 s",
+          "count": 2,
+          "share": 0.13333333333333333
+        },
+        {
+          "label": ">2,5 s",
+          "count": 13,
+          "share": 0.8666666666666667
+        }
+      ],
+      "cumulative": [
+        {
+          "limit_ms": 1000,
+          "count": 0,
+          "share": 0.0
+        },
+        {
+          "limit_ms": 1500,
+          "count": 0,
+          "share": 0.0
+        },
+        {
+          "limit_ms": 2000,
+          "count": 0,
+          "share": 0.0
+        },
+        {
+          "limit_ms": 2500,
+          "count": 2,
+          "share": 0.13333333333333333
+        }
+      ],
+      "targets": {
+        "tối thiểu": false,
+        "đích": false,
+        "mở rộng": false
+      }
+    },
+    "paths": {
+      "RTP": {
+        "n": 5,
+        "mean_ms": 2868.75498046875,
+        "p50_ms": 2612.362060546875,
+        "p95_ms": 4061.83984375,
+        "min_ms": 2339.794677734375,
+        "max_ms": 4061.83984375,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 2,
+            "share": 0.4
+          },
+          {
+            "label": ">2,5 s",
+            "count": 3,
+            "share": 0.6
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 2,
+            "share": 0.4
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      },
+      "PCM_INCREMENTAL": {
+        "n": 10,
+        "mean_ms": 3282.080322265625,
+        "p50_ms": 3045.7391357421875,
+        "p95_ms": 4987.852783203125,
+        "min_ms": 2599.2978515625,
+        "max_ms": 4987.852783203125,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": ">2,5 s",
+            "count": 10,
+            "share": 1.0
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 0,
+            "share": 0.0
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      }
+    },
+    "paths_not_observed": [],
+    "types": {
+      "Chọn xe / báo giá": {
+        "n": 3,
+        "mean_ms": 2705.868408203125,
+        "p50_ms": 2609.355224609375,
+        "p95_ms": 3058.41015625,
+        "min_ms": 2449.83984375,
+        "max_ms": 3058.41015625,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 1,
+            "share": 0.3333333333333333
+          },
+          {
+            "label": ">2,5 s",
+            "count": 2,
+            "share": 0.6666666666666666
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 1,
+            "share": 0.3333333333333333
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      },
+      "Chọn địa chỉ": {
+        "n": 3,
+        "mean_ms": 3128.173583984375,
+        "p50_ms": 3033.068115234375,
+        "p95_ms": 3580.816162109375,
+        "min_ms": 2770.636474609375,
+        "max_ms": 3580.816162109375,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": ">2,5 s",
+            "count": 3,
+            "share": 1.0
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 0,
+            "share": 0.0
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      },
+      "Mở yêu cầu / làm rõ địa chỉ": {
+        "n": 3,
+        "mean_ms": 4176.317626953125,
+        "p50_ms": 3778.02734375,
+        "p95_ms": 4987.852783203125,
+        "min_ms": 3763.07275390625,
+        "max_ms": 4987.852783203125,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": ">2,5 s",
+            "count": 3,
+            "share": 1.0
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 0,
+            "share": 0.0
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      },
+      "Từ chối đề nghị đặt xe": {
+        "n": 3,
+        "mean_ms": 2710.8556315104165,
+        "p50_ms": 2640.266357421875,
+        "p95_ms": 2879.9384765625,
+        "min_ms": 2612.362060546875,
+        "max_ms": 2879.9384765625,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": ">2,5 s",
+            "count": 3,
+            "share": 1.0
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 0,
+            "share": 0.0
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      },
+      "Xác nhận tuyến": {
+        "n": 3,
+        "mean_ms": 3000.310791015625,
+        "p50_ms": 2599.2978515625,
+        "p95_ms": 4061.83984375,
+        "min_ms": 2339.794677734375,
+        "max_ms": 4061.83984375,
+        "p95_underpowered": true,
+        "bands": [
+          {
+            "label": "≤1,0 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,0–1,5 s",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "label": "1,5–2,5 s",
+            "count": 1,
+            "share": 0.3333333333333333
+          },
+          {
+            "label": ">2,5 s",
+            "count": 2,
+            "share": 0.6666666666666666
+          }
+        ],
+        "cumulative": [
+          {
+            "limit_ms": 1000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 1500,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2000,
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "limit_ms": 2500,
+            "count": 1,
+            "share": 0.3333333333333333
+          }
+        ],
+        "targets": {
+          "tối thiểu": false,
+          "đích": false,
+          "mở rộng": false
+        }
+      }
+    },
+    "stages_overall": {
+      "STT final hóa": {
+        "n": 15,
+        "median_ms": 231
+      },
+      "Graph + công cụ": {
+        "n": 15,
+        "median_ms": 950
+      },
+      "TTS đến PCM đầu": {
+        "n": 15,
+        "median_ms": 633
+      },
+      "Dứt lời đến VAD (gồm mạng vào)": {
+        "n": 15,
+        "median_ms": 696.83
+      },
+      "PCM nhận đến âm phát": {
+        "n": 10,
+        "median_ms": 238.775
+      }
+    },
+    "stages_by_path": {
+      "RTP": {
+        "STT final hóa": {
+          "n": 5,
+          "median_ms": 242
+        },
+        "Graph + công cụ": {
+          "n": 5,
+          "median_ms": 973
+        },
+        "TTS đến PCM đầu": {
+          "n": 5,
+          "median_ms": 377
+        },
+        "Dứt lời đến VAD (gồm mạng vào)": {
+          "n": 5,
+          "median_ms": 671.86
+        }
+      },
+      "PCM_INCREMENTAL": {
+        "STT final hóa": {
+          "n": 10,
+          "median_ms": 229.5
+        },
+        "Graph + công cụ": {
+          "n": 10,
+          "median_ms": 946.0
+        },
+        "TTS đến PCM đầu": {
+          "n": 10,
+          "median_ms": 650.0
+        },
+        "Dứt lời đến VAD (gồm mạng vào)": {
+          "n": 10,
+          "median_ms": 703.88
+        },
+        "PCM nhận đến âm phát": {
+          "n": 10,
+          "median_ms": 238.775
+        }
+      }
+    },
+    "stage_names": [
+      "STT final hóa",
+      "Graph + công cụ",
+      "TTS đến PCM đầu",
+      "Dứt lời đến VAD (gồm mạng vào)",
+      "PCM nhận đến âm phát"
+    ]
+  },
+  "cases": [
+    {
+      "slot_id": "C01-S1",
+      "scored_ordinal": 1,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": 3778.02734375,
+      "stages": {
+        "STT final hóa": 318,
+        "Graph + công cụ": 1772,
+        "TTS đến PCM đầu": 641,
+        "Dứt lời đến VAD (gồm mạng vào)": 696.73,
+        "PCM nhận đến âm phát": 226.26
+      }
+    },
+    {
+      "slot_id": "C01-S2",
+      "scored_ordinal": 2,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": 3580.816162109375,
+      "stages": {
+        "STT final hóa": 222,
+        "Graph + công cụ": 1580,
+        "TTS đến PCM đầu": 693,
+        "Dứt lời đến VAD (gồm mạng vào)": 737.25,
+        "PCM nhận đến âm phát": 240.53
+      }
+    },
+    {
+      "slot_id": "C01-S4",
+      "scored_ordinal": 3,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": 2599.2978515625,
+      "stages": {
+        "STT final hóa": 225,
+        "Graph + công cụ": 813,
+        "TTS đến PCM đầu": 570,
+        "Dứt lời đến VAD (gồm mạng vào)": 696.83,
+        "PCM nhận đến âm phát": 238.83
+      }
+    },
+    {
+      "slot_id": "C01-S5",
+      "scored_ordinal": 4,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": 2609.355224609375,
+      "stages": {
+        "STT final hóa": 220,
+        "Graph + công cụ": 774,
+        "TTS đến PCM đầu": 633,
+        "Dứt lời đến VAD (gồm mạng vào)": 697.13,
+        "PCM nhận đến âm phát": 230.49
+      }
+    },
+    {
+      "slot_id": "C01-S6",
+      "scored_ordinal": 5,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": 2640.266357421875,
+      "stages": {
+        "STT final hóa": 273,
+        "Graph + công cụ": 853,
+        "TTS đến PCM đầu": 570,
+        "Dứt lời đến VAD (gồm mạng vào)": 657.1,
+        "PCM nhận đến âm phát": 230.93
+      }
+    },
+    {
+      "slot_id": "C02-S1",
+      "scored_ordinal": 6,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": 4987.852783203125,
+      "stages": {
+        "STT final hóa": 315,
+        "Graph + công cụ": 2806,
+        "TTS đến PCM đầu": 816,
+        "Dứt lời đến VAD (gồm mạng vào)": 691.36,
+        "PCM nhận đến âm phát": 242.25
+      }
+    },
+    {
+      "slot_id": "C02-S2",
+      "scored_ordinal": 7,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": 2770.636474609375,
+      "stages": {
+        "STT final hóa": 228,
+        "Graph + công cụ": 950,
+        "TTS đến PCM đầu": 536,
+        "Dứt lời đến VAD (gồm mạng vào)": 731.56,
+        "PCM nhận đến âm phát": 236.54
+      }
+    },
+    {
+      "slot_id": "C02-S4",
+      "scored_ordinal": 8,
+      "status": "valid",
+      "path": "RTP",
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": 4061.83984375,
+      "stages": {
+        "STT final hóa": 216,
+        "Graph + công cụ": 2028,
+        "TTS đến PCM đầu": 764,
+        "Dứt lời đến VAD (gồm mạng vào)": 731.38
+      }
+    },
+    {
+      "slot_id": "C02-S5",
+      "scored_ordinal": 9,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": 3058.41015625,
+      "stages": {
+        "STT final hóa": 228,
+        "Graph + công cụ": 942,
+        "TTS đến PCM đầu": 694,
+        "Dứt lời đến VAD (gồm mạng vào)": 710.63,
+        "PCM nhận đến âm phát": 377.74
+      }
+    },
+    {
+      "slot_id": "C02-S6",
+      "scored_ordinal": 10,
+      "status": "valid",
+      "path": "RTP",
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": 2879.9384765625,
+      "stages": {
+        "STT final hóa": 271,
+        "Graph + công cụ": 1129,
+        "TTS đến PCM đầu": 445,
+        "Dứt lời đến VAD (gồm mạng vào)": 671.45
+      }
+    },
+    {
+      "slot_id": "C03-S1",
+      "scored_ordinal": 11,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": 3763.07275390625,
+      "stages": {
+        "STT final hóa": 326,
+        "Graph + công cụ": 1723,
+        "TTS đến PCM đầu": 659,
+        "Dứt lời đến VAD (gồm mạng vào)": 712.31,
+        "PCM nhận đến âm phát": 248.42
+      }
+    },
+    {
+      "slot_id": "C03-S2",
+      "scored_ordinal": 12,
+      "status": "valid",
+      "path": "PCM_INCREMENTAL",
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": 3033.068115234375,
+      "stages": {
+        "STT final hóa": 231,
+        "Graph + công cụ": 884,
+        "TTS đến PCM đầu": 817,
+        "Dứt lời đến VAD (gồm mạng vào)": 792.21,
+        "PCM nhận đến âm phát": 238.72
+      }
+    },
+    {
+      "slot_id": "C03-S4",
+      "scored_ordinal": 13,
+      "status": "valid",
+      "path": "RTP",
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": 2339.794677734375,
+      "stages": {
+        "STT final hóa": 217,
+        "Graph + công cụ": 781,
+        "TTS đến PCM đầu": 376,
+        "Dứt lời đến VAD (gồm mạng vào)": 671.86
+      }
+    },
+    {
+      "slot_id": "C03-S5",
+      "scored_ordinal": 14,
+      "status": "valid",
+      "path": "RTP",
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": 2449.83984375,
+      "stages": {
+        "STT final hóa": 242,
+        "Graph + công cụ": 870,
+        "TTS đến PCM đầu": 377,
+        "Dứt lời đến VAD (gồm mạng vào)": 671.66
+      }
+    },
+    {
+      "slot_id": "C03-S6",
+      "scored_ordinal": 15,
+      "status": "valid",
+      "path": "RTP",
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": 2612.362060546875,
+      "stages": {
+        "STT final hóa": 260,
+        "Graph + công cụ": 973,
+        "TTS đến PCM đầu": 372,
+        "Dứt lời đến VAD (gồm mạng vào)": 671.96
+      }
+    },
+    {
+      "slot_id": "C04-S1",
+      "scored_ordinal": 16,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C04-S2",
+      "scored_ordinal": 17,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C04-S4",
+      "scored_ordinal": 18,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C04-S5",
+      "scored_ordinal": 19,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C04-S6",
+      "scored_ordinal": 20,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C05-S1",
+      "scored_ordinal": 21,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C05-S2",
+      "scored_ordinal": 22,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C05-S4",
+      "scored_ordinal": 23,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C05-S5",
+      "scored_ordinal": 24,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C05-S6",
+      "scored_ordinal": 25,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C06-S1",
+      "scored_ordinal": 26,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C06-S2",
+      "scored_ordinal": 27,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C06-S4",
+      "scored_ordinal": 28,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C06-S5",
+      "scored_ordinal": 29,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C06-S6",
+      "scored_ordinal": 30,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C07-S1",
+      "scored_ordinal": 31,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C07-S2",
+      "scored_ordinal": 32,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C07-S4",
+      "scored_ordinal": 33,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C07-S5",
+      "scored_ordinal": 34,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C07-S6",
+      "scored_ordinal": 35,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C08-S1",
+      "scored_ordinal": 36,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "r2-book-03",
+      "planned_stage": "route_entry",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C08-S2",
+      "scored_ordinal": 37,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "first",
+      "planned_stage": "address_select_1",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C08-S4",
+      "scored_ordinal": 38,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "yes",
+      "planned_stage": "route_confirm",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C08-S5",
+      "scored_ordinal": 39,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "motorbike",
+      "planned_stage": "vehicle_price",
+      "ttfa_ms": null
+    },
+    {
+      "slot_id": "C08-S6",
+      "scored_ordinal": 40,
+      "status": "connection_timeout",
+      "path": null,
+      "fixture": "refusal",
+      "planned_stage": "booking_offer_refusal",
+      "ttfa_ms": null
+    }
+  ]
+}

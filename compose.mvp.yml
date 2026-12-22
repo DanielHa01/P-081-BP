@@ -1,0 +1,55 @@
+# Local MVP voice demo. Apply after compose.pilot.yml using a dedicated project name.
+services:
+  api:
+    build:
+      args:
+        GSM_INCLUDE_VOICE: "1"
+    command: ["uvicorn", "src.main:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log", "--no-proxy-headers", "--ws-max-size", "4096", "--ws-max-queue", "16"]
+    ports:
+      - 127.0.0.1:${GSM_MVP_FRONTEND_PORT:-5173}:5173
+    environment:
+      GSM_MANUAL_INPUT_POLICY: VOICE_FIRST
+      GSM_VOICE_WS_URL: ws://127.0.0.1:${GSM_MVP_FRONTEND_PORT:-5173}/api/v1/voice-stream
+      GSM_VOICE_USAGE_DIR: /app/data/voice-mvp
+      GSM_VOICE_LIVE_CAPTIONS: "1"
+      # Local spend caps, cumulative per usage ledger (volume mvp_voice_usage). Sized for the
+      # Gate 3 pilot: ~570 TTS chars and ~8 s STT per booking call, 5 people x 4 tasks plus retries.
+      GOOGLE_TTS_LIMIT_CHARACTERS: ${GOOGLE_TTS_LIMIT_CHARACTERS:-30000}
+      GOOGLE_STT_LIMIT_SECONDS: ${GOOGLE_STT_LIMIT_SECONDS:-1800}
+      GSM_NLU_REQUESTS_PER_CALL: ${GSM_NLU_REQUESTS_PER_CALL:-40}
+      GSM_NLU_REQUESTS_PER_DAY: ${GSM_NLU_REQUESTS_PER_DAY:-2000}
+      GOOGLE_APPLICATION_CREDENTIALS: /run/credentials/google-adc.json
+      CORS_ORIGINS: http://127.0.0.1:${GSM_MVP_FRONTEND_PORT:-5173}
+      GSM_WEB_SESSION_ORIGINS: http://127.0.0.1:${GSM_MVP_FRONTEND_PORT:-5173}
+      GSM_WEB_SESSION_ALLOW_HTTP_LOOPBACK: "true"
+    volumes:
+      - mvp_voice_usage:/app/data
+      - type: bind
+        source: ${GSM_MVP_GOOGLE_ADC_FILE:?set the Google ADC file path}
+        target: /run/credentials/google-adc.json
+        read_only: true
+        bind:
+          create_host_path: false
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile.mvp
+    network_mode: service:api
+    depends_on:
+      api:
+        condition: service_healthy
+        restart: true
+    environment:
+      GSM_MVP_VOICE_PROXY: "1"
+      VITE_API_BASE_URL: http://127.0.0.1:${GSM_PILOT_API_PORT:-8000}
+      VITE_VOICE_WS_ORIGIN: ws://127.0.0.1:${GSM_MVP_FRONTEND_PORT:-5173}
+      VITE_VOICE_LIVE_CAPTIONS: "1"
+      VITE_GSM_WEB_SESSION: "1"
+      VITE_VOICE_TURN_TAKING: "1"
+      VITE_VIETMAP_TILEMAP_KEY: ${VITE_VIETMAP_TILEMAP_KEY:-}
+      VITE_CLOUDINARY_CLOUD_NAME: ${VITE_CLOUDINARY_CLOUD_NAME:-kvl1ks7t}
+      VITE_CLOUDINARY_UPLOAD_PRESET: ${VITE_CLOUDINARY_UPLOAD_PRESET:-gsm08_customer_avatars}
+      VITE_CLOUDINARY_FOLDER: ${VITE_CLOUDINARY_FOLDER:-gsm-08/avatars}
+
+volumes:
+  mvp_voice_usage:

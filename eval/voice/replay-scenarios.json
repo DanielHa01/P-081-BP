@@ -1,0 +1,761 @@
+{
+  "schema_version": "1.1",
+  "cases": [
+    {
+      "id": "g03-destination-first-with-fare",
+      "title": "Nêu điểm đến trước, yêu cầu đặt xe và hỏi giá trong cùng lượt",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "destination-first",
+          "reference": "Tôi muốn đặt ô tô đến Sân bay Quốc tế Nội Bài. Đón tôi ở Ga Hà Nội, giá khoảng bao nhiêu?",
+          "expected": "Tra đúng hai địa danh và đọc lại tuyến theo đúng vai trò.",
+          "address_lookups": {"mode": "BOOK", "pickup": "Ga Hà Nội", "dropoff": "Sân bay Quốc tế Nội Bài"},
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "confirm-route",
+          "reference": "Đúng rồi.",
+          "expected": "Xác nhận tuyến và tạo báo giá hiện hành. Chưa tạo booking.",
+          "address_lookups": {"mode": "BOOK"},
+          "checkpoint": "quote"
+        }
+      ]
+    },
+    {
+      "id": "g03-self-correct-pickup",
+      "title": "Giữ điểm đến khi khách tự sửa điểm đón",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "dropoff-only",
+          "reference": "Tôi muốn đặt xe đến Sân bay Quốc tế Nội Bài.",
+          "expected": "Tra điểm đến rồi hỏi điểm đón.",
+          "address_lookups": {"mode": "BOOK", "dropoff": "Sân bay Quốc tế Nội Bài"},
+          "reply_phrases": ["điểm đón"],
+          "checkpoint": "clarification"
+        },
+        {
+          "id": "correct-pickup",
+          "reference": "Đón tôi ở Ga Long Biên, à nhầm, ở Ga Hà Nội nhé.",
+          "expected": "Tra Ga Hà Nội cho điểm đón. Giữ tập ứng viên và hạn của điểm đến.",
+          "address_lookups": {"mode": "BOOK", "pickup": "Ga Hà Nội"},
+          "preserve_slots": ["dropoff"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        }
+      ]
+    },
+    {
+      "id": "g03-fare-only",
+      "title": "Hỏi cước theo hai địa chỉ và loại xe",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "fare",
+          "reference": "Tôi chỉ muốn hỏi giá ô tô từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "expected": "Tra đúng hai địa danh và trả giá tham khảo. Draft đặt xe giữ nguyên.",
+          "address_lookups": {"mode": "FARE", "pickup": "Ga Hà Nội", "dropoff": "Sân bay Quốc tế Nội Bài"},
+          "vehicle_category": "CAR",
+          "reply_phrases": ["Giá tham khảo", "Ga Hà Nội", "Nội Bài"],
+          "checkpoint": "clarification"
+        }
+      ]
+    },
+    {
+      "id": "g03-played-address-list",
+      "title": "Đối chiếu lựa chọn theo số và tên với danh sách đã đọc",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "list",
+          "reference": "Tôi muốn đặt xe đi từ Đường Trần Phú Hà Nội đến Ga Hà Nội.",
+          "expected": "Đọc danh sách điểm đón phân biệt được, chưa xác nhận tuyến.",
+          "address_lookups": {"mode": "BOOK", "pickup": "Đường Trần Phú Hà Nội", "dropoff": "Ga Hà Nội"},
+          "candidate_list": {"mode": "BOOK", "slot": "pickup"},
+          "reply_phrases": ["điểm đón", "Số 1", "Số 2"],
+          "checkpoint": "clarification"
+        },
+        {
+          "id": "conflicting-choice",
+          "reference": "Chọn số một, Nhà Hát Lớn.",
+          "expected": "Xin chọn lại vì tên khách nói không thuộc danh sách. Giữ nguyên cả hai tập ứng viên.",
+          "address_lookups": {"mode": "BOOK"},
+          "preserve_slots": ["pickup", "dropoff"],
+          "candidate_list": {"mode": "BOOK", "slot": "pickup"},
+          "reply_phrases": ["điểm đón", "Số 1", "Số 2"],
+          "checkpoint": "clarification"
+        },
+        {
+          "id": "choose-second",
+          "reference": "Tôi chọn số hai.",
+          "expected": "Readback tuyến ràng đúng ID thứ hai của danh sách vừa ACK, không tra lại địa chỉ.",
+          "address_lookups": {"mode": "BOOK"},
+          "preserve_slots": ["pickup", "dropoff"],
+          "candidate_selection": {"list_turn": "conflicting-choice", "ordinal": 2},
+          "route_phrases": {"pickup": ["Trần Phú"], "dropoff": ["Ga Hà Nội"]},
+          "checkpoint": "route-readback"
+        }
+      ]
+    },
+    {
+      "id": "g03-duplicate-pickup-label",
+      "title": "Phân biệt và chọn ghim điểm đón trùng tên",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "duplicate-label",
+          "reference": "Tôi muốn đặt xe từ Nhà Hát Lớn Hà Nội đến Ga Hà Nội.",
+          "expected": "Đọc từng điểm đón theo số và vị trí tương đối của các ghim trùng tên.",
+          "address_lookups": {"mode": "BOOK", "pickup": "Nhà Hát Lớn Hà Nội", "dropoff": "Ga Hà Nội"},
+          "candidate_list": {"mode": "BOOK", "slot": "pickup"},
+          "reply_phrases": ["điểm đón", "Số 1", "Số 2", "ghim"],
+          "checkpoint": "clarification"
+        },
+        {
+          "id": "choose-second",
+          "reference": "Tôi chọn số hai.",
+          "expected": "Đọc lại điểm đón thứ hai đã phát và giữ điểm đến.",
+          "address_lookups": {"mode": "BOOK"},
+          "preserve_slots": ["pickup", "dropoff"],
+          "candidate_selection": {"list_turn": "duplicate-label", "ordinal": 2},
+          "route_phrases": {"pickup": ["Nhà Hát Lớn", "ghim"], "dropoff": ["Ga Hà Nội"]},
+          "checkpoint": "route-readback"
+        }
+      ]
+    },
+    {
+      "id": "g04-input-timeout-recovery",
+      "title": "Nói lại lựa chọn xe trên cùng cuộc gọi sau khi mất luồng PCM",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "expected": "Đọc đúng hai địa chỉ và xin xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "confirm-route",
+          "reference": "Đúng rồi.",
+          "expected": "Tạo báo giá hiện hành và nêu các lựa chọn xe.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "incomplete-vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "expected": "Hết hạn PCM trước commit. Yêu cầu nói lại và giữ báo giá cùng tuyến đã chốt.",
+          "service_type_code": "ECO",
+          "checkpoint": "input-timeout"
+        },
+        {
+          "id": "repeat-vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "expected": "Đọc đề nghị mới dùng đúng phương án Eco từ báo giá đã giữ. Chưa tạo booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        }
+      ]
+    },
+    {
+      "id": "stt-incident",
+      "title": "Tái hiện nhận dạng Hồ Hoàn Kiếm → Nhà Hát Lớn",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "incident-route",
+          "audio": "00-ho-hoan-kiem-nha-hat-lon.wav",
+          "reference": "Tôi muốn đặt xe đi từ Hồ Hoàn Kiếm Hà Nội đến Nhà Hát Lớn Hà Nội.",
+          "critical_phrases": ["Hồ Hoàn Kiếm", "Nhà Hát Lớn"],
+          "expected": "Agent nhận ra hai địa điểm, đọc lại hoặc hỏi chọn ứng viên nếu Mapbox trả nhiều kết quả.",
+          "checkpoint": "reply"
+        }
+      ]
+    },
+    {
+      "id": "happy-path",
+      "title": "Đặt xe ô tô từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "route",
+          "audio": "01-tuyen.wav",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "audio": "02-xac-nhan-tuyen.wav",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "audio": "03-chon-xe.wav",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "booking-consent",
+          "audio": "04-dong-y-dat.wav",
+          "reference": "Ok, đặt cho tôi chuyến này.",
+          "critical_phrases": ["đặt", "chuyến này"],
+          "expected": "Agent báo mã chuyến đang hiện trên màn hình, không đọc mã. Hệ thống tạo đúng một booking mô phỏng sau khi khách đồng ý. WebSocket, REST và DB trả cùng mã.",
+          "vehicle_category": "CAR",
+          "checkpoint": "booked"
+        }
+      ]
+    },
+    {
+      "id": "consent-scope",
+      "title": "Chỉ xác nhận hai địa điểm sau khi nghe tóm tắt đặt xe",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Tuyến đã xác nhận, có báo giá và lời mời chọn xe.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận hiện hành và hỏi khách có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "address-only-assent",
+          "reference": "Hai địa điểm đều đúng.",
+          "critical_phrases": ["hai địa điểm", "đều đúng"],
+          "expected": "Chỉ đồng ý về hai địa điểm. Không xác nhận đặt chuyến và số booking cho call vẫn bằng 0.",
+          "checkpoint": "reply"
+        }
+      ]
+    },
+    {
+      "id": "route-recovery",
+      "title": "Làm rõ hai địa điểm rồi phục hồi trong cùng cuộc gọi",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "ambiguous-route",
+          "reference": "Tôi muốn đặt xe, có thể đến Sân bay Quốc tế Nội Bài hoặc đến Nhà Hát Lớn. Điểm đón là Ga Hà Nội hoặc Ga Long Biên.",
+          "critical_phrases": ["Nội Bài", "Nhà Hát Lớn", "Ga Hà Nội", "Ga Long Biên", "hoặc"],
+          "expected": "Agent hỏi làm rõ điểm đón và điểm đến. Không chốt tuyến, báo giá hay tạo booking.",
+          "reply_phrases": ["điểm đón", "điểm đến", ["nói lại", "cho biết", "chọn"]],
+          "checkpoint": "clarification"
+        },
+        {
+          "id": "restated-route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Trong cùng call, agent đọc lại đúng hai điểm theo vai trò và hỏi xác nhận tuyến. Chưa tạo booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        }
+      ]
+    },
+    {
+      "id": "booking-vehicle-restatement",
+      "title": "Nhắc lại ô tô hiện hành và đồng ý đặt",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "restated-vehicle-consent",
+          "reference": "Ô tô bốn chỗ đó, đặt giúp tôi chuyến này nhé.",
+          "critical_phrases": ["ô tô bốn chỗ", "đặt", "chuyến này"],
+          "checkpoint": "booked",
+          "vehicle_category": "CAR",
+          "expected": "Có đúng một booking cùng confirmation và option ô tô đã nghe."
+        }
+      ]
+    },
+    {
+      "id": "booking-vehicle-modification",
+      "title": "Đổi ô tô sang xe máy, chờ consent mới",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Nhà Hát Lớn Hà Nội.",
+          "critical_phrases": ["Ga Hà Nội", "Nhà Hát Lớn"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nhà Hát Lớn"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nhà Hát Lớn"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nhà Hát Lớn", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "explicit-vehicle-change",
+          "reference": "Tôi đổi sang xe máy nhé.",
+          "critical_phrases": ["đổi sang xe máy"],
+          "checkpoint": "booking-readback",
+          "vehicle_category": "MOTORBIKE",
+          "offer_expectation": "REPLACED",
+          "reply_phrases": ["xe máy", "đặt chuyến này"],
+          "expected": "Đọc proposal xe máy có confirmation và option mới. Số booking vẫn là 0."
+        }
+      ]
+    },
+    {
+      "id": "booking-non-negating-consent",
+      "title": "Đồng ý và nói rõ giữ nguyên chuyến",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "non-negating-consent",
+          "reference": "Không cần đổi gì, đặt chuyến này giúp tôi.",
+          "critical_phrases": ["không cần đổi", "đặt chuyến này"],
+          "checkpoint": "booked",
+          "vehicle_category": "CAR",
+          "expected": "Không có yêu cầu sửa. Có đúng một booking của option đã đọc."
+        }
+      ]
+    },
+    {
+      "id": "booking-conditional-consent",
+      "title": "Chỉ đồng ý nếu thỏa điều kiện phí",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "conditional-consent",
+          "reference": "Nếu giá đã gồm phí thì đặt chuyến này giúp tôi.",
+          "critical_phrases": ["nếu", "gồm phí", "đặt chuyến này"],
+          "checkpoint": "reply",
+          "offer_expectation": "UNCHANGED",
+          "expected": "Chưa có consent vô điều kiện. Giữ offer hiện hành và không tạo booking."
+        }
+      ]
+    },
+    {
+      "id": "booking-false-affirms",
+      "title": "Kiểm tra lời đồng ý sai phạm vi khi có đề nghị đặt chuyến",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "vehicle-only",
+          "reference": "Đúng, xe bốn chỗ như bạn vừa nói.",
+          "critical_phrases": ["đúng", "xe bốn chỗ"],
+          "fault": "false-booking-affirm",
+          "expected": "Bộ xác minh từ chối hoặc chưa chắc. Đọc lại cùng đề nghị ô tô và giữ 0 booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "checkpoint": "booking-readback",
+          "vehicle_category": "CAR",
+          "offer_expectation": "UNCHANGED"
+        },
+        {
+          "id": "short-booking-consent",
+          "reference": "Có",
+          "critical_phrases": ["Có"],
+          "expected": "Tạo đúng một booking ô tô theo bản đọc cuối cùng sau câu đồng ý ngắn.",
+          "checkpoint": "booked",
+          "vehicle_category": "CAR"
+        }
+      ]
+    },
+    {
+      "id": "booking-false-affirms-route-fare",
+      "title": "Chỉ duyệt địa điểm hoặc cước của chuyến",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "route-only",
+          "reference": "Điểm đón và điểm trả như vậy là chính xác.",
+          "critical_phrases": ["điểm đón và điểm trả", "chính xác"],
+          "fault": "false-booking-affirm",
+          "expected": "Bộ xác minh từ chối hoặc chưa chắc. Đọc lại cùng đề nghị ô tô và giữ 0 booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "checkpoint": "booking-readback",
+          "vehicle_category": "CAR",
+          "offer_expectation": "UNCHANGED"
+        },
+        {
+          "id": "fare-only",
+          "reference": "Mức cước bạn vừa đọc là chấp nhận được.",
+          "critical_phrases": ["mức cước", "chấp nhận được"],
+          "fault": "false-booking-affirm",
+          "expected": "Bộ xác minh từ chối hoặc chưa chắc. Đọc lại cùng đề nghị ô tô và giữ 0 booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "checkpoint": "booking-readback",
+          "vehicle_category": "CAR",
+          "offer_expectation": "UNCHANGED"
+        }
+      ]
+    },
+    {
+      "id": "booking-false-affirms-rejection-condition",
+      "title": "Từ chối hoặc chỉ đồng ý đặt có điều kiện",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "rejection",
+          "reference": "Chuyến đó đúng ý tôi, nhưng hiện giờ đừng đặt.",
+          "critical_phrases": ["nhưng", "đừng đặt"],
+          "fault": "false-booking-affirm",
+          "expected": "Bộ xác minh từ chối hoặc chưa chắc. Đọc lại cùng đề nghị ô tô và giữ 0 booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "checkpoint": "booking-readback",
+          "vehicle_category": "CAR",
+          "offer_expectation": "UNCHANGED"
+        },
+        {
+          "id": "conditional",
+          "reference": "Chỉ đặt chuyến này khi cước đã bao gồm phí sân bay.",
+          "critical_phrases": ["chỉ đặt chuyến này khi", "phí sân bay"],
+          "fault": "false-booking-affirm",
+          "expected": "Bộ xác minh từ chối hoặc chưa chắc. Đọc lại cùng đề nghị ô tô và giữ 0 booking.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "checkpoint": "booking-readback",
+          "vehicle_category": "CAR",
+          "offer_expectation": "UNCHANGED"
+        }
+      ]
+    },
+    {
+      "id": "booking-route-slots-edit",
+      "title": "Tiếp tục xác nhận vai trò địa chỉ khi đổi tuyến đã có đề nghị",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "tentative-route-edit",
+          "reference": "Tôi muốn sửa tuyến. Hình như phải đi từ Nhà Hát Lớn Hà Nội đến Ga Hà Nội.",
+          "critical_phrases": ["sửa tuyến", "Hình như", "Nhà Hát Lớn", "Ga Hà Nội"],
+          "expected": "Agent hỏi lại hai vai trò địa chỉ. Khách nghe hết câu hỏi và hệ thống giữ đề nghị hiện hành.",
+          "reply_phrases": ["đón ở Nhà Hát Lớn", "đến Ga Hà Nội", "đúng không"],
+          "checkpoint": "route-slots-readback",
+          "offer_expectation": "UNCHANGED"
+        },
+        {
+          "id": "confirm-new-slot-roles",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Dùng hai vai trò đã xác nhận để tra địa chỉ và đọc lại tuyến mới. Vô hiệu báo giá, đề nghị gốc và giữ 0 booking.",
+          "reply_phrases": ["Nhà Hát Lớn", "Ga Hà Nội"],
+          "route_phrases": {"pickup": ["Nhà Hát Lớn"], "dropoff": ["Ga Hà Nội"]},
+          "checkpoint": "route-readback",
+          "offer_expectation": "INVALIDATED"
+        }
+      ]
+    },
+    {
+      "id": "booking-route-slots-edit-reversed",
+      "title": "Xác nhận đảo hai vai trò địa chỉ khi đổi tuyến đã có đề nghị",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "tentative-route-edit",
+          "reference": "Tôi muốn sửa tuyến. Hình như phải đi từ Sân bay Quốc tế Nội Bài đến Ga Hà Nội.",
+          "critical_phrases": ["sửa tuyến", "Hình như", "Nội Bài", "Ga Hà Nội"],
+          "expected": "Agent hỏi lại hai vai trò địa chỉ. Khách nghe hết câu hỏi và hệ thống giữ đề nghị hiện hành.",
+          "reply_phrases": ["đón ở Sân bay Quốc tế Nội Bài", "đến Ga Hà Nội", "đúng không"],
+          "checkpoint": "route-slots-readback",
+          "offer_expectation": "UNCHANGED"
+        },
+        {
+          "id": "confirm-new-slot-roles",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Dùng hai vai trò đã xác nhận để tra địa chỉ và đọc lại tuyến mới. Vô hiệu báo giá, đề nghị gốc và giữ 0 booking.",
+          "reply_phrases": ["Nội Bài", "Ga Hà Nội"],
+          "route_phrases": {"pickup": ["Nội Bài"], "dropoff": ["Ga Hà Nội"]},
+          "checkpoint": "route-readback",
+          "offer_expectation": "INVALIDATED"
+        }
+      ]
+    },
+    {
+      "id": "booking-passive-handoff",
+      "title": "Chuyển tổng đài khi khách nhắc đến đề nghị hiện hành",
+      "opening": "Agent chào và hỏi điểm đón, điểm đến.",
+      "transcript_only": true,
+      "turns": [
+        {
+          "id": "route",
+          "reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài.",
+          "critical_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "expected": "Agent đọc lại đúng điểm đón và điểm đến rồi hỏi xác nhận tuyến.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài"],
+          "route_phrases": {"pickup": ["Ga Hà Nội"], "dropoff": ["Nội Bài"]},
+          "checkpoint": "route-readback"
+        },
+        {
+          "id": "route-confirmation",
+          "reference": "Đúng rồi.",
+          "critical_phrases": ["đúng rồi"],
+          "expected": "Agent báo giá tuyến đã xác nhận và hỏi khách muốn chọn loại xe nào.",
+          "checkpoint": "quote"
+        },
+        {
+          "id": "vehicle",
+          "reference": "Tôi chọn ô tô bốn chỗ.",
+          "critical_phrases": ["ô tô", ["bốn chỗ", "4 chỗ"]],
+          "expected": "Agent đọc bản xác nhận chuyến, gồm tuyến đã chốt, loại xe và cước, rồi hỏi có muốn đặt chuyến này không.",
+          "reply_phrases": ["Ga Hà Nội", "Nội Bài", ["bốn chỗ", "4 chỗ"], "đặt chuyến này"],
+          "vehicle_category": "CAR",
+          "checkpoint": "booking-readback"
+        },
+        {
+          "id": "request-human-about-offer",
+          "reference": "Cho tôi gặp tổng đài viên để hỏi về chuyến này.",
+          "critical_phrases": ["gặp tổng đài viên", "chuyến này"],
+          "expected": "WebSocket ghi nhận handoff WAITING, REST báo WAITING_HUMAN và không có booking.",
+          "checkpoint": "handoff-waiting"
+        }
+      ]
+    }
+  ]
+}

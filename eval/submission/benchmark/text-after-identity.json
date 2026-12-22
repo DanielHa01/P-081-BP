@@ -1,0 +1,21 @@
+{
+ "digest": "d04c282df20c734c3bac1ff1be0f56a094c99551d664013c692f677ce0199c2d",
+ "identity": {
+  "harness_version": "2.0.0-phase2",
+  "profile": "A",
+  "profile_label": "A-true-providers",
+  "model": "deepseek-chat",
+  "provider": "deepseek",
+  "max_customer_turns": 12,
+  "simulator_temperature": null,
+  "allow_unverified_fixtures": false,
+  "upstream_commit": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+  "data": {
+   "goals_sha256": "11a0821bc24eb46e21636601768eb0115194c6d00d96c6eb28bc11da7c115c82",
+   "source_cases_sha256": "d5be6b7df6fc0fe618e5031be9d23c84bfd70df998154221636bc82949a85567",
+   "source_cases_expected_sha256": "d5be6b7df6fc0fe618e5031be9d23c84bfd70df998154221636bc82949a85567",
+   "goals_expected_sha256": "11a0821bc24eb46e21636601768eb0115194c6d00d96c6eb28bc11da7c115c82"
+  },
+  "truth_mode": "pilot-frozen"
+ }
+}

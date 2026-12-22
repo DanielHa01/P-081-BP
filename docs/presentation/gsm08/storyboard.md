@@ -1,0 +1,29 @@
+# Bé Xanh · Kịch bản Demo Day và căn cứ nội dung
+
+10 slide, 4 phút 40 giây nói, 20 giây dự phòng, 2 phút demo riêng. Thời lượng là phân bổ để tập. Lời dẫn nằm trong phần ghi chú PowerPoint.
+
+| Trang | Khoảng nói | Thông điệp và hình minh họa | Căn cứ và giới hạn |
+|---|---|---|---|
+| 1 | 0:00–0:15 | Logo và mascot giới thiệu AI tổng đài trên web. | [PRD](../../product/GSM08_PRD.html) mô tả đặt xe, hỏi cước và tra cứu. |
+| 2 | 0:15–0:50 | Bài toán vận hành tổng đài gọi xe. Nhiều khách lớn tuổi quen gọi điện. Năng lực tiếp nhận phụ thuộc số nhân viên rảnh. Khi cuộc gọi dồn vào giờ cao điểm, một yêu cầu hỏi giá cũng chiếm chỗ trong hàng chờ. Đội xe điện còn có ràng buộc về tầm chạy. | [Đề bài và phạm vi sản phẩm](../../product/GSM08_PRD.html), [quy tắc chọn xe](../../../src/gsm/fleet.py). Giảm thời gian chờ là mục tiêu. Nhóm chưa đo mức tiết kiệm nhân sự hay năng lực phục vụ giờ cao điểm trên khách thật. |
+| 3 | 0:50–1:25 | Giải pháp AI Voice Agent kết hợp công cụ nghiệp vụ và tổng đài viên. Khách đổi giữa giọng nói và nhập tay, nhân viên tiếp quản với dữ liệu hành trình đã có, doanh nghiệp áp cùng quy tắc giá và phân xe trên hai kênh. | [Luồng khách](../../project/MVP_FLOW.md), [QA hỗ trợ hai chiều](../../project/HUMAN_RELAY_QA.md), [báo giá](../../../src/gsm/quotes.py). |
+| 4 | 1:25–1:55 | Ba giao diện của sản phẩm. Khách tiếp nhận bằng thoại hoặc nhập tay, so sánh hạng xe, nhân viên nhận ca từ hàng chờ. | Ảnh cắt từ [trợ lý](../../assets/readme/voice-assistant.webp), [báo giá](../../assets/readme/vehicle-fares.webp) và [hàng chờ nhân viên trong bản sản phẩm QA](../../project/evidence/figma-desktop-corrected/sol-flow/product/light/O1.png). Các màn hình minh họa năng lực từng vai trò. |
+| 5 | 1:55–2:30 | Giải thích pipeline thoại trên slide: React/WebRTC kết nối LiveKit; Silero phát hiện lượt nói, ChunkFormer nhận dạng; LangGraph điều phối nghiệp vụ với DeepSeek và Jev; VieNeu-TTS tạo giọng trả lời. FastAPI kết nối nghiệp vụ, VietMap, PostgreSQL và Redis. Kênh tổng đài viên dùng WebSocket riêng. | [Kiến trúc hiệu lực](../../architecture/effective-production-architecture.md), [hồ sơ production](../production-runtime.md), [hợp đồng voice](../../contracts/voicecontract.md). Đây là sơ đồ khái quát; pipeline và phát audio của benchmark không hoàn toàn tương đương production. |
+| 6 | 2:30–3:00 | Tính cước theo bậc và phân xe điện. Lọc xe rảnh đúng hạng có tầm chạy đủ cho cả hai chặng và dự phòng, sau đó chọn xe có quãng đường đến đón ước tính ngắn nhất. | [Biểu giá](../../../src/gsm/providers.py), [báo giá](../../../src/gsm/quotes.py), [phân xe](../../../src/gsm/fleet.py), [danh mục mô phỏng 3.000 xe, 4 hạng, 71 điểm](../../../src/gsm/seed_data/fleet/README.md). |
+| 7 | 3:00–3:30 | Khách duyệt địa chỉ để xem giá và đồng ý riêng với phương án để đặt. Khóa chống trùng bảo vệ thao tác gửi lại. Nhân viên ghi nhận xác nhận của khách khi đặt hộ. | [Giao dịch đặt chuyến](../../../src/gsm/bookings.py), [kiểm thử khôi phục](../../../eval/results/reliability/reliability-20261207.md), [QA hỗ trợ](../../project/HUMAN_RELAY_QA.md). Hai tình huống mất mạng (trước POST và sau khi ghi chuyến) × hai lần thử = bốn lượt QA, 0 chuyến thừa. |
+| 8 | 3:30–4:15 | Đi qua sáu thay đổi trên slide: TTS unary sang streaming; dùng ngữ cảnh hội thoại để làm rõ địa chỉ; chuyển STT/TTS từ dịch vụ đám mây sang ChunkFormer/VieNeu chạy cục bộ; cache lời chào và VietMap theo cấu hình; phân giải hai đầu địa chỉ song song; thay VAD bằng adaptive interruption. | Đây là danh sách thay đổi kỹ thuật, không phải một phép đo A/B duy nhất. Xem [kết quả Optimize V2](../../../eval/reports/optimized-v2/EVIDENCE.vi.md) và [kiến trúc hiệu lực](../../architecture/effective-production-architecture.md) để phân biệt benchmark, production và phần chưa đạt cổng triển khai. Bản hợp nhất PCM/RTP thử trên replica chưa được duyệt production. |
+| 9 | 4:15–4:30 | Trình bày kết quả Optimize V2: 80% booking đúng tuyến và được ủy quyền; 91,7% đầu địa chỉ đúng; TTFA p50 2,88 giây; thời gian đặt p50 99,4 giây; chi phí ước tính 0,0196 USD/phút kết nối và 0,043 USD/booking đúng. | [Bằng chứng Optimize V2](../../../eval/reports/optimized-v2/EVIDENCE.vi.md), [tóm tắt](../../../eval/reports/optimized-v2/README.md). Phạm vi là benchmark mô phỏng: booking 24/30, địa chỉ 55/60; thời gian đặt tính trên 24 booking đúng. TTFA 2,88 giây chỉ có 15/40 lượt hợp lệ trong ba cuộc gọi; 25 lượt lỗi trước media. Chi phí/phút tính hai đầu SFU, chưa gồm đơn giá Adaptive inference. Không trình bày đây là KPI production; xem [đối chiếu production/benchmark](../../architecture/effective-production-architecture.md). |
+| 10 | 4:30–4:40 | Kết thúc bằng bốn hướng phát triển: speaker isolation/detection, giảm TTFA với mục tiêu p50 dưới 1,5 giây, hiểu hội thoại phức tạp tốt hơn và mở rộng production. QR dẫn tới bản demo; dành 2 phút demo sau phần trình bày. | Đây là mục tiêu phát triển, không phải kết quả đã hoàn thành. Vai trò thành viên được nêu ở [README](../../../README.md) và [bảng phân công](../../../project_management.xlsx). Chỉ trình diễn các bước đã kiểm tra được; chuyển sang nhập tay nếu mic hoặc nhận dạng gặp lỗi. |
+
+## Hai phút demo sau phần trình chiếu
+
+Chuẩn bị phiên khách đã đăng nhập và kiểm tra micro trước giờ.
+
+| Thời gian | Thao tác | Kết quả cần chỉ trên giao diện |
+|---|---|---|
+| 0:00–0:30 | Gọi trợ lý và hỏi giá ô tô từ Ga Hà Nội đến Công viên Thống Nhất. | Yêu cầu được tiếp nhận. |
+| 0:30–1:00 | Trả lời câu hỏi làm rõ, xác nhận hai địa chỉ. | Điểm đón và điểm đến khớp với ý khách. |
+| 1:00–1:30 | Nghe hoặc xem báo giá hiện hành, chọn hạng xe và đồng ý đặt. | Giá và phương án được đọc lại hoặc hiển thị. |
+| 1:30–2:00 | Mở kết quả đặt và lịch sử chuyến. | Đối chiếu mã chuyến vừa nhận. |
+
+Nếu có lỗi micro hoặc nhận dạng, chuyển sang nhập tay và thông báo rõ thời điểm chuyển kênh. Nếu dịch vụ chưa trả giá hoặc mã chuyến, chỉ trình bày bước đã quan sát được và dùng ảnh sản phẩm ở trang 4 để minh họa kết quả dự kiến.

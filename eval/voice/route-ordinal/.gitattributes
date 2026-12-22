@@ -1,0 +1,4 @@
+# Retain the original oracle's BOM and mixed line endings on every platform.
+frozen-oracle.json -text whitespace=cr-at-eol
+*.py text eol=lf
+*.md text eol=lf

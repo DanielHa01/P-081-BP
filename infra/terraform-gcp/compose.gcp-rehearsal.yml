@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a
+    restart: unless-stopped
+  redis:
+    image: redis@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+  api:
+    restart: unless-stopped
+    environment:
+      GOOGLE_CLOUD_PROJECT: gsm-08
+      GOOGLE_CLOUD_QUOTA_PROJECT: gsm-08
+      GSM_MANUAL_INPUT_POLICY: VOICE_FIRST
+      GSM_VOICE_PILOT_CAPTION_ORIGIN: https://g08va.duckdns.org
+      GSM_OBS_ENABLED: "1"
+      GSM_OBS_ENVIRONMENT: qa
+      GSM_OBS_QA_FULL_SAMPLE: "true"
+      GSM_OBS_OTLP_ENDPOINT: http://172.29.251.1:4316/v1/traces
+      GSM_OBS_SPOOL_DIRECTORY: /var/lib/gsm08-observability
+    networks:
+      observability:
+        ipv4_address: 172.29.251.2
+    volumes:
+      - type: bind
+        source: /var/lib/gsm08-observability
+        target: /var/lib/gsm08-observability
+networks:
+  observability:
+    external: true
+    name: gsm08-observability

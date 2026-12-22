@@ -1,0 +1,355 @@
+{
+  "commit": "5430b1dca2e71918539a3c5149ec53881be981d5",
+  "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+  "graph_sha256": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+  "freeze_sha256": "58c4914595254f588673603ea4ab88fe3769188b9f6bd2af75ad14e66201dccf",
+  "turns": [
+    {
+      "turn": 0,
+      "purpose": "greeting",
+      "server_origin": "greeting response.started",
+      "response_started_us": 0,
+      "queue_ms": 0.72,
+      "last_tts_result_us": 1278354,
+      "server_requests": [
+        {
+          "service": "tts",
+          "seq": 1,
+          "reserve_us": 12736,
+          "result_us": 1278354,
+          "span_us": 1265618,
+          "adapter_ms": 1243.623,
+          "chars": 42,
+          "audio_frames": 158,
+          "success": true
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "purpose": "pickup_choices",
+      "server_origin": "first reservation",
+      "response_started_us": 13332345,
+      "queue_ms": 0.37,
+      "last_tts_result_us": 18628334,
+      "server_requests": [
+        {
+          "service": "stt",
+          "seq": 1,
+          "reserve_us": 0,
+          "result_us": 3044830,
+          "span_us": 3044830,
+          "adapter_ms": 2972.126
+        },
+        {
+          "service": "model",
+          "seq": 1,
+          "reserve_us": 3397738,
+          "result_us": 4985846,
+          "span_us": 1588108,
+          "operation": "gsm_voice_turn"
+        },
+        {
+          "service": "maps",
+          "seq": 1,
+          "reserve_us": 5203598,
+          "result_us": 6277847,
+          "span_us": 1074249,
+          "operation": "autocomplete"
+        },
+        {
+          "service": "model",
+          "seq": 2,
+          "reserve_us": 6913338,
+          "result_us": 7695896,
+          "span_us": 782558,
+          "operation": "map_candidate_judgment"
+        },
+        {
+          "service": "maps",
+          "seq": 2,
+          "reserve_us": 7809804,
+          "result_us": 8109113,
+          "span_us": 299309,
+          "operation": "place"
+        },
+        {
+          "service": "maps",
+          "seq": 3,
+          "reserve_us": 9533216,
+          "result_us": 9634448,
+          "span_us": 101232,
+          "operation": "place"
+        },
+        {
+          "service": "maps",
+          "seq": 4,
+          "reserve_us": 9702833,
+          "result_us": 9942127,
+          "span_us": 239294,
+          "operation": "place"
+        },
+        {
+          "service": "maps",
+          "seq": 5,
+          "reserve_us": 10065902,
+          "result_us": 10244362,
+          "span_us": 178460,
+          "operation": "autocomplete"
+        },
+        {
+          "service": "model",
+          "seq": 3,
+          "reserve_us": 10678025,
+          "result_us": 11673530,
+          "span_us": 995505,
+          "operation": "map_candidate_judgment"
+        },
+        {
+          "service": "maps",
+          "seq": 6,
+          "reserve_us": 12001416,
+          "result_us": 12220177,
+          "span_us": 218761,
+          "operation": "place"
+        },
+        {
+          "service": "tts",
+          "seq": 2,
+          "reserve_us": 13710850,
+          "result_us": 18628334,
+          "span_us": 4917484,
+          "adapter_ms": 4650.02,
+          "chars": 286,
+          "audio_frames": 1002,
+          "success": true
+        }
+      ],
+      "graph_reply_us": 12451345,
+      "last_active_to_commit_us": 77230,
+      "commit_to_first_pcm_us": 18729164,
+      "first_pcm_to_active_us": 190910,
+      "last_active_to_active_us": 18997305,
+      "commit_to_active_us": 18920074
+    },
+    {
+      "turn": 2,
+      "purpose": "confirm_route",
+      "server_origin": "first reservation",
+      "response_started_us": 2363737,
+      "queue_ms": 0.24,
+      "last_tts_result_us": 3900036,
+      "server_requests": [
+        {
+          "service": "stt",
+          "seq": 2,
+          "reserve_us": 0,
+          "result_us": 2197307,
+          "span_us": 2197307,
+          "adapter_ms": 1987.988
+        },
+        {
+          "service": "tts",
+          "seq": 3,
+          "reserve_us": 2373053,
+          "result_us": 3900036,
+          "span_us": 1526983,
+          "adapter_ms": 1509.967,
+          "chars": 151,
+          "audio_frames": 458,
+          "success": true
+        }
+      ],
+      "graph_reply_us": 2345737,
+      "last_active_to_commit_us": 94771,
+      "commit_to_first_pcm_us": 3961563,
+      "first_pcm_to_active_us": 6132,
+      "last_active_to_active_us": 4062466,
+      "commit_to_active_us": 3967696
+    },
+    {
+      "turn": 3,
+      "purpose": "vehicle_choices",
+      "server_origin": "first reservation",
+      "response_started_us": 4642290,
+      "queue_ms": 0.78,
+      "last_tts_result_us": 9153438,
+      "server_requests": [
+        {
+          "service": "stt",
+          "seq": 3,
+          "reserve_us": 0,
+          "result_us": 2517359,
+          "span_us": 2517359,
+          "adapter_ms": 1799.898
+        },
+        {
+          "service": "model",
+          "seq": 4,
+          "reserve_us": 2777983,
+          "result_us": 3921931,
+          "span_us": 1143948,
+          "operation": "gsm_voice_turn"
+        },
+        {
+          "service": "maps",
+          "seq": 7,
+          "reserve_us": 4157854,
+          "result_us": 4460918,
+          "span_us": 303064,
+          "operation": "route"
+        },
+        {
+          "service": "maps",
+          "seq": 8,
+          "reserve_us": 4258583,
+          "result_us": 4506225,
+          "span_us": 247642,
+          "operation": "route"
+        },
+        {
+          "service": "tts",
+          "seq": 4,
+          "reserve_us": 4671756,
+          "result_us": 8054571,
+          "span_us": 3382815,
+          "adapter_ms": 3373.758,
+          "chars": 356,
+          "audio_frames": 1134,
+          "success": true
+        },
+        {
+          "service": "tts",
+          "seq": 5,
+          "reserve_us": 8077212,
+          "result_us": 9153438,
+          "span_us": 1076226,
+          "adapter_ms": 1068.112,
+          "chars": 90,
+          "audio_frames": 360,
+          "success": true
+        }
+      ],
+      "graph_reply_us": 4576290,
+      "last_active_to_commit_us": 358267,
+      "commit_to_first_pcm_us": 8489329,
+      "first_pcm_to_active_us": 4571,
+      "last_active_to_active_us": 8852167,
+      "commit_to_active_us": 8493900
+    },
+    {
+      "turn": 4,
+      "purpose": "confirm_booking",
+      "server_origin": "first reservation",
+      "response_started_us": 3440891,
+      "queue_ms": 20.72,
+      "last_tts_result_us": 5334964,
+      "server_requests": [
+        {
+          "service": "stt",
+          "seq": 4,
+          "reserve_us": 0,
+          "result_us": 1782457,
+          "span_us": 1782457,
+          "adapter_ms": 1784.409
+        },
+        {
+          "service": "model",
+          "seq": 5,
+          "reserve_us": 1861936,
+          "result_us": 3323237,
+          "span_us": 1461301,
+          "operation": "gsm_voice_turn"
+        },
+        {
+          "service": "tts",
+          "seq": 6,
+          "reserve_us": 3450084,
+          "result_us": 5334964,
+          "span_us": 1884880,
+          "adapter_ms": 1848.749,
+          "chars": 215,
+          "audio_frames": 616,
+          "success": true
+        }
+      ],
+      "graph_reply_us": 3397891,
+      "last_active_to_commit_us": 73249,
+      "commit_to_first_pcm_us": 5389521,
+      "first_pcm_to_active_us": 10543,
+      "last_active_to_active_us": 5473313,
+      "commit_to_active_us": 5400064
+    },
+    {
+      "turn": 5,
+      "purpose": "booking_confirmed",
+      "server_origin": "first reservation",
+      "response_started_us": 5376005,
+      "queue_ms": 0.19,
+      "last_tts_result_us": 7313281,
+      "server_requests": [
+        {
+          "service": "stt",
+          "seq": 5,
+          "reserve_us": 0,
+          "result_us": 2739246,
+          "span_us": 2739246,
+          "adapter_ms": 2749.467
+        },
+        {
+          "service": "model",
+          "seq": 6,
+          "reserve_us": 3191289,
+          "result_us": 4637032,
+          "span_us": 1445743,
+          "operation": "gsm_voice_turn"
+        },
+        {
+          "service": "model",
+          "seq": 7,
+          "reserve_us": 4685048,
+          "result_us": 5264657,
+          "span_us": 579609,
+          "operation": "gsm_booking_consent_verification"
+        },
+        {
+          "service": "tts",
+          "seq": 7,
+          "reserve_us": 5388060,
+          "result_us": 7313281,
+          "span_us": 1925221,
+          "adapter_ms": 1902.07,
+          "chars": 74,
+          "audio_frames": 754,
+          "success": true
+        }
+      ],
+      "graph_reply_us": 5352005,
+      "last_active_to_commit_us": 76408,
+      "commit_to_first_pcm_us": 7416262,
+      "first_pcm_to_active_us": 9863,
+      "last_active_to_active_us": 7502534,
+      "commit_to_active_us": 7426126,
+      "commit_to_booking_event_us": 5449454,
+      "booking_event_to_active_us": 1976672
+    }
+  ],
+  "tts_requests": 7,
+  "successful_tts_receipts": 7,
+  "tts_metered_chars": 1214,
+  "tts_observed_retries": 0,
+  "simulated_confirmed_bookings": 1,
+  "clock_scope": "server UTC offsets and adapter monotonic durations kept separate from client monotonic intervals",
+  "derived": {
+    "start_address_envelope_us": 7016579,
+    "start_address_map_windows_us": 2111305,
+    "start_address_judgment_windows_us": 1778063,
+    "start_address_between_requests_us": 3127211,
+    "start_largest_address_gap_us": 1424103,
+    "turn_3_route_union_us": 348371,
+    "turn_3_route_overlap_us": 202335,
+    "turn_3_tts_envelope_us": 4481682,
+    "turn_3_first_tts_result_to_second_tts_result_us": 1098867,
+    "turn_3_server_envelope_minus_client_commit_to_first_pcm_us": 664109
+  }
+}

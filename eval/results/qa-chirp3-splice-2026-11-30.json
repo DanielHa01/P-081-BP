@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "source_commit": "ff666b948fda58b8f495a0aa0c1041be31cdebec",
+  "region": "us",
+  "language": "vi-VN",
+  "model": "chirp_3",
+  "sdk": "2.41.0",
+  "source_utterances": 1,
+  "synthetic": true,
+  "pairs": {
+    "removed_silence_seconds": 1.056,
+    "original_pause_seconds": 1.92
+  },
+  "requests": 3,
+  "retries": 0,
+  "observations": [
+    {
+      "input": "first.wav",
+      "wav_sha256": "e0ad46634df8937948da773c73f6570dc2323699454873f8fe3281e9ae324755",
+      "reference": "Tôi muốn đặt xe đi từ Nhà hát lớn Hà Nội",
+      "transcript": "Tôi muốn đặt xe đi từ Nhà hát lớn Hà Nội.",
+      "mono_seconds": 2.816,
+      "provider_billed_seconds": 3.0,
+      "adapter_elapsed_ms": 6138.9,
+      "normalized_tokens_match": true,
+      "pickup_role": "correct",
+      "destination_role": "absent_as_expected",
+      "unrelated_tokens": 0
+    },
+    {
+      "input": "splice.wav",
+      "wav_sha256": "8cb8d6682b54fe6690cc84acd2db4478531a0ac37ba57a5af7ad493f40fbc8ad",
+      "reference": "Tôi muốn đặt xe đi từ Nhà hát lớn Hà Nội đến Hồ Hoàn Kiếm",
+      "transcript": "Tôi muốn đặt xe đi từ Nhà hát lớn Hà Nội đến Hồ Hoàn Kiếm.",
+      "mono_seconds": 5.016,
+      "provider_billed_seconds": 6.0,
+      "adapter_elapsed_ms": 2458.7,
+      "normalized_tokens_match": true,
+      "pickup_role": "correct",
+      "destination_role": "correct",
+      "unrelated_tokens": 0
+    },
+    {
+      "input": "full.wav",
+      "wav_sha256": "fdac911808150e6905db8d80b29381be753e8c56e91c07503ef0abd71a502353",
+      "reference": "Tôi muốn đặt xe đi từ Nhà hát lớn Hà Nội đến Hồ Hoàn Kiếm",
+      "transcript": "Tôi muốn đặt xe đi từ Nhà hát lớn Hà Nội đến Hồ Hoàn Kiếm.",
+      "mono_seconds": 6.072,
+      "provider_billed_seconds": 7.0,
+      "adapter_elapsed_ms": 2764.4,
+      "normalized_tokens_match": true,
+      "pickup_role": "correct",
+      "destination_role": "correct",
+      "unrelated_tokens": 0
+    }
+  ],
+  "protocol_sha256": "3aa2e26edd6704fd12e9d0b9d0a76e166647c64f8cc8b886856de3e05d9080fd",
+  "provider_billed_seconds": 16.0,
+  "estimated_list_usd": 0.00426667,
+  "price_basis": "Google STT V2 Standard USD 0.016/min",
+  "price_url": "https://cloud.google.com/speech-to-text/pricing"
+}

@@ -1,0 +1,81 @@
+{
+ "generated_utc": "2026-12-07T20:27:11.012563Z",
+ "base_commit": "16432e6b60d4d9103e795503d08d92efabd3baed",
+ "branch": "Ama2352/feat/optimize-voice-pipeline",
+ "files_sha256_lf_normalized": {
+  "PROJECT_CONTEXT.md": "7023b8f4e6d3a08fb4273248a5eea6873824d9b77a7595b55d97ea1edbc04f4e",
+  "docs/project/BE_HANDOFF.md": "e71abadeb9a4dfcad46903737ab344d150324c6cad30bb3d98e279ac0a2e322a",
+  "docs/project/LIVEKIT_SESSION_LOCAL.md": "1d0e87c07dd896eb1dfa3dd9b16ad20c0a21bd3fab26ba0e5c1058abc3ab3627",
+  "frontend/src/modules/voice/transport/LiveKitPresentationPlayback.ts": "d2bb8a4df64e14d8dc0233d5ccb0133a69de313f0cdebaea968863d5f244f58e",
+  "frontend/tests/livekit/qa-native-dialogue.mjs": "1354675e9938a7d3b0c03b1025bdefb7ab9c20e394110ab47367f3c40f6ed4c0",
+  "frontend/tests/livekit/session-mic.smoke.mjs": "7844acd7dd643c70c80428c72f02647116a8df444710b82b7cfcf5cb273c6212",
+  "src/agents/gsm_voice_prompt.md": "d8da7e58d989ced85b2fbfd97e9c4876b7c7de3290f6d6163adb789c10032192",
+  "src/config.py": "e686bbd342e5ce5ea6a9cc96119bd0d91ac53848652965f5903fb3739391e7bc",
+  "src/gsm/livekit_api.py": "c630562cb3deca54828d31870348a6556076bb1c947d34e77900068805718410",
+  "src/gsm/livekit_authority.py": "c551b90500dcbf266a69c51cb44056f0d4f43329063b557672ddbf9c6d1bf359",
+  "src/gsm/livekit_sessions.py": "91cb3c1cd269f9b959463951af8bc03de08d731e650887460e28008d24b307e7",
+  "src/gsm/voice.py": "11112eeb660c68ab76c41d2bbdf7a9fb4d4008fa507e3257b4a634b0cb1e3409",
+  "src/services/livekit_worker/backend.py": "6fa5f9a29ab8425eac04a3257a8103fc06294496e88de024b763be8a226519a9",
+  "src/services/livekit_worker/config.py": "86f566e77620737a154f2116701d98ec846255ed76d9a0643b13c7c7d8bddb83",
+  "src/services/livekit_worker/native_baseline.py": "289984fe5a982a5fbc015acf15ca396059a293aa10c46b27c631de4e26cc9d82",
+  "src/services/livekit_worker/native_graph.py": "e50c3348b4b22aee668689ef0bafde0059177e4ba206424b41aedb76e69c6786",
+  "src/services/livekit_worker/session.py": "3a3ac6e94aa90d7cb7bd6ad8a1752ac5c91472e3fd9ac921ed2902203e7d0c6f",
+  "src/services/livekit_worker/worker.py": "cbb6808aee440a30f4ce0243393474b91671d15f0b6d5c5783cc9cb35d55a5b9",
+  "src/services/voice_booking/gsm_backend.py": "36ef10d3cee58081fd01c19c33063ef8649a5bef27a7d12fc398e2a280c28e1a",
+  "src/services/voice_booking/native_dialogue.py": "7c08b52b80fe2da32e999791ac8d14c3df9049144c4c03c53eab7fc888ac3719",
+  "tests/test_api/test_gsm_postgres.py": "17c98fb284b492f39ba1dc72a0ed5782bbe73042890586440f92e00502374646",
+  "tests/test_livekit_consent_ack.py": "df12f0ff1f7e3817d48062a71ae2efead3bb9dd38b897dd897999a1cf266cb1f",
+  "tests/test_livekit_native_dialogue.py": "74ed16beef4e136be28e45a10c1a55583d2ef6e620838272d2c53574a3c31eec",
+  "tests/test_livekit_native_dialogue_socket.py": "32aa216af5596b4c2fa93bff2d8d0ccd798cb1db8d720ebbeac694e33d6e7f8b"
+ },
+ "vm": {
+  "name": "gsm08-e0-native-qa-1207130435",
+  "zone": "asia-southeast1-a",
+  "project": "gsm-08",
+  "machine": "e2-standard-8",
+  "autoDeleteAt": "2026-12-07T21:03:50Z",
+  "status": "deleted 2026-12-07 by operator request after evidence export"
+ },
+ "fixtures": {
+  "modify.wav": {
+   "text": "Tôi muốn đổi điểm đến sang Nhà thờ Lớn Hà Nội.",
+   "voice": "vi-VN-Neural2-A",
+   "sha256": "d450c7d1b56013875601b9547ee758332adac70730652001bbadc573535ee16c"
+  }
+ },
+ "config": {
+  "map": "VIETMAP",
+  "map_judge": "DEEPSEEK",
+  "consent": "JEV jev-1.14.0 (per config-verification.txt)",
+  "stt": "VietNote FP32 (native QA actual STT); Google STT is only a configured backend setting, not used on the native QA path",
+  "tts": "Google Aoede/Neural2",
+  "asr_baseline": "VietNote FP32",
+  "semantic_select": "off",
+  "tts_cap_chars": 20000
+ },
+ "harness": "frontend/tests/livekit/qa-native-dialogue.mjs, run via run-e2.sh with FIXDIR=fixtures-clean CASES=<valid|interrupted|replay|modify>",
+ "results": {
+  "valid": "1 booking SIMULATED 13800 VND (attempt 8,9)",
+  "interrupted": "409 early ACK, 0 booking (attempt 8)",
+  "replay": "pass on reader-task build (attempt 7)",
+  "modify": "PARTIAL: reached destination change (attempt 12); end state verified post hoc from PostgreSQL; corrected harness not re-run end to end; no offer-stage coverage"
+ },
+ "evidence_dir": "D:/GSM-08-runs/task-e-evidence/",
+ "secrets_in_manifest": false,
+ "review": "Codex independent review: GO on third pass; modify end-to-end rerun still pending",
+ "frozen_commit": "f74ee466d361a0271eef795a3419fc91a5a8cf6d",
+ "freeze_scope": "E2E Evaluation only; not production deployment",
+ "credential_exposure": {
+  "qa_temporary": "VM deleted; values void",
+  "provider_keys": "UNVERIFIED (exposure in a separate Claude session transcript could not be inspected)",
+  "scan": "23 secret values scanned against evidence dir and worktree before commit: 0 matches; VM-only values not re-scanned after VM deletion"
+ },
+ "evidence_preserved": [
+  "attempt1-12 logs",
+  "attempt9 e2e-report/frames/traces",
+  "vm-export-20261207T2010Z",
+  "vm-export-20261207T2010Z-post",
+  "task-e0-native-gcp/evidence"
+ ],
+ "not_in_repo_commit": "evidence directory stays outside git at D:/GSM-08-runs/"
+}

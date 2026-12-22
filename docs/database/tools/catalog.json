@@ -1,0 +1,3990 @@
+{
+ "enums": {
+  "booking_status": [
+   "PENDING_DISPATCH",
+   "CONFIRMED",
+   "NO_VEHICLE",
+   "FAILED",
+   "CANCELLED"
+  ],
+  "call_status": [
+   "ACTIVE",
+   "WAITING_HUMAN",
+   "HUMAN_ACTIVE",
+   "ENDED"
+  ],
+  "confirmation_channel": [
+   "VOICE",
+   "BUTTON",
+   "OPERATOR_VERBAL"
+  ],
+  "confirmation_status": [
+   "PENDING",
+   "CONFIRMED",
+   "REJECTED",
+   "EXPIRED",
+   "INVALIDATED"
+  ],
+  "dispatch_mode": [
+   "SIMULATED"
+  ],
+  "fare_basis": [
+   "PROJECT_DEMO",
+   "PUBLIC_REFERENCE_ESTIMATE"
+  ],
+  "handoff_status": [
+   "WAITING",
+   "CLAIMED",
+   "RESOLVED",
+   "CANCELLED"
+  ],
+  "idempotency_status": [
+   "PROCESSING",
+   "SUCCEEDED",
+   "FAILED",
+   "UNKNOWN"
+  ],
+  "input_channel": [
+   "VOICE",
+   "TEXT",
+   "BUTTON",
+   "SYSTEM"
+  ],
+  "quote_status": [
+   "READY",
+   "CONSUMED",
+   "EXPIRED",
+   "INVALIDATED"
+  ],
+  "speaker_role": [
+   "CUSTOMER",
+   "AGENT",
+   "OPERATOR",
+   "SYSTEM"
+  ],
+  "tool_effect": [
+   "READ_ONLY",
+   "MUTATING"
+  ],
+  "tool_status": [
+   "RUNNING",
+   "SUCCEEDED",
+   "FAILED",
+   "UNKNOWN"
+  ],
+  "user_role": [
+   "CUSTOMER",
+   "OPERATOR"
+  ],
+  "user_status": [
+   "ACTIVE",
+   "DISABLED"
+  ],
+  "voice_mode": [
+   "MOCK",
+   "LIVE"
+  ]
+ },
+ "migrations": [
+  "001_initial.sql",
+  "002_quote_option_pricing_snapshot.sql",
+  "003_google_nonvoice.sql",
+  "004_phone_auth.sql",
+  "005_atomic_booking.sql",
+  "006_email_otp.sql",
+  "007_web_sessions.sql",
+  "008_fleet_dataset.sql",
+  "009_quote_four_options.sql",
+  "010_operator_workspace.sql",
+  "011_support_location.sql",
+  "012_handoff_voice_invitation.sql",
+  "013_fleet_measurements.sql",
+  "014_operator_verbal_consent.sql",
+  "015_operator_route_consent_scope.sql",
+  "016_account_avatar.sql",
+  "017_booking_cancellation.sql",
+  "018_booking_catalog_location.sql",
+  "019_voice_transport_ownership.sql",
+  "020_voice_session_recovery.sql",
+  "021_voice_cleanup_pilot.sql"
+ ],
+ "tables": {
+  "agent_tool_calls": {
+   "checks": [
+    {
+     "expr": "((attempt_no >= 1) AND (context_revision >= 0) AND (audio_epoch >= 0))",
+     "name": "agent_tool_calls_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "finished_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "error_code",
+     "not_null": false,
+     "type": "character varying(60)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "result_redacted",
+     "not_null": false,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "idempotency_record_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "logical_operation_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": "1",
+     "identity": "",
+     "name": "attempt_no",
+     "not_null": true,
+     "type": "smallint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "tool_name",
+     "not_null": true,
+     "type": "character varying(80)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "effect",
+     "not_null": true,
+     "type": "tool_effect"
+    },
+    {
+     "collation": null,
+     "default": "'RUNNING'::tool_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "tool_status"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "context_revision",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "audio_epoch",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "request_redacted",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "started_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "tool_call",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "idempotency_record_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "tool_idempotency",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "idempotency_records",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX agent_tool_calls_call_session_id_logical_operation_id_attem_idx ON public.agent_tool_calls USING btree (call_session_id, logical_operation_id, attempt_no)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "logical_operation_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "attempt_no"
+      }
+     ],
+     "kind": "index",
+     "name": "agent_tool_calls_call_session_id_logical_operation_id_attem_idx",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX agent_tool_calls_call_session_id_started_at_idx ON public.agent_tool_calls USING btree (call_session_id, started_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "started_at"
+      }
+     ],
+     "kind": "index",
+     "name": "agent_tool_calls_call_session_id_started_at_idx",
+     "unique": false,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "agent_tool_calls_pkey"
+   }
+  },
+  "bookings": {
+   "checks": [
+    {
+     "expr": "((fleet_vehicle_ref IS NULL) OR ((status = 'CONFIRMED'::booking_status) AND (dispatch_snapshot IS NOT NULL) AND (failure_code IS NULL) AND (NOT ((dispatch_snapshot ->> 'vehicle_ref'::text) IS DISTINCT FROM fleet_vehicle_ref))))",
+     "name": "allocated_booking_confirmed"
+    },
+    {
+     "expr": "(jsonb_typeof(fleet_catalog_location) = ANY (ARRAY['object'::text, 'null'::text]))",
+     "name": "booking_catalog_location_shape"
+    },
+    {
+     "expr": "(fare_vnd >= 0)",
+     "name": "bookings_fare_vnd_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "failure_code",
+     "not_null": false,
+     "type": "character varying(60)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "booking_code",
+     "not_null": true,
+     "type": "character varying(32)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "customer_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "quote_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "selected_option_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "confirmation_request_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "idempotency_record_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "booking_status"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "fare_vnd",
+     "not_null": true,
+     "type": "bigint"
+    },
+    {
+     "collation": null,
+     "default": "'SIMULATED'::dispatch_mode",
+     "identity": "",
+     "name": "dispatch_mode",
+     "not_null": true,
+     "type": "dispatch_mode"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "dispatch_snapshot",
+     "not_null": false,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "updated_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "fleet_vehicle_ref",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "confirmed_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "cancelled_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "fleet_catalog_location",
+     "not_null": false,
+     "type": "jsonb"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "confirmation_request_id",
+      "quote_id",
+      "selected_option_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "booking_confirmation_selection",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "confirmation_requests",
+     "ref_columns": [
+      "id",
+      "quote_id",
+      "selected_option_id"
+     ]
+    },
+    {
+     "columns": [
+      "idempotency_record_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "booking_idempotency",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "idempotency_records",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "selected_option_id",
+      "quote_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "booking_option_quote",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "quote_options",
+     "ref_columns": [
+      "id",
+      "quote_id"
+     ]
+    },
+    {
+     "columns": [
+      "quote_id",
+      "call_session_id",
+      "customer_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "booking_quote_owner",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "quotes",
+     "ref_columns": [
+      "id",
+      "call_session_id",
+      "customer_id"
+     ]
+    },
+    {
+     "columns": [
+      "fleet_vehicle_ref"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "bookings_fleet_vehicle_ref_fkey",
+     "on_delete": "no action",
+     "on_update": "no action",
+     "ref": "fleet_vehicles",
+     "ref_columns": [
+      "vehicle_ref"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX active_booking_per_call ON public.bookings USING btree (call_session_id) WHERE (status = ANY (ARRAY['PENDING_DISPATCH'::booking_status, 'CONFIRMED'::booking_status]))",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      }
+     ],
+     "kind": "index",
+     "name": "active_booking_per_call",
+     "unique": true,
+     "where": "(status = ANY (ARRAY['PENDING_DISPATCH'::booking_status, 'CONFIRMED'::booking_status]))"
+    },
+    {
+     "def": "CREATE UNIQUE INDEX bookings_booking_code_key ON public.bookings USING btree (booking_code)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "booking_code"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "bookings_booking_code_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX bookings_confirmation_request_id_key ON public.bookings USING btree (confirmation_request_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "confirmation_request_id"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "bookings_confirmation_request_id_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX bookings_customer_id_created_at_idx ON public.bookings USING btree (customer_id, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "customer_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "bookings_customer_id_created_at_idx",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX bookings_fleet_vehicle_ref_key ON public.bookings USING btree (fleet_vehicle_ref)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "fleet_vehicle_ref"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "bookings_fleet_vehicle_ref_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX bookings_idempotency_record_id_key ON public.bookings USING btree (idempotency_record_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "idempotency_record_id"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "bookings_idempotency_record_id_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX bookings_quote_id_key ON public.bookings USING btree (quote_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "quote_id"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "bookings_quote_id_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX bookings_status_created_at_idx ON public.bookings USING btree (status, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "status"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "bookings_status_created_at_idx",
+     "unique": false,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "bookings_pkey"
+   }
+  },
+  "call_events": {
+   "checks": [
+    {
+     "expr": "((seq >= 1) AND (context_revision >= 0) AND (audio_epoch >= 0))",
+     "name": "call_events_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "message_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "seq",
+     "not_null": true,
+     "type": "bigint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "client_event_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "event_type",
+     "not_null": true,
+     "type": "character varying(80)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "context_revision",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "audio_epoch",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "payload_redacted",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "event_call",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "message_id",
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "event_message_same_call",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "conversation_messages",
+     "ref_columns": [
+      "id",
+      "call_session_id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX call_events_call_session_id_client_event_id_idx ON public.call_events USING btree (call_session_id, client_event_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "client_event_id"
+      }
+     ],
+     "kind": "index",
+     "name": "call_events_call_session_id_client_event_id_idx",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX call_events_call_session_id_seq_idx ON public.call_events USING btree (call_session_id, seq)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "seq"
+      }
+     ],
+     "kind": "index",
+     "name": "call_events_call_session_id_seq_idx",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX call_events_id_call_session_id_idx ON public.call_events USING btree (id, call_session_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      }
+     ],
+     "kind": "index",
+     "name": "call_events_id_call_session_id_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "call_events_pkey"
+   }
+  },
+  "call_sessions": {
+   "checks": [
+    {
+     "expr": "((context_revision >= 0) AND (audio_epoch >= 0))",
+     "name": "call_sessions_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "ended_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "customer_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": "'ACTIVE'::call_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "call_status"
+    },
+    {
+     "collation": null,
+     "default": "'MOCK'::voice_mode",
+     "identity": "",
+     "name": "voice_mode",
+     "not_null": true,
+     "type": "voice_mode"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "context_revision",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "audio_epoch",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "state_snapshot",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "started_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "updated_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "customer_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "call_customer",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE INDEX call_sessions_customer_id_started_at_idx ON public.call_sessions USING btree (customer_id, started_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "customer_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "started_at"
+      }
+     ],
+     "kind": "index",
+     "name": "call_sessions_customer_id_started_at_idx",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX call_sessions_id_customer_id_idx ON public.call_sessions USING btree (id, customer_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "customer_id"
+      }
+     ],
+     "kind": "index",
+     "name": "call_sessions_id_customer_id_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "call_sessions_pkey"
+   }
+  },
+  "call_voice_owners": {
+   "checks": [
+    {
+     "expr": "((transport = 'LIVEKIT'::text) = (room_name IS NOT NULL))",
+     "name": "call_voice_owners_check"
+    },
+    {
+     "expr": "(dispatch_state = ANY (ARRAY['PENDING'::text, 'SENDING'::text, 'READY'::text, 'UNKNOWN'::text, 'CLOSED'::text]))",
+     "name": "call_voice_owners_dispatch_state_check"
+    },
+    {
+     "expr": "(generation > 0)",
+     "name": "call_voice_owners_generation_check"
+    },
+    {
+     "expr": "(transport = ANY (ARRAY['WS'::text, 'LIVEKIT'::text]))",
+     "name": "call_voice_owners_transport_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "actor_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "transport",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "owner_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "generation",
+     "not_null": true,
+     "type": "bigint"
+    },
+    {
+     "collation": null,
+     "default": "true",
+     "identity": "",
+     "name": "active",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "lease_expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "worker_expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "room_name",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "'PENDING'::text",
+     "identity": "",
+     "name": "dispatch_state",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "dispatch_id",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "dispatch_started_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "false",
+     "identity": "",
+     "name": "interrupt_requested",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": "false",
+     "identity": "",
+     "name": "interrupt_applied",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "last_sweep_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "agent_name",
+     "not_null": false,
+     "type": "text"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "actor_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "call_voice_owners_actor_id_fkey",
+     "on_delete": "no action",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "call_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "call_voice_owners_call_id_fkey",
+     "on_delete": "no action",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX call_voice_owners_owner_id_key ON public.call_voice_owners USING btree (owner_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "owner_id"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "call_voice_owners_owner_id_key",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "call_id"
+    ],
+    "name": "call_voice_owners_pkey"
+   }
+  },
+  "confirmation_requests": {
+   "checks": [
+    {
+     "expr": "((context_revision >= 0) AND (amount_vnd >= 0))",
+     "name": "confirmation_requests_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "confirmed_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "confirmed_via",
+     "not_null": false,
+     "type": "confirmation_channel"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "confirmed_event_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "presented_event_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "customer_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "quote_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "selected_option_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "context_revision",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "amount_vnd",
+     "not_null": true,
+     "type": "bigint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "summary_hash",
+     "not_null": true,
+     "type": "character varying(64)"
+    },
+    {
+     "collation": null,
+     "default": "'PENDING'::confirmation_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "confirmation_status"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "summary_text",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "summary_version",
+     "not_null": true,
+     "type": "integer"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "confirmed_event_id",
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "confirmation_evidence",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_events",
+     "ref_columns": [
+      "id",
+      "call_session_id"
+     ]
+    },
+    {
+     "columns": [
+      "selected_option_id",
+      "quote_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "confirmation_option_quote",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "quote_options",
+     "ref_columns": [
+      "id",
+      "quote_id"
+     ]
+    },
+    {
+     "columns": [
+      "presented_event_id",
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "confirmation_presentation",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_events",
+     "ref_columns": [
+      "id",
+      "call_session_id"
+     ]
+    },
+    {
+     "columns": [
+      "quote_id",
+      "call_session_id",
+      "customer_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "confirmation_quote_owner",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "quotes",
+     "ref_columns": [
+      "id",
+      "call_session_id",
+      "customer_id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE INDEX confirmation_requests_call_session_id_created_at_idx ON public.confirmation_requests USING btree (call_session_id, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "confirmation_requests_call_session_id_created_at_idx",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX confirmation_requests_id_quote_id_selected_option_id_idx ON public.confirmation_requests USING btree (id, quote_id, selected_option_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "quote_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "selected_option_id"
+      }
+     ],
+     "kind": "index",
+     "name": "confirmation_requests_id_quote_id_selected_option_id_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "confirmation_requests_pkey"
+   }
+  },
+  "conversation_messages": {
+   "checks": [
+    {
+     "expr": "(audio_epoch >= 0)",
+     "name": "conversation_messages_audio_epoch_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "speaker",
+     "not_null": true,
+     "type": "speaker_role"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "channel",
+     "not_null": true,
+     "type": "input_channel"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "turn_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "audio_epoch",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "text_redacted",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "true",
+     "identity": "",
+     "name": "is_final",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "message_call",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE INDEX conversation_messages_call_session_id_created_at_idx ON public.conversation_messages USING btree (call_session_id, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "conversation_messages_call_session_id_created_at_idx",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX conversation_messages_id_call_session_id_idx ON public.conversation_messages USING btree (id, call_session_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      }
+     ],
+     "kind": "index",
+     "name": "conversation_messages_id_call_session_id_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "conversation_messages_pkey"
+   }
+  },
+  "fleet_measurement_feeds": {
+   "checks": [],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "region_code",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "source_id",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "captured_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "content_sha256",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "active",
+     "not_null": true,
+     "type": "boolean"
+    }
+   ],
+   "fks": [],
+   "indexes": [],
+   "pk": {
+    "columns": [
+     "region_code"
+    ],
+    "name": "fleet_measurement_feeds_pkey"
+   }
+  },
+  "fleet_vehicles": {
+   "checks": [
+    {
+     "expr": "((lat IS NULL) = (lng IS NULL))",
+     "name": "fleet_position_pair"
+    },
+    {
+     "expr": "(approach_m >= 0)",
+     "name": "fleet_vehicles_approach_m_check"
+    },
+    {
+     "expr": "((battery_pct >= 0) AND (battery_pct <= 100))",
+     "name": "fleet_vehicles_battery_pct_check"
+    },
+    {
+     "expr": "(eta_s >= 0)",
+     "name": "fleet_vehicles_eta_s_check"
+    },
+    {
+     "expr": "((lat >= ('-90'::integer)::double precision) AND (lat <= (90)::double precision))",
+     "name": "fleet_vehicles_lat_check"
+    },
+    {
+     "expr": "((lng >= ('-180'::integer)::double precision) AND (lng <= (180)::double precision))",
+     "name": "fleet_vehicles_lng_check"
+    },
+    {
+     "expr": "(observed_status = ANY (ARRAY['AVAILABLE'::text, 'BUSY'::text, 'CHARGING'::text, 'OFFLINE'::text]))",
+     "name": "fleet_vehicles_observed_status_check"
+    },
+    {
+     "expr": "(remaining_range_m >= 0)",
+     "name": "fleet_vehicles_remaining_range_m_check"
+    },
+    {
+     "expr": "(reserve_m >= 0)",
+     "name": "fleet_vehicles_reserve_m_check"
+    },
+    {
+     "expr": "(vehicle_category = ANY (ARRAY['CAR'::text, 'MOTORBIKE'::text]))",
+     "name": "fleet_vehicles_vehicle_category_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "vehicle_ref",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "vehicle_category",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "region_code",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "approach_m",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "remaining_range_m",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "reserve_m",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "eta_s",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": "true",
+     "identity": "",
+     "name": "available",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "service_code",
+     "not_null": false,
+     "type": "character varying(40)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "model_code",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "vehicle_label",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "plate_display",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "driver_display_name",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "battery_pct",
+     "not_null": false,
+     "type": "smallint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "lat",
+     "not_null": false,
+     "type": "double precision"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "lng",
+     "not_null": false,
+     "type": "double precision"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "observed_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "observed_status",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "allocated_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "service_code"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "fleet_vehicles_service_code_fkey",
+     "on_delete": "no action",
+     "on_update": "no action",
+     "ref": "service_types",
+     "ref_columns": [
+      "code"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE INDEX fleet_available_order ON public.fleet_vehicles USING btree (region_code, vehicle_category, approach_m, vehicle_ref) WHERE available",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "region_code"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "vehicle_category"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "approach_m"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "vehicle_ref"
+      }
+     ],
+     "kind": "index",
+     "name": "fleet_available_order",
+     "unique": false,
+     "where": "available"
+    },
+    {
+     "def": "CREATE INDEX fleet_available_service_order ON public.fleet_vehicles USING btree (region_code, service_code, approach_m, vehicle_ref) WHERE available",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "region_code"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "service_code"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "approach_m"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "vehicle_ref"
+      }
+     ],
+     "kind": "index",
+     "name": "fleet_available_service_order",
+     "unique": false,
+     "where": "available"
+    }
+   ],
+   "pk": {
+    "columns": [
+     "vehicle_ref"
+    ],
+    "name": "fleet_vehicles_pkey"
+   }
+  },
+  "handoff_requests": {
+   "checks": [],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "resolved_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "claimed_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "assigned_operator_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "reason_code",
+     "not_null": true,
+     "type": "character varying(60)"
+    },
+    {
+     "collation": null,
+     "default": "'WAITING'::handoff_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "handoff_status"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "context_summary",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "requested_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "shared_location",
+     "not_null": false,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "voice_invitation",
+     "not_null": false,
+     "type": "jsonb"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "handoff_call",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "assigned_operator_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "handoff_operator",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX active_handoff_per_call ON public.handoff_requests USING btree (call_session_id) WHERE (status = ANY (ARRAY['WAITING'::handoff_status, 'CLAIMED'::handoff_status]))",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      }
+     ],
+     "kind": "index",
+     "name": "active_handoff_per_call",
+     "unique": true,
+     "where": "(status = ANY (ARRAY['WAITING'::handoff_status, 'CLAIMED'::handoff_status]))"
+    },
+    {
+     "def": "CREATE INDEX handoff_operator_claimed_page ON public.handoff_requests USING btree (assigned_operator_id, claimed_at DESC, id DESC) WHERE (status = 'CLAIMED'::handoff_status)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "assigned_operator_id"
+      },
+      {
+       "desc": true,
+       "expr": false,
+       "key": "claimed_at"
+      },
+      {
+       "desc": true,
+       "expr": false,
+       "key": "id"
+      }
+     ],
+     "kind": "index",
+     "name": "handoff_operator_claimed_page",
+     "unique": false,
+     "where": "(status = 'CLAIMED'::handoff_status)"
+    },
+    {
+     "def": "CREATE INDEX handoff_operator_resolved_page ON public.handoff_requests USING btree (assigned_operator_id, resolved_at DESC, id DESC) WHERE (status = 'RESOLVED'::handoff_status)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "assigned_operator_id"
+      },
+      {
+       "desc": true,
+       "expr": false,
+       "key": "resolved_at"
+      },
+      {
+       "desc": true,
+       "expr": false,
+       "key": "id"
+      }
+     ],
+     "kind": "index",
+     "name": "handoff_operator_resolved_page",
+     "unique": false,
+     "where": "(status = 'RESOLVED'::handoff_status)"
+    },
+    {
+     "def": "CREATE INDEX handoff_requests_status_requested_at_idx ON public.handoff_requests USING btree (status, requested_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "status"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "requested_at"
+      }
+     ],
+     "kind": "index",
+     "name": "handoff_requests_status_requested_at_idx",
+     "unique": false,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "handoff_requests_pkey"
+   }
+  },
+  "idempotency_records": {
+   "checks": [],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "http_status",
+     "not_null": false,
+     "type": "smallint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "actor_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "operation",
+     "not_null": true,
+     "type": "character varying(80)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "key",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "request_hash",
+     "not_null": true,
+     "type": "character varying(64)"
+    },
+    {
+     "collation": null,
+     "default": "'PROCESSING'::idempotency_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "idempotency_status"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "response_body",
+     "not_null": false,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "updated_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "actor_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "idempotency_actor",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX idempotency_records_actor_id_operation_key_idx ON public.idempotency_records USING btree (actor_id, operation, key)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "actor_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "operation"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "key"
+      }
+     ],
+     "kind": "index",
+     "name": "idempotency_records_actor_id_operation_key_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "idempotency_records_pkey"
+   }
+  },
+  "operator_handoff_notes": {
+   "checks": [
+    {
+     "expr": "(((length(body) >= 1) AND (length(body) <= 500)) AND (btrim(body) <> ''::text))",
+     "name": "operator_handoff_notes_body_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "handoff_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "note_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "author_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "body",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "author_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_handoff_notes_author_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "handoff_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_handoff_notes_handoff_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "handoff_requests",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE INDEX operator_handoff_notes_page ON public.operator_handoff_notes USING btree (handoff_id, created_at DESC, note_id DESC)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "handoff_id"
+      },
+      {
+       "desc": true,
+       "expr": false,
+       "key": "created_at"
+      },
+      {
+       "desc": true,
+       "expr": false,
+       "key": "note_id"
+      }
+     ],
+     "kind": "index",
+     "name": "operator_handoff_notes_page",
+     "unique": false,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "handoff_id",
+     "note_id"
+    ],
+    "name": "operator_handoff_notes_pkey"
+   }
+  },
+  "operator_verbal_consents": {
+   "checks": [
+    {
+     "expr": "(((purpose = 'ROUTE'::text) AND (route_snapshot IS NOT NULL) AND (confirmation_request_id IS NULL)) OR ((purpose = 'BOOKING'::text) AND (route_snapshot IS NULL) AND (confirmation_request_id IS NOT NULL)))",
+     "name": "operator_verbal_consents_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "event_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "handoff_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "operator_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "customer_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "context_revision",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "purpose",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "summary_hash",
+     "not_null": true,
+     "type": "character varying(64)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "route_snapshot",
+     "not_null": false,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "confirmation_request_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "attested_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_session_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_verbal_consents_call_session_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "confirmation_request_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_verbal_consents_confirmation_request_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "confirmation_requests",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "customer_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_verbal_consents_customer_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "event_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_verbal_consents_event_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_events",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "handoff_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_verbal_consents_handoff_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "handoff_requests",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "operator_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "operator_verbal_consents_operator_id_fkey",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX operator_verbal_consent_handoff_route_revision ON public.operator_verbal_consents USING btree (handoff_id, context_revision) WHERE (purpose = 'ROUTE'::text)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "handoff_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "context_revision"
+      }
+     ],
+     "kind": "index",
+     "name": "operator_verbal_consent_handoff_route_revision",
+     "unique": true,
+     "where": "(purpose = 'ROUTE'::text)"
+    },
+    {
+     "def": "CREATE UNIQUE INDEX operator_verbal_consents_confirmation_request_id_key ON public.operator_verbal_consents USING btree (confirmation_request_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "confirmation_request_id"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "operator_verbal_consents_confirmation_request_id_key",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "event_id"
+    ],
+    "name": "operator_verbal_consents_pkey"
+   }
+  },
+  "phone_otp_challenges": {
+   "checks": [
+    {
+     "expr": "((attempts >= 0) AND (attempts <= 5))",
+     "name": "phone_otp_challenges_attempts_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "issuer",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "phone_hash",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "client_hash",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "clock_timestamp()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "attempts",
+     "not_null": true,
+     "type": "smallint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "session_info",
+     "not_null": false,
+     "type": "text"
+    }
+   ],
+   "fks": [],
+   "indexes": [
+    {
+     "def": "CREATE INDEX phone_otp_client ON public.phone_otp_challenges USING btree (issuer, client_hash, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "issuer"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "client_hash"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "phone_otp_client",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX phone_otp_created ON public.phone_otp_challenges USING btree (created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "phone_otp_created",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX phone_otp_phone ON public.phone_otp_challenges USING btree (issuer, phone_hash, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "issuer"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "phone_hash"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "phone_otp_phone",
+     "unique": false,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "phone_otp_challenges_pkey"
+   }
+  },
+  "pricing_policies": {
+   "checks": [],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "expires_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "source_url",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "service_type_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "version",
+     "not_null": true,
+     "type": "character varying(40)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "region_code",
+     "not_null": true,
+     "type": "character varying(40)"
+    },
+    {
+     "collation": null,
+     "default": "'PROJECT_DEMO'::fare_basis",
+     "identity": "",
+     "name": "basis",
+     "not_null": true,
+     "type": "fare_basis"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "rules",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "effective_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "true",
+     "identity": "",
+     "name": "is_active",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "service_type_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "policy_service",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "service_types",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX pricing_policies_service_type_id_region_code_version_idx ON public.pricing_policies USING btree (service_type_id, region_code, version)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "service_type_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "region_code"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "version"
+      }
+     ],
+     "kind": "index",
+     "name": "pricing_policies_service_type_id_region_code_version_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "pricing_policies_pkey"
+   }
+  },
+  "quote_options": {
+   "checks": [
+    {
+     "expr": "(((vehicle_category = 'CAR'::text) AND ((route_metrics ->> 'travel_mode'::text) = 'DRIVE'::text)) OR ((vehicle_category = 'MOTORBIKE'::text) AND ((route_metrics ->> 'travel_mode'::text) = 'TWO_WHEELER'::text)))",
+     "name": "quote_options_check1"
+    },
+    {
+     "expr": "(((rank >= 1) AND (rank <= 4)) AND (fare_vnd >= 0) AND (eta_s >= 0))",
+     "name": "quote_options_rank_fare_eta"
+    },
+    {
+     "expr": "(vehicle_category = ANY (ARRAY['CAR'::text, 'MOTORBIKE'::text]))",
+     "name": "quote_options_vehicle_category_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "quote_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "service_type_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "pricing_policy_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "rank",
+     "not_null": true,
+     "type": "smallint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "fare_vnd",
+     "not_null": true,
+     "type": "bigint"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "eta_s",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "vehicle_ready",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "fare_breakdown",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "fare_basis",
+     "not_null": true,
+     "type": "fare_basis"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "pricing_policy_version",
+     "not_null": true,
+     "type": "character varying(40)"
+    },
+    {
+     "collation": null,
+     "default": "'CAR'::text",
+     "identity": "",
+     "name": "vehicle_category",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "route_metrics",
+     "not_null": true,
+     "type": "jsonb"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "pricing_policy_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "option_policy",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "pricing_policies",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "quote_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "option_quote",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "quotes",
+     "ref_columns": [
+      "id"
+     ]
+    },
+    {
+     "columns": [
+      "service_type_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "option_service",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "service_types",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX quote_options_id_quote_id_idx ON public.quote_options USING btree (id, quote_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "quote_id"
+      }
+     ],
+     "kind": "index",
+     "name": "quote_options_id_quote_id_idx",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX quote_options_quote_id_rank_idx ON public.quote_options USING btree (quote_id, rank)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "quote_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "rank"
+      }
+     ],
+     "kind": "index",
+     "name": "quote_options_quote_id_rank_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "quote_options_pkey"
+   }
+  },
+  "quotes": {
+   "checks": [
+    {
+     "expr": "(booking_for = ANY (ARRAY['SELF'::text, 'OTHER'::text]))",
+     "name": "quotes_booking_for_check"
+    },
+    {
+     "expr": "((context_revision >= 0) AND (distance_m >= 0) AND (duration_s >= 0))",
+     "name": "quotes_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_session_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "customer_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": "'READY'::quote_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "quote_status"
+    },
+    {
+     "collation": null,
+     "default": "'PROJECT_DEMO'::fare_basis",
+     "identity": "",
+     "name": "basis",
+     "not_null": true,
+     "type": "fare_basis"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "context_revision",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "pickup",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "dropoff",
+     "not_null": true,
+     "type": "jsonb"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "distance_m",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "duration_s",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "'SELF'::text",
+     "identity": "",
+     "name": "booking_for",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "availability",
+     "not_null": false,
+     "type": "jsonb"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_session_id",
+      "customer_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "quote_call_owner",
+     "on_delete": "restrict",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id",
+      "customer_id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE INDEX quotes_call_session_id_created_at_idx ON public.quotes USING btree (call_session_id, created_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "created_at"
+      }
+     ],
+     "kind": "index",
+     "name": "quotes_call_session_id_created_at_idx",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX quotes_id_call_session_id_customer_id_idx ON public.quotes USING btree (id, call_session_id, customer_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "call_session_id"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "customer_id"
+      }
+     ],
+     "kind": "index",
+     "name": "quotes_id_call_session_id_customer_id_idx",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "quotes_pkey"
+   }
+  },
+  "service_types": {
+   "checks": [
+    {
+     "expr": "(((vehicle_category = 'CAR'::text) AND (travel_mode = 'DRIVE'::text)) OR ((vehicle_category = 'MOTORBIKE'::text) AND (travel_mode = 'TWO_WHEELER'::text)))",
+     "name": "service_types_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "code",
+     "not_null": true,
+     "type": "character varying(40)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "display_name",
+     "not_null": true,
+     "type": "character varying(120)"
+    },
+    {
+     "collation": null,
+     "default": "true",
+     "identity": "",
+     "name": "enabled",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "sort_order",
+     "not_null": true,
+     "type": "smallint"
+    },
+    {
+     "collation": null,
+     "default": "'CAR'::text",
+     "identity": "",
+     "name": "vehicle_category",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "'DRIVE'::text",
+     "identity": "",
+     "name": "travel_mode",
+     "not_null": true,
+     "type": "text"
+    }
+   ],
+   "fks": [],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX service_types_code_key ON public.service_types USING btree (code)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "code"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "service_types_code_key",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "service_types_pkey"
+   }
+  },
+  "users": {
+   "checks": [
+    {
+     "expr": "(((email IS NULL) = (password_hash IS NULL)) AND ((phone_issuer IS NULL) = (phone_subject IS NULL)) AND ((email IS NOT NULL) OR (phone_subject IS NOT NULL) OR (email_otp_address IS NOT NULL)))",
+     "name": "users_complete_identity"
+    },
+    {
+     "expr": "(((email_otp_verified_at IS NULL) OR (email_otp_address IS NOT NULL)) AND ((email_otp_address IS NULL) OR ((phone_subject IS NULL) AND (email_otp_address = lower(btrim(email_otp_address))) AND ((length(email_otp_address) >= 3) AND (length(email_otp_address) <= 254)) AND (length(email_otp_address) = octet_length(email_otp_address)))))",
+     "name": "users_email_otp_normalized"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "email",
+     "not_null": false,
+     "type": "character varying(254)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "password_hash",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "display_name",
+     "not_null": true,
+     "type": "character varying(120)"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "role",
+     "not_null": true,
+     "type": "user_role"
+    },
+    {
+     "collation": null,
+     "default": "'ACTIVE'::user_status",
+     "identity": "",
+     "name": "status",
+     "not_null": true,
+     "type": "user_status"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "created_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "updated_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "phone_issuer",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "phone_subject",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": "C",
+     "default": null,
+     "identity": "",
+     "name": "email_otp_address",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "email_otp_verified_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "avatar_url",
+     "not_null": false,
+     "type": "character varying(2048)"
+    }
+   ],
+   "fks": [],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX users_email_key ON public.users USING btree (email)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "email"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "users_email_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE UNIQUE INDEX users_email_otp_identity ON public.users USING btree (email_otp_address)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "email_otp_address"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "users_email_otp_identity",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX users_legacy_email_normalized ON public.users USING btree (lower(btrim(((email)::text COLLATE \"C\"), ' \t\n\r\f\u000b'::text))) WHERE (email IS NOT NULL)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": true,
+       "key": "lower(btrim(email::text COLLATE \"C\", ' \t\n\r\f\u000b'::text))"
+      }
+     ],
+     "kind": "index",
+     "name": "users_legacy_email_normalized",
+     "unique": false,
+     "where": "(email IS NOT NULL)"
+    },
+    {
+     "def": "CREATE UNIQUE INDEX users_phone_identity ON public.users USING btree (phone_issuer, phone_subject)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "phone_issuer"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "phone_subject"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "users_phone_identity",
+     "unique": true,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "users_pkey"
+   }
+  },
+  "voice_cleanup_counters": {
+   "checks": [
+    {
+     "expr": "(name = ANY (ARRAY['automatic_attempts_reserved'::text, 'manual_attempts_reserved'::text, 'cleanup_failed'::text, 'absence_verified'::text, 'quarantine_entered'::text, 'manual_resolved'::text, 'late_reschedules_after_quarantine'::text, 'details_compacted_unresolved'::text, 'details_compacted_resolved'::text, 'manual_record_restored'::text, 'shutdown_deferred'::text]))",
+     "name": "voice_cleanup_counters_name_check"
+    },
+    {
+     "expr": "(value >= 0)",
+     "name": "voice_cleanup_counters_value_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "name",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "value",
+     "not_null": true,
+     "type": "bigint"
+    }
+   ],
+   "fks": [],
+   "indexes": [],
+   "pk": {
+    "columns": [
+     "name"
+    ],
+    "name": "voice_cleanup_counters_pkey"
+   }
+  },
+  "voice_room_cleanup": {
+   "checks": [
+    {
+     "expr": "(automation_attempts >= 0)",
+     "name": "voice_room_cleanup_automation_attempts_check"
+    },
+    {
+     "expr": "(last_outcome = ANY (ARRAY['REMOVED'::text, 'FAILED'::text, 'RESCHEDULED'::text]))",
+     "name": "voice_room_cleanup_last_outcome_check"
+    },
+    {
+     "expr": "(manual_rechecks >= 0)",
+     "name": "voice_room_cleanup_manual_rechecks_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "room_name",
+     "not_null": true,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": "now()",
+     "identity": "",
+     "name": "not_before",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "attempts",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "claim_id",
+     "not_null": false,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "claim_until",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": "false",
+     "identity": "",
+     "name": "uncertain",
+     "not_null": true,
+     "type": "boolean"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "automation_attempts",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": "0",
+     "identity": "",
+     "name": "manual_rechecks",
+     "not_null": true,
+     "type": "integer"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "quarantined_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "last_checked_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "last_outcome",
+     "not_null": false,
+     "type": "text"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "resolved_at",
+     "not_null": false,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [],
+   "indexes": [
+    {
+     "def": "CREATE INDEX voice_cleanup_eligible ON public.voice_room_cleanup USING btree (not_before, room_name) WHERE (quarantined_at IS NULL)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "not_before"
+      },
+      {
+       "desc": false,
+       "expr": false,
+       "key": "room_name"
+      }
+     ],
+     "kind": "index",
+     "name": "voice_cleanup_eligible",
+     "unique": false,
+     "where": "(quarantined_at IS NULL)"
+    }
+   ],
+   "pk": {
+    "columns": [
+     "room_name"
+    ],
+    "name": "voice_room_cleanup_pkey"
+   }
+  },
+  "voice_session_ids": {
+   "checks": [
+    {
+     "expr": "(cleanup_disposition = ANY (ARRAY['QUARANTINED'::text, 'RESOLVED'::text]))",
+     "name": "voice_session_ids_cleanup_disposition_check"
+    }
+   ],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "call_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "cleanup_disposition",
+     "not_null": false,
+     "type": "text"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "call_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "voice_session_ids_call_id_fkey",
+     "on_delete": "no action",
+     "on_update": "no action",
+     "ref": "call_sessions",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "voice_session_ids_pkey"
+   }
+  },
+  "web_sessions": {
+   "checks": [],
+   "columns": [
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "user_id",
+     "not_null": true,
+     "type": "uuid"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "cookie_digest",
+     "not_null": true,
+     "type": "bytea"
+    },
+    {
+     "collation": null,
+     "default": null,
+     "identity": "",
+     "name": "expires_at",
+     "not_null": true,
+     "type": "timestamp with time zone"
+    }
+   ],
+   "fks": [
+    {
+     "columns": [
+      "user_id"
+     ],
+     "deferrable": false,
+     "deferred": false,
+     "name": "web_sessions_user_id_fkey",
+     "on_delete": "cascade",
+     "on_update": "no action",
+     "ref": "users",
+     "ref_columns": [
+      "id"
+     ]
+    }
+   ],
+   "indexes": [
+    {
+     "def": "CREATE UNIQUE INDEX web_sessions_cookie_digest_key ON public.web_sessions USING btree (cookie_digest)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "cookie_digest"
+      }
+     ],
+     "kind": "unique_constraint",
+     "name": "web_sessions_cookie_digest_key",
+     "unique": true,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX web_sessions_expiry ON public.web_sessions USING btree (expires_at)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "expires_at"
+      }
+     ],
+     "kind": "index",
+     "name": "web_sessions_expiry",
+     "unique": false,
+     "where": null
+    },
+    {
+     "def": "CREATE INDEX web_sessions_user ON public.web_sessions USING btree (user_id)",
+     "keys": [
+      {
+       "desc": false,
+       "expr": false,
+       "key": "user_id"
+      }
+     ],
+     "kind": "index",
+     "name": "web_sessions_user",
+     "unique": false,
+     "where": null
+    }
+   ],
+   "pk": {
+    "columns": [
+     "id"
+    ],
+    "name": "web_sessions_pkey"
+   }
+  }
+ }
+}

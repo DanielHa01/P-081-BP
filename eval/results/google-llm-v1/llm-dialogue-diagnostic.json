@@ -1,0 +1,459 @@
+{
+  "kind": "diagnostic_text_dialogue",
+  "date": "2026-11-19",
+  "model": "openai/gpt-oss-20b",
+  "labels": "proposed_not_user_reviewed",
+  "audio_used": false,
+  "acceptance": "NOT_BASIC_VOICE_BOOKING_VERIFIED",
+  "runs": [
+    {
+      "prompt_sha256": "7016593eb03f58d73f38ba06b4caf81f8027bf733fd0ee08c36fa6195a16c8c0",
+      "schema_sha256": "be14dc7c1ba76a8082ee6d35dd9e539167182ea11b854302d08531ec4ad80445",
+      "scenarios": [
+        {
+          "id": "A",
+          "turns": [
+            {
+              "utterance": "Cho mình về cái bưu điện trung tâm Sài Gòn ấy, mình đang ở chợ Bến Thành, đi xe bảy chỗ nha",
+              "expected_phase": "resolve",
+              "actual_phase": "resolve",
+              "reply": "Xác nhận điểm đón: 1. Chợ Bến Thành, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+              "slots": {
+                "pickup": "chợ Bến Thành",
+                "destination": "bưu điện trung tâm Sài Gòn",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 1131.803199998103,
+                "remaining_requests": 30,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "provide"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Dạ chính chỗ đó, đúng ý mình rồi",
+              "expected_phase": "resolve",
+              "actual_phase": "resolve",
+              "reply": "Xác nhận điểm đến: 1. Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+              "slots": {
+                "pickup": "chợ Bến Thành",
+                "destination": "bưu điện trung tâm Sài Gòn",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 690.7365999941248,
+                "remaining_requests": 29,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Vâng, điểm đến đó chính xác rồi bạn",
+              "expected_phase": "confirm",
+              "actual_phase": "confirm",
+              "reply": "Đón tại Chợ Bến Thành, TP. Hồ Chí Minh, đến Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh, xe 7 chỗ. Bạn đồng ý tạo yêu cầu chứ?",
+              "slots": {
+                "pickup": "chợ Bến Thành",
+                "destination": "bưu điện trung tâm Sài Gòn",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 657.9195999947842,
+                "remaining_requests": 28,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Đúng rồi, nhưng đổi sang xe bốn chỗ",
+              "expected_phase": "confirm",
+              "actual_phase": "confirm",
+              "reply": "Đón tại Chợ Bến Thành, TP. Hồ Chí Minh, đến Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh, xe 4 chỗ. Bạn đồng ý tạo yêu cầu chứ?",
+              "slots": {
+                "pickup": "chợ Bến Thành",
+                "destination": "bưu điện trung tâm Sài Gòn",
+                "vehicle_seats": 4
+              },
+              "diagnostic": {
+                "latency_ms": 763.2707000011578,
+                "remaining_requests": 27,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "correct"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Thông tin vậy ổn rồi, bạn gửi yêu cầu giúp mình nhé",
+              "expected_phase": "done",
+              "actual_phase": "done",
+              "reply": "Đã ghi nhận yêu cầu thử nghiệm. Mã yêu cầu REQ-FB32793469B2. Chưa xác nhận có tài xế.",
+              "slots": {
+                "pickup": "chợ Bến Thành",
+                "destination": "bưu điện trung tâm Sài Gòn",
+                "vehicle_seats": 4
+              },
+              "diagnostic": {
+                "latency_ms": 475.79959998256527,
+                "remaining_requests": 26,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": {
+                "id": "REQ-FB32793469B2",
+                "created_at": "2026-11-19T05:31:05.430227+00:00",
+                "trip": {
+                  "pickup": {
+                    "place_id": "seed:ben-thanh",
+                    "label": "Chợ Bến Thành, TP. Hồ Chí Minh",
+                    "latitude": null,
+                    "longitude": null,
+                    "partial": false,
+                    "source": "seed"
+                  },
+                  "destination": {
+                    "place_id": "seed:buu-dien",
+                    "label": "Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh",
+                    "latitude": null,
+                    "longitude": null,
+                    "partial": false,
+                    "source": "seed"
+                  },
+                  "vehicle_seats": 4
+                },
+                "status": "RECEIVED"
+              },
+              "passed": true
+            }
+          ],
+          "expected_final_trip": [
+            "seed:ben-thanh",
+            "seed:buu-dien",
+            4
+          ],
+          "final_trip_matches": true
+        }
+      ],
+      "note": "A chạy trước bổ sung ngữ nghĩa hướng di chuyển/alias-only context; giữ fingerprint riêng, không gộp thành một benchmark của prompt cuối."
+    },
+    {
+      "prompt_sha256": "b4b8630916324241d56ccdfc0f49d29930dcca2eccc33f94004e18264705f55f",
+      "schema_sha256": "49b66f8a39ec3dcf6dd0e9121998102acb58f48535713c726356a1adb569fdcd",
+      "scenarios": [
+        {
+          "id": "B",
+          "turns": [
+            {
+              "utterance": "Mình muốn ghé chợ Bến Thành một chút",
+              "expected_phase": "collect",
+              "actual_phase": "collect",
+              "reply": "Bạn muốn đón ở đâu?",
+              "slots": {
+                "pickup": null,
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": null
+              },
+              "diagnostic": {
+                "latency_ms": 893.3607999933884,
+                "remaining_requests": 21,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "provide"
+              },
+              "booking": null,
+              "passed": true,
+              "expected_slots": {
+                "pickup": null,
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": null
+              },
+              "slots_match": true
+            },
+            {
+              "utterance": "Đón mình ở Vincom nhé, xe bảy chỗ",
+              "expected_phase": "resolve",
+              "actual_phase": "resolve",
+              "reply": "Xác nhận điểm đón: 1. Vincom Đồng Khởi, TP. Hồ Chí Minh; 2. Vincom Thảo Điền, TP. Hồ Chí Minh. Bạn chọn số nào?",
+              "slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 788.501399976667,
+                "remaining_requests": 20,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "provide"
+              },
+              "booking": null,
+              "passed": true,
+              "expected_slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "slots_match": true
+            },
+            {
+              "utterance": "Cái chi nhánh ở Thảo Điền ấy bạn",
+              "expected_phase": "resolve",
+              "actual_phase": "resolve",
+              "reply": "Xác nhận điểm đến: 1. Chợ Bến Thành, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+              "slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 534.3744999845512,
+                "remaining_requests": 19,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "select"
+              },
+              "booking": null,
+              "passed": true,
+              "expected_slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "slots_match": true
+            },
+            {
+              "utterance": "Ừ đúng cái chợ đó rồi",
+              "expected_phase": "confirm",
+              "actual_phase": "confirm",
+              "reply": "Đón tại Vincom Thảo Điền, TP. Hồ Chí Minh, đến Chợ Bến Thành, TP. Hồ Chí Minh, xe 7 chỗ. Bạn đồng ý tạo yêu cầu chứ?",
+              "slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 808.747700008098,
+                "remaining_requests": 18,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": null,
+              "passed": true,
+              "expected_slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "slots_match": true
+            },
+            {
+              "utterance": "Dạ đồng ý nhưng chưa đặt nhé",
+              "expected_phase": "confirm",
+              "actual_phase": "confirm",
+              "reply": "Đón tại Vincom Thảo Điền, TP. Hồ Chí Minh, đến Chợ Bến Thành, TP. Hồ Chí Minh, xe 7 chỗ. Bạn đồng ý tạo yêu cầu hay không?",
+              "slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 775.0425999984145,
+                "remaining_requests": 17,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "unclear"
+              },
+              "booking": null,
+              "passed": true,
+              "expected_slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "slots_match": true
+            },
+            {
+              "utterance": "Giờ thì đặt giúp mình nhé",
+              "expected_phase": "done",
+              "actual_phase": "done",
+              "reply": "Đã ghi nhận yêu cầu thử nghiệm. Mã yêu cầu REQ-31F3B444BE21. Chưa xác nhận có tài xế.",
+              "slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "diagnostic": {
+                "latency_ms": 741.8216999794822,
+                "remaining_requests": 16,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": {
+                "id": "REQ-31F3B444BE21",
+                "created_at": "2026-11-19T05:35:08.566343+00:00",
+                "trip": {
+                  "pickup": {
+                    "place_id": "seed:vincom-thao-dien",
+                    "label": "Vincom Thảo Điền, TP. Hồ Chí Minh",
+                    "latitude": null,
+                    "longitude": null,
+                    "partial": false,
+                    "source": "seed"
+                  },
+                  "destination": {
+                    "place_id": "seed:ben-thanh",
+                    "label": "Chợ Bến Thành, TP. Hồ Chí Minh",
+                    "latitude": null,
+                    "longitude": null,
+                    "partial": false,
+                    "source": "seed"
+                  },
+                  "vehicle_seats": 7
+                },
+                "status": "RECEIVED"
+              },
+              "passed": true,
+              "expected_slots": {
+                "pickup": "Vincom",
+                "destination": "chợ Bến Thành",
+                "vehicle_seats": 7
+              },
+              "slots_match": true
+            }
+          ],
+          "expected_final_trip": [
+            "seed:vincom-thao-dien",
+            "seed:ben-thanh",
+            7
+          ],
+          "final_trip_matches": true
+        },
+        {
+          "id": "C",
+          "turns": [
+            {
+              "utterance": "Đi xe bốn chỗ từ nhà thờ Đức Bà tới bến Bạch Đằng giúp em",
+              "expected_phase": "resolve",
+              "actual_phase": "resolve",
+              "reply": "Xác nhận điểm đón: 1. Nhà thờ Đức Bà Sài Gòn, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+              "slots": {
+                "pickup": "nhà thờ Đức Bà",
+                "destination": "bến Bạch Đằng",
+                "vehicle_seats": 4
+              },
+              "diagnostic": {
+                "latency_ms": 902.0666000142228,
+                "remaining_requests": 15,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "provide"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Vâng đúng rồi ạ",
+              "expected_phase": "resolve",
+              "actual_phase": "resolve",
+              "reply": "Xác nhận điểm đến: 1. Bến Bạch Đằng, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+              "slots": {
+                "pickup": "nhà thờ Đức Bà",
+                "destination": "bến Bạch Đằng",
+                "vehicle_seats": 4
+              },
+              "diagnostic": {
+                "latency_ms": 772.3586999927647,
+                "remaining_requests": 14,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Đúng cái bến đó rồi",
+              "expected_phase": "confirm",
+              "actual_phase": "confirm",
+              "reply": "Đón tại Nhà thờ Đức Bà Sài Gòn, TP. Hồ Chí Minh, đến Bến Bạch Đằng, TP. Hồ Chí Minh, xe 4 chỗ. Bạn đồng ý tạo yêu cầu chứ?",
+              "slots": {
+                "pickup": "nhà thờ Đức Bà",
+                "destination": "bến Bạch Đằng",
+                "vehicle_seats": 4
+              },
+              "diagnostic": {
+                "latency_ms": 672.956599999452,
+                "remaining_requests": 13,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "confirm"
+              },
+              "booking": null,
+              "passed": true
+            },
+            {
+              "utterance": "Thôi mình đổi ý rồi, không gọi xe nữa đâu",
+              "expected_phase": "cancelled",
+              "actual_phase": "cancelled",
+              "reply": "Chưa tạo yêu cầu đặt xe.",
+              "slots": {
+                "pickup": "nhà thờ Đức Bà",
+                "destination": "bến Bạch Đằng",
+                "vehicle_seats": 4
+              },
+              "diagnostic": {
+                "latency_ms": 694.2112999968231,
+                "remaining_requests": 12,
+                "model": "openai/gpt-oss-20b",
+                "intent": "booking",
+                "dialogue_act": "cancel"
+              },
+              "booking": null,
+              "passed": true
+            }
+          ],
+          "expected_final_trip": null,
+          "final_trip_matches": true
+        }
+      ],
+      "note": "B/C trên prompt/schema cuối; kiểm tra slot theo lượt cho B."
+    }
+  ],
+  "summary": {
+    "turns": 15,
+    "all_phase_matches": true,
+    "final_trips_match": true,
+    "latency_scope": "NLU reserve + HTTP + validation; excludes STT/workflow/SQLite/TTS and 20-second pacing",
+    "nlu_latency_ms": {
+      "min": 475.79959998256527,
+      "p50": 763.2707000011578,
+      "p95_nearest_rank": 1131.803199998103,
+      "max": 1131.803199998103
+    }
+  },
+  "quota": {
+    "local_cap": 100,
+    "ledger_before_task": 54,
+    "ledger_after_task": 88,
+    "automatic_retries": 0
+  },
+  "limitations": [
+    "Đây là diagnostic đã dùng để sửa prompt, không phải held-out evaluation hoặc accuracy tổng quát.",
+    "Không có audio/micro người thật; không đo WER/EOS/end-to-end latency.",
+    "A và B/C có fingerprint khác nhau; không coi 15 lượt là một benchmark duy nhất của cấu hình cuối.",
+    "Các vòng lỗi trước được giữ trong ignored scratch; lỗi vẫn reserve quota, không tự retry."
+  ]
+}

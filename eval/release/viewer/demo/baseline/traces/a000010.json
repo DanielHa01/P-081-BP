@@ -1,0 +1,88 @@
+{
+  "artifact_type": "gsm08_release_trace",
+  "attempt_id": "a000010",
+  "build_verified": true,
+  "case_id": "vad-noise",
+  "execution_status": "completed",
+  "failure_kind": null,
+  "gold": {
+    "audio_ref": "audio/silence.wav",
+    "audio_sha256": "78f82cd49af869013e8ec414a15d71f5f4f2ec8d006b6a0c50527c91eaa7a85f",
+    "case_id": "vad-noise",
+    "conditions": {
+      "noise": "simulated",
+      "region": null
+    },
+    "description": "Tiếng nền ngắn không có lời nói",
+    "metrics": [
+      "turn_detection"
+    ],
+    "primary_group": "noise_only",
+    "reference_text": "",
+    "source": "Synthetic viewer seed",
+    "speech_segments_ms": []
+  },
+  "mode": "audio",
+  "observation": {
+    "provider_observed": false,
+    "turn_scores": [
+      {
+        "checks": {},
+        "detection": "noise_trigger",
+        "latency_ms": {},
+        "turn_id": "speech"
+      }
+    ],
+    "turns": [
+      {
+        "turn_detected": true,
+        "turn_id": "speech"
+      }
+    ]
+  },
+  "partition": "main",
+  "reason": null,
+  "run_id": "4634d250237ad8a86eb813ca",
+  "runtime": {
+    "provider_profile": {
+      "llm_provider": "Groq",
+      "map_provider": "VietMap",
+      "stt_model": "Chirp 2",
+      "stt_provider": "Google",
+      "tts_provider": "Google"
+    },
+    "runtime": {
+      "backend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "frontend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "spans": [
+    {
+      "at_ms": 0,
+      "data": {},
+      "span_id": "span-1",
+      "stage": "input.received",
+      "status": "simulated",
+      "turn_id": "speech"
+    },
+    {
+      "at_ms": 2000,
+      "data": {
+        "turn_detected": true
+      },
+      "span_id": "span-2",
+      "stage": "client.turn_detection",
+      "status": "simulated",
+      "turn_id": "speech"
+    }
+  ],
+  "treatment": "fixture",
+  "usage": {}
+}

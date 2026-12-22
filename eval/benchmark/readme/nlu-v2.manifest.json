@@ -1,0 +1,1901 @@
+{
+  "benchmark": "nlu-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/B/nlu-dev.json",
+      "sha256": "3c2a244cc9b931b9f8f3dcc6b2a627a89c0f4f104bd81ab01685f373f0eed072"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/benchmark/B/nlu-freeze.json",
+      "sha256": "6154c6021d887ff12c3f8f0f556e385257ca649b8e6707c8d7d55c1d171136d4"
+    }
+  ],
+  "scope": "50 development cases reused from GSM domain cohort; text-only and schema projection",
+  "case_count": 50,
+  "cases": [
+    {
+      "id": "G22-0156",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "f1e07c169961ef52588804d878912a69e13971497d702f15796ae58f1c9a8791",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0155",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0052",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "59daa5220906214d5572e428489937df1dfb18d1da679248535f413bbc612522",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0178",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "1a99c013dbd4de30adeb5ca65fd13573abba3d3e2cebfa961e158028a87862ed",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0144",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "99b86f8a62dff9758b965d7a8bf9083a32ae6f11844379b2e7939fa76d2cd322",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0036",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "0840c2f970cffe7793c7371fc55fbfbc87c9e029ad133f64c18cfa3bab6c84bf",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0124",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "e03534a5a9b7178831d307c986e22df479ec3749303e469afe08d1b74bb95593",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0107",
+      "expected_intent": "BOOK",
+      "source_intent": "BOOK",
+      "scenario_family": "new_ride",
+      "ground_truth_sha256": "6b0e1f3ea39dcb66d7a462f73e47706f12f1311de1f35e4cb62efd3912ab05de",
+      "ground_truth": {
+        "intent": "BOOK",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "ambiguous",
+            "operation": "UNCLEAR",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0008",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "active_route_fare_or_scope",
+      "ground_truth_sha256": "5e8b2ee932c97801624a92cfea9621190888094238f3fe9d64556ccc9f50f299",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0146",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "active_route_fare_or_scope",
+      "ground_truth_sha256": "fb43ea9b41e2ca6b9660c070c20aabd3dc3e9db8e9629880b85a0bdcc658034c",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "unchanged",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0061",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "active_route_fare_or_scope",
+      "ground_truth_sha256": "d3a4ed1087d7f20870a457fafd8e14dd228c47487dbe5024f1d5d4ef6e2a2e9a",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0084",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "candidate_list",
+      "ground_truth_sha256": "8c4fd144fa10697cd6b96a84a1757853281c156dea377c8c4c6f948890b85e2a",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SELECT",
+            "value": {
+              "number": 3
+            }
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0140",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "active_offer",
+      "ground_truth_sha256": "9e333c55767cea111ea5196a7f753b6e4e8dbf2ff8081ff2e75706eb36cae7d8",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0010",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "active_offer",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0169",
+      "expected_intent": "CONTINUE",
+      "source_intent": "CONTINUE",
+      "scenario_family": "active_route_fare_or_scope",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "CONTINUE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0092",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "972e019bdfaeb3d5b793d5f5d1227df83231d507d2bce9b926aef2fe23ebdfb6",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0119",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "94b337f4e1b0512b0983100e76800e94e34afd7c678493f5ae031f282e6ffe34",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0076",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "42173b0966288cc30b4bbbd1f0e1b83174d86149ba9994a3212798ae9786b9d7",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "ambiguous",
+            "operation": "UNCLEAR",
+            "value": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0020",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "6b876eb53b8c15dc638cf426dc20f70ce9bc4c776960df140fbd494b867cd57a",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0041",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "3e523fb06d6aaa5a6cce11de25e0bab5c6ba3d31c6f82b35077c2dfebf68c621",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0079",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "4f983768f6a7fdb8b0fceb0a8b4aac9974d9161c24313d30c59fa56c87c53b04",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0100",
+      "expected_intent": "FARE",
+      "source_intent": "FARE",
+      "scenario_family": "estimate_only",
+      "ground_truth_sha256": "9b8efc36caaea42af5b51d507920ecea4e16f9f59b9417745dc8b7ce472d2b8b",
+      "ground_truth": {
+        "intent": "FARE",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "dropoff": {
+            "state": "unknown",
+            "operation": "UNCLEAR",
+            "value": null
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "MOTORBIKE",
+              "option_id": null
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0033",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "request_human",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0093",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "active_offer",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0085",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "candidate_list",
+      "ground_truth_sha256": "5ff280d883c7b96d14714cf4be893e59b1eccade0dce31c36773c32344cba697",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SELECT",
+            "value": {
+              "number": 3
+            }
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0121",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "request_human",
+      "ground_truth_sha256": "f6a487cedc1eca0bb743e89bc8a1b53ac97946e90719d061744866ac850021c7",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0173",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "candidate_list",
+      "ground_truth_sha256": "57ac57d65accb8a8e877656924bd0de4a773753fcc404fdfae74ff8433230209",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "specified",
+            "operation": "SELECT",
+            "value": {
+              "number": 2
+            }
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0150",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "active_offer",
+      "ground_truth_sha256": "d09b2bbf127b2be96156966932639d0d45692403dfdfce556ea5d36941606329",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "specified",
+            "operation": "SET",
+            "value": {
+              "category": "CAR",
+              "option_id": "8e000000-4f22-4910-8000-000000000001"
+            }
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0183",
+      "expected_intent": "HANDOFF",
+      "source_intent": "HANDOFF",
+      "scenario_family": "request_human",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "HANDOFF",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0015",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0148",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "688c63aa53c92acd649411f2a5f41e8455560f98ec42c0a6076edbc730b6d9af",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0145",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0143",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0055",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0026",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0176",
+      "expected_intent": "LOOKUP",
+      "source_intent": "LOOKUP",
+      "scenario_family": "trip_lookup",
+      "ground_truth_sha256": "63f3603c45833a840587aa0fd6b6444da83259a4f2326291455c8b361e82548c",
+      "ground_truth": {
+        "intent": "LOOKUP",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0018",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_domain_adjacent",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0012",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_domain_adjacent",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0103",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_domain_adjacent",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0153",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_domain_adjacent",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0070",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_domain_adjacent",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0159",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_domain_adjacent",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0027",
+      "expected_intent": "OTHER",
+      "source_intent": "OTHER",
+      "scenario_family": "other_general",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "OTHER",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0031",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "e700bc8f275ca19913303d25d648ba66a482f369b15305c4001259d14a978b02",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0142",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "0b9f6db3213b43e4a12a0092269e088a7660cc9b88dd3b944c9e2dcb2225c3ef",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0066",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0090",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "ecff9f6b18c460e33520aa4986d562b7fb7992bb1ca098d076d551f28b81b369",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0114",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "fe0e165492c958e60d95f50d904f12c767e4b5b2d7d79720a1dc0603ca471a63",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0075",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "50f7a4a3c09378e7fd1fb746f5b60100a1abbe5aabd83ab7ebaf4d669b1b3a70",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "id": "G22-0181",
+      "expected_intent": "REBOOK",
+      "source_intent": "REBOOK",
+      "scenario_family": "repeat_trip",
+      "ground_truth_sha256": "80c3a685fec186f700d21197087029ce57b267eccdbc12a134bc7622769dcb57",
+      "ground_truth": {
+        "intent": "REBOOK",
+        "slots": {
+          "pickup": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "dropoff": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "vehicle": {
+            "state": "absent",
+            "operation": "KEEP",
+            "value": null
+          },
+          "booking_code": {
+            "state": "specified",
+            "operation": "SET",
+            "value_visibility": "restricted"
+          },
+          "booking_for": {
+            "state": "absent",
+            "operation": null,
+            "value": null
+          }
+        }
+      }
+    }
+  ],
+  "scored": 50
+}

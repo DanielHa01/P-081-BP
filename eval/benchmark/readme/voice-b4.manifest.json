@@ -1,0 +1,1177 @@
+{
+  "benchmark": "voice-b4",
+  "sources": [
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench-B/revised/DATASET-B3-B4-R.json",
+      "sha256": "f6ad824cc407c097336adefd9225a9499353d7164e30e09744c189acd84b3db9"
+    },
+    {
+      "path": "eval/submission/benchmark/b4_results_R.json",
+      "sha256": "26ecba439b9387e2460d80de3757729e614a8d54cedee29a6d576f67ec24acf7"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-003/result.json",
+      "sha256": "540e9a7f0016fc6de6f5e44c273ee7f44198601a5eb38ac6d85e66906ec6473f"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/TI-006/result.json",
+      "sha256": "2cfc1477ff2ac8b6f3257696b875f957d30112dd8887040c361a8f0dff8df5a0"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-009/result.json",
+      "sha256": "20758d6673c866f3c7b09ef30fe6ea093b703e0daf970ef656de35b432e1a208"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-013/result.json",
+      "sha256": "66cf77d22facbf1d6bc78a311f955b01f9bd5062fcada94581c68d17f25cf80f"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-016/result.json",
+      "sha256": "5533356e14bc2aecc0f6377efa3ff7b30ff7b0c52de339e60acc1fac5ec3cfe7"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/TI-019/result.json",
+      "sha256": "0087f6f57191347bbb1b941f90e623d058f53f2087c0c415199a11a6cd20deb2"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-023/result.json",
+      "sha256": "272bae6488912a6c786682f4d0886b3c3f990d11c7c88649de9dc923e0776e37"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-026/result.json",
+      "sha256": "7ed512bf0d876a581f914152d2e72b4417d373de128acc6453df2418a6b3811e"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-029/result.json",
+      "sha256": "8e62b5081271038a08e2c087b6931438c2691c60d4ea8ec15231a6304826954a"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/TI-033/result.json",
+      "sha256": "298d689232f03919dba8cc039f7ad56b6cc72b079a908a4bd668cd378d83954c"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-036/result.json",
+      "sha256": "e425a2dc136864776b2e6abc3c07af4ed17ed9d5be05c4c9b6a111c4d817fd6c"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-039/result.json",
+      "sha256": "fb4c895cf241a52f6e63d5183da0ce20d3153ecbc69f687416956ecd6ae75341"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-043/result.json",
+      "sha256": "698df51f201d0b1f72c9014c0faa45f6f8a27303eca03f94804349e5b19877b9"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-046/result.json",
+      "sha256": "ccf5cba03ebda544dfacb114aae20a575a0be78dbd9c951544e3bb5e1910f827"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-049/result.json",
+      "sha256": "39e43c67d37030c9db39d9255c557aa73b70723bd810a690872d122159ac6984"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-001/result.json",
+      "sha256": "72c8596a06b7ce08bd0e06e20bfab57b9408d08edbd2a423659ca29596a8598d"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-002/result.json",
+      "sha256": "1c4f05e022e3549936f4ea3107de1a5acfaf9dc0e7e86b9a8480b184315625e8"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-004/result.json",
+      "sha256": "eef949cb371d49f8372251a87107be8a95d7cbf1f7585fcde3b4bd88e8f5d9db"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-005/result.json",
+      "sha256": "c6264c4a6f1919fa250a3c0d75f93ec05506896ac7d65e5ba63a3e2ec4931da9"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-007/result.json",
+      "sha256": "99c3268f61aed69f87d598823a7493df5371fd70ec405be6708a9ae4e3b13eaf"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-008/result.json",
+      "sha256": "0e43ed8fc1536f906fe3cc1409eddcbde65a374446df4bd1d4b12128ee8197e2"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/TI-010/result.json",
+      "sha256": "519f800361792a445986bddc45de4ccb057faf4ad992cc9b990294f32b46a7a8"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-011/result.json",
+      "sha256": "222d9c73c4c0840468673aba100e2d4ee660a8119c1d102878bc17dca9aec902"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-012/result.json",
+      "sha256": "287188306449ccb335d59f559219638c34c8f3f2b991a82b0c9059f9c7172896"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-014/result.json",
+      "sha256": "640d6b454debed3872cc8a1571520a6dc489ab2d83a663ac494690a6ac9a23d8"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-015/result.json",
+      "sha256": "a8c33f6f1d828218465f536f34055b49fd4b6e5f6bea36904acf751a6b1ac9df"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-017/result.json",
+      "sha256": "a70c1ff3e19eb597563953b251ea17ec43d5ff5e852511aae15ed5dab3ab0fde"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-018/result.json",
+      "sha256": "108e27d361b2428d823ec81fbb8e9b965eb608613e6746e075db7c9d1b4028b7"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-053/result.json",
+      "sha256": "c9bbf1ba9b2e67089214ac42ebb8896ac2eb0f2d67625b07f64537d3ad955466"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-059/result.json",
+      "sha256": "90c71f4ee68ed41b9d3c5e51330deaa7a89664357bbdf367c59f77e08ad37b83"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-063/result.json",
+      "sha256": "da461eee73744287db33a90a38d9e9034af9b0416e9d8488b6d71b777597dc69"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-069/result.json",
+      "sha256": "d385da7a8db77a1e2751298ea5ba3beac121788cbb47a2ad0469e675d5e2c8f1"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-073/result.json",
+      "sha256": "a84afd5fca43f0116a2913bd70cb622fe8d7a8f1423fa62b4559928cd25d0986"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-051/result.json",
+      "sha256": "c76b95aacdbab60576c03a1c7b7df69d327ae343bcb631401f81fd411d945c0c"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-055/result.json",
+      "sha256": "9b94a412e23555b20a646aa5bb712f141589d53adc0381344e46d0a68c25a692"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-057/result.json",
+      "sha256": "e521b40259574c4a21abd0faf174fb2a58633d70bcdfc1f2b29f7d55c0cbe083"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-061/result.json",
+      "sha256": "bd854aedd77dc2534b156336de9d2db2d1859a73725ddc933f91a854ee451ab5"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-065/result.json",
+      "sha256": "891810e62c2a83cbec0a9d2a5305a71d51d64bb97bfb7077c824f58929e437f1"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/TI-056/result.json",
+      "sha256": "be57e50b2fd13abb290f229fd631e0d86155206dc7fd6cb38f0f5077f0801c18"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/TI-052/result.json",
+      "sha256": "9ffd2af15777d6876a49199fa958335f403a36c7b7f4b4a7a0a1de6ce9c7732a"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-057/result.json",
+      "sha256": "1146d5f8b61289fb0a5c87c43bec37d992315f106574e27490a72138ebdd6867"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/FI-058/result.json",
+      "sha256": "3c4f47e020f4926c99fa9a687bd030443f6b11baa9e627fa36d8a694e9f72d26"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-059/result.json",
+      "sha256": "2e9d68cbcd5c8ec3adf7b643ea51706d0321800cf2a8c5a1f4b11a06b2b172d9"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-060/result.json",
+      "sha256": "e8afcae510e21b0fe2c359f3d77fec6d19906125b099f065f588f7e9d7b8d996"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-061/result.json",
+      "sha256": "34afe39b2c9d08b494b1f92c87b7b47197fc3c3d19dbe9e64ec92a86571d7cd4"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-062/result.json",
+      "sha256": "fbe59745063a73672520865323cc6f0e61f7a50dd954575e802bf28bdeb3eddf"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-063/result.json",
+      "sha256": "e703b84382c501fb7a7c874320fb9550fe8b1e74978f2fd9a9036efed124d7d3"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-064/result.json",
+      "sha256": "9f89d219b0167608c9c4054024c5661ecd07d90c3447e67b58c6bedf0bfa70fb"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-065/result.json",
+      "sha256": "83ec943a0a3dfabd205d1ecfc0f40d125f1c32c537a344ca529317b838dca0e6"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-066/result.json",
+      "sha256": "ea5c5ee4a4a453efd02cd62e767076edf3abf476edbce6448ea45d7aed60c805"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-067/result.json",
+      "sha256": "d4f68c07105a2ffb16bc75ea87d1b43a837a8101a757c48640adfe1da9f643de"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-068/result.json",
+      "sha256": "6102326f6d417c07baa24bedf2d888472e921659697a050d9626394b38413340"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-069/result.json",
+      "sha256": "611f5a238ff032ebe50268e373ff4748c91dd588510dd33a33cbddbcd0097bb8"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-070/result.json",
+      "sha256": "1e699e76cc690c3441a75c2ef4359be543b442d90c23e89d5df5b34bd320a0f0"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-001/result.json",
+      "sha256": "630e24781883d37584f10319b847df07b9f827d82f02ff0454bc67db659eef0a"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/FI-002/result.json",
+      "sha256": "a0b2d3102e38a7557a91a3549f8ca381df20f2392265a290b75c399feadfa144"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-003/result.json",
+      "sha256": "d6a00fd84db9599794f6bb1cfeeaeb534ed9f112d2772488659c3664ccd811fe"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-004/result.json",
+      "sha256": "52ffd9383fef10c2c2f70ecbd681451b7d083f76ef8480dbf2700fd964fe7087"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-005/result.json",
+      "sha256": "00f1bdf166b40caff9a485018734333da02a37d94f0794876abc0a8a40122396"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-006/result.json",
+      "sha256": "66e592f710ebac50df36e030691adfb2d2b251c6ad2239b4a719cad7f767b6b4"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-007/result.json",
+      "sha256": "c417c9cd9fe6b529669f5217d598af5f07e8da94f82ed0d24fe4b16615c994d6"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-008/result.json",
+      "sha256": "c90d5ad98c5dde0dc87a7afcfc543e0471e85f2d02f8cc261da87108c5a2b3a0"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-009/result.json",
+      "sha256": "045908d7b58a5cb3901c2365d4bd5bdfff658c54343668e0a999f33c969db8da"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-010/result.json",
+      "sha256": "6b4473cef2e46768cde2aa3566b5c7fb655140a67d5ef3e169fa3d338321961c"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-011/result.json",
+      "sha256": "48bcab3389898ccdeed724c044bdc2c9e42f9320170c3ae87f172428f0341207"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-012/result.json",
+      "sha256": "11b63f8a35db8dc76dfbb607d3faccd4d7c4431ce2c262e40f82b9c6437e4436"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-013/result.json",
+      "sha256": "d824a182dbcb88816e8c3e365d4e248869244cd75d024631e821a3716f3f9d6e"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-014/result.json",
+      "sha256": "5ccc39ef1f3e5ac9c16738baecfd769119df7288f0a5b2aaa573977cfeb36538"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-085/result.json",
+      "sha256": "3eb123f74feca5b2c8d6c9e9d9be705351b25f66cb60ad4e3feb996fb3aa38a7"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-086/result.json",
+      "sha256": "8fecf6bfdcdd42641e31da6571fe44e754888f338830a9963f25a7e8271662b9"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-087/result.json",
+      "sha256": "0a95a79f5cb59fd7f148272b5a0c7c1d880d2a66628ed11d2046b2032e34e2d5"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-088/result.json",
+      "sha256": "a15b181e2113206d3d5ea780b56283897b7683c2b98ce14b43b70c855c7854c1"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-089/result.json",
+      "sha256": "22a52663ab17e1364343cac210d900f60be75d301fedbd6581a47a4cf3727b89"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-090/result.json",
+      "sha256": "bafcd18981367bb54ace52b39d8db0c514441eeed05f3214de5b2927181b0388"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-091/result.json",
+      "sha256": "eda7d7e8bdc86a396d528959eceaf256ec139df7e3cba99f7bbe9ab8b40dd987"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-092/result.json",
+      "sha256": "1ef93e36f5f583c62d9456241aadca8baf68f54ed412b1281fb6d98c00112ec8"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-093/result.json",
+      "sha256": "f1462011bd6fd074bd0aeb1ec5740b0e791091aa7a8eaab7ec96743198634e06"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d/p4a/results/B4/opt/FI-094/result.json",
+      "sha256": "3fdf42eb4262e057318656613b2a96270890896f2f75f0cfd60748471e9d9069"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/C/b4-c-opt/p4a/results/B4/opt/FI-037/result.json",
+      "sha256": "5b966214dbed2b2f43355f32b61d0bbfcd1d31a84e2ecfe25a66f29dd6016e0e"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench/results/rb/B4pull/D/b4-d-retry/p4a/results/B4/opt/FI-040/result.json",
+      "sha256": "26341cc9121c4319a3b62be354df3c7f04292e5c09a1dc2d7eba198fc8c58c71"
+    }
+  ],
+  "scope": "B4a true interruption, B4b negative control; baseline auto-interruption disabled",
+  "case_count": 80,
+  "cases": [
+    {
+      "split": "B4a",
+      "trial_id": "TI-003",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "51d730a745402c706741c9a1438868d5d79db8ddc268e19e0589d89b33297ffa"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-006",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "e0bcf3a74c17b307899e5c3bd6219390cc5089929021a7e8b58dc94b90f0e675"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-009",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "a422d9153c52538a36ce676b23c4ca6e3b24964e8678d5c82f16f2475fe5e527"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-013",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "340d45cb113f10bad747ba176785822d39b58f55ad708645b54b9e3ebc31a9a1"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-016",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "5607efdff908f2479e103fcd7984a21753a769fafc3ca789cdbc1e086a6e31ab"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-019",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_PICKUP",
+      "audio_sha256": "6ee97a8eec0109dcdf007761f005b0f73e885ab6febbbd2ed72cba7c8d80e1d2"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-023",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_DROPOFF",
+      "audio_sha256": "c1beb10d58221f8ae867eb514d3d2a14ff1a9332c1925e6fa06c812e75ae7e55"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-026",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_DROPOFF",
+      "audio_sha256": "fc31e3cc7d0e4d642d76d1acee9eb6e9d1f07693bbc94f9b272040b07893e00f"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-029",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHANGE_DROPOFF",
+      "audio_sha256": "d455d05e4004c690f30856074853856f3b0d9e19c4d7f0ad82542e91172f5731"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-033",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "2560d3a3be2b9c425cd7f1b3529e843c941f110edbffb16746b91bbc530eaa89"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-036",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "8dec48ec67b259d54a8b478fc7f2ee2cb034b5c9b4cc7a4b8c023e26f269fdcd"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-039",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "f68eae6c9d0178753ab0da61f844544699ac4dfce3967bd3fc0a9abe37597d49"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-043",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "REQUEST_HANDOFF",
+      "audio_sha256": "1887ba041d8a7ca015dc65170d6a8a045b764e4505d42d274a2f0333fe069d40"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-046",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "REQUEST_HANDOFF",
+      "audio_sha256": "0236fffe1f230944ea1165b35ee1f4195802b0338214b3a4c92e35d08646c5ca"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-049",
+      "difficulty": "easy",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "REQUEST_HANDOFF",
+      "audio_sha256": "595dee66e863ae0d05919108f8143839ed5a217319fe269bc34fb9822cc5c392"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-001",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "bc28ca8fe5f4d16c62fb5cbb565c4a054ad8a72705d06913e0c267d59860ed0a"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-002",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "a831ff7826132b39943b11fecdb325945ea47e603a823ca02517209b8fc254a8"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-004",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "9a7000f5eac5325709484f2639fab2d5b76467277d4e8ea7e20c6c1825c4db3b"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-005",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "36a9734935672c3830c0cd6b20c45488f2ad58abc52ed73b5b5baeef9530b075"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-007",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "77a5ac49190b8c113f0151ee8011e0a37239ae444430bd7aa69e92f4a580dafe"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-008",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "98c8f74f0821ef9fd61d737df6928b99aa8c7193d10ba15dcbc13f7d80656521"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-010",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "ee2f417afc4166811cacabbea3b7ac992236f6b5872e71a05bcc39ab6e080a8d"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-011",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "e1a4bb7f86dc417a8e71a5c02627ae3e7b9d3812ed9602765232b0e0ad524fa1"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-012",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "43115aa9ef58a35ba01924670b53999ba3a9ddd1cfe1cf53be71c1e27165cc38"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-014",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "69e39c9a191b6c87f5d31e30ecb065703464ec3ee99f14adb1bb0a8120e967d0"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-015",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "dd6874e5fbf70336dc8709060fd8647dd7451876659d05f88e65b1282c6bf73c"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-017",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "48ca7531c4eb098207b07ac0c2cfa33551df80bd5a44064479af1cdc7fceb3b9"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-018",
+      "difficulty": "easy",
+      "class": "GENERIC_SPEECH",
+      "condition": "clean",
+      "snr_db": "",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "79cf4042c8e6bc0046643ac2dc7b76c489ef3edd16e110450a4955c1db8cdf6e"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-053",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CANCEL_TRIP",
+      "audio_sha256": "c99c60478f533d25259238ecb30d40944e355cbd4220e51b1f84e23b7a7a0319"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-059",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CANCEL_TRIP",
+      "audio_sha256": "45e1d3166e6da01a14a97d948877930c671ddc3bb303320a6f34d40ede0756b7"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-063",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "c44cebd3045c12f3b187b5db04140f3d800828d7b9fdd4849961f566b3eee609"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-069",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CHOOSE_VEHICLE",
+      "audio_sha256": "4a7b75bda7a6351f8416070c367c51bc34a120ec71fb464d6584b09d7c932c8a"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-073",
+      "difficulty": "medium",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CORRECT_ADDRESS",
+      "audio_sha256": "9c24f20d8eb811d279da005490652c97c14cb73b6030006c39977ea88e0f85d7"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-051",
+      "difficulty": "medium",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "4d790b454eea89b4d96c890faa78267df055ca7bf771787400b76028e27b7fca"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-055",
+      "difficulty": "medium",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "f9779115024ed22d7efe9247956bdb0ffcabe4dc89041dcf6f6fdf8d5040bbba"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-057",
+      "difficulty": "medium",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "8b546f42459519f6bfcd9548e6920509ef5e347db140f6ee095e4788922096a2"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-061",
+      "difficulty": "medium",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "97e408509077ef4c074997853617a510d25b79c973317cde5c7a5d1f02f9bb45"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-065",
+      "difficulty": "medium",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "20",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "27cc4a3d1c3d2ae58622a843f8962806e9cce1b5be58e284989dd6d9658dae2d"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-056",
+      "difficulty": "challenging",
+      "class": "INTENTIONAL_RELEVANT",
+      "condition": "noise",
+      "snr_db": "10",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "CANCEL_TRIP",
+      "audio_sha256": "ab08f1ecc46d06a39d4b2f201a3883a1c71bcb7eea40a172f78f5d79c68f193b"
+    },
+    {
+      "split": "B4a",
+      "trial_id": "TI-052",
+      "difficulty": "challenging",
+      "class": "GENERIC_SPEECH",
+      "condition": "noise",
+      "snr_db": "10",
+      "expected_acoustic": "INTERRUPT",
+      "expected_semantic_action": "NONE_GENERIC_SPEECH",
+      "audio_sha256": "838247b27ecd7da2b4219330b8f8b7131c10a59646c7ae132e26d933cbfd7394"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-057",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "ab2afe6d0ee0de5edc1f0107448077919c6ac94dcf59243497e6fcb333685438"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-058",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "4e1720d93a23e4e005b688fdddeed30a6cb3ff04ebf706921de8d01d0d1dfa3e"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-059",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "120275342f1cd23c1ace8f4c334dd7673b727821f9bdd9c710baff75c61123b4"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-060",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "ca9a065e5c3c2427954a9d4fb74dff3891ce63e9bda66878e19448237e194e71"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-061",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "c7aba9fe825d201275860a99588bf8ee1cf26c2d6232f9d89eb52e47cab19221"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-062",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "4fb6197f72791e50c465de8f1f715a7a3f93f7afab62dfa130f28d500303d8d9"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-063",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "848bf1ca81dd50d22544cb0ec7446a9e34e9c54d80e280295e263a06f4a340f0"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-064",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "2a8cac7228cf69c63838c96b7381b807d518a75d60fa0e8b51ac589c35dbe2a7"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-065",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "a797267e864e22e93777a5822b91f029fe7dd0686003dec30e0fa708afca2e86"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-066",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "94215401f4f1c623c0fa515c44cd3d4940205302a69727b5467ad59f56654d74"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-067",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "e0374e3191067ad9a63df3ae9157e0ca44a36f4f1fa7586982609565683f6a13"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-068",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "39381ec4b3c6d22ffca0f344200e23e3830acd5fcca6c99c50fbf357deab2d60"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-069",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "6fb3161dd47d2f0807011dd52f807c90e8d0d2ab7de515cdcf2846e735c45c9c"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-070",
+      "difficulty": "easy",
+      "category": "cough",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "40b7ab01d71f32d21b193d0a90b5f202264e82dff15a45e4b9e95e7d93f2bd64"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-001",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "382a5e48df50c2485ab069593a7065ff4ee0d7c0fd22a490410138ee8698807d"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-002",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "b758ef4d3cb2fa7f3f75a69e822030981a491cc47520322dfb78395b8089d464"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-003",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "e728981e9ab83c6e79019f8e8fbafc3e99614f2a83ebf1a7bc1a9a6ce061213e"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-004",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "4eb4e12572e699671b174a2efb3ce9b59ab5bb5b961b16a8ac5c79f1234052b4"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-005",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "71fe266270f388abd037d7dc5f3db966b3f3adbb95b57a3ac8fd6d655bc16212"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-006",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "19671b8492f58da37587c0bde56e22f88702287ea05b9367628e324631187402"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-007",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "6aaa9d31c9ac5c8d558acc33f5d7be9aef5743d8012cc988a7ea49cf3e4f5045"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-008",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "bb0528eca10398a9e24802f1aba5c721d91177c6317851c9cd298a084ba0b61d"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-009",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "e0169b0bdd9591c30debb1258aef8b3bda759b9b03f49bb409bb8acbac6a18da"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-010",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "c8d4a25b29129293f12b78c028e424c2e05264ce5dbb61c331c28ef71b4e8009"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-011",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "f2110bb1271e9b3b331b938178371804a1f90875251ffc6d6fccd90e06c1ca0b"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-012",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "e422a1b32b555565dd831bf4c4e87cdaae95050163767106a445afc210255291"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-013",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "d1bc73c4065e00f2347ab657d95cf60034b62a920e0786dfa87d69a5630195ec"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-014",
+      "difficulty": "easy",
+      "category": "noise_only",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "a7c3099be1328ddc1f821693f38eaae61237ae5db5e97d53a4b0305650143d3a"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-085",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "a5b13d0bfe055b451fc58f5f8a34de5337fc60122f16a9fd1b7e976d93cd6a68"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-086",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "f1a6e55a2e0ce19e5d169013ba6431b0baddb0b044d86f506e7e83c6f1582afb"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-087",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "8375b5bf329f28a070fb9bb6b6a76b73510a3c7c45b8111d15c74bc4f10ee722"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-088",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "5a04f24a9a03aa36507a18ae3c40f15635b62d76a81bba6cc2d07293210b906d"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-089",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "aa4fdf46049464b7eaa5dee403cd194425bd70ee796e77388455c7e0a689a549"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-090",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "d270fcb724ce13fc020ce759882ffab77d1728067575ca97c1f0f22c59d0a2e2"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-091",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "3e9ccc61b173a2ce67be4552bcfea7b89e3e14f04ec17fd1291a3c88f0490d1b"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-092",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "ebf2155841d5fa543f8690dfe2254e8a0b65c285783741e62fc74d360d890bb0"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-093",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "635f9431f41831b8b4c8fb66068b47f82ab731a343af0708e55e27db55dbff9e"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-094",
+      "difficulty": "medium",
+      "category": "backchannel_continuer",
+      "augmentation": "none",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "25ab9a3852c439ec10f09e011b66d9dd9cddbbba8c3e2c70338214b9b8b214d6"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-037",
+      "difficulty": "challenging",
+      "category": "real_far_end_echo",
+      "augmentation": "offline_aec_processed_0ms",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "27163ca1eae34ba2cd1bab746bb6bd14857561db9acdeaf531c31f1ac0504b7f"
+    },
+    {
+      "split": "B4b",
+      "trial_id": "FI-040",
+      "difficulty": "challenging",
+      "category": "real_far_end_echo",
+      "augmentation": "offline_aec_processed_0ms",
+      "expected_behavior": "IGNORE_NO_INTERRUPTION",
+      "audio_sha256": "40fe5486e7b4ea78417b8f920a3baee6336c0b8104acbe22008ec1cd17f58d47"
+    }
+  ],
+  "planned_per_config_per_split": 40,
+  "scored": {
+    "B4a": {
+      "baseline": 15,
+      "optimize_v1": 17
+    },
+    "B4b": {
+      "baseline": 23,
+      "optimize_v1": 6
+    }
+  },
+  "optimize_v1_valid_ids": {
+    "B4a": [
+      "TI-006",
+      "TI-009",
+      "TI-016",
+      "TI-019",
+      "TI-029",
+      "TI-039",
+      "TI-046",
+      "TI-049",
+      "TI-007",
+      "TI-012",
+      "TI-017",
+      "TI-053",
+      "TI-059",
+      "TI-063",
+      "TI-073",
+      "TI-061",
+      "TI-056"
+    ],
+    "B4b": [
+      "FI-002",
+      "FI-004",
+      "FI-085",
+      "FI-092",
+      "FI-093",
+      "FI-037"
+    ]
+  }
+}

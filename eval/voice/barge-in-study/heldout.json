@@ -1,0 +1,88 @@
+{
+  "baseline_counts": {
+    "silence": {
+      "no_cancel": 1
+    },
+    "far": {
+      "false_cancel": 8
+    },
+    "near": {
+      "timely": 8
+    },
+    "overlap": {
+      "timely_before_far_control": 14,
+      "pre_near": 16,
+      "timely_at_or_after_far_control": 2
+    }
+  },
+  "near_ms": 987,
+  "echo_path": [
+    [
+      737,
+      1
+    ],
+    [
+      789,
+      0.32
+    ],
+    [
+      843,
+      0.14
+    ]
+  ],
+  "source_wav_sha256": {
+    "qa-0-0.wav": "46cfff06e60a33c3cba851703b3d44d2906eb7fb6c1ab7a530fea2d691ddb5b3",
+    "qa-0-1.wav": "0ac7ab792755675eff20fb5c827ec88de7805d5d53a1a2ea6a9056417531a605",
+    "qa-1-0.wav": "f935d61b8ea3962c72fc630032e7bf5e0ac6e502e8c6b17108a9fa2262512a48",
+    "qa-1-1.wav": "001c68cd926725f878511c9c6e82ab5b60ee779e246e34f4a5b506297332d4db"
+  },
+  "impulse": {
+    "pcm_sha256": "6ec6fe1329cfa561555e52ef2ebbbd7e83a1e865eca21385e466fd2756186558",
+    "on_ms": null,
+    "off_ms": null
+  },
+  "rows": [
+    {
+      "far_gain": 0,
+      "near_gain": 0,
+      "pcm_sha256": "f627ca4c2c322f15db26152df306bd4f983f0146409b81a4341b9b340c365a16",
+      "off_ms": null,
+      "on_ms": null
+    },
+    {
+      "far_gain": 0,
+      "near_gain": 0.18,
+      "pcm_sha256": "08bb5bb270a6923766ec9a78536635a36c42aac82ffa626b2c93c24e6db5eaf2",
+      "off_ms": null,
+      "on_ms": 1100
+    },
+    {
+      "far_gain": 0.003,
+      "near_gain": 0,
+      "pcm_sha256": "42f99871acd45bdda838aca354167e5bb038bdf8ebb2ed5482ee486a50b63a1f",
+      "off_ms": null,
+      "on_ms": 1100
+    },
+    {
+      "far_gain": 0.003,
+      "near_gain": 0.18,
+      "pcm_sha256": "53b04f04534706f0c1611a9f59c8ed2708d5a335fea4ca302e503d31cb95568d",
+      "off_ms": null,
+      "on_ms": 1100
+    },
+    {
+      "far_gain": 0.03,
+      "near_gain": 0,
+      "pcm_sha256": "f41948d8013c8eb0cf6dbd701fd1ff4a11b3b4e51adeb8e7d8ed3efc88d583c2",
+      "off_ms": null,
+      "on_ms": 840
+    },
+    {
+      "far_gain": 0.03,
+      "near_gain": 0.18,
+      "pcm_sha256": "28b2a7ec53dae69c17f9063fe71de77e01a5080ee245dbe6eb7e522e586c394b",
+      "off_ms": null,
+      "on_ms": 840
+    }
+  ]
+}

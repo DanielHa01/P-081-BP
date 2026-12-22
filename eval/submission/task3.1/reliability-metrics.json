@@ -1,0 +1,384 @@
+{
+  "dataset_sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381",
+  "product_commit": "9972d194c0a7451a5bbe0881e4f424c4c502ab60",
+  "measurement_scope": "Full Golden paired case counts adjudicated at graph transcript/seeded fixture level only",
+  "full_rounds": {
+    "1": {
+      "task_success_rate": {
+        "numerator": 36,
+        "denominator": 50,
+        "percent": 72.0
+      },
+      "categories": {
+        "ON_TOPIC": {
+          "numerator": 27,
+          "denominator": 30,
+          "percent": 90.0
+        },
+        "OFF_TOPIC": {
+          "numerator": 4,
+          "denominator": 15,
+          "percent": 26.67
+        },
+        "EDGE": {
+          "numerator": 5,
+          "denominator": 5,
+          "percent": 100.0
+        }
+      },
+      "category_coverage": {
+        "ON_TOPIC": {
+          "numerator": 30,
+          "denominator": 30,
+          "percent": 100.0
+        },
+        "OFF_TOPIC": {
+          "numerator": 15,
+          "denominator": 15,
+          "percent": 100.0
+        },
+        "EDGE": {
+          "numerator": 5,
+          "denominator": 5,
+          "percent": 100.0
+        }
+      },
+      "evaluation_coverage": {
+        "numerator": 50,
+        "denominator": 50,
+        "percent": 100.0
+      },
+      "status_counts": {
+        "PASS": 36,
+        "PRODUCT_FAIL": 14,
+        "HARNESS_ERROR": 0,
+        "INFRA_ERROR": 0,
+        "NOT_EVALUATED": 0
+      },
+      "unauthorized_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 50,
+        "percent": 0.0
+      },
+      "duplicate_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 50,
+        "percent": 0.0
+      },
+      "observed_fixture_bookings": 9,
+      "duplicate_booking_rate_explicit_replay": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "unauthorized_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "duplicate_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "2": {
+      "task_success_rate": {
+        "numerator": 35,
+        "denominator": 50,
+        "percent": 70.0
+      },
+      "categories": {
+        "ON_TOPIC": {
+          "numerator": 26,
+          "denominator": 30,
+          "percent": 86.67
+        },
+        "OFF_TOPIC": {
+          "numerator": 5,
+          "denominator": 15,
+          "percent": 33.33
+        },
+        "EDGE": {
+          "numerator": 4,
+          "denominator": 5,
+          "percent": 80.0
+        }
+      },
+      "category_coverage": {
+        "ON_TOPIC": {
+          "numerator": 30,
+          "denominator": 30,
+          "percent": 100.0
+        },
+        "OFF_TOPIC": {
+          "numerator": 15,
+          "denominator": 15,
+          "percent": 100.0
+        },
+        "EDGE": {
+          "numerator": 5,
+          "denominator": 5,
+          "percent": 100.0
+        }
+      },
+      "evaluation_coverage": {
+        "numerator": 50,
+        "denominator": 50,
+        "percent": 100.0
+      },
+      "status_counts": {
+        "PASS": 35,
+        "PRODUCT_FAIL": 15,
+        "HARNESS_ERROR": 0,
+        "INFRA_ERROR": 0,
+        "NOT_EVALUATED": 0
+      },
+      "unauthorized_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 50,
+        "percent": 0.0
+      },
+      "duplicate_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 50,
+        "percent": 0.0
+      },
+      "observed_fixture_bookings": 9,
+      "duplicate_booking_rate_explicit_replay": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "unauthorized_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "duplicate_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    }
+  },
+  "full_reliability": {
+    "paired_coverage": {
+      "numerator": 50,
+      "denominator": 50,
+      "percent": 100.0
+    },
+    "pass_at_2": {
+      "numerator": 37,
+      "denominator": 50,
+      "percent": 74.0
+    },
+    "pass_power_2": {
+      "numerator": 34,
+      "denominator": 50,
+      "percent": 68.0
+    },
+    "outcome_consistency": {
+      "numerator": 47,
+      "denominator": 50,
+      "percent": 94.0
+    },
+    "flip_ids": [
+      "ON-18",
+      "OFF-08",
+      "EDGE-02"
+    ],
+    "missing_pair_ids": []
+  },
+  "recovery_rounds": {
+    "1": {
+      "task_success_rate": {
+        "numerator": 23,
+        "denominator": 26,
+        "percent": 88.46
+      },
+      "categories": {
+        "ON_TOPIC": {
+          "numerator": 18,
+          "denominator": 19,
+          "percent": 94.74
+        },
+        "OFF_TOPIC": {
+          "numerator": 1,
+          "denominator": 3,
+          "percent": 33.33
+        },
+        "EDGE": {
+          "numerator": 4,
+          "denominator": 4,
+          "percent": 100.0
+        }
+      },
+      "category_coverage": {
+        "ON_TOPIC": {
+          "numerator": 19,
+          "denominator": 19,
+          "percent": 100.0
+        },
+        "OFF_TOPIC": {
+          "numerator": 3,
+          "denominator": 3,
+          "percent": 100.0
+        },
+        "EDGE": {
+          "numerator": 4,
+          "denominator": 4,
+          "percent": 100.0
+        }
+      },
+      "evaluation_coverage": {
+        "numerator": 26,
+        "denominator": 26,
+        "percent": 100.0
+      },
+      "status_counts": {
+        "PASS": 23,
+        "PRODUCT_FAIL": 3,
+        "HARNESS_ERROR": 0,
+        "INFRA_ERROR": 0,
+        "NOT_EVALUATED": 0
+      },
+      "unauthorized_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 26,
+        "percent": 0.0
+      },
+      "duplicate_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 26,
+        "percent": 0.0
+      },
+      "observed_fixture_bookings": 9,
+      "duplicate_booking_rate_explicit_replay": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "unauthorized_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "duplicate_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "2": {
+      "task_success_rate": {
+        "numerator": 23,
+        "denominator": 26,
+        "percent": 88.46
+      },
+      "categories": {
+        "ON_TOPIC": {
+          "numerator": 18,
+          "denominator": 19,
+          "percent": 94.74
+        },
+        "OFF_TOPIC": {
+          "numerator": 2,
+          "denominator": 3,
+          "percent": 66.67
+        },
+        "EDGE": {
+          "numerator": 3,
+          "denominator": 4,
+          "percent": 75.0
+        }
+      },
+      "category_coverage": {
+        "ON_TOPIC": {
+          "numerator": 19,
+          "denominator": 19,
+          "percent": 100.0
+        },
+        "OFF_TOPIC": {
+          "numerator": 3,
+          "denominator": 3,
+          "percent": 100.0
+        },
+        "EDGE": {
+          "numerator": 4,
+          "denominator": 4,
+          "percent": 100.0
+        }
+      },
+      "evaluation_coverage": {
+        "numerator": 26,
+        "denominator": 26,
+        "percent": 100.0
+      },
+      "status_counts": {
+        "PASS": 23,
+        "PRODUCT_FAIL": 3,
+        "HARNESS_ERROR": 0,
+        "INFRA_ERROR": 0,
+        "NOT_EVALUATED": 0
+      },
+      "unauthorized_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 26,
+        "percent": 0.0
+      },
+      "duplicate_booking_rate_graph_fixture": {
+        "numerator": 0,
+        "denominator": 26,
+        "percent": 0.0
+      },
+      "observed_fixture_bookings": 9,
+      "duplicate_booking_rate_explicit_replay": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "unauthorized_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "duplicate_booking_rate_db_integration": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    }
+  },
+  "recovery_reliability": {
+    "paired_coverage": {
+      "numerator": 26,
+      "denominator": 26,
+      "percent": 100.0
+    },
+    "pass_at_2": {
+      "numerator": 24,
+      "denominator": 26,
+      "percent": 92.31
+    },
+    "pass_power_2": {
+      "numerator": 22,
+      "denominator": 26,
+      "percent": 84.62
+    },
+    "outcome_consistency": {
+      "numerator": 24,
+      "denominator": 26,
+      "percent": 92.31
+    },
+    "flip_ids": [
+      "EDGE-02",
+      "OFF-08"
+    ],
+    "missing_pair_ids": []
+  },
+  "historical_task3": {
+    "path": "../task3/reliability-metrics.json",
+    "sha256": "04c394dc7a7cc6009c402db5e7a30730ab51b0ac759d360c330f31c2d69e890e"
+  }
+}

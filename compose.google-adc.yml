@@ -1,0 +1,12 @@
+# Optional when the host provides Google ADC as a file instead of workload identity.
+services:
+  api:
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /run/google/adc.json
+    volumes:
+      - type: bind
+        source: ${GSM_GOOGLE_ADC_FILE:?set the absolute path of the private ADC file on the host}
+        target: /run/google/adc.json
+        read_only: true
+        bind:
+          create_host_path: false

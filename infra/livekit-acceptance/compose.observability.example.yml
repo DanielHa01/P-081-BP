@@ -1,0 +1,47 @@
+# Layer onto compose.release.example.yml with the approved edge/data topology.
+x-native-observability: &native-observability
+  GSM_OBS_ENVIRONMENT: pilot
+  GSM_OBS_GCP_PROJECT: ${GSM_OBS_GCP_PROJECT:?set approved Cloud Logging and Trace project}
+  GSM_OBS_OTLP_ENDPOINT: http://172.29.251.1:4316/v1/traces
+  GSM_OBS_SPOOL_DIRECTORY: /var/lib/gsm08-observability
+  GSM_OBS_SAMPLING_RATE: ${GSM_OBS_SAMPLING_RATE:-0.1}
+  GSM_OBS_QA_FULL_SAMPLE: "0"
+  GSM_OBS_SEMANTIC_DEBUG: "0"
+  GSM_LIVEKIT_SEMANTIC_CONTENT: "0"
+  GSM_VOICE_TRACE: "0"
+
+services:
+  backend:
+    environment:
+      <<: *native-observability
+      GSM_OBS_ENABLED: "1"
+    networks:
+      default: {}
+      observability:
+        ipv4_address: 172.29.251.2
+    volumes:
+      - type: bind
+        source: /var/lib/gsm08-observability/operational.jsonl
+        target: /var/lib/gsm08-observability/operational.jsonl
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /var/lib/gsm08-observability/diagnostic.jsonl
+        target: /var/lib/gsm08-observability/diagnostic.jsonl
+        bind:
+          create_host_path: false
+  worker:
+    environment:
+      <<: *native-observability
+      GSM_LIVEKIT_OTEL: "1"
+    volumes:
+      - type: bind
+        source: /var/lib/gsm08-observability/worker-operational.jsonl
+        target: /var/lib/gsm08-observability/worker-operational.jsonl
+        bind:
+          create_host_path: false
+
+networks:
+  observability:
+    external: true
+    name: gsm08-observability

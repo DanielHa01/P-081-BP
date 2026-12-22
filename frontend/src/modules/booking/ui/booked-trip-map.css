@@ -1,0 +1,67 @@
+.booked-trip-map { position: relative; width: 100%; height: 100%; min-height: 0; }
+.booked-trip-map > .hanoi-map { width: 100%; height: 100%; }
+.booked-map-overlays {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 10px;
+  inset-inline-start: 10px;
+  max-inline-size: calc(100% - 20px);
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+}
+.booked-map-overlays:empty { display: none; }
+.booked-route-status, .booked-map-legend {
+  margin: 0;
+  padding: 5px 8px;
+  border: 1px solid var(--call-line);
+  border-radius: 8px;
+  background: var(--call-form);
+  color: var(--call-ink);
+  font-size: .75rem;
+  line-height: 1.4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.booked-map-legend { list-style: none; gap: 4px 12px; }
+.booked-map-legend li { display: flex; align-items: center; gap: 5px; }
+.booked-map-legend li span { inline-size: 16px; border-block-start: 3px solid; }
+.booked-map-legend .booked-map-journey { color: #00989b; }
+.booked-map-legend .booked-map-journey[data-motorbike='true'] { color: #9952ee; }
+.booked-map-legend .booked-map-approach { color: #a94d00; border-block-start-style: dashed; }
+[data-theme='dark'] .booked-map-legend .booked-map-journey { color: #00bfc4; }
+[data-theme='dark'] .booked-map-legend .booked-map-approach { color: #ffb84c; }
+.assigned-vehicle-pin {
+  display: grid;
+  place-items: center;
+  width: 41px;
+  height: 32px;
+  border: 2px solid #a94d00;
+  border-radius: 9px;
+  background: var(--call-form);
+  color: var(--call-ink);
+  box-shadow: 0 2px 6px #1118;
+  z-index: 1;
+}
+[data-theme='dark'] .assigned-vehicle-pin { border-color: #ffb84c; }
+.assigned-vehicle-pin img { width: 33px; height: 22px; object-fit: contain; }
+.assigned-vehicle-pin span {
+  position: absolute;
+  inset-block-start: calc(100% + 3px);
+  padding: 2px 5px;
+  border: 1px solid var(--call-line);
+  border-radius: 5px;
+  background: var(--call-form);
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.success-map-panel .trip-map-empty {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: var(--call-muted);
+}

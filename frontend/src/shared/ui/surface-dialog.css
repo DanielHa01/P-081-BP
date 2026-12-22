@@ -1,0 +1,19 @@
+/* Shared native dialogs, using the workspace palette without Preflight. */
+@import "tailwindcss/theme.css" prefix(gsm);
+@tailwind utilities source(none);
+@source "../../modules/booking/ui/RouteQuoteDialog.tsx";
+@source "../../pages/account/AccountProfileDialog.tsx";
+@source "./AccountAvatar.tsx";
+
+.gsm-surface-dialog {
+  @apply gsm:fixed gsm:inset-0 gsm:m-auto gsm:w-[min(29rem,calc(100vw-2rem))] gsm:max-h-[calc(100dvh-2rem)] gsm:overflow-auto gsm:rounded-2xl gsm:border gsm:border-solid gsm:border-[var(--border)] gsm:bg-[var(--surface)] gsm:p-6 gsm:text-[var(--ink)] gsm:shadow-[0_20px_52px_rgba(7,25,40,.23)];
+  --gsm-dialog-cta: linear-gradient(105deg, var(--gsm-brand-teal), var(--gsm-brand-cyan));
+}
+[data-theme='dark'] .gsm-surface-dialog { --gsm-dialog-cta: var(--gsm-brand-teal); }
+.gsm-surface-dialog::backdrop { background: rgb(3 16 26 / .37); backdrop-filter: blur(2px); }
+.gsm-surface-dialog h2 { margin: 0; font-size: 1.25rem; line-height: 1.3; }
+.gsm-quote-dialog p { margin: 6px 0 0; line-height: 1.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .gsm-surface-dialog[open] { animation: gsm-dialog-arrive 220ms var(--motion-ease); }
+  .gsm-surface-dialog[open]::backdrop { animation: gsm-veil-arrive 220ms ease-out; }
+}

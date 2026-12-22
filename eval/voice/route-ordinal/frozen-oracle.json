@@ -1,0 +1,29 @@
+﻿{
+  "revision": "5f01508b6f582358e8f6c4f639956f92e1da0d77",
+  "scope": "Turn-level text, typed or legacy interpretation, playback, candidate IDs and progress. One new conversation for each row.",
+  "oracle": {
+    "route_retry": "After an unqualified ordinal while awaiting confirmation of two fully bound endpoints, preserve the route, candidates, revision and offer/booking state. The reply must retain route-confirmation context: repeat the route/yes-no question or ask neutrally whether the caller wants to change it, with a route binding available for a fresh playback and a clear next-turn yes. Do not pick a role, ask for a known address again, or reopen an expired list on the ordinal alone.",
+    "select_list": "A valid ordinal following a current played list selects the numbered offered ID, retains the other endpoint, and reads back the resulting route. A subsequent played route yes can advance to quotes.",
+    "retry_list": "An out-of-range ordinal on a current played list may replay the same list or ask for a valid number. The next in-range choice after playback must select the matching ID.",
+    "recall_list": "Explicit recall of the current list reoffers the same ordered choices, no selection. After playback, a valid ordinal must still work.",
+    "recall_route": "Explicit route recall repeats the same route with both endpoint IDs. A next-turn route yes following playback advances to quotes.",
+    "address_edit": "An explicit named correction changes only its requested endpoint, reads the changed route and waits for a fresh route yes.",
+    "route_yes": "A clear yes on the played route confirms that pair and advances to vehicle pricing. A subsequent vehicle choice may prepare a booking offer, with zero bookings.",
+    "route_no": "A clear no on the played route keeps the draft, asks what needs correction, and makes no quote or booking. A subsequent explicit named destination correction preserves the original pickup and gives a fresh route readback."
+  },
+  "rows": [
+    ["no_list_pickup","ordinary_route","Số hai.","typed_pickup_2","route_retry","route_yes"],
+    ["no_list_dropoff","ordinary_route","Số hai.","typed_dropoff_2","route_retry","route_yes"],
+    ["no_list_legacy","ordinary_route","Số hai.","legacy_number_2","route_retry","route_yes"],
+    ["stale_single","selected_single_gps_route","Số hai.","typed_pickup_2","route_retry","route_yes"],
+    ["stale_multi_pickup","selected_multi_pickup_route","Số hai.","typed_pickup_2","route_retry","route_yes"],
+    ["stale_multi_dropoff","selected_multi_dropoff_route","Lựa chọn thứ hai.","typed_dropoff_2","route_retry","route_yes"],
+    ["current_list_valid","played_pickup_list","Số hai.","typed_pickup_2","select_list","route_yes"],
+    ["current_list_invalid","played_pickup_list","Số ba.","typed_pickup_3","retry_list","choose_2"],
+    ["current_list_recall","played_pickup_list","Đọc lại các lựa chọn.","recall","recall_list","choose_2"],
+    ["route_recall","ordinary_route","Nhắc lại tuyến đường giúp tôi.","recall","recall_route","route_yes"],
+    ["explicit_edit","selected_multi_pickup_route","Đổi điểm đón sang Tràng Tiền.","edit_pickup","address_edit","route_yes"],
+    ["real_yes","ordinary_route","Đúng rồi.","yes","route_yes","vehicle"],
+    ["real_no","ordinary_route","Không đúng tuyến.","no","route_no","edit_dropoff"]
+  ]
+}

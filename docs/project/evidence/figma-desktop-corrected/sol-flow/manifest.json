@@ -1,0 +1,3385 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "dpr": 1,
+  "zoom_percent": 100,
+  "product_git_head": "666df4b51d764a5e3788c5581d0b234d0f604f7c",
+  "product_has_working_tree_changes": true,
+  "reference_sha256": {
+    "App.tsx": "414b8e190cf00d87e1e224d7a61e61d9f72cb7d017b4427f02a28b2f39cabcc9",
+    "index.css": "5167a3f5654284c71b124c0ecd82ded8fbd9a4b013375a62d0a58a15ef59526c"
+  },
+  "product_source_sha256": {
+    "frontend/src/app/App.tsx": "d101a13da1db4b065c936bf79b9a9f52edd9426b14bfe65bac71b92d86752526",
+    "frontend/src/app/layouts/RootLayout.tsx": "292cc6486d8ce0fd044117a873245a060bc5c8bf89a42d882a2fc901ee0e348f",
+    "frontend/src/app/layouts/WorkspaceLayout.tsx": "9659698e150db20d2356d7a25a8d922cd5abaa65465be51ff40fbe29655f3538",
+    "frontend/src/app/providers/AppProviders.tsx": "514a9ed4e1de747f765b4041cfe92019f42688f85ed66d92a11ed644c377994d",
+    "frontend/src/app/providers/demo-integration.test.ts": "3b208d1b83ecbe827caa3617340721a446d21a82f6c2cde0e18f67f0bff82680",
+    "frontend/src/app/providers/SessionQueryScope.test.tsx": "21453b4c2b6ea31f7fb4c405b83e2bb9903a0db0120617258f1be07d9dda8ab2",
+    "frontend/src/app/providers/SessionQueryScope.tsx": "46b8e79e2586907a334e76f608af74828d0de7ce254dea7e4f4a92cf0ae3ced3",
+    "frontend/src/app/router.tsx": "88cb6779cbdd54652b6bc74bb081ea2780be9d6f8d77a8094096bdf0d338a7f4",
+    "frontend/src/main.tsx": "1056748a20148d43ace6d697ffb089f4849ee8b9fc88177d987567b414820fb8",
+    "frontend/src/modules/auth/api/auth.gateway.test.ts": "43d375f69e04f2d5d8f1f144ade386a012dec591d448effc2a7ba45e68d298bb",
+    "frontend/src/modules/auth/api/auth.gateway.ts": "a67cb81fce6c6233989d5c64626630dc9e471cd1c383038e0c909fca4acf9561",
+    "frontend/src/modules/auth/index.ts": "c1202c78e017f9c8a5ae17bc4abd4ee3f1fc84a5d20cd965231a566acbf78e86",
+    "frontend/src/modules/auth/model/auth-context.ts": "a4b97bcc59ea10d2a761918590f6779696891a824bc732ec061827e5ab52060e",
+    "frontend/src/modules/auth/model/AuthProvider.test.tsx": "25b828aeb9cf3a60fd4ce22b2e8f9f6bbf72a736c078bd88547154fd437ccc05",
+    "frontend/src/modules/auth/model/AuthProvider.tsx": "aa21b55178c880e5cf78220d0c8d1c3c7c9b71e329c6070bae4f3a9e76c58d74",
+    "frontend/src/modules/auth/model/permissions.test.ts": "a45c432d2a2df46e75ae95937321933e92d5c3c7dea7ec4a5e56554347152ee3",
+    "frontend/src/modules/auth/model/permissions.ts": "9bb6ace83eb27be418d7d2653687d5a62000edb0ca3080295bf554364240893e",
+    "frontend/src/modules/auth/model/roles.ts": "8e58def4723743b01e6bbf62704b6e3253f9ce0448a2d4d3d5d923fc5f7b68b0",
+    "frontend/src/modules/auth/model/useAuth.ts": "2fb9025d2a46492ab12c74a9af8bab767b7838625e9345bc9d9714172e6de5c3",
+    "frontend/src/modules/auth/ui/firebase-verifier.ts": "24498421d4bf095138ff917a127fb6cf88c863da6ecdb6ad749e79a6d4c30db2",
+    "frontend/src/modules/auth/ui/PhoneOtpForm.tsx": "41a56dd3f23200a2ac15631da20f0f19b76203ca49083b51305ca1cc085257c2",
+    "frontend/src/modules/auth/ui/ProtectedRoute.tsx": "233d6b3626eb4bc60deb1b3f2876fa32347f9b38468661720152779492ef7457",
+    "frontend/src/modules/booking/api/booking.gateway.ts": "d9e72f8520b62173bc3038436079adde01e09e05701304647b5064f60c06ad51",
+    "frontend/src/modules/booking/api/demo-contract.test.ts": "5b476f0a5dc7e38d2a477bf19b7b75b0376f3134d3f27a8870ab772598c5d84a",
+    "frontend/src/modules/booking/api/demo-ride.gateway.test.ts": "6d3087b8020776adcdb1207a514f36fa995bc87d1ae51ca48e2d3644718ecec6",
+    "frontend/src/modules/booking/api/demo-ride.gateway.ts": "a287a61958f163ecdccb7d6819bf34248b339e50411dd4aeea779ae59c8f5d34",
+    "frontend/src/modules/booking/api/ride.gateway.test.ts": "709db8079749367310e5821b15f1baad8eb726aff5f0073c262aa309005959e3",
+    "frontend/src/modules/booking/api/ride.gateway.ts": "bf8328d33e02302a4db7efb44eac9bc6f6d0c71b65e504b05516eaaf998f4beb",
+    "frontend/src/modules/booking/api/RideProvider.tsx": "89614491217f0664d3bb9665684965c9e57aab484def500a0d349af5944281ae",
+    "frontend/src/modules/booking/index.ts": "f33ba810f6babfcc5544817e9d0dbb622ed9af1c2311cf147cedf2f641470dcb",
+    "frontend/src/modules/booking/model/booking-draft.test.ts": "09984022b81fb8d0b7dfa46e470a23564fcdc2865771152dc6b26e5e7312e1ce",
+    "frontend/src/modules/booking/model/booking-draft.ts": "18ef009d39b914d5ad7eaf8709a1603e2399f4ebeaa7831a8bce2754a9ba5160",
+    "frontend/src/modules/booking/model/booking-errors.test.ts": "9d34a878507706fb3de399c5557d194e9bb3df4c345b9c96a4cab608e2e89051",
+    "frontend/src/modules/booking/model/booking-errors.ts": "08adf4bc720a8b79b822c9eb93781c859a5399ed7bb6c3e6f8ef9ca640fad2c6",
+    "frontend/src/modules/booking/model/booking.types.ts": "bec5ebac378dd28cdded1229c2df535ffae6bc6d48af868fd600269ab894b2a9",
+    "frontend/src/modules/booking/model/service-option.ts": "7fbb0617946e7882e80c666d74807081b2d0b9482297e1da957ac2ee051ab6e0",
+    "frontend/src/modules/booking/model/useBookingController.ts": "caf1207f1671f374bbac67ab179f01439bb2c68d05effbb012679eb69d95a69c",
+    "frontend/src/modules/booking/model/useBoundedPolling.test.tsx": "98a07a7f96b02d8a1be3626e8c2b2f112d3cf61bb69bf5f742b0ae091fb6a9d8",
+    "frontend/src/modules/booking/model/useBoundedPolling.ts": "891c5bdfd0bee6901fd095549c321fc32f2a640693feabea7a07ba46b288971e",
+    "frontend/src/modules/booking/ui/BookingPanel.tsx": "a8b4d5e16d4ddf36399794cadc6f7b0bebb3891704c281acb291c1eccf422306",
+    "frontend/src/modules/booking/ui/BookingSnapshot.test.tsx": "a4ba526fdde53f74ff43b53a5ad53c20c1ece6fcfe5983ec47bba24bdaaf2b64",
+    "frontend/src/modules/booking/ui/BookingSnapshot.tsx": "f5c3532a9c1d8b784a6d5aaadc6bf3e53f6d81f39c33e5e902e60ebe5400ed41",
+    "frontend/src/modules/booking/ui/GoogleRouteMap.test.tsx": "1d7239c5a76b838c70987387b8253b38a4b5855fabe9810bb8e6e9900ccf5c07",
+    "frontend/src/modules/booking/ui/GoogleRouteMap.tsx": "bd798c199c5bbedccb5d839168703562cf509cf04736ca1cb64dba41693be03a",
+    "frontend/src/modules/booking/ui/RadarVehicle.tsx": "68fc705523b24d324b322c373f8f968938d84f48742eb6c2e2ca318f9bbe90d0",
+    "frontend/src/modules/booking/ui/RouteIllustration.tsx": "469e3d344176ec3e5cde107355c6517b8a219e6c9e3ea13a0bccbb1692c5f6c2",
+    "frontend/src/modules/booking/ui/RouteSummary.tsx": "b3895ec3d5ba3d720c573d1b5ccaedea7db40ce0318b6b5431303b4e3f307e67",
+    "frontend/src/modules/booking/ui/ServiceOptionCard.tsx": "8a355ccbf5f707e16cbfb7f58ff93bea1a2dc6271117a18c1e48c4b854cd541f",
+    "frontend/src/modules/booking/ui/ServiceVehicleArt.tsx": "5faf710d2254c9a16cf7972069a01b6156bf22e9f511541c4c8b822c72f4f157",
+    "frontend/src/modules/handoff/api/demo-support.gateway.test.ts": "53312db87dece23ef35906cfb77118fc22c6af0d4d5d473d31bde07a8e16b066",
+    "frontend/src/modules/handoff/api/demo-support.gateway.ts": "7ccba5e2cb622ebc9276f72d72876b549d64327eea2e1046618d30ee24dece1c",
+    "frontend/src/modules/handoff/api/handoff.gateway.ts": "58a71cce4e13605de2706d10254e24cbdc608fdd70c89bfc4e73b794d7323bf7",
+    "frontend/src/modules/handoff/api/support.gateway.test.ts": "dd29f0b9230b47bf9024bf485a8e5c16cf27809df36934123689b0bc861f1cae",
+    "frontend/src/modules/handoff/api/support.gateway.ts": "9bf2ed7db4932231996c60ccc1a4984179019cb417d3efa2afe520991d04904d",
+    "frontend/src/modules/handoff/api/SupportProvider.tsx": "5cccd4cfbc7394301b2b95e9df3fb2dc1e1c601ed930e11a64246203c824265b",
+    "frontend/src/modules/handoff/index.ts": "729f647e07d84f238cb0a5b713baa203b7bb1302cde7e547e3271aa39a7b5a40",
+    "frontend/src/modules/handoff/model/handoff.types.ts": "cb86ae785e31fe884c85c38d6be3d667ce35713cc90ea5218bf43561e3e1b9e1",
+    "frontend/src/modules/handoff/ui/CustomerHandoff.tsx": "a3e26685d7627190e6e7748b620d9da279782cfa25ebcc13e219a8fecfeae9d4",
+    "frontend/src/modules/handoff/ui/HandoffPanel.tsx": "c140a800b4276d77ac4a5ecdebf1aca423cedf6d6ed39d4ab9917bb86c41de68",
+    "frontend/src/modules/trips/api/trips.gateway.ts": "ad86fb37caf7c3bbf3b67cc52bbfbb9d9382b20e057a18933f76614a37b9d62d",
+    "frontend/src/modules/trips/index.ts": "b1a55161aed6a543774cdf0c7fa0093a2a98da11cebd21c312e6d361303fddcb",
+    "frontend/src/modules/trips/model/trips.types.ts": "b437f01f807e9239434ee5a9a62dc0898ebe58ec671a24edddd7ecc8d91843c4",
+    "frontend/src/modules/trips/ui/TripsPanel.tsx": "58bed40c490c611a9b709a75febd9c0c2bed0a2a75de57b83a7c3f400cd04fbb",
+    "frontend/src/modules/voice/index.ts": "d7e741d81b6f5722f49076fd7018a6e7f9a9061d1cb5fd775a410c720485f600",
+    "frontend/src/modules/voice/model/session.test.ts": "f055d994c5a5f3ac973db645ef2301326620a87cbced67e85596069d41f54e9a",
+    "frontend/src/modules/voice/model/session.ts": "164d683cd72bc1631d8d01503005d3fb2c3aed0abd969168bd9feb04cd97bb06",
+    "frontend/src/modules/voice/model/types.ts": "5cbdf4cf5038de2a577b1a5d8acdde99ee61ef1a78ce3e134bcc5591f2d7566b",
+    "frontend/src/modules/voice/model/useCallSession.test.tsx": "6364bec2d1e7672ea0410102988520b71ddb7912f9652c9e30da32be7edfb447",
+    "frontend/src/modules/voice/model/useCallSession.ts": "fa5bf9477b3a6ba296a322e1727185f200439c038737c47259ee7ecbeed6bbb7",
+    "frontend/src/modules/voice/transport/DemoVoiceTransport.test.ts": "a3c94da1dc1ecba2f228c412cce11da95d6c5ca410daaf694f6261cf350d197d",
+    "frontend/src/modules/voice/transport/DemoVoiceTransport.ts": "003056178ab8a0f969746424093a6a182c7bb31bdf56faaf76ae1ffef5bb0bb1",
+    "frontend/src/modules/voice/transport/UnavailableVoiceTransport.ts": "00ff6f457c9292c85ad3c89fefc5e264b7b0a77a3fce26018b520b857b796a3f",
+    "frontend/src/modules/voice/transport/voice-journal.test.ts": "3d597cd6de423b09f25188d2b5631d526f5ed87fb09d4ff3a6cbded8295c0775",
+    "frontend/src/modules/voice/transport/voice-journal.ts": "9046d508fca88b7cba117abe04eb723a50bf6d0903ebde1936894165eef8c0be",
+    "frontend/src/modules/voice/transport/voice-wire.ts": "7b0d399f2a2092fddde875ed0a379e1ecff54af37fe29ef41542228b75c3db40",
+    "frontend/src/modules/voice/transport/VoiceTransport.ts": "4415a4cc2331b24c45c198615af22ea6bf82a0a6c706db926523e5d842149950",
+    "frontend/src/modules/voice/transport/WebSocketVoiceTransport.ts": "a82b66101e143a2a3a3a938c7e4cd5a7722d1a220a280ccfc2d8c741b2f026fe",
+    "frontend/src/modules/voice/ui/CallControls.tsx": "af14891db089d4aea7336a08c7c5c93f746f2053f87a9f2df9a8af8ea310e6be",
+    "frontend/src/modules/voice/ui/TranscriptPanel.test.tsx": "d997e8ab6b240cf72aab6979446414171a94fdfd518d2161ac8f8bf699c42711",
+    "frontend/src/modules/voice/ui/TranscriptPanel.tsx": "0b52ea166f9f57f605725f938206f12b8209536109bcc34c28b964e409a99208",
+    "frontend/src/modules/voice/ui/VoicePanel.test.tsx": "4df5687422558476b7104357ca953f5fd8ee945bb89277de2e0767f5658ffb82",
+    "frontend/src/modules/voice/ui/VoicePanel.tsx": "6968833aff16b5c55308cb0f80ba7dc83e6b2b58419daff19de6d948972d1a91",
+    "frontend/src/pages/auth/LoginPage.tsx": "f2ff7fa1aae38afcf75da017d876f19fa22137fcf2d18e409da41be154ce8847",
+    "frontend/src/pages/auth/QaLoginPage.tsx": "3195c06b035fdfebef347bec5e1755a77d336b645942bb02ce018ffc397221a7",
+    "frontend/src/pages/customer/CallPage.tsx": "34b9961dcb0a8793f6dce4d4d1f986b715ff148b4bac5dfc6a9caaa1dd269c64",
+    "frontend/src/pages/customer/customer-ride.css": "10875186d0fb91858a67aa3581cde4c16599242c92f544474c4a275e2917def7",
+    "frontend/src/pages/customer/TripPage.tsx": "00338174a92122a1a8a1e9f6f7e3886004f657d290e1bab8e53dce61660d6c63",
+    "frontend/src/pages/customer/useHandoffPolling.ts": "34e7bb6de1fa94f32127262fcf34486fb0bf9ff3d17ca2124d56769b9a4c336c",
+    "frontend/src/pages/operator/CallWorkspacePage.tsx": "2be3ed471954a6fdba51000a99373349b80169fa7156bfac2798a28fcb335c6b",
+    "frontend/src/pages/operator/QueuePage.tsx": "02d7706c3f4729e0627f1646632bcc70cb64b5d0377846c3be84f3d487eeb8a8",
+    "frontend/src/pages/system/ForbiddenPage.tsx": "4a52086704072ef00113ac0b37d51db0171acfb01abac9e267830d70f8e5e71e",
+    "frontend/src/pages/system/NotFoundPage.tsx": "d866875cd3c939e7b94fe5c6078fbd3620e00ac35df47bd7afeee8e50f6d74ff",
+    "frontend/src/shared/api/contract.ts": "75d17e76b89d530305fcf0e8c6ecacf1104cfc92601c70555eb5b07e634bbd63",
+    "frontend/src/shared/api/errors.ts": "7c80d950f5dfd5155ef128391cca10f286003fd5c8d281d02bfd0be6f87c440a",
+    "frontend/src/shared/api/health.ts": "19ac8b2428c3ca20a39ad72bf1aa45287f30b5bd265fdc38cc40acfd930ca395",
+    "frontend/src/shared/api/http.test.ts": "ddfab3fe1611fb275f25782ede4a1ba0c79780ca4e50f63b9489bc5fc863b30c",
+    "frontend/src/shared/api/http.ts": "bf62fc85d93735340ed87a6efece2f8028a8179064d4772496b0f261e9d1d924",
+    "frontend/src/shared/api/index.ts": "68e74dd9522b08fc5d1ad8a69cfd3b8cf8988a2e5a2caba05f3e79bb1addef89",
+    "frontend/src/shared/assets/PetMascot.tsx": "3749c9e8e4ad460c31f775730070170709c94f8a2283946e4316f07a89024352",
+    "frontend/src/shared/config/env.ts": "563b63a84bf8638e1cb71cbb3cb6c7207de4f51f8bcd3a275d465a123382e95b",
+    "frontend/src/shared/config/index.ts": "11465062a0fd678fe1844543f2edb10e7b168b108eddde61a2e24132e1119caf",
+    "frontend/src/shared/lib/format.ts": "56426a893d921cb5bebe70f25468fd6b080b40ac23b70a681331585ca1457b2f",
+    "frontend/src/shared/lib/PendingProvider.tsx": "f37e4bf26a5295112dc9117aba708ca73c716aa8a6668b6c2fa5c80f2dddaf07",
+    "frontend/src/shared/lib/usePendingNavigation.ts": "f72417f9ec6478dca1f999f6ca881c7987cc8db5e0966e7014b51a5e79ac977c",
+    "frontend/src/shared/styles/desktop-frames.css": "85abe7cc401299e95583cc4dcb56bb55dbe4a81cb202e6cd4695f3287bda516f",
+    "frontend/src/shared/styles/figma-desktop.css": "ec7ef2c33c128580ab612339fd70c1eba03819f593204f842d82c32e5977f9d3",
+    "frontend/src/shared/styles/global.css": "99a2998fa25d98022f5e587929125ed860be750d23d80e1e860bfcaa031dc637",
+    "frontend/src/shared/styles/tokens.css": "6a83a3501f6d25e6af4a574bd98e9fd1a5a55c9da7ba874e6e7260cab91c628e",
+    "frontend/src/shared/testing/openapi.ts": "97a5dc582d4456e5a89f3e5c439560fd9decece46ce2a3902951b93905885ff7",
+    "frontend/src/shared/testing/setup.ts": "e6fb71ea5185b022ef77fdf9b081851a9bf989a63cf6041b4d31ad2fe799bffa",
+    "frontend/src/shared/theme/ThemeControl.tsx": "c3e4c40fde6a1bb5b95dc6087ab464448f57020bc119fc04d1d8ab1e9ab1237c",
+    "frontend/src/shared/theme/ThemeProvider.test.tsx": "b274f7e37b6688590496ca62cb75ca1357bff02d6612c51776c0eb85652f3586",
+    "frontend/src/shared/theme/ThemeProvider.tsx": "14e80dca9b3c8e657764f3198f4a77ac4238cf3a1574e3c7b2379401749d0bfd",
+    "frontend/src/shared/ui/Button.tsx": "dd0f390e99c9e22b4e184db16052b12b6dbc239ca2478f722c9894eeb532bb4a",
+    "frontend/src/shared/ui/DesktopIcon.tsx": "0bdbaa89af4fef7e8934cc42a26a73e92af5d9f93cb136ab070f09ee9cca8715",
+    "frontend/src/shared/ui/EmptyState.tsx": "f2da355fc2f10859ab36571175ab800e4ff08a9bed732d8cf204a70afb04d82e",
+    "frontend/src/shared/ui/index.ts": "8135c530a0aeb5eb4a69f8f0b57e2d9249a02deacff428936eab1e1ac8cab4ee",
+    "frontend/src/shared/ui/QaTools.tsx": "e5515f602897b8dd36212acd9fea82761574e430585f0b94ff92d0803b56b2d4",
+    "frontend/src/shared/ui/statusLabel.ts": "64b8e70a7d2956562c52c66ce0a16937b39cf21d4a08bb23d61d1384ab547cb9",
+    "frontend/src/vite-env.d.ts": "74d40fcec3505dff55da3ddd04b0fb9774bbf315ca3e952fcef5cb2ad44ce70d",
+    "frontend/tests/desktop/frames.spec.ts": "de5cde8523f52920a8e303efa2d4d78510683af90dd2c7468cbc3eda3f1f4d50",
+    "frontend/tests/desktop/history.spec.ts": "e268673754c8bbe01f1ca61bfba7fe296938e19ecc58730d6844c0e357bd2c96",
+    "frontend/tests/voice/desktop-flow.spec.ts": "6fa7100570d290f1ba53eda358b773a98bb2891e836a18cd379af9ade62514ca",
+    "frontend/tests/voice/wire.spec.ts": "b9493fb7c13b1b408f0cfe83e22b39967edf1904fc9ca092d10379283149c1de",
+    "frontend/tests/live/boundary.spec.ts": "7294f3185a4a5480f486d60d4f502ed27cb7229e874c7d53288ec5e987466f09",
+    "frontend/tests/live/google-nonvoice.spec.ts": "b5ef5c2a38ab93ebfdde04247c7da2ba14ba72abbf4833ea7176bff57cd80457",
+    "frontend/tests/live/long-handoff.spec.ts": "c9fbbc4fe449d472c6d9e0a32230995fc2807f980edb3fb90b88624f9623b6ff",
+    "frontend/tests/live/otp.spec.ts": "451e146426493f68a42f8f8bf8f22bd43f36588acfdd773f2cc09f1389e3f606"
+  },
+  "overlay": {
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "masks": []
+  },
+  "themes": {
+    "light": {
+      "A1-A2": {
+        "product_png": "product/light/A1-A2.png",
+        "product_geometry": {
+          "route": "/login",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".product-topbar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".login-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".auth-intro": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form h1": {
+              "x": 235,
+              "y": 279.59375,
+              "width": 438,
+              "height": 38.75,
+              "fontSize": "31px"
+            },
+            ".auth-intro h2": {
+              "x": 766,
+              "y": 220.59375,
+              "width": 275,
+              "height": 60,
+              "fontSize": "48px"
+            },
+            ".auth-pet-badge": {
+              "x": 1115.046875,
+              "y": 179,
+              "width": 94.953125,
+              "height": 128.984375,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form > .button-primary": {
+              "x": 235,
+              "y": 608.109375,
+              "width": 438,
+              "height": 54,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/A1-A2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".auth-topbar": {
+              "x": 1,
+              "y": 1,
+              "width": 1438,
+              "height": 80,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2)": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card h1": {
+              "x": 241,
+              "y": 284.5,
+              "width": 426,
+              "height": 36.578125,
+              "fontSize": "31px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2) h2": {
+              "x": 773,
+              "y": 231,
+              "width": 426,
+              "height": 48,
+              "fontSize": "48px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/A1-A2.jpg"
+      },
+      "C1-C2": {
+        "product_png": "product/light/C1-C2.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".call-main": {
+              "x": 0,
+              "y": 80,
+              "width": 439.90625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".route-stage": {
+              "x": 439.90625,
+              "y": 80,
+              "width": 1000.09375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".voice-mascot": {
+              "x": 30,
+              "y": 142.390625,
+              "width": 379.90625,
+              "height": 206,
+              "fontSize": "16px"
+            },
+            ".transcript-panel": {
+              "x": 30,
+              "y": 537.390625,
+              "width": 379.90625,
+              "height": 205,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C1-C2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".gsm08-topnav": {
+              "x": 1,
+              "y": 1,
+              "width": 1438,
+              "height": 80,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".gsm08-voice-panel": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".gsm08-voice-map": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".map-context-bar": {
+              "x": 465,
+              "y": 101,
+              "width": 950,
+              "height": 70,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".extracted-trip-card": {
+              "x": 465,
+              "y": 631.5,
+              "width": 950,
+              "height": 245.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".gsm08-transcript": {
+              "x": 29,
+              "y": 495,
+              "width": 384,
+              "height": 205.1875,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C1-C2.jpg"
+      },
+      "C3": {
+        "product_png": "product/light/C3.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".route-entry": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".route-stage": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".route-stage-top": {
+              "x": 457.90625,
+              "y": 154,
+              "width": 964.09375,
+              "height": 69.59375,
+              "fontSize": "16px"
+            },
+            ".route-pin-start": {
+              "x": 755.296875,
+              "y": 397.390625,
+              "width": 185.234375,
+              "height": 38,
+              "fontSize": "11px"
+            },
+            ".route-pin-end": {
+              "x": 929.96875,
+              "y": 640.59375,
+              "width": 252.53125,
+              "height": 38,
+              "fontSize": "11px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C3.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".directions-sidebar": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".planner-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".planner-map-header": {
+              "x": 465,
+              "y": 101,
+              "width": 950,
+              "height": 71,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".hanoi-station-pin": {
+              "x": 750.375,
+              "y": 335.1875,
+              "width": 138.90625,
+              "height": 58,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".thong-nhat-pin": {
+              "x": 930.015625,
+              "y": 646.796875,
+              "width": 224.546875,
+              "height": 58,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".planner-sticky-action": {
+              "x": 1,
+              "y": 816,
+              "width": 439,
+              "height": 85,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C3.jpg",
+        "fixture_png": "fixtures/light/C3.png",
+        "fixture_overlay_jpg": "fixtures/light/C3-overlay.jpg",
+        "fixture_full_page_png": "fixtures/light/C3-full.png"
+      },
+      "C4": {
+        "product_png": "product/light/C4.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".quote-recap": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".quote-details": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".option-card": {
+              "x": 497.5,
+              "y": 354.9375,
+              "width": 884.90625,
+              "height": 111.578125,
+              "fontSize": "16px"
+            },
+            ".option-price": {
+              "x": 1176.546875,
+              "y": 393.125,
+              "width": 98.8125,
+              "height": 35.1875,
+              "fontSize": "22px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C4.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".fare-voice-panel": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".vehicle-selection-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".service-tier-container": {
+              "x": 495,
+              "y": 290.1875,
+              "width": 890,
+              "height": 293,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".service-tier-price": {
+              "x": 1170,
+              "y": 332.4375,
+              "width": 135,
+              "height": 71.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".fare-screen-actions": {
+              "x": 495,
+              "y": 698.1875,
+              "width": 890,
+              "height": 112,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C4.jpg",
+        "fixture_png": "fixtures/light/C4.png",
+        "fixture_overlay_jpg": "fixtures/light/C4-overlay.jpg",
+        "fixture_full_page_png": "fixtures/light/C4-full.png"
+      },
+      "C5": {
+        "product_png": "product/light/C5.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".consent-stage": {
+              "x": 0,
+              "y": 138,
+              "width": 1440,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".confirmation-panel": {
+              "x": 380,
+              "y": 179.0167236328125,
+              "width": 680,
+              "height": 680,
+              "fontSize": "16px"
+            },
+            ".consent-fare": {
+              "x": 411,
+              "y": 569.4229736328125,
+              "width": 618,
+              "height": 132,
+              "fontSize": "16px"
+            },
+            ".consent-actions": {
+              "x": 411,
+              "y": 726.0167236328125,
+              "width": 618,
+              "height": 48,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C5.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".consent-map-stage": {
+              "x": 1,
+              "y": 81,
+              "width": 1438,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".consent-modal": {
+              "x": 380,
+              "y": 174.66375732421875,
+              "width": 680,
+              "height": 687.6875,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".consent-final-fare": {
+              "x": 411,
+              "y": 595.5543823242188,
+              "width": 618,
+              "height": 140,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".consent-actions": {
+              "x": 411,
+              "y": 751.5543823242188,
+              "width": 618,
+              "height": 58,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C5.jpg"
+      },
+      "C55a": {
+        "product_png": "product/light/C55a.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".booking-progress-copy": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".scan-map": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".dispatch-radar": {
+              "x": 530.234375,
+              "y": 175.390625,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px"
+            },
+            ".scan-status": {
+              "x": 691,
+              "y": 806,
+              "width": 490,
+              "height": 70,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C55a.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".scan-sidebar": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".scan-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".radar-field": {
+              "x": 530.296875,
+              "y": 140.796875,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".scan-map-status": {
+              "x": 695,
+              "y": 804,
+              "width": 490,
+              "height": 70,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C55a.jpg"
+      },
+      "C55b": {
+        "product_png": "product/light/C55b.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".scan-map": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".dispatch-radar": {
+              "x": 530.234375,
+              "y": 175.390625,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px"
+            },
+            ".found-card": {
+              "x": 460,
+              "y": 327.640625,
+              "width": 520,
+              "height": 382.71875,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C55b.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".scan-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".radar-field": {
+              "x": 530.296875,
+              "y": 140.796875,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".found-vehicle-modal": {
+              "x": 460,
+              "y": 300.75,
+              "width": 520,
+              "height": 380.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C55b.jpg"
+      },
+      "C6": {
+        "product_png": "product/light/C6.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".booking-result": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".booking-complete .route-art": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".booking-result-actions": {
+              "x": 24,
+              "y": 777,
+              "width": 391.90625,
+              "height": 101,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C6.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".success-control-panel": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".success-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".success-panel-actions": {
+              "x": 33,
+              "y": 764,
+              "width": 375,
+              "height": 109,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C6.jpg"
+      },
+      "C8-C9": {
+        "product_png": "product/light/C8-C9.png",
+        "product_geometry": {
+          "route": "/customer/trips",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".trip-desktop-grid > section": {
+              "x": 0,
+              "y": 80,
+              "width": 432,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".trip-card": {
+              "x": 27,
+              "y": 440.46875,
+              "width": 378,
+              "height": 267.75,
+              "fontSize": "16px"
+            },
+            ".trip-timeline": {
+              "x": 492,
+              "y": 199.84375,
+              "width": 888,
+              "height": 273,
+              "fontSize": "16px"
+            },
+            ".trip-facts": {
+              "x": 492,
+              "y": 484.84375,
+              "width": 888,
+              "height": 82.78125,
+              "fontSize": "16px"
+            },
+            ".trip-code": {
+              "x": 492,
+              "y": 661.8125,
+              "width": 888,
+              "height": 82,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/C8-C9.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".my-trips-layout > :first-child": {
+              "x": 1,
+              "y": 81,
+              "width": 430,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".trip-detail-column": {
+              "x": 431,
+              "y": 81,
+              "width": 1008,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".desktop-trip-list": {
+              "x": 27,
+              "y": 349.5,
+              "width": 377,
+              "height": 399,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".detail-route-card-large": {
+              "x": 495,
+              "y": 221.5,
+              "width": 880,
+              "height": 281,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".trip-detail-facts": {
+              "x": 495,
+              "y": 518.5,
+              "width": 880,
+              "height": 111,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".trip-detail-code": {
+              "x": 495,
+              "y": 645.5,
+              "width": 880,
+              "height": 74.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/C8-C9.jpg",
+        "fixture_png": "fixtures/light/C8-C9.png",
+        "fixture_overlay_jpg": "fixtures/light/C8-C9-overlay.jpg",
+        "fixture_full_page_png": "fixtures/light/C8-C9-full.png"
+      },
+      "H1": {
+        "product_png": "product/light/H1.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".waiting-intro": {
+              "x": 30,
+              "y": 104,
+              "width": 379.90625,
+              "height": 395.90625,
+              "fontSize": "16px"
+            },
+            ".handoff-stage": {
+              "x": 629.953125,
+              "y": 178,
+              "width": 620,
+              "height": 624,
+              "fontSize": "16px"
+            },
+            ".handoff-metrics": {
+              "x": 668.953125,
+              "y": 517.921875,
+              "width": 542,
+              "height": 72.78125,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/H1.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".human-wait-context": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".calm-wait-card": {
+              "x": 630,
+              "y": 178.796875,
+              "width": 620,
+              "height": 624.390625,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".wait-progress-track": {
+              "x": 683,
+              "y": 600.1875,
+              "width": 514,
+              "height": 6,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/H1.jpg"
+      },
+      "O1": {
+        "product_png": "product/light/O1.png",
+        "product_geometry": {
+          "route": "/operator/queue",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".queue-navigation": {
+              "x": 0,
+              "y": 80,
+              "width": 230.390625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".queue-content": {
+              "x": 230.390625,
+              "y": 80,
+              "width": 1209.609375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".queue-stats": {
+              "x": 260.390625,
+              "y": 220.890625,
+              "width": 1149.609375,
+              "height": 100.390625,
+              "fontSize": "16px"
+            },
+            ".queue-table": {
+              "x": 287.390625,
+              "y": 444.671875,
+              "width": 1095.609375,
+              "height": 118.796875,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/O1.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".operator-sidebar": {
+              "x": 1,
+              "y": 81,
+              "width": 230,
+              "height": 842,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-queue-main": {
+              "x": 231,
+              "y": 81,
+              "width": 1208,
+              "height": 842,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-queue-metrics": {
+              "x": 270,
+              "y": 229,
+              "width": 1130,
+              "height": 100,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-table": {
+              "x": 271,
+              "y": 420,
+              "width": 1128,
+              "height": 415,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/O1.jpg",
+        "fixture_png": "fixtures/light/O1.png",
+        "fixture_overlay_jpg": "fixtures/light/O1-overlay.jpg",
+        "fixture_full_page_png": "fixtures/light/O1-full.png"
+      },
+      "O2": {
+        "product_png": "product/light/O2.png",
+        "product_geometry": {
+          "route": "/operator/calls/a264a3d3-091f-4b7b-96b9-8a9e5b2b801b",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".operator-voice-card": {
+              "x": 0,
+              "y": 80,
+              "width": 385.34375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".operator-call-map": {
+              "x": 385.34375,
+              "y": 80,
+              "width": 649.015625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".operator-context": {
+              "x": 397.34375,
+              "y": 648.84375,
+              "width": 625.015625,
+              "height": 235.15625,
+              "fontSize": "16px"
+            },
+            ".operator-actions": {
+              "x": 1034.359375,
+              "y": 80,
+              "width": 405.640625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".operator-session-actions": {
+              "x": 1056.359375,
+              "y": 774,
+              "width": 361.640625,
+              "height": 104,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/O2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".operator-call-column": {
+              "x": 1,
+              "y": 81,
+              "width": 390,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-map-column": {
+              "x": 391,
+              "y": 81,
+              "width": 650,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-route-summary": {
+              "x": 409,
+              "y": 621,
+              "width": 613,
+              "height": 262,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-action-column": {
+              "x": 1041,
+              "y": 81,
+              "width": 400,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-audio-card": {
+              "x": 18,
+              "y": 161,
+              "width": 355,
+              "height": 200,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/O2.jpg",
+        "fixture_png": "fixtures/light/O2.png",
+        "fixture_overlay_jpg": "fixtures/light/O2-overlay.jpg",
+        "fixture_full_page_png": "fixtures/light/O2-full.png"
+      },
+      "A2": {
+        "product_png": "product/light/A2.png",
+        "product_geometry": {
+          "route": "/login",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".product-topbar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".login-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".auth-intro": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form h1": {
+              "x": 235,
+              "y": 277.59375,
+              "width": 438,
+              "height": 38.75,
+              "fontSize": "31px"
+            },
+            ".auth-intro h2": {
+              "x": 766,
+              "y": 220.59375,
+              "width": 275,
+              "height": 60,
+              "fontSize": "48px"
+            },
+            ".auth-pet-badge": {
+              "x": 1115.046875,
+              "y": 179,
+              "width": 94.953125,
+              "height": 128.984375,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form > .button-primary": {
+              "x": 235,
+              "y": 551.125,
+              "width": 438,
+              "height": 54,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/light/A2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".auth-topbar": {
+              "x": 1,
+              "y": 1,
+              "width": 1438,
+              "height": 80,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2)": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card h1": {
+              "x": 241,
+              "y": 284.5,
+              "width": 426,
+              "height": 36.578125,
+              "fontSize": "31px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2) h2": {
+              "x": 773,
+              "y": 231,
+              "width": 426,
+              "height": 48,
+              "fontSize": "48px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/light/A2.jpg"
+      },
+      "C1-idle": {
+        "product_png": "product/light/C1-idle.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".call-main": {
+              "x": 0,
+              "y": 80,
+              "width": 439.90625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".route-stage": {
+              "x": 439.90625,
+              "y": 80,
+              "width": 1000.09375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".route-stage-top": {
+              "x": 457.90625,
+              "y": 96,
+              "width": 964.09375,
+              "height": 69.59375,
+              "fontSize": "16px"
+            },
+            ".route-stage-bottom": {
+              "x": 457.90625,
+              "y": 756.5625,
+              "width": 964.09375,
+              "height": 117.4375,
+              "fontSize": "16px"
+            }
+          }
+        }
+      },
+      "A1-empty": {
+        "product_png": "product/light/A1-empty.png",
+        "product_geometry": {
+          "route": "/login",
+          "theme": "light",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".product-topbar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".login-card": {
+              "x": 200,
+              "y": 157,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".auth-intro": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form h1": {
+              "x": 235,
+              "y": 285.59375,
+              "width": 438,
+              "height": 38.75,
+              "fontSize": "31px"
+            },
+            ".auth-intro h2": {
+              "x": 766,
+              "y": 220.59375,
+              "width": 275,
+              "height": 60,
+              "fontSize": "48px"
+            },
+            ".auth-pet-badge": {
+              "x": 1115.046875,
+              "y": 179,
+              "width": 94.953125,
+              "height": 128.984375,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form > .button-primary": {
+              "x": 235,
+              "y": 614.109375,
+              "width": 438,
+              "height": 54,
+              "fontSize": "16px"
+            }
+          }
+        }
+      }
+    },
+    "dark": {
+      "A1-A2": {
+        "product_png": "product/dark/A1-A2.png",
+        "product_geometry": {
+          "route": "/login",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".product-topbar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".login-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".auth-intro": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form h1": {
+              "x": 235,
+              "y": 279.59375,
+              "width": 438,
+              "height": 38.75,
+              "fontSize": "31px"
+            },
+            ".auth-intro h2": {
+              "x": 778,
+              "y": 232.59375,
+              "width": 251,
+              "height": 60,
+              "fontSize": "48px"
+            },
+            ".auth-pet-badge": {
+              "x": 1115.046875,
+              "y": 179,
+              "width": 94.953125,
+              "height": 128.984375,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form > .button-primary": {
+              "x": 235,
+              "y": 608.109375,
+              "width": 438,
+              "height": 54,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/A1-A2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".auth-topbar": {
+              "x": 1,
+              "y": 1,
+              "width": 1438,
+              "height": 80,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2)": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card h1": {
+              "x": 241,
+              "y": 284.5,
+              "width": 426,
+              "height": 36.578125,
+              "fontSize": "31px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2) h2": {
+              "x": 773,
+              "y": 231,
+              "width": 426,
+              "height": 48,
+              "fontSize": "48px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/A1-A2.jpg"
+      },
+      "C1-C2": {
+        "product_png": "product/dark/C1-C2.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".call-main": {
+              "x": 0,
+              "y": 80,
+              "width": 439.90625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".route-stage": {
+              "x": 439.90625,
+              "y": 80,
+              "width": 1000.09375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".voice-mascot": {
+              "x": 30,
+              "y": 142.390625,
+              "width": 379.90625,
+              "height": 206,
+              "fontSize": "16px"
+            },
+            ".transcript-panel": {
+              "x": 30,
+              "y": 537.390625,
+              "width": 379.90625,
+              "height": 205,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C1-C2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".gsm08-topnav": {
+              "x": 1,
+              "y": 1,
+              "width": 1438,
+              "height": 80,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".gsm08-voice-panel": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".gsm08-voice-map": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".map-context-bar": {
+              "x": 465,
+              "y": 101,
+              "width": 950,
+              "height": 70,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".extracted-trip-card": {
+              "x": 465,
+              "y": 631.5,
+              "width": 950,
+              "height": 245.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".gsm08-transcript": {
+              "x": 29,
+              "y": 495,
+              "width": 384,
+              "height": 205.1875,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C1-C2.jpg"
+      },
+      "C3": {
+        "product_png": "product/dark/C3.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".route-entry": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".route-stage": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".route-stage-top": {
+              "x": 457.90625,
+              "y": 154,
+              "width": 964.09375,
+              "height": 69.59375,
+              "fontSize": "16px"
+            },
+            ".route-pin-start": {
+              "x": 755.296875,
+              "y": 397.390625,
+              "width": 185.234375,
+              "height": 38,
+              "fontSize": "11px"
+            },
+            ".route-pin-end": {
+              "x": 929.96875,
+              "y": 640.59375,
+              "width": 252.53125,
+              "height": 38,
+              "fontSize": "11px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C3.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".directions-sidebar": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".planner-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".planner-map-header": {
+              "x": 465,
+              "y": 101,
+              "width": 950,
+              "height": 71,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".hanoi-station-pin": {
+              "x": 750.375,
+              "y": 335.1875,
+              "width": 138.90625,
+              "height": 58,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".thong-nhat-pin": {
+              "x": 930.015625,
+              "y": 646.796875,
+              "width": 224.546875,
+              "height": 58,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".planner-sticky-action": {
+              "x": 1,
+              "y": 816,
+              "width": 439,
+              "height": 85,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C3.jpg",
+        "fixture_png": "fixtures/dark/C3.png",
+        "fixture_overlay_jpg": "fixtures/dark/C3-overlay.jpg",
+        "fixture_full_page_png": "fixtures/dark/C3-full.png"
+      },
+      "C4": {
+        "product_png": "product/dark/C4.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".quote-recap": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".quote-details": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".option-card": {
+              "x": 497.5,
+              "y": 354.9375,
+              "width": 884.90625,
+              "height": 111.578125,
+              "fontSize": "16px"
+            },
+            ".option-price": {
+              "x": 1176.546875,
+              "y": 393.125,
+              "width": 98.8125,
+              "height": 35.1875,
+              "fontSize": "22px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C4.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".fare-voice-panel": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".vehicle-selection-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".service-tier-container": {
+              "x": 495,
+              "y": 290.1875,
+              "width": 890,
+              "height": 293,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".service-tier-price": {
+              "x": 1170,
+              "y": 332.4375,
+              "width": 135,
+              "height": 71.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".fare-screen-actions": {
+              "x": 495,
+              "y": 698.1875,
+              "width": 890,
+              "height": 112,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C4.jpg",
+        "fixture_png": "fixtures/dark/C4.png",
+        "fixture_overlay_jpg": "fixtures/dark/C4-overlay.jpg",
+        "fixture_full_page_png": "fixtures/dark/C4-full.png"
+      },
+      "C5": {
+        "product_png": "product/dark/C5.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".consent-stage": {
+              "x": 0,
+              "y": 138,
+              "width": 1440,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".confirmation-panel": {
+              "x": 380,
+              "y": 179.01675415039062,
+              "width": 680,
+              "height": 680,
+              "fontSize": "16px"
+            },
+            ".consent-fare": {
+              "x": 411,
+              "y": 569.4229736328125,
+              "width": 618,
+              "height": 132.00006103515625,
+              "fontSize": "16px"
+            },
+            ".consent-actions": {
+              "x": 411,
+              "y": 726.0167846679688,
+              "width": 618,
+              "height": 48,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C5.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".consent-map-stage": {
+              "x": 1,
+              "y": 81,
+              "width": 1438,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".consent-modal": {
+              "x": 380,
+              "y": 174.66375732421875,
+              "width": 680,
+              "height": 687.6875,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".consent-final-fare": {
+              "x": 411,
+              "y": 595.5543823242188,
+              "width": 618,
+              "height": 140,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".consent-actions": {
+              "x": 411,
+              "y": 751.5543823242188,
+              "width": 618,
+              "height": 58,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C5.jpg"
+      },
+      "C55a": {
+        "product_png": "product/dark/C55a.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".booking-progress-copy": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".scan-map": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".dispatch-radar": {
+              "x": 530.234375,
+              "y": 175.390625,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px"
+            },
+            ".scan-status": {
+              "x": 691,
+              "y": 806,
+              "width": 490,
+              "height": 70,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C55a.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".scan-sidebar": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".scan-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".radar-field": {
+              "x": 530.296875,
+              "y": 140.796875,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".scan-map-status": {
+              "x": 695,
+              "y": 804,
+              "width": 490,
+              "height": 70,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C55a.jpg"
+      },
+      "C55b": {
+        "product_png": "product/dark/C55b.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".scan-map": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".dispatch-radar": {
+              "x": 530.234375,
+              "y": 175.390625,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px"
+            },
+            ".found-card": {
+              "x": 460,
+              "y": 327.640625,
+              "width": 520,
+              "height": 382.71875,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C55b.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".scan-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".radar-field": {
+              "x": 530.296875,
+              "y": 140.796875,
+              "width": 520,
+              "height": 520,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".found-vehicle-modal": {
+              "x": 460,
+              "y": 300.75,
+              "width": 520,
+              "height": 380.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C55b.jpg"
+      },
+      "C6": {
+        "product_png": "product/dark/C6.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".booking-result": {
+              "x": 0,
+              "y": 138,
+              "width": 439.90625,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".booking-complete .route-art": {
+              "x": 439.90625,
+              "y": 138,
+              "width": 1000.09375,
+              "height": 762,
+              "fontSize": "16px"
+            },
+            ".booking-result-actions": {
+              "x": 24,
+              "y": 777,
+              "width": 391.90625,
+              "height": 101,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C6.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".success-control-panel": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".success-map-panel": {
+              "x": 441,
+              "y": 81,
+              "width": 998,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".success-panel-actions": {
+              "x": 33,
+              "y": 764,
+              "width": 375,
+              "height": 109,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C6.jpg"
+      },
+      "C8-C9": {
+        "product_png": "product/dark/C8-C9.png",
+        "product_geometry": {
+          "route": "/customer/trips",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".trip-desktop-grid > section": {
+              "x": 0,
+              "y": 80,
+              "width": 432,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".trip-card": {
+              "x": 27,
+              "y": 440.46875,
+              "width": 378,
+              "height": 267.75,
+              "fontSize": "16px"
+            },
+            ".trip-timeline": {
+              "x": 492,
+              "y": 199.84375,
+              "width": 888,
+              "height": 273,
+              "fontSize": "16px"
+            },
+            ".trip-facts": {
+              "x": 492,
+              "y": 484.84375,
+              "width": 888,
+              "height": 82.78125,
+              "fontSize": "16px"
+            },
+            ".trip-code": {
+              "x": 492,
+              "y": 661.8125,
+              "width": 888,
+              "height": 82,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/C8-C9.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".my-trips-layout > :first-child": {
+              "x": 1,
+              "y": 81,
+              "width": 430,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".trip-detail-column": {
+              "x": 431,
+              "y": 81,
+              "width": 1008,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".desktop-trip-list": {
+              "x": 27,
+              "y": 349.5,
+              "width": 377,
+              "height": 399,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".detail-route-card-large": {
+              "x": 495,
+              "y": 221.5,
+              "width": 880,
+              "height": 281,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".trip-detail-facts": {
+              "x": 495,
+              "y": 518.5,
+              "width": 880,
+              "height": 111,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".trip-detail-code": {
+              "x": 495,
+              "y": 645.5,
+              "width": 880,
+              "height": 74.5,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/C8-C9.jpg",
+        "fixture_png": "fixtures/dark/C8-C9.png",
+        "fixture_overlay_jpg": "fixtures/dark/C8-C9-overlay.jpg",
+        "fixture_full_page_png": "fixtures/dark/C8-C9-full.png"
+      },
+      "H1": {
+        "product_png": "product/dark/H1.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".waiting-intro": {
+              "x": 30,
+              "y": 104,
+              "width": 379.90625,
+              "height": 395.90625,
+              "fontSize": "16px"
+            },
+            ".handoff-stage": {
+              "x": 629.953125,
+              "y": 178,
+              "width": 620,
+              "height": 624,
+              "fontSize": "16px"
+            },
+            ".handoff-metrics": {
+              "x": 668.953125,
+              "y": 517.921875,
+              "width": 542,
+              "height": 72.78125,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/H1.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".human-wait-context": {
+              "x": 1,
+              "y": 81,
+              "width": 440,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".calm-wait-card": {
+              "x": 630,
+              "y": 178.796875,
+              "width": 620,
+              "height": 624.390625,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".wait-progress-track": {
+              "x": 683,
+              "y": 600.1875,
+              "width": 514,
+              "height": 6,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/H1.jpg"
+      },
+      "O1": {
+        "product_png": "product/dark/O1.png",
+        "product_geometry": {
+          "route": "/operator/queue",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".queue-navigation": {
+              "x": 0,
+              "y": 80,
+              "width": 230.390625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".queue-content": {
+              "x": 230.390625,
+              "y": 80,
+              "width": 1209.609375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".queue-stats": {
+              "x": 260.390625,
+              "y": 220.890625,
+              "width": 1149.609375,
+              "height": 100.390625,
+              "fontSize": "16px"
+            },
+            ".queue-table": {
+              "x": 287.390625,
+              "y": 444.671875,
+              "width": 1095.609375,
+              "height": 118.796875,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/O1.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".operator-sidebar": {
+              "x": 1,
+              "y": 81,
+              "width": 230,
+              "height": 842,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-queue-main": {
+              "x": 231,
+              "y": 81,
+              "width": 1208,
+              "height": 842,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-queue-metrics": {
+              "x": 270,
+              "y": 229,
+              "width": 1130,
+              "height": 100,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-table": {
+              "x": 271,
+              "y": 420,
+              "width": 1128,
+              "height": 415,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/O1.jpg",
+        "fixture_png": "fixtures/dark/O1.png",
+        "fixture_overlay_jpg": "fixtures/dark/O1-overlay.jpg",
+        "fixture_full_page_png": "fixtures/dark/O1-full.png"
+      },
+      "O2": {
+        "product_png": "product/dark/O2.png",
+        "product_geometry": {
+          "route": "/operator/calls/cbf0b7fa-6eef-43a8-b9d0-f6b6e8a4a8fc",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".operator-voice-card": {
+              "x": 0,
+              "y": 80,
+              "width": 385.34375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".operator-call-map": {
+              "x": 385.34375,
+              "y": 80,
+              "width": 649.015625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".operator-context": {
+              "x": 397.34375,
+              "y": 648.84375,
+              "width": 625.015625,
+              "height": 235.15625,
+              "fontSize": "16px"
+            },
+            ".operator-actions": {
+              "x": 1034.359375,
+              "y": 80,
+              "width": 405.640625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".operator-session-actions": {
+              "x": 1056.359375,
+              "y": 774,
+              "width": 361.640625,
+              "height": 104,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/O2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".operator-call-column": {
+              "x": 1,
+              "y": 81,
+              "width": 390,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-map-column": {
+              "x": 391,
+              "y": 81,
+              "width": 650,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-route-summary": {
+              "x": 409,
+              "y": 621,
+              "width": 613,
+              "height": 262,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-action-column": {
+              "x": 1041,
+              "y": 81,
+              "width": 400,
+              "height": 820,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".operator-audio-card": {
+              "x": 18,
+              "y": 161,
+              "width": 355,
+              "height": 200,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/O2.jpg",
+        "fixture_png": "fixtures/dark/O2.png",
+        "fixture_overlay_jpg": "fixtures/dark/O2-overlay.jpg",
+        "fixture_full_page_png": "fixtures/dark/O2-full.png"
+      },
+      "A2": {
+        "product_png": "product/dark/A2.png",
+        "product_geometry": {
+          "route": "/login",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".product-topbar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".login-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".auth-intro": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form h1": {
+              "x": 235,
+              "y": 277.59375,
+              "width": 438,
+              "height": 38.75,
+              "fontSize": "31px"
+            },
+            ".auth-intro h2": {
+              "x": 778,
+              "y": 232.59375,
+              "width": 251,
+              "height": 60,
+              "fontSize": "48px"
+            },
+            ".auth-pet-badge": {
+              "x": 1115.046875,
+              "y": 179,
+              "width": 94.953125,
+              "height": 128.984375,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form > .button-primary": {
+              "x": 235,
+              "y": 551.125,
+              "width": 438,
+              "height": 54,
+              "fontSize": "16px"
+            }
+          }
+        },
+        "figma_png": "figma/dark/A2.png",
+        "figma_geometry": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "frame": [
+            1440,
+            900
+          ],
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".auth-topbar": {
+              "x": 1,
+              "y": 1,
+              "width": 1438,
+              "height": 80,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card": {
+              "x": 200,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2)": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-form-card h1": {
+              "x": 241,
+              "y": 284.5,
+              "width": 426,
+              "height": 36.578125,
+              "fontSize": "31px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            },
+            ".split-auth-shell > :nth-child(2) h2": {
+              "x": 773,
+              "y": 231,
+              "width": 426,
+              "height": 48,
+              "fontSize": "48px",
+              "fontFamily": "Inter, system-ui, sans-serif"
+            }
+          }
+        },
+        "overlay_jpg": "overlay/dark/A2.jpg"
+      },
+      "C1-idle": {
+        "product_png": "product/dark/C1-idle.png",
+        "product_geometry": {
+          "route": "/customer/call",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".sidebar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".call-main": {
+              "x": 0,
+              "y": 80,
+              "width": 439.90625,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".route-stage": {
+              "x": 439.90625,
+              "y": 80,
+              "width": 1000.09375,
+              "height": 820,
+              "fontSize": "16px"
+            },
+            ".route-stage-top": {
+              "x": 457.90625,
+              "y": 96,
+              "width": 964.09375,
+              "height": 69.59375,
+              "fontSize": "16px"
+            },
+            ".route-stage-bottom": {
+              "x": 457.90625,
+              "y": 756.5625,
+              "width": 964.09375,
+              "height": 117.4375,
+              "fontSize": "16px"
+            }
+          }
+        }
+      },
+      "A1-empty": {
+        "product_png": "product/dark/A1-empty.png",
+        "product_geometry": {
+          "route": "/login",
+          "theme": "dark",
+          "height": 900,
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "zoom": 1,
+          "fonts": [
+            "Inter",
+            "Plus Jakarta Sans"
+          ],
+          "elements": {
+            ".product-topbar": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80,
+              "fontSize": "16px"
+            },
+            ".login-card": {
+              "x": 200,
+              "y": 151.5554656982422,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".auth-intro": {
+              "x": 732,
+              "y": 151,
+              "width": 508,
+              "height": 655,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form h1": {
+              "x": 235,
+              "y": 280.14923095703125,
+              "width": 438,
+              "height": 38.75,
+              "fontSize": "31px"
+            },
+            ".auth-intro h2": {
+              "x": 778,
+              "y": 232.59375,
+              "width": 251,
+              "height": 60,
+              "fontSize": "48px"
+            },
+            ".auth-pet-badge": {
+              "x": 1115.046875,
+              "y": 179,
+              "width": 94.953125,
+              "height": 128.984375,
+              "fontSize": "16px"
+            },
+            ".phone-auth-form > .button-primary": {
+              "x": 235,
+              "y": 608.6648559570312,
+              "width": 438,
+              "height": 54,
+              "fontSize": "16px"
+            }
+          }
+        }
+      }
+    }
+  }
+}

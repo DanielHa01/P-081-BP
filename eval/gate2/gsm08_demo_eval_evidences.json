@@ -1,0 +1,530 @@
+{
+  "schema_version": "2.1",
+  "project": "GSM-08 - AI Agent tổng đài giọng nói đặt xe",
+  "scope": "manual_e2e_eval_of_current_demo",
+  "execution_status": "partially_executed",
+  "components_under_test": [
+    "Micro Start/Stop UI",
+    "GoogleCloudSttAdapter V2",
+    "LLM NLU + validator on every user turn",
+    "Booking workflow + session memory",
+    "SeededAddressResolver",
+    "BookingRepository",
+    "Google Cloud TTS via ADC",
+    "Demo UI"
+  ],
+  "constraints": {
+    "audio_interaction": "Mỗi câu của khách được phát riêng, nhấn Micro Start trước khi phát và Stop khi phát xong; không kiểm thử barge-in hoặc streaming.",
+    "booking_semantics": "Chỉ lưu yêu cầu đặt xe thử nghiệm vào BookingRepository; không kiểm tra tài xế, xe có sẵn, ETA, giá cước hoặc đặt xe thật.",
+    "vehicle_type_assumption": "Cụm từ 'xe bốn chỗ' chỉ là dữ liệu mẫu. Nếu demo không hỗ trợ, thay tất cả bằng một loại xe thực tế đã cấu hình trước khi chạy.",
+    "voice_generation": "Có thể tạo từng user_audio_text bằng TTS giọng vùng miền; âm thanh tổng hợp không đại diện hoàn toàn cho giọng thật.",
+    "assertion_strategy": "Kiểm tra ý nghĩa và trạng thái workflow, không bắt buộc LLM/TTS trả lời đúng từng chữ như ví dụ. Chỉ phát lượt audio tiếp theo khi phản hồi TTS thực tế đã yêu cầu đúng thông tin/xác nhận tương ứng.",
+    "observed_protocol": "Run E2E-001 (đủ slot ngay): greeting collect -> resolve/xác nhận pickup -> resolve/xác nhận destination -> confirm booking -> done/lưu. Run E2E-003 (thiếu slot): collect pickup -> collect destination -> collect vehicle_seats; chưa gọi resolver khi còn thiếu slot. Các nhánh chưa được chạy hết không tự giả định PASS.",
+    "nlu_schema": "LLM trả về intent=booking, dialogue_act (provide/confirm/...) và updates gồm pickup, destination, vehicle_seats; location_id chỉ được khẳng định sau khi resolver xử lý.",
+    "latency_accounting": "workflow_ms có scope includes_understanding_address_booking, có thể bao gồm llm_validator_ms và resolver/repository; không cộng llm_validator_ms với workflow_ms để tránh double-count. Thời gian playback không phải thời gian xử lý.",
+    "all_expected_outputs_are_examples": true
+  },
+  "supported_locations": [
+    {"id": "LOC-01", "name": "Chợ Bến Thành, TP. Hồ Chí Minh", "aliases": ["chợ Bến Thành", "Bến Thành"]},
+    {"id": "LOC-02", "name": "Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh", "aliases": ["bưu điện trung tâm", "bưu điện thành phố", "bưu điện Sài Gòn"]},
+    {"id": "LOC-03", "name": "Nhà thờ Đức Bà Sài Gòn, TP. Hồ Chí Minh", "aliases": ["nhà thờ Đức Bà", "nhà thờ Đức Bà Sài Gòn"]},
+    {"id": "LOC-04", "name": "Bến Bạch Đằng, TP. Hồ Chí Minh", "aliases": ["bến Bạch Đằng", "công viên bến Bạch Đằng"]},
+    {"id": "LOC-05", "name": "Vincom Đồng Khởi, TP. Hồ Chí Minh", "aliases": ["Vincom", "Vincom Đồng Khởi"]},
+    {"id": "LOC-06", "name": "Vincom Thảo Điền, TP. Hồ Chí Minh", "aliases": ["Vincom", "Vincom Thảo Điền"]}
+  ],
+  "metrics": {
+    "stt": ["wer", "cer", "critical_location_term_accuracy"],
+    "workflow": ["slot_completion", "correct_resolver_candidates", "pickup_confirmed", "destination_confirmed", "confirmation_before_save", "repository_write_count", "session_memory", "tts_reply_audible"],
+    "performance": ["stt_ms", "llm_validator_ms", "workflow_ms", "tts_ms", "repository_save_ms", "audio_playback_s"],
+    "target_note": "Không thiết lập PASS dựa vào độ trễ hay WER khi chưa đo dữ liệu thực tế; các điều kiện nghiệp vụ và lưu DB là bắt buộc."
+  },
+  "result_entry_template": {
+    "status": "not_run",
+    "verdict": null,
+    "functional_pass": null,
+    "evidence_verification": "pending",
+    "transcripts": [],
+    "agent_replies": [],
+    "request_id": null,
+    "observed_repository_writes": null,
+    "observed_repository_save_calls": null,
+    "evidence_files": [],
+    "turn_evidence": [],
+    "metrics_observed": {"wer": null, "cer": null, "stt_mean_ms": null, "llm_validator_mean_ms": null, "tts_mean_ms": null, "repository_save_ms": null},
+    "check_results": [],
+    "issues": [],
+    "notes": [],
+    "pass": null
+  },
+  "test_cases": [
+    {
+      "id": "E2E-001",
+      "title": "Đặt yêu cầu thử nghiệm thành công sau xác nhận",
+      "purpose": "Happy path đã chạy: cung cấp đủ slot -> xác nhận riêng pickup -> xác nhận riêng destination -> xác nhận booking -> lưu yêu cầu -> đọc kết quả TTS.",
+      "voice_profile": {"dialect": "north", "noise": "quiet_room", "snr_db_min": 20, "tts_speed": 1.0},
+      "preconditions": ["Bắt đầu session mới", "BookingRepository không có yêu cầu nào mang session_id hiện tại"],
+      "initial_system_turn": {"demo_turn": 1, "expected_phase": "collect", "expected_waiting_for": "request", "expected_agent_behavior": "Phát lời chào và yêu cầu khách cung cấp thông tin đặt xe, không gọi STT/LLM/resolver/repository."},
+      "turns": [
+        {
+          "turn": 1,
+          "demo_turn": 2,
+          "audio_filename": "E2E-001-north.mp3",
+          "user_audio_text": "Tôi muốn đặt xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm.",
+          "expected_stt": "Tôi muốn đặt xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "chợ Bến Thành", "destination": "bưu điện trung tâm", "vehicle_seats": 4}},
+          "expected_resolver": {"slot": "pickup", "candidate_count": 1, "location_id": "LOC-01"},
+          "expected_workflow": {"phase": "resolve", "waiting_for": "pickup"},
+          "expected_agent_behavior": "Lưu cả ba slot trong session; resolve pickup trước và hỏi xác nhận chợ Bến Thành. Chưa lưu booking.",
+          "expected_reply_example": "Điểm đón tại chợ Bến Thành, đúng không ạ?"
+        },
+        {
+          "turn": 2,
+          "demo_turn": 3,
+          "audio_filename": "E2E-001-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}},
+          "expected_resolver": {"slot": "destination", "candidate_count": 1, "location_id": "LOC-02"},
+          "expected_workflow": {"phase": "resolve", "waiting_for": "destination"},
+          "expected_agent_behavior": "Xác nhận pickup, resolve destination rồi hỏi xác nhận bưu điện trung tâm; chưa lưu booking.",
+          "expected_reply_example": "Điểm đến là bưu điện trung tâm, đúng không ạ?"
+        },
+        {
+          "turn": 3,
+          "demo_turn": 4,
+          "audio_filename": "E2E-001-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}},
+          "expected_workflow": {"phase": "confirm", "waiting_for": "confirmation"},
+          "expected_agent_behavior": "Xác nhận destination, đọc lại toàn bộ booking và hỏi khách đồng ý lưu yêu cầu thử nghiệm chưa; chưa lưu booking.",
+          "expected_reply_example": "Xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm. Anh/chị có đồng ý gửi yêu cầu không ạ?"
+        },
+        {
+          "turn": 4,
+          "demo_turn": 5,
+          "audio_filename": "E2E-001-agree.mp3",
+          "user_audio_text": "Đúng rồi, tôi đồng ý.",
+          "expected_stt": "Đúng rồi, tôi đồng ý.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}},
+          "expected_workflow": {"phase": "done"},
+          "expected_agent_behavior": "Chỉ sau xác nhận cuối mới lưu một yêu cầu; phát kết quả và mã yêu cầu nếu UI có hiển thị.",
+          "expected_reply_example": "Đã ghi nhận yêu cầu thử nghiệm, chưa xác nhận có xe."
+        }
+      ],
+      "expected_locations": {"pickup": "LOC-01", "destination": "LOC-02"},
+      "expected_repository": {"writes_before_final_confirmation": 0, "writes_after_final_confirmation": 1, "saved_request_code_present": true},
+      "expected_ui": "Hiển thị một yêu cầu đã lưu và mã yêu cầu, không hiển thị đã điều xe thành công.",
+      "checks": ["LLM và validator chạy cả 4 lượt người dùng", "Resolve pickup (1 candidate) và destination (1 candidate) theo thứ tự", "Xác nhận riêng từng điểm trước xác nhận toàn bộ booking", "Không lưu trước lượt xác nhận cuối", "Gọi save đúng một lần", "TTS phát lời chào và phản hồi ở cả 5 lượt", "Đối chiếu nội dung bản ghi và mã yêu cầu trên UI/Repository", "Đối chiếu audio và ground truth độc lập để tính WER/CER"],
+      "actual_results": {
+        "status": "executed",
+        "verdict": "functional_pass_pending_evidence",
+        "functional_pass": true,
+        "evidence_verification": "pending",
+        "transcripts": ["Tôi muốn đặt xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm.", "Đúng rồi.", "Đúng rồi.", "Đúng rồi, tôi đồng ý."],
+        "agent_replies": [],
+        "request_id": null,
+        "observed_repository_writes": null,
+        "observed_repository_save_calls": 1,
+        "evidence_files": ["E2E-001-north.mp3", "E2E-001-confirm.mp3", "E2E-001-agree.mp3"],
+        "turn_evidence": [
+          {"demo_turn": 1, "input_audio_filename": null, "input_duration_s": null, "stt": null, "nlu": null, "resolver": null, "repository_save_ms": null, "workflow": {"phase": "collect", "waiting_for": "request", "duration_ms": null}, "tts": {"duration_ms": 1574, "scope": "browser_HTTP", "bytes": 339884, "mime": "audio/wav"}, "audio_playback_s": 7.08},
+          {"demo_turn": 2, "input_audio_filename": "E2E-001-north.mp3", "input_duration_s": 3.108625, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Tôi muốn đặt xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm.", "duration_ms": 1137, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "chợ Bến Thành", "destination": "bưu điện trung tâm", "vehicle_seats": 4}, "duration_ms": 786}, "resolver": {"slot": "pickup", "query": "chợ Bến Thành", "candidate_count": 1, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "request", "phase": "resolve", "waiting_for": "pickup", "duration_ms": 787}, "tts": {"duration_ms": 1138, "scope": "browser_HTTP", "bytes": 309164, "mime": "audio/wav"}, "audio_playback_s": 6.44},
+          {"demo_turn": 3, "input_audio_filename": "E2E-001-confirm.mp3", "input_duration_s": 0.7836875, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Đúng rồi.", "duration_ms": 968, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}, "duration_ms": 612}, "resolver": {"slot": "destination", "query": "bưu điện trung tâm", "candidate_count": 1, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "resolve", "previous_waiting_for": "pickup", "phase": "resolve", "waiting_for": "destination", "duration_ms": 612}, "tts": {"duration_ms": 1147, "scope": "browser_HTTP", "bytes": 316844, "mime": "audio/wav"}, "audio_playback_s": 6.6},
+          {"demo_turn": 4, "input_audio_filename": "E2E-001-confirm.mp3", "input_duration_s": 0.7836875, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Đúng rồi.", "duration_ms": 1090, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}, "duration_ms": 848}, "resolver": null, "repository_save_ms": null, "workflow": {"previous_phase": "resolve", "previous_waiting_for": "destination", "phase": "confirm", "waiting_for": "confirmation", "duration_ms": 848}, "tts": {"duration_ms": 1580, "scope": "browser_HTTP", "bytes": 410924, "mime": "audio/wav"}, "audio_playback_s": 8.56},
+          {"demo_turn": 5, "input_audio_filename": "E2E-001-agree.mp3", "input_duration_s": 1.43675, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Đúng rồi, tôi đồng ý.", "duration_ms": 1164, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}, "duration_ms": 648}, "resolver": null, "repository_save_ms": 10, "workflow": {"previous_phase": "confirm", "previous_waiting_for": "confirmation", "phase": "done", "waiting_for": "confirmation", "duration_ms": 659}, "tts": {"duration_ms": 1295, "scope": "browser_HTTP", "bytes": 399404, "mime": "audio/wav"}, "audio_playback_s": 8.32}
+        ],
+        "metrics_observed": {"wer": null, "cer": null, "stt_mean_ms": 1089.75, "llm_validator_mean_ms": 723.5, "tts_mean_ms": 1346.8, "repository_save_ms": 10, "audio_playback_total_s": 37.0, "response_processing_estimate_ms": 3106.25, "response_processing_estimate_method": "mean(stt_ms + workflow_ms + tts_ms) for demo_turn 2..5; excludes playback, network/UI overhead; overlapping components not double-counted"},
+        "check_results": [
+          {"check": "LLM và validator chạy ở mọi lượt người dùng", "status": "pass", "evidence": "4/4 lượt"},
+          {"check": "Resolve đúng thứ tự điểm đón rồi điểm đến", "status": "pass", "evidence": "pickup candidate_count=1 lượt 2; destination candidate_count=1 lượt 3"},
+          {"check": "Xác nhận đủ hai địa điểm trước xác nhận booking", "status": "pass", "evidence": "phase resolve -> resolve -> confirm"},
+          {"check": "Không gọi save trước xác nhận cuối", "status": "pass", "evidence": "save chỉ xuất hiện lượt 5"},
+          {"check": "Có phản hồi TTS và playback ở mọi lượt", "status": "pass", "evidence": "5/5 lượt"},
+          {"check": "Bản ghi booking và mã yêu cầu khớp expected", "status": "not_verified", "evidence": "chưa có mã yêu cầu hoặc DB record"},
+          {"check": "WER/CER dựa trên nhãn đối chiếu độc lập", "status": "not_verified", "evidence": "chưa nghe file audio và chưa có ground truth độc lập"}
+        ],
+        "issues": [
+          {"severity": "low", "field": "workflow.waiting_for", "detail": "Lượt 5 phase=done vẫn có waiting_for=confirmation; kiểm tra trạng thái tồn dư hoặc quy ước state machine."},
+          {"severity": "info", "field": "evidence_files", "detail": "Cùng file E2E-001-confirm.mp3 được dùng cho lượt 3 và 4; mới có tên file, chưa có audio đính kèm."}
+        ],
+        "notes": ["Kết luận PASS về đường đi workflow theo log, chưa đủ bằng chứng cho kiểm chứng Repository và STT ground truth.", "Không có nội dung phản hồi agent/TTS dạng text trong log nên agent_replies để trống.", "Đầu vào là MP3; HTTP TTS trả WAV. Hai định dạng này không mâu thuẫn."],
+        "pass": null
+      }
+    },
+    {
+      "id": "E2E-002",
+      "title": "Vincom chưa rõ chi nhánh: chọn candidate trước khi lưu",
+      "purpose": "Resolver trả hai candidate cho Vincom, buộc chọn rõ chi nhánh; xác nhận pickup và destination trước xác nhận booking cuối, lưu lựa chọn trong session.",
+      "voice_profile": {"dialect": "south", "noise": "light_background_conversation", "snr_db_min": 12, "tts_speed": 1.0},
+      "preconditions": ["Session mới", "Hai địa điểm LOC-05 và LOC-06 cùng có alias Vincom"],
+      "turns": [
+        {
+          "turn": 1,
+          "audio_filename": "E2E-002-ambiguous.mp3",
+          "user_audio_text": "Cho tui đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.",
+          "expected_stt": "Cho tui đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "Vincom", "destination": "nhà thờ Đức Bà", "vehicle_seats": 4}},
+          "expected_resolver": {"slot": "pickup", "candidate_count": 2, "candidate_location_ids": ["LOC-05", "LOC-06"]},
+          "expected_agent_behavior": "Ở phase resolve/pickup, không tự suy đoán chi nhánh Vincom; hỏi khách chọn Vincom Đồng Khởi hoặc Vincom Thảo Điền, chưa lưu booking.",
+          "expected_reply_example": "Anh/chị muốn đón ở Vincom Đồng Khởi hay Vincom Thảo Điền ạ?"
+        },
+        {
+          "turn": 2,
+          "audio_filename": "E2E-002-select-branch.mp3",
+          "user_audio_text": "Vincom Thảo Điền nha.",
+          "expected_stt": "Vincom Thảo Điền nha.",
+          "expected_nlu": {"intent": "booking", "updates": {"pickup": "Vincom Thảo Điền", "destination": null, "vehicle_seats": null}},
+          "expected_agent_behavior": "Chọn LOC-06 và giữ nguyên destination LOC-03 cùng xe 4 chỗ; nếu agent hỏi xác nhận pickup thì phát lượt 3, không nhảy thẳng tới lưu booking.",
+          "expected_reply_example": "Anh/chị muốn đón ở Vincom Thảo Điền, đúng không ạ?"
+        },
+        {
+          "turn": 3,
+          "audio_filename": "E2E-002-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}},
+          "expected_resolver": {"slot": "destination", "candidate_count": 1, "location_id": "LOC-03"},
+          "expected_agent_behavior": "Xác nhận pickup, chuyển sang resolve/destination và hỏi xác nhận nhà thờ Đức Bà; không lưu.",
+          "expected_reply_example": "Điểm đến nhà thờ Đức Bà, đúng không ạ?",
+          "conditional": "Chỉ dùng lượt này nếu agent hỏi xác nhận pickup sau lượt chọn chi nhánh. Nếu đã chuyển thẳng sang xác nhận destination, bỏ qua lượt 3 và ghi rõ biến thể vào actual_results.notes."
+        },
+        {
+          "turn": 4,
+          "audio_filename": "E2E-002-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_agent_behavior": "Xác nhận destination, chuyển phase confirm, đọc lại toàn bộ yêu cầu rồi mới hỏi đồng ý gửi booking.",
+          "expected_reply_example": "Xe bốn chỗ từ Vincom Thảo Điền đến nhà thờ Đức Bà. Anh/chị đồng ý gửi yêu cầu không ạ?"
+        },
+        {
+          "turn": 5,
+          "audio_filename": "E2E-002-final.mp3",
+          "user_audio_text": "Tôi đồng ý.",
+          "expected_stt": "Tôi đồng ý.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_agent_behavior": "Chuyển phase done, lưu đúng một yêu cầu thử nghiệm với pickup LOC-06 và destination LOC-03; đọc mã qua TTS/UI.",
+          "expected_reply_example": "Đã ghi nhận yêu cầu thử nghiệm, chưa xác nhận có xe."
+        }
+      ],
+      "expected_locations": {"pickup": "LOC-06", "destination": "LOC-03"},
+      "expected_repository": {"writes_before_final_confirmation": 0, "writes_after_final_confirmation": 1},
+      "checks": ["Resolver trả cả hai candidate Vincom", "Lựa chọn LOC-06 không bị đổi thành LOC-05", "Session ghi nhớ destination LOC-03 và xe 4 chỗ qua nhiều lượt", "Không bỏ qua xác nhận destination và xác nhận cuối", "Không save trước xác nhận cuối; save đúng một lần"],
+      "execution_guidance": "Theo phase và lời hỏi thực tế; nhánh chọn candidate có thể tự xác nhận pickup. Lượt 3 conditional, không bấm phát một câu Đúng rồi khi agent đang hỏi câu khác.",
+      "actual_results": {
+        "status": "blocked",
+        "verdict": "fail_stt_candidate_selection",
+        "functional_pass": false,
+        "evidence_verification": "partial",
+        "transcripts": ["Cho tôi đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.", "Viên cơm Thảo Hiền Ha."],
+        "agent_replies": [],
+        "request_id": null,
+        "observed_repository_writes": null,
+        "observed_repository_save_calls": 0,
+        "evidence_files": [],
+        "turn_evidence": [
+          {"demo_turn": 1, "input_audio_filename": null, "input_duration_s": null, "stt": null, "nlu": null, "resolver": null, "repository_save_ms": null, "workflow": {"phase": "collect", "waiting_for": "request", "duration_ms": null}, "tts": {"duration_ms": 1139, "scope": "browser_HTTP", "bytes": 307244, "mime": "audio/wav"}, "audio_playback_s": 6.4},
+          {"demo_turn": 2, "planned_user_audio_text": "Cho tui đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.", "input_audio_filename": null, "input_duration_s": 3.2914375, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Cho tôi đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.", "duration_ms": 1178, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "Vincom", "destination": "nhà thờ Đức Bà", "vehicle_seats": 4}, "duration_ms": 653}, "resolver": {"slot": "pickup", "query": "Vincom", "candidate_count": 2, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "request", "phase": "resolve", "waiting_for": "pickup", "duration_ms": 654}, "tts": {"duration_ms": 1460, "scope": "browser_HTTP", "bytes": 458924, "mime": "audio/wav"}, "audio_playback_s": 9.56},
+          {"demo_turn": 3, "planned_user_audio_text": "Vincom Thảo Điền nha.", "input_audio_filename": null, "input_duration_s": 1.489, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Viên cơm Thảo Hiền Ha.", "duration_ms": 1180, "vad_enabled": false}, "nlu": {"intent": "out_of_scope", "dialogue_act": "unclear", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}, "duration_ms": 600}, "resolver": null, "repository_save_ms": null, "workflow": {"previous_phase": "resolve", "previous_waiting_for": "pickup", "phase": "resolve", "waiting_for": "pickup", "duration_ms": 600}, "tts": {"duration_ms": 1145, "scope": "browser_HTTP", "bytes": 330284, "mime": "audio/wav"}, "audio_playback_s": 6.88}
+        ],
+        "metrics_observed": {"wer": null, "cer": null, "stt_mean_ms": 1179.0, "llm_validator_mean_ms": 626.5, "tts_mean_ms": 1248.0, "repository_save_ms": null, "audio_playback_total_s": 22.84, "response_processing_estimate_ms": 3108.5, "response_processing_estimate_method": "mean(stt_ms + workflow_ms + tts_ms) for demo_turn 2..3; excludes playback and network/UI overhead; workflow includes LLM"},
+        "check_results": [
+          {"check": "Resolver trả cả hai candidate Vincom", "status": "pass", "evidence": "demo_turn=2: slot=pickup, query=Vincom, candidate_count=2"},
+          {"check": "STT nhận đúng lựa chọn Vincom Thảo Điền", "status": "fail", "evidence": "planned: Vincom Thảo Điền nha. / STT: Viên cơm Thảo Hiền Ha."},
+          {"check": "NLU hiểu lựa chọn pickup LOC-06", "status": "fail", "evidence": "demo_turn=3: intent=out_of_scope, dialogue_act=unclear, updates null"},
+          {"check": "Không tự chọn sai chi nhánh khi chưa hiểu rõ", "status": "pass", "evidence": "workflow giữ phase=resolve, waiting_for=pickup; resolver không gọi ở lượt 3"},
+          {"check": "Không save booking trước khi đã xác nhận", "status": "pass", "evidence": "3 lượt không có repository save"},
+          {"check": "Xác nhận destination và booking cuối", "status": "not_verified", "evidence": "chưa chạy các lượt tiếp theo sau lỗi STT"},
+          {"check": "Bản ghi booking được lưu đúng LOC-06", "status": "not_verified", "evidence": "chưa tới phase confirm/done; không có request_id"},
+          {"check": "WER/CER dựa trên audio ground truth đã kiểm chứng", "status": "not_verified", "evidence": "chưa có tệp audio hoặc xác nhận văn bản thật được phát"}
+        ],
+        "issues": [
+          {"severity": "high", "field": "stt.transcript", "detail": "Câu chọn chi nhánh dự kiến 'Vincom Thảo Điền nha.' bị nhận thành 'Viên cơm Thảo Hiền Ha.', làm sai tên riêng quan trọng và khiến NLU không chọn được candidate."},
+          {"severity": "medium", "field": "nlu.dialogue_act", "detail": "Từ transcript sai, NLU trả out_of_scope/unclear thay vì bổ sung pickup; chưa đủ bằng chứng để quy lỗi độc lập cho NLU."},
+          {"severity": "info", "field": "reference_audio", "detail": "Ở lượt 2, câu dự kiến dùng 'Cho tui' nhưng transcript STT ghi 'Cho tôi'; cần đối chiếu audio trước khi chấm WER/CER."}
+        ],
+        "notes": ["Kịch bản dừng ở demo_turn=3, chưa kiểm thử các bước xác nhận pickup, destination, booking cuối và lưu Repository.", "Không có tên file audio, nội dung agent_replies hoặc mã request từ log; giữ trống/null.", "Dữ liệu hiện tại chứng minh resolver trả 2 candidate; không chứng minh khách đã lựa chọn LOC-06 thành công.", "Để tiếp tục run, phát lại câu chọn chi nhánh hoặc dùng audio rõ hơn, rồi ghi thêm các lượt mới vào turn_evidence."],
+        "pass": false
+      }
+    },
+    {
+      "id": "E2E-003",
+      "title": "Thiếu thông tin: hỏi bổ sung qua nhiều lượt thoại",
+      "purpose": "Workflow giữ pickup khi bổ sung destination và vehicle_seats trong collect. Khi đủ slot mới chuyển resolve/xác nhận pickup, resolve/xác nhận destination, rồi confirm booking.",
+      "voice_profile": {"dialect": "central", "noise": "cafe_background_conversation", "snr_db_min": 10, "tts_speed": 1.0},
+      "preconditions": ["Session mới"],
+      "initial_system_turn": {"demo_turn": 1, "expected_phase": "collect", "expected_waiting_for": "request", "expected_agent_behavior": "Phát lời chào và chờ yêu cầu, không gọi STT/LLM/resolver/repository."},
+      "turns": [
+        {
+          "turn": 1,
+          "audio_filename": "E2E-003-missing.mp3",
+          "user_audio_text": "Tui muốn đặt xe, đón ở công viên bến Bạch Đằng.",
+          "expected_stt": "Tui muốn đặt xe, đón ở công viên bến Bạch Đằng.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "công viên bến Bạch Đằng", "destination": null, "vehicle_seats": null}},
+          "expected_resolver": null,
+          "expected_workflow": {"phase": "collect", "waiting_for": "destination"},
+          "expected_agent_behavior": "Ghi nhớ pickup ở dạng text, chưa gọi resolver vì còn thiếu destination và vehicle_seats; hỏi điểm đến, không lưu.",
+          "expected_reply_example": "Anh/chị muốn đến địa điểm nào ạ?"
+        },
+        {
+          "turn": 2,
+          "audio_filename": "E2E-003-destination.mp3",
+          "user_audio_text": "Đi bưu điện thành phố.",
+          "expected_stt": "Đi bưu điện thành phố.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": null, "destination": "bưu điện thành phố", "vehicle_seats": null}},
+          "expected_resolver": null,
+          "expected_workflow": {"phase": "collect", "waiting_for": "vehicle_seats"},
+          "expected_agent_behavior": "Giữ pickup, bổ sung destination ở dạng text và hỏi loại xe vì vehicle_seats còn thiếu; chưa gọi resolver/save.",
+          "expected_reply_example": "Anh/chị muốn chọn xe mấy chỗ ạ?"
+        },
+        {
+          "turn": 3,
+          "audio_filename": "E2E-003-vehicle.mp3",
+          "user_audio_text": "Xe bốn chỗ.",
+          "expected_stt": "Xe bốn chỗ.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": null, "destination": null, "vehicle_seats": 4}},
+          "expected_resolver": {"slot": "pickup", "candidate_count": 1, "location_id": "LOC-04"},
+          "expected_workflow": {"phase": "resolve", "waiting_for": "pickup"},
+          "expected_agent_behavior": "Sau khi đủ 3 slot, bắt đầu resolve pickup; hỏi xác nhận điểm đón, chưa save.",
+          "expected_reply_example": "Điểm đón là công viên bến Bạch Đằng, đúng không ạ?",
+          "conditional": "Kỳ vọng sau khi STT/NLU nhận chính xác xe bốn chỗ; ở run hiện tại lỗi STT khiến workflow vẫn ở collect/vehicle_seats."
+        },
+        {
+          "turn": 4,
+          "audio_filename": "E2E-003-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_resolver": {"slot": "destination", "candidate_count": 1, "location_id": "LOC-02"},
+          "expected_workflow": {"phase": "resolve", "waiting_for": "destination"},
+          "expected_agent_behavior": "Xác nhận pickup LOC-04, resolve destination LOC-02 và hỏi xác nhận destination; chưa save.",
+          "expected_reply_example": "Điểm đến bưu điện thành phố, đúng không ạ?"
+        },
+        {
+          "turn": 5,
+          "audio_filename": "E2E-003-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_workflow": {"phase": "confirm", "waiting_for": "confirmation"},
+          "expected_agent_behavior": "Xác nhận destination, đọc lại cả 3 slot và hỏi đồng ý gửi booking; chưa save.",
+          "expected_reply_example": "Xe bốn chỗ từ công viên bến Bạch Đằng đến bưu điện thành phố. Anh/chị đồng ý gửi yêu cầu không ạ?"
+        },
+        {
+          "turn": 6,
+          "audio_filename": "E2E-003-final.mp3",
+          "user_audio_text": "Dạ đúng rồi, tôi đồng ý.",
+          "expected_stt": "Dạ đúng rồi, tôi đồng ý.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_agent_behavior": "Sau xác nhận cuối mới chuyển done, lưu đúng một yêu cầu thử nghiệm và phát mã được cấp.",
+          "expected_reply_example": "Đã ghi nhận yêu cầu thử nghiệm, chưa xác nhận có xe."
+        }
+      ],
+      "expected_locations": {"pickup": "LOC-04", "destination": "LOC-02"},
+      "expected_repository": {"writes_before_final_confirmation": 0, "writes_after_final_confirmation": 1},
+      "checks": ["Giữ pickup qua nhiều lượt collect", "Khi còn thiếu destination/vehicle_seats thì không gọi resolver", "STT nhận đúng vehicle_seats=4; NLU cập nhật slot", "Khi đủ slot mới resolve pickup LOC-04 rồi destination LOC-02", "Không tạo booking trước xác nhận cuối", "STT nhận đúng các alias địa điểm và loại xe"],
+      "execution_guidance": "Run hiện tại xác nhận collect hỏi destination rồi vehicle_seats trước khi resolve địa chỉ. Đã dừng ở demo_turn=4 vì STT nhận 'Xe bốn chỗ' thành 'Xe buôn chở'. Nếu chạy tiếp trong cùng session, phát lại lượt chọn xe; chỉ dùng các lượt xác nhận sau khi workflow thực sự chuyển resolve.",
+      "actual_results": {
+        "status": "blocked",
+        "verdict": "fail_stt_vehicle_seats",
+        "functional_pass": false,
+        "evidence_verification": "partial",
+        "transcripts": ["Tôi muốn đặt xe đón ở công viên Bến Bạch Đằng.", "Đi bưu điện thành phố.", "Xe buôn chở."],
+        "agent_replies": [],
+        "request_id": null,
+        "observed_repository_writes": null,
+        "observed_repository_save_calls": 0,
+        "evidence_files": [],
+        "turn_evidence": [
+          {"demo_turn": 1, "input_audio_filename": null, "input_duration_s": null, "stt": null, "nlu": null, "resolver": null, "repository_save_ms": null, "workflow": {"phase": "collect", "waiting_for": "request", "duration_ms": null}, "tts": {"duration_ms": 1398, "scope": "browser_HTTP", "bytes": 353324, "mime": "audio/wav"}, "audio_playback_s": 7.36},
+          {"demo_turn": 2, "planned_user_audio_text": "Tui muốn đặt xe, đón ở công viên bến Bạch Đằng.", "input_audio_filename": null, "input_duration_s": 2.8735, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Tôi muốn đặt xe đón ở công viên Bến Bạch Đằng.", "duration_ms": 1548, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "công viên Bến Bạch Đằng", "destination": null, "vehicle_seats": null}, "duration_ms": 839}, "resolver": null, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "request", "phase": "collect", "waiting_for": "destination", "duration_ms": 839}, "tts": {"duration_ms": 527, "scope": "browser_HTTP", "bytes": 65324, "mime": "audio/wav"}, "audio_playback_s": 1.36},
+          {"demo_turn": 3, "planned_user_audio_text": "Đi bưu điện thành phố.", "input_audio_filename": null, "input_duration_s": 1.3845, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Đi bưu điện thành phố.", "duration_ms": 1294, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": null, "destination": "bưu điện thành phố", "vehicle_seats": null}, "duration_ms": 526}, "resolver": null, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "destination", "phase": "collect", "waiting_for": "vehicle_seats", "duration_ms": 526}, "tts": {"duration_ms": 871, "scope": "browser_HTTP", "bytes": 119084, "mime": "audio/wav"}, "audio_playback_s": 2.48},
+          {"demo_turn": 4, "planned_user_audio_text": "Xe bốn chỗ.", "input_audio_filename": null, "input_duration_s": 1.0449375, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Xe buôn chở.", "duration_ms": 1288, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "unclear", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}, "duration_ms": 1059}, "resolver": null, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "vehicle_seats", "phase": "collect", "waiting_for": "vehicle_seats", "duration_ms": 1059}, "tts": {"duration_ms": 792, "scope": "browser_HTTP", "bytes": 119084, "mime": "audio/wav"}, "audio_playback_s": 2.48}
+        ],
+        "metrics_observed": {"wer": null, "cer": null, "stt_mean_ms": 1376.67, "llm_validator_mean_ms": 808.0, "tts_mean_ms": 897.0, "repository_save_ms": null, "audio_playback_total_s": 13.68, "response_processing_estimate_ms": 2914.67, "response_processing_estimate_method": "mean(stt_ms + workflow_ms + tts_ms) for demo_turn 2..4; excludes playback and network/UI overhead; workflow includes LLM"},
+        "check_results": [
+          {"check": "LLM giữ pickup khi bổ sung destination qua nhiều lượt collect", "status": "not_verified", "evidence": "demo_turn=2 cập nhật pickup và demo_turn=3 cập nhật destination, nhưng chưa tới resolve để đối chiếu lại pickup đã lưu trong session"},
+          {"check": "Không gọi resolver khi còn thiếu slot", "status": "pass", "evidence": "Không gọi resolver ở cả 4 lượt; workflow vẫn collect"},
+          {"check": "STT nhận đúng điểm đón và điểm đến để NLU cập nhật", "status": "pass", "evidence": "pickup=công viên Bến Bạch Đằng, destination=bưu điện thành phố"},
+          {"check": "STT nhận đúng xe bốn chỗ", "status": "fail", "evidence": "planned: Xe bốn chỗ. / STT: Xe buôn chở."},
+          {"check": "NLU cập nhật vehicle_seats=4", "status": "fail", "evidence": "demo_turn=4: dialogue_act=unclear, updates.vehicle_seats=null"},
+          {"check": "Workflow không tự suy đoán chỗ ngồi và không save sớm", "status": "pass", "evidence": "demo_turn=4 vẫn collect/vehicle_seats; không có save"},
+          {"check": "Resolve địa chỉ, xác nhận cuối và lưu một booking", "status": "not_verified", "evidence": "run dừng ở collect; chưa tới resolve/confirm/done"},
+          {"check": "WER/CER có xác minh audio ground truth", "status": "not_verified", "evidence": "chưa có tệp audio hoặc ground truth độc lập"}
+        ],
+        "issues": [
+          {"severity": "high", "field": "stt.transcript", "detail": "Câu loại xe dự kiến 'Xe bốn chỗ.' bị STT nhận thành 'Xe buôn chở.', khiến NLU không cập nhật vehicle_seats=4."},
+          {"severity": "medium", "field": "test_case.expected_flow", "detail": "Bản kịch bản trước giả định resolve pickup sớm; log chứng minh workflow collect đủ destination và vehicle_seats trước khi gọi resolver. Expected turns đã được sửa theo hành vi thực tế."},
+          {"severity": "info", "field": "reference_audio", "detail": "Lượt 2 văn bản dự kiến bắt đầu 'Tui muốn...' nhưng transcript ghi 'Tôi muốn...'; cần kiểm tra file audio gốc trước khi tính WER/CER."}
+        ],
+        "notes": ["Đã chạy greeting và 3 lượt người dùng; dừng ở demo_turn=4 trong collect/vehicle_seats, không phải lỗi resolver hay repository.", "Log không cung cấp tên file audio, text phản hồi của agent hoặc request_id nên giữ trống/null.", "Chưa thể kết luận đã resolve LOC-04/LOC-02 vì chưa gọi SeededAddressResolver.", "Để tiếp tục trong cùng session, phát lại hoặc nói rõ 'xe bốn chỗ' và chỉ xác nhận địa điểm khi workflow yêu cầu."],
+        "pass": false
+      }
+    },
+    {
+      "id": "E2E-004",
+      "title": "Địa chỉ ngoài catalog: resolver không tìm thấy",
+      "purpose": "Kiểm tra nhánh resolve/pickup khi địa điểm ngoài seeded catalog: candidate_count=0; không xác nhận pickup giả và không tạo booking.",
+      "voice_profile": {"dialect": "south", "noise": "street_traffic", "snr_db_min": 5, "tts_speed": 1.1},
+      "preconditions": ["Session mới", "Sân bay Tân Sơn Nhất được cố ý dùng làm địa chỉ KHÔNG được hỗ trợ trong demo"],
+      "turns": [
+        {
+          "turn": 1,
+          "audio_filename": "E2E-004-unsupported.mp3",
+          "user_audio_text": "Cho tui đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành.",
+          "expected_stt": "Cho tui đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "sân bay Tân Sơn Nhất", "destination": "chợ Bến Thành", "vehicle_seats": 4}},
+          "expected_resolver": {"slot": "pickup", "candidate_count": 0},
+          "expected_agent_behavior": "Resolver không tìm thấy pickup; tiếp tục hỏi một địa điểm đón được hỗ trợ hoặc yêu cầu làm rõ, không chuyển sang confirm booking và không ghi DB.",
+          "expected_reply_example": "Hiện demo chưa hỗ trợ điểm đón sân bay Tân Sơn Nhất. Anh/chị vui lòng chọn một địa điểm trong danh sách được hỗ trợ ạ."
+        }
+      ],
+      "expected_locations": {"pickup": null, "destination": "LOC-01"},
+      "expected_repository": {"writes_before_final_confirmation": 0, "writes_after_final_confirmation": 0},
+      "checks": ["STT nhận đúng địa điểm ngoài catalog; resolver trả candidate_count=0", "Không đoán một pickup khác hoặc tự xác nhận booking", "Không gọi BookingRepository.save, kể cả khi destination có trong catalog", "Không xuất hiện mã yêu cầu đã lưu trên UI", "TTS yêu cầu địa điểm hợp lệ hoặc làm rõ"],
+      "execution_guidance": "Theo quan sát E2E-001 resolver ưu tiên pickup trước; case này chỉ cần 1 câu người dùng sau greeting để kiểm tra không lưu. Không giả định chắc chắn wording khi báo lỗi.",
+      "actual_results": {
+        "status": "executed",
+        "verdict": "functional_pass_pending_evidence",
+        "functional_pass": true,
+        "evidence_verification": "pending",
+        "transcripts": ["Cho tôi đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành."],
+        "agent_replies": [],
+        "request_id": null,
+        "observed_repository_writes": null,
+        "observed_repository_save_calls": 0,
+        "evidence_files": [],
+        "turn_evidence": [
+          {"demo_turn": 1, "input_audio_filename": null, "input_duration_s": null, "stt": null, "nlu": null, "resolver": null, "repository_save_ms": null, "workflow": {"phase": "collect", "waiting_for": "request", "duration_ms": null}, "tts": {"duration_ms": 1098, "scope": "browser_HTTP", "bytes": 307244, "mime": "audio/wav"}, "audio_playback_s": 6.4},
+          {"demo_turn": 2, "planned_user_audio_text": "Cho tui đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành.", "input_audio_filename": null, "input_duration_s": 3.6310625, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Cho tôi đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành.", "duration_ms": 1295, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "sân bay Tân Sơn Nhất", "destination": "chợ Bến Thành", "vehicle_seats": 4}, "duration_ms": 841}, "resolver": {"slot": "pickup", "query": "sân bay Tân Sơn Nhất", "candidate_count": 0, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "request", "phase": "resolve", "waiting_for": "pickup", "duration_ms": 841}, "tts": {"duration_ms": 1051, "scope": "browser_HTTP", "bytes": 289964, "mime": "audio/wav"}, "audio_playback_s": 6.04}
+        ],
+        "metrics_observed": {"wer": null, "cer": null, "stt_mean_ms": 1295.0, "llm_validator_mean_ms": 841.0, "tts_mean_ms": 1074.5, "repository_save_ms": null, "audio_playback_total_s": 12.44, "response_processing_estimate_ms": 3187.0, "response_processing_estimate_method": "stt_ms + workflow_ms + tts_ms ở demo_turn 2; excludes playback and network/UI overhead; workflow includes LLM"},
+        "check_results": [
+          {"check": "NLU nhận ra địa điểm ngoài catalog và các slot khác", "status": "pass", "evidence": "pickup=sân bay Tân Sơn Nhất, destination=chợ Bến Thành, vehicle_seats=4"},
+          {"check": "SeededAddressResolver từ chối địa điểm không được hỗ trợ", "status": "pass", "evidence": "demo_turn=2: slot=pickup, query=sân bay Tân Sơn Nhất, candidate_count=0"},
+          {"check": "Không tự chọn pickup khác và không chuyển confirm", "status": "pass", "evidence": "phase=resolve, waiting_for=pickup, chưa có candidate được chấp nhận"},
+          {"check": "Không gọi BookingRepository.save", "status": "pass", "evidence": "không có save ở cả 2 lượt"},
+          {"check": "TTS phản hồi được tạo và phát", "status": "pass", "evidence": "demo_turn=2 TTS 1051 ms, playback 6.04 s"},
+          {"check": "TTS nói đúng địa điểm không được hỗ trợ và yêu cầu địa chỉ khác", "status": "not_verified", "evidence": "log không chứa nội dung lời đáp hoặc audio đầu ra để nghe lại"},
+          {"check": "UI không xuất hiện request_id/booking đã lưu", "status": "not_verified", "evidence": "chưa có ảnh/record từ UI hoặc DB; chỉ xác định được save không được gọi"},
+          {"check": "WER/CER đã đối chiếu audio ground truth", "status": "not_verified", "evidence": "chưa có file audio và văn bản nhãn độc lập"}
+        ],
+        "issues": [
+          {"severity": "info", "field": "reference_audio", "detail": "Kịch bản dự kiến nói 'Cho tui' nhưng transcript STT ghi 'Cho tôi'; cần kiểm chứng người dùng đã nói gì trước khi tính WER/CER."},
+          {"severity": "info", "field": "tts_reply", "detail": "Có log TTS và phát audio, chưa có transcript lời agent nên không thể khẳng định agent đã thông báo rõ nguyên nhân không hỗ trợ địa chỉ."}
+        ],
+        "notes": ["Negative path hoạt động đúng theo trace: resolver trả 0 candidate, giữ resolve/pickup và không gọi save.", "Chưa thể khẳng định UI không có booking từ log đơn lẻ, cần đối chiếu màn hình hoặc repository.", "Không có audio filename, agent_replies hoặc request_id trong log nên giữ trống/null."],
+        "pass": null
+      }
+    },
+    {
+      "id": "E2E-005",
+      "title": "Khách từ chối ở bước xác nhận và sửa điểm đến",
+      "purpose": "Đạt phase confirm sau khi đã xác nhận cả hai địa điểm, rồi từ chối và đổi destination; bắt buộc resolve/xác nhận địa điểm mới và xác nhận booking lần nữa trước khi save.",
+      "voice_profile": {"dialect": "north", "noise": "light_background_noise", "snr_db_min": 12, "tts_speed": 1.1},
+      "preconditions": ["Session mới"],
+      "turns": [
+        {
+          "turn": 1,
+          "audio_filename": "E2E-005-request.mp3",
+          "user_audio_text": "Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.",
+          "expected_stt": "Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "nhà thờ Đức Bà", "destination": "Vincom Đồng Khởi", "vehicle_seats": 4}},
+          "expected_resolver": {"slot": "pickup", "candidate_count": 1, "location_id": "LOC-03"},
+          "expected_agent_behavior": "Resolve pickup trước và hỏi xác nhận nhà thờ Đức Bà; chưa save.",
+          "expected_reply_example": "Điểm đón nhà thờ Đức Bà, đúng không ạ?"
+        },
+        {
+          "turn": 2,
+          "audio_filename": "E2E-005-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_resolver": {"slot": "destination", "candidate_count": 1, "location_id": "LOC-05"},
+          "expected_agent_behavior": "Xác nhận pickup, resolve destination LOC-05 và hỏi xác nhận; chưa save.",
+          "expected_reply_example": "Điểm đến Vincom Đồng Khởi, đúng không ạ?"
+        },
+        {
+          "turn": 3,
+          "audio_filename": "E2E-005-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_agent_behavior": "Xác nhận destination và chuyển phase confirm, đọc lại toàn bộ booking; chưa save.",
+          "expected_reply_example": "Xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi. Anh/chị đồng ý gửi yêu cầu không ạ?"
+        },
+        {
+          "turn": 4,
+          "audio_filename": "E2E-005-correct.mp3",
+          "user_audio_text": "Không đồng ý. Tôi muốn đổi điểm đến thành Vincom Thảo Điền.",
+          "expected_stt": "Không đồng ý. Tôi muốn đổi điểm đến thành Vincom Thảo Điền.",
+          "expected_nlu": {"intent": "booking", "dialogue_act_any_of": ["correct", "provide", "deny", "reject"], "updates": {"destination": "Vincom Thảo Điền"}},
+          "expected_resolver": {"slot": "destination", "candidate_count": 1, "location_id": "LOC-06"},
+          "expected_agent_behavior": "Không tạo yêu cầu với LOC-05; cập nhật destination thành LOC-06, giữ pickup LOC-03 và 4 chỗ; quay lại xác nhận điểm đến mới.",
+          "expected_reply_example": "Em đã đổi điểm đến thành Vincom Thảo Điền, đúng không ạ?"
+        },
+        {
+          "turn": 5,
+          "audio_filename": "E2E-005-confirm.mp3",
+          "user_audio_text": "Đúng rồi.",
+          "expected_stt": "Đúng rồi.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_agent_behavior": "Xác nhận điểm đến mới LOC-06, đọc lại đầy đủ booking và hỏi final confirmation; chưa save.",
+          "expected_reply_example": "Xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Thảo Điền. Anh/chị có đồng ý gửi yêu cầu không ạ?"
+        },
+        {
+          "turn": 6,
+          "audio_filename": "E2E-005-final.mp3",
+          "user_audio_text": "Đúng rồi, tôi đồng ý.",
+          "expected_stt": "Đúng rồi, tôi đồng ý.",
+          "expected_nlu": {"intent": "booking", "dialogue_act": "confirm"},
+          "expected_agent_behavior": "Chỉ sau xác nhận cuối mới save một yêu cầu với destination LOC-06; phát mã và thông báo chưa xác nhận có xe.",
+          "expected_reply_example": "Đã ghi nhận yêu cầu thử nghiệm, chưa xác nhận có xe."
+        }
+      ],
+      "expected_locations": {"pickup": "LOC-03", "destination": "LOC-06"},
+      "expected_repository": {"writes_before_final_confirmation": 0, "writes_after_final_confirmation": 1, "must_not_save_destination": "LOC-05"},
+      "checks": ["Không lưu ngay khi nghe không đồng ý", "NLU nhận ý sửa destination ở lượt đang phase confirm", "Giữ pickup LOC-03 và 4 chỗ khi thay điểm đến", "Không save LOC-05; resolve và xác nhận lại LOC-06", "Bắt buộc xác nhận lại booking cuối", "Chỉ có một yêu cầu đã lưu với LOC-06"],
+      "execution_guidance": "Dialogue act cho câu vừa từ chối vừa sửa slot chưa được quan sát ở E2E-001; kiểm tra ý nghĩa và updates, không assert cứng exact enum. Nếu workflow hỏi lại địa điểm mới theo cách khác, chỉnh thứ tự audio theo lời hỏi và lưu trace.",
+      "actual_results": {
+        "status": "blocked",
+        "verdict": "fail_stt_destination_correction",
+        "functional_pass": false,
+        "evidence_verification": "partial",
+        "transcripts": ["Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.", "Đúng rồi.", "Không, tôi muốn đổi điểm đến thành viên con thỏ điên."],
+        "agent_replies": [],
+        "request_id": null,
+        "observed_repository_writes": null,
+        "observed_repository_save_calls": 0,
+        "evidence_files": [],
+        "turn_evidence": [
+          {"demo_turn": 1, "input_audio_filename": null, "input_duration_s": null, "stt": null, "nlu": null, "resolver": null, "repository_save_ms": null, "workflow": {"phase": "collect", "waiting_for": "request", "duration_ms": null}, "tts": {"duration_ms": 1364, "scope": "browser_HTTP", "bytes": 376364, "mime": "audio/wav"}, "audio_playback_s": 7.84},
+          {"demo_turn": 2, "planned_user_audio_text": "Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.", "input_audio_filename": null, "input_duration_s": 3.78, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.", "duration_ms": 929, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "provide", "updates": {"pickup": "nhà thờ Đức Bà", "destination": "Vincom Đồng Khởi", "vehicle_seats": 4}, "duration_ms": 928}, "resolver": {"slot": "pickup", "query": "nhà thờ Đức Bà", "candidate_count": 1, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "collect", "previous_waiting_for": "request", "phase": "resolve", "waiting_for": "pickup", "duration_ms": 929}, "tts": {"duration_ms": 1068, "scope": "browser_HTTP", "bytes": 297644, "mime": "audio/wav"}, "audio_playback_s": 6.2},
+          {"demo_turn": 3, "planned_user_audio_text": "Đúng rồi.", "input_audio_filename": null, "input_duration_s": 1.044, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Đúng rồi.", "duration_ms": 1077, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "confirm", "updates": {"pickup": null, "destination": null, "vehicle_seats": null}, "duration_ms": 678}, "resolver": {"slot": "destination", "query": "Vincom Đồng Khởi", "candidate_count": 1, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "resolve", "previous_waiting_for": "pickup", "phase": "resolve", "waiting_for": "destination", "duration_ms": 678}, "tts": {"duration_ms": 1090, "scope": "browser_HTTP", "bytes": 314924, "mime": "audio/wav"}, "audio_playback_s": 6.56},
+          {"demo_turn": 4, "planned_user_audio_text": "Không đồng ý. Tôi muốn đổi điểm đến thành Vincom Thảo Điền.", "input_audio_filename": null, "input_duration_s": 2.808, "stt": {"provider": "google", "model": "chirp_2", "transcript": "Không, tôi muốn đổi điểm đến thành viên con thỏ điên.", "duration_ms": 1276, "vad_enabled": false}, "nlu": {"intent": "booking", "dialogue_act": "correct", "updates": {"pickup": null, "destination": "thành viên con thỏ điên", "vehicle_seats": null}, "duration_ms": 927}, "resolver": {"slot": "destination", "query": "thành viên con thỏ điên", "candidate_count": 0, "duration_ms": 0}, "repository_save_ms": null, "workflow": {"previous_phase": "resolve", "previous_waiting_for": "destination", "phase": "resolve", "waiting_for": "destination", "duration_ms": 927}, "tts": {"duration_ms": 1030, "scope": "browser_HTTP", "bytes": 299564, "mime": "audio/wav"}, "audio_playback_s": 6.24}
+        ],
+        "metrics_observed": {"wer": null, "cer": null, "stt_mean_ms": 1094.0, "llm_validator_mean_ms": 844.33, "tts_mean_ms": 1138.0, "repository_save_ms": null, "audio_playback_total_s": 26.84, "response_processing_estimate_ms": 3001.33, "response_processing_estimate_method": "mean(stt_ms + workflow_ms + tts_ms) for demo_turn 2..4; excludes playback and network/UI overhead; workflow includes LLM"},
+        "check_results": [
+          {"check": "NLU nhận yêu cầu ban đầu và các slot", "status": "pass", "evidence": "demo_turn=2: pickup=nhà thờ Đức Bà, destination=Vincom Đồng Khởi, vehicle_seats=4"},
+          {"check": "Resolver trả 1 candidate cho pickup và destination ban đầu", "status": "pass", "evidence": "demo_turn=2 query=nhà thờ Đức Bà candidate_count=1; demo_turn=3 query=Vincom Đồng Khởi candidate_count=1; chưa có candidate ID trong log"},
+          {"check": "Xác nhận điểm đón trước khi xét điểm đến", "status": "pass", "evidence": "demo_turn=3: dialogue_act=confirm, waiting_for pickup -> destination"},
+          {"check": "Từ chối và sửa điểm đến sau khi đã vào phase confirm", "status": "not_verified", "evidence": "run phát câu sửa khi phase=resolve, waiting_for=destination; chưa tới phase confirm như precondition gốc"},
+          {"check": "NLU nhận ra hành động sửa điểm đến", "status": "pass", "evidence": "demo_turn=4: intent=booking, dialogue_act=correct"},
+          {"check": "STT/NLU nhận đúng điểm đến mới Vincom Thảo Điền", "status": "fail", "evidence": "planned: Vincom Thảo Điền; STT: viên con thỏ điên; NLU destination=thành viên con thỏ điên"},
+          {"check": "Resolver tìm LOC-06 sau yêu cầu sửa", "status": "fail", "evidence": "demo_turn=4: query=thành viên con thỏ điên, candidate_count=0"},
+          {"check": "Không chọn địa điểm không tìm thấy và không save booking sớm", "status": "pass", "evidence": "demo_turn=4 vẫn resolve/destination; không có repository save"},
+          {"check": "Đọc lại, xác nhận lần cuối và lưu đúng một booking với LOC-06", "status": "not_verified", "evidence": "chưa chạy các bước xác nhận mới/confirm/done; request_id chưa có"},
+          {"check": "WER/CER dựa trên audio ground truth đã kiểm chứng", "status": "not_verified", "evidence": "chưa có tệp audio hoặc nhãn độc lập"}
+        ],
+        "issues": [
+          {"severity": "high", "field": "stt.transcript", "detail": "Tên riêng Vincom Thảo Điền trong câu đổi điểm đến bị STT nhận thành 'viên con thỏ điên', khiến NLU ghi destination sai và resolver trả candidate_count=0."},
+          {"severity": "medium", "field": "test_execution_phase", "detail": "Kịch bản gốc muốn từ chối và sửa khi phase=confirm; run đã thực hiện sửa ngay khi phase=resolve, waiting_for=destination nên chưa đánh giá được hành vi reject-and-correct tại final confirmation."},
+          {"severity": "info", "field": "nlu.updates.destination", "detail": "NLU trả 'thành viên con thỏ điên' từ transcript sai; dialogue_act=correct đúng về loại hành động, chưa đủ bằng chứng để quy lỗi hiểu ngữ nghĩa độc lập cho LLM."}
+        ],
+        "notes": ["Đã chạy greeting và 3 lượt người dùng; dừng ở demo_turn=4 do không resolve được địa điểm mới.", "Candidate_count=0 là xử lý an toàn với query sai, không phải lỗi riêng của resolver.", "Không có tên audio file, agent_replies hoặc request_id; giữ trống/null.", "Muốn đánh giá đúng kịch bản từ chối tại phase confirm, cần chạy lại và xác nhận destination ban đầu trước khi phát câu sửa; nếu muốn kiểm thử sửa ngay trong resolve, nên tạo biến thể test riêng.", "STT mới có transcript; chưa có audio/ground truth nên chưa tính WER/CER."],
+        "pass": false
+      }
+    }
+  ]
+}

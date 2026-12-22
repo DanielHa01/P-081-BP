@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "diagnostics": {
+      "type": "object",
+      "required": ["cases", "wer_by_region", "intent_by_mode"],
+      "properties": {
+        "paired_intent": {"type": "object"},
+        "voice_quality": {"type": "object"},
+        "cases": {"type": "array", "items": {"type": "object"}},
+        "wer_by_region": {"type": "array", "items": {"type": "object"}},
+        "intent_by_mode": {"type": "array", "items": {"type": "object"}}
+      },
+      "additionalProperties": false
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "artifact_type": {
+      "const": "gsm08_release_evaluation"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+        },
+        "batch": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+        },
+        "class": {
+          "enum": [
+            "qa",
+            "fixture"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "batch",
+        "class"
+      ],
+      "additionalProperties": false
+    },
+    "release": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/release"
+    },
+    "dataset": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "version",
+        "sha256",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "harness": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/build"
+    },
+    "scorer_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "version",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "sample": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/sample"
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "measured",
+              "not_measured"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sample_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "coverage": {"type":"object","required":["unit","eligible","scored"],
+                       "properties":{"unit":{"const":"case_mode"},"eligible":{"type":"integer","minimum":0},
+                                     "scored":{"type":"integer","minimum":0}},"additionalProperties":false},
+          "numerator": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "denominator": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "urn:gsm08:release:common:1#/$defs/case_mode"
+            }
+          },
+          "contributions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "case_id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$"
+                },
+                "mode": {
+                  "enum": [
+                    "transcript",
+                    "audio"
+                  ]
+                },
+                "samples": {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "numerator": {
+                            "type": "number"
+                          },
+                          "denominator": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "numerator",
+                          "denominator"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "case_id",
+                "mode",
+                "samples"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "description",
+          "method",
+          "unit",
+          "scope",
+          "status",
+          "value",
+          "reason",
+          "sample_count",
+          "numerator",
+          "denominator",
+          "evidence",
+          "contributions"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:gsm08:release:common:1#/$defs/case"
+      }
+    },
+    "traces": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "urn:gsm08:release:common:1#/$defs/trace_ref"
+      }
+    },
+    "verdict": {
+      "$ref": "urn:gsm08:release:common:1#/$defs/verdict"
+    },
+    "publication": {
+      "enum": [
+        "private",
+        "shareable"
+      ]
+    },
+    "qa_conditions_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "description",
+    "run",
+    "release",
+    "dataset",
+    "environment",
+    "harness",
+    "scorer_version",
+    "policy",
+    "sample",
+    "metrics",
+    "cases",
+    "traces",
+    "verdict",
+    "publication",
+    "qa_conditions_sha256"
+  ],
+  "additionalProperties": false
+}

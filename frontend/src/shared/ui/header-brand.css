@@ -1,0 +1,104 @@
+.gsm-header-logo {
+  --halo: rgb(45 212 191 / 25%);
+  --halo-hover: linear-gradient(90deg,#22d3ee73,#5eead466,#34d39973);
+  --edge: drop-shadow(0 4px 10px #0d948847);
+  --edge-hover: brightness(1.05) saturate(1.1) drop-shadow(0 6px 16px #06b6d473);
+  --blur: 16px;
+  --hover-blur: 24px;
+  position: relative; isolation: isolate; display: inline-flex; align-items: center;
+  justify-content: center; cursor: pointer;
+}
+[data-theme=dark] .gsm-header-logo {
+  --halo: linear-gradient(90deg,#2dd4bf59,#67e8f94d,#34d39959);
+  --halo-hover: linear-gradient(90deg,#22d3ee99,#5eead48c,#34d39999);
+  --edge: drop-shadow(0 0 12px #2dd4bf8c);
+  --edge-hover: brightness(1.1) saturate(1.25) drop-shadow(0 0 18px #22d3eed9);
+  --blur: 24px; --hover-blur: 40px;
+}
+.gsm-header-logo::before, .gsm-header-logo::after {
+  content: ''; position: absolute; inset: -6px; border-radius: 999px;
+  pointer-events: none; transition: opacity .3s ease-out, transform .3s ease-out;
+}
+.gsm-header-logo::before { background: var(--halo); filter: blur(var(--blur)); transform: scale(.95); opacity: .8; }
+.gsm-header-logo::after { background: var(--halo-hover); filter: blur(var(--hover-blur)); opacity: 0; }
+.gsm-header-logo img {
+  position: relative; z-index: 1; display: block; height: 52px; width: auto; object-fit: contain;
+  filter: var(--edge); transition: transform .3s ease-out, filter .3s ease-out;
+}
+@media (min-width:640px) { .gsm-header-logo img { height: 64px; } }
+[data-theme=dark] .gsm-header-logo::before, [data-theme=dark] .gsm-header-logo::after { inset: -8px; }
+[data-theme=dark] .gsm-header-logo::before { opacity: .85; }
+a:is(:hover,:focus-visible) > .gsm-header-logo::after { opacity: 1; transform: scale(1.25); }
+a:is(:hover,:focus-visible) > .gsm-header-logo img { transform: scale(1.1); filter: var(--edge-hover); }
+@media (prefers-reduced-motion:reduce) {
+  .gsm-header-logo img, .gsm-header-logo::after { transition: none; }
+  a:is(:hover,:focus-visible) > .gsm-header-logo img { transform: none; }
+}
+
+/* Public and signed-in headers share the same glass surface. */
+[data-theme] :is(.desktop-workspace > aside.sidebar, .auth-desktop > header.product-topbar, .product-auth.auth-desktop > header.product-topbar) {
+  --glass-start: #d5f4ecef; --glass-middle: #effaf7ef; --glass-end: #ddf3efef;
+  --glass-base: #e6f6f2; --glass-edge: #90d9ce99; --glass-highlight: #ffffffdb;
+  --glass-ink: #153e46; --glass-muted: #426973; --glass-accent: #006c67;
+  --glass-control: #ffffff66; --glass-hover: #d0f1eccc; --glass-selected: #abe9df;
+  --glass-toggle: #f6fffd; --glass-shadow: #104b4921;
+  background: linear-gradient(105deg,var(--glass-start),var(--glass-middle) 48%,var(--glass-end));
+  background-color: var(--glass-base);
+  border-bottom-color: var(--glass-edge);
+  box-shadow: inset 0 1px var(--glass-highlight), 0 3px 9px -5px var(--glass-shadow);
+  color: var(--glass-ink);
+  @supports (backdrop-filter: blur(1px)) {
+    background-color: transparent;
+    backdrop-filter: blur(18px) saturate(125%);
+  }
+  & .nav-list { background: transparent; border-color: transparent; box-shadow: none; }
+  & .nav-list .nav-item {
+    border-radius: 999px; color: var(--glass-muted); background: transparent;
+    transition: background-color .18s, color .18s, box-shadow .18s;
+  }
+  & .nav-item { position: relative; }
+  & .nav-item::after, & .header-active-indicator {
+    position: absolute; inset: auto 14px 4px; height: 3px; border-radius: 999px;
+    background: var(--gsm-accent-spectrum); pointer-events: none;
+    box-shadow: 0 2px 8px rgb(6 182 212 / 40%);
+  }
+  & .nav-item:not(.active)::after {
+    content: ''; width: auto; transform: scaleX(0); transform-origin: left;
+    transition: transform .2s ease-out;
+  }
+  & .nav-item:not(.active):is(:hover,:focus-visible)::after { transform: scaleX(1); }
+  & .nav-item.active::after { content: none; }
+  & .nav-list .nav-item:hover { color: var(--glass-ink); background: var(--glass-hover); }
+  & .nav-list .nav-item.active {
+    color: var(--glass-accent); background: var(--glass-selected);
+    box-shadow: inset 0 0 0 1px var(--glass-edge), inset 0 1px var(--glass-highlight);
+  }
+  & :is(.call-support-button,.account-menu summary,.auth-header-inner > button,.theme-switch) {
+    color: var(--glass-ink); background: var(--glass-control); border: 1px solid var(--glass-edge);
+    border-radius: 999px; box-shadow: 0 2px 6px var(--glass-shadow);
+    transition: background-color .18s, border-color .18s, box-shadow .18s;
+  }
+  & :is(.call-support-button,.account-menu summary) { min-height: 44px; }
+  & :is(.call-support-button,.account-menu summary,.auth-header-inner > button):hover { background: var(--glass-hover); }
+  & .theme-switch button {
+    color: var(--glass-muted); background: transparent; border-color: transparent; box-shadow: none;
+    transition: background-color .26s, color .26s, box-shadow .26s;
+  }
+  & .theme-switch button[aria-pressed=true] {
+    color: var(--glass-accent); background: var(--glass-toggle); box-shadow: 0 1px 4px var(--glass-shadow);
+  }
+  & :is(a,button,summary):focus-visible { outline: 2px solid var(--glass-accent); outline-offset: 2px; }
+  & .auth-service-badge i::after { animation: none; }
+}
+[data-theme=dark] :is(.desktop-workspace > aside.sidebar, .auth-desktop > header.product-topbar, .product-auth.auth-desktop > header.product-topbar) {
+  --glass-start: #123e45f2; --glass-middle: #0b252ef2; --glass-end: #11343bf2;
+  --glass-base: #103139; --glass-edge: #418781a1; --glass-highlight: #74d9cb66;
+  --glass-ink: #e4f6f3; --glass-muted: #a4bdc3; --glass-accent: #64e6d8;
+  --glass-control: #153b428c; --glass-hover: #1b494e; --glass-selected: #195056;
+  --glass-toggle: #175055; --glass-shadow: #00171d42;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-theme] .desktop-workspace > aside.sidebar .nav-item:not(.active)::after { transition: none; }
+  [data-theme] :is(.desktop-workspace > aside.sidebar, .auth-desktop > header.product-topbar, .product-auth.auth-desktop > header.product-topbar)
+    :is(.nav-item,.theme-switch,.theme-switch button,.call-support-button,.account-menu summary,.auth-header-inner > button) { transition: none; }
+}

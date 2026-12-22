@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thử transcript với VietMap</title>
+  <link rel="stylesheet" href="./ui.css">
+  <script type="module" src="./transcript.mjs"></script>
+</head>
+<body>
+  <main class="transcript-probe">
+    <header>
+      <h1>Thử transcript với VietMap</h1>
+      <p>Mỗi lần thử là lượt đầu của một cuộc gọi QA. Luồng dừng trước báo giá và đặt xe.</p>
+    </header>
+    <section aria-label="Nhập câu cần thử">
+      <form id="probe">
+        <label for="transcript">Transcript</label>
+        <textarea id="transcript" rows="3" maxlength="2000" required
+          placeholder="Đặt xe từ Nhà hát Lớn đến Hồ Gươm." autocomplete="off" spellcheck="false"></textarea>
+        <button type="submit">Thử tra địa chỉ</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+    <div id="result" hidden>
+      <section aria-labelledby="decision-title">
+        <h2 id="decision-title">Agent hiểu câu này thế nào</h2>
+        <dl id="decision"></dl>
+        <details><summary>Xem phần điền địa chỉ của mô hình</summary><pre id="prediction"></pre></details>
+      </section>
+      <section aria-labelledby="map-title">
+        <h2 id="map-title">Tra địa chỉ</h2>
+        <div id="lookups"></div>
+      </section>
+      <section aria-labelledby="reply-title">
+        <h2 id="reply-title">Phản hồi của agent</h2>
+        <p id="reply"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

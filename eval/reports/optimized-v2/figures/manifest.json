@@ -1,0 +1,62 @@
+{
+  "kien-truc-baseline.svg": {
+    "source": "journey-figures/kien-truc-baseline.svg",
+    "sha256": "65e75b9b2081030bdaae0f1adbc43587e39edd60606be53c689732dc2e305d2c"
+  },
+  "luong-dat-va-ngat.svg": {
+    "source": "journey-figures/luong-dat-va-ngat.svg",
+    "sha256": "ab20a9b780ced6ef0d75318034504b6d821b94884c4929c14f472002405d3fe0"
+  },
+  "doi-chung-ky-thuat.svg": {
+    "source": "journey-figures/doi-chung-ky-thuat.svg",
+    "sha256": "84d170c1799ac3234d672a433d9ee7cd6b5f728dd0c628538f5ec35d06b0610c"
+  },
+  "ttfa-distribution.svg": {
+    "source": "ttfa-v5-execution/report/final/ttfa-distribution.svg",
+    "sha256": "178d85efab4148932239e12a89d8252c2c638fa3325ca6433fef9a52df42ed10"
+  },
+  "ttfa-cumulative.svg": {
+    "source": "ttfa-v5-execution/report/final/ttfa-cumulative.svg",
+    "sha256": "5be1760c10d32eed586d448cb0048e03d3200a3fd3b8a0f5921f9c2c7a623a0a"
+  },
+  "ttfa-stages.svg": {
+    "source": "ttfa-v5-execution/report/final/ttfa-stages.svg",
+    "sha256": "10ebc222d1a269050d613bf206438559e947c935d8cd4a68ed4d6b1c9cc63fd4"
+  },
+  "tts-abc-first-audio.svg": {
+    "source": "../tts-abc-20261214/tts-abc-first-audio.svg",
+    "sha256": "7cccbcabaf8ad972fc10142d77e39a7f6133a734810134788ad3caaa464de02f"
+  },
+  "01-product-targets.svg": {
+    "source": "journey-figures/baseline/01-product-targets.svg",
+    "sha256": "ecd208f74b0cfd2c7e3b90570f62a8d5437b56647ddf5b5fa5d507e9e771ec2c"
+  },
+  "02-speech-recognition.svg": {
+    "source": "journey-figures/baseline/02-speech-recognition.svg",
+    "sha256": "84ba85bbf673d595b9eca2d084b06d454dcc6d117ab1344a7dd7b2d1adc8f5cd"
+  },
+  "03-nlu-slot-accuracy.svg": {
+    "source": "journey-figures/baseline/03-nlu-slot-accuracy.svg",
+    "sha256": "155f950ff4bcc312d9e1d17d310e3928ec7b203ed3bbc30840d187fb8aca1f15"
+  },
+  "07-component-latency.svg": {
+    "source": "journey-figures/baseline/07-component-latency.svg",
+    "sha256": "40be2153ee5a160cde279e342e88f989880fb27f11826b6b9a401963fcc0ae39"
+  },
+  "08-scalability.svg": {
+    "source": "journey-figures/baseline/08-scalability.svg",
+    "sha256": "aa24e7f836c21e00c5b8587ea5152b13ec2ea7746b081115a3bcfe6dd4403d62"
+  },
+  "10-cost-at-scale.svg": {
+    "source": "journey-figures/baseline/10-cost-at-scale.svg",
+    "sha256": "4a1d9cc4c1aaeb715df4256f0c5459af1cc03f715c0fa0b8ab5fae35ba266174"
+  },
+  "11-voice-interaction.svg": {
+    "source": "journey-figures/baseline/11-voice-interaction.svg",
+    "sha256": "d42ef4a75f3401f637fdfcba9de1706599cd9fb2d5fbf537d34f6c5a0157afaf"
+  },
+  "12-speech-synthesis.svg": {
+    "source": "journey-figures/baseline/12-speech-synthesis.svg",
+    "sha256": "95f5d25efaa443c81f0395d4831eb21b9892023d4d239c5fa4d23bf82a8dd5e9"
+  }
+}

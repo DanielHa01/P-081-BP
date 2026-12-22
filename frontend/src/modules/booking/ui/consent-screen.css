@@ -1,0 +1,164 @@
+/* C5 · Xác nhận đặt xe — ported from Figma export src/index.css (consent map stage, modal, summary rows,
+   final fare and their later overrides). Scoped to .consent-screen-frame; .theme-dark → [data-theme='dark']. */
+
+:where(.consent-screen-frame) :where(button) { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; }
+:where(.consent-screen-frame) :where(h1, h2, p) { margin: 0; }
+:where(.consent-screen-frame) button:disabled { cursor: not-allowed; }
+
+.desktop-call .booking-stage[data-stage='consent']:has(> .consent-screen-frame) { display: block; padding: 0; }
+.consent-screen-frame { position: relative; isolation: isolate; width: 100%; container-type: inline-size; font-family: Inter, var(--font-body, system-ui), sans-serif; }
+.consent-map-stage { position: relative; min-height: var(--stage-height, 820px); padding: 14px; display: grid; place-items: center; overflow: hidden; }
+.consent-map-bg { position: absolute; inset: 0; }
+.consent-map-bg > * { width: 100%; height: 100%; }
+.consent-screen-frame .hanoi-station-pin { left: 27%; top: 31%; }
+.consent-screen-frame .thong-nhat-pin { left: 67%; top: 69%; }
+.map-dim { position: absolute; z-index: 5; inset: 0; background: rgba(15, 23, 42, 0.34); backdrop-filter: blur(2px); }
+.consent-artwork .urban-corner-route { left: 23px; right: auto; }
+/* The ornament belongs to the illustrated scrim. Keep live tiles and attribution clear. */
+.consent-map-stage:has(.planner-live-map) .consent-artwork .urban-map-art { display: none; }
+
+.consent-modal {
+  position: relative; z-index: 7; width: min(680px, 100%); max-height: calc(var(--stage-height, 820px) - 28px); overflow-y: auto; padding: 18px 28px 18px;
+  background: var(--call-form); border: 1px solid #cbd5e1; border-radius: 30px; box-shadow: 0 28px 70px rgba(15, 23, 42, 0.25);
+}
+.consent-review-content > header { padding-bottom: 10px; display: flex; align-items: flex-start; gap: 14px; border-bottom: 1px solid #e2e8f0; }
+.consent-header-icon { width: 52px; height: 52px; display: grid; place-items: center; flex: 0 0 auto; color: #052026; background: #00d2d3; border-radius: 15px; }
+.consent-review-content > header > div > span { color: #00777a; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; }
+.consent-modal h1 {
+  margin-top: 5px; color: #0f172a; font-family: 'Plus Jakarta Sans', Inter, sans-serif;
+  font-size: 27px; line-height: 1.2; font-weight: 800; letter-spacing: -0.035em;
+}
+.consent-screen-frame .consent-modal h1[tabindex='-1']:focus:not(:focus-visible) { outline: none; }
+.consent-review-content > header p { margin-top: 6px; color: #475569; font-size: 15px; }
+
+.consent-summary-rows { padding: 6px 0 10px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }
+.consent-summary-rows > div { min-height: 50px; padding: 4px 5px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid #edf1f5; }
+.consent-summary-rows > div:nth-last-child(-n + 2):nth-child(odd),
+.consent-summary-rows > div:last-child { border: 0; }
+.consent-summary-rows > div { display: grid; grid-template-columns: 41px minmax(0, 1fr); align-content: center; column-gap: 12px; row-gap: 4px; }
+.consent-summary-rows > div > .summary-row-icon { grid-row: span 2; align-self: center; }
+.consent-summary-rows :is(.row-verified, .row-distance) { grid-column: 2; justify-self: start; }
+.summary-row-icon { width: 41px; height: 41px; display: grid; place-items: center; flex: 0 0 auto; color: #475569; background: #eef2f6; border-radius: 11px; }
+.summary-row-icon.pickup { color: #00777a; background: #e0fafa; }
+.summary-row-icon.dropoff { color: #c63f3f; background: #fdebeb; }
+.consent-summary-rows p { flex: 1; min-width: 0; }
+.consent-summary-rows small,
+.consent-summary-rows strong { display: block; }
+.consent-summary-rows small { color: #475569; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; }
+.consent-summary-rows strong { margin-top: 2px; color: #071928; font-size: 17px; overflow-wrap: anywhere; }
+.row-verified,
+.row-distance { flex: 0 0 auto; color: #00777a; font-size: 14px; font-weight: 700; }
+.row-verified { min-height: 28px; padding: 0 9px; display: flex; align-items: center; gap: 5px; background: #e0fafa; border-radius: 8px; }
+.row-distance { color: #475569; }
+
+.consent-server-summary { margin-bottom: 10px; padding: 9px 14px; background: var(--call-soft); border: 1px solid #e2e8f0; border-radius: 13px; }
+.consent-server-summary h2 { color: #475569; font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.consent-server-summary .consent-summary-text { margin-top: 4px; color: #0f172a; font-size: 15px; line-height: 1.5; white-space: pre-line; }
+
+.consent-final-fare {
+  min-height: 72px; padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: var(--call-glass); border: 2px solid #00d2d3; border-radius: 20px; box-shadow: 0 12px 32px rgba(0, 210, 211, 0.12);
+}
+.consent-final-fare small,
+.consent-final-fare strong,
+.consent-final-fare div > span { display: block; }
+.consent-final-fare small { color: #00777a; font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+.consent-final-fare strong { margin-top: 0; color: #071928; font-size: 28px; font-weight: 800; letter-spacing: -0.03em; }
+.consent-final-fare div > span { margin-top: 2px; color: #334155; font-size: 14px; }
+.consent-hold {
+  padding: 8px 12px; display: flex; align-items: center; gap: 7px; color: #00777a; background: #e0fafa;
+  border-radius: 999px; font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.consent-expired,
+.consent-presentation { margin-top: 10px; padding: 9px 12px; color: #334155; background: #f1f5f9; border-radius: 10px; font-size: 14px; }
+.consent-expired { color: #7f1d1d; background: #fef2f2; font-weight: 700; }
+.consent-presentation { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.consent-presentation button { flex: 0 0 auto; min-height: 36px; padding: 0 12px; color: #00777a; border: 1px solid #00a9aa; border-radius: 9px; font-weight: 800; }
+
+.consent-footer { position: sticky; bottom: -18px; z-index: 2; margin: 0 -28px -18px; padding: 8px 28px 10px; background: var(--call-form); border-top: 1px solid #e2e8f0; }
+.consent-cta-row { margin-top: 10px; display: grid; grid-template-columns: 1fr 185px; gap: 11px; }
+.consent-cta-row button { min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 9px; border-radius: 13px; font-size: 16px; font-weight: 800; }
+.confirm-booking-button { color: var(--call-active-text); background: var(--call-active); box-shadow: 0 9px 22px rgba(0, 210, 211, 0.2); }
+.confirm-booking-button:not(:disabled):hover { background: var(--call-active-hover); }
+.confirm-booking-button:disabled { color: var(--call-disabled-text); background: var(--call-disabled); box-shadow: none; }
+.change-vehicle-button { color: #334155; background: var(--call-form); border: 1px solid #cbd5e1 !important; }
+.consent-help { margin-top: 7px; color: #475569; font-size: 12px; line-height: 1.4; text-align: center; }
+.consent-secondary-row { margin-top: 2px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.consent-screen-frame .consent-secondary-row .button { min-height: 32px; padding: 4px 9px; font-size: 12px; font-weight: 700; }
+
+/* Dark theme */
+[data-theme='dark'] .consent-screen-frame .consent-modal { color: #f8fafc; background: #0b2033; border-color: #1a3a57; }
+[data-theme='dark'] .consent-screen-frame .consent-footer { background: var(--call-form); border-color: var(--call-line); }
+[data-theme='dark'] .consent-screen-frame :is(.consent-modal h1, .consent-summary-rows strong, .consent-final-fare strong, .consent-summary-text) { color: var(--call-ink); }
+[data-theme='dark'] .consent-screen-frame :is(.consent-review-content > header p, .consent-summary-rows small, .consent-final-fare div > span, .consent-help, .row-distance, .consent-server-summary h2) { color: var(--call-muted); }
+[data-theme='dark'] .consent-screen-frame :is(.consent-review-content > header > div > span, .consent-final-fare small) { color: #00d2d3; }
+[data-theme='dark'] .consent-screen-frame :is(.consent-review-content > header, .consent-summary-rows > div) { border-color: var(--call-line); }
+[data-theme='dark'] .consent-screen-frame .summary-row-icon { color: #cbd5e1; background: var(--call-hover); }
+[data-theme='dark'] .consent-screen-frame :is(.summary-row-icon.pickup, .row-verified, .consent-hold) { color: #00d2d3; background: var(--call-page); }
+[data-theme='dark'] .consent-screen-frame .summary-row-icon.dropoff { color: #fca5a5; background: #2a1a20; }
+[data-theme='dark'] .consent-screen-frame .consent-server-summary { background: var(--call-soft); border-color: var(--call-line); }
+[data-theme='dark'] .consent-screen-frame .consent-final-fare { background: var(--call-glass); border-color: #00d2d3; }
+[data-theme='dark'] .consent-screen-frame .consent-presentation { color: #e2e8f0; background: var(--call-hover); }
+[data-theme='dark'] .consent-screen-frame .consent-presentation button { color: #00d2d3; border-color: #00d2d3; }
+[data-theme='dark'] .consent-screen-frame .consent-expired { color: #fecaca; background: #2a1a20; }
+[data-theme='dark'] .consent-screen-frame .change-vehicle-button { color: #e2e8f0; background: var(--call-form); border-color: var(--call-line) !important; }
+[data-theme='dark'] .consent-screen-frame .confirm-booking-button:not(:disabled) { box-shadow: 0 0 22px rgba(0, 210, 211, 0.19); }
+[data-theme='dark'] .consent-screen-frame .confirm-booking-button:not(:disabled):hover { background: var(--call-active-hover); }
+[data-theme='dark'] .consent-screen-frame .confirm-booking-button:disabled { color: var(--call-disabled-text); background: var(--call-disabled); }
+
+@container (max-width: 760px) {
+  .consent-map-stage { padding: 12px; }
+  .consent-modal { padding: 20px 16px; }
+  .consent-footer { margin: 0 -16px -18px; padding: 10px 16px 14px; }
+  .consent-modal h1 { font-size: 22px; }
+  .consent-summary-rows { grid-template-columns: 1fr; }
+  .consent-final-fare { flex-direction: column; align-items: flex-start; }
+  .consent-final-fare strong { font-size: 28px; }
+  .consent-cta-row { grid-template-columns: 1fr; }
+}
+
+/* Keep the actions outside the scrollable review so they never cover the summary. */
+.desktop-call .consent-map-stage { min-height: max(28rem, calc(100dvh - 80px)); }
+.desktop-call .booking-stage .consent-screen-frame .consent-modal {
+  display: grid;
+  grid-template-rows: minmax(8rem, 1fr) auto;
+  width: min(680px, 100%);
+  max-height: max(28rem, calc(100dvh - 110px));
+  padding: 0;
+  overflow: hidden;
+}
+.desktop-call .consent-review-content {
+  overflow: auto;
+  padding: 18px clamp(14px, 4cqw, 28px) 8px;
+}
+.desktop-call .consent-footer {
+  position: static;
+  margin: 0;
+  padding-inline: clamp(14px, 4cqw, 28px);
+}
+.desktop-call .consent-review-content:focus-visible { outline-offset: -4px; }
+.desktop-call .consent-screen-frame button:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.desktop-call .change-vehicle-button:enabled:hover { background: var(--surface-hover, var(--surface)); }
+.desktop-call .consent-summary-text { overflow-wrap: anywhere; }
+
+.desktop-call .consent-review-content { scrollbar-gutter: stable; }
+.desktop-call .consent-review-content > header p { margin-bottom: 0; }
+.desktop-call .consent-final-fare { padding-block: 6px; }
+.desktop-call .consent-footer .consent-secondary-row .button { min-height: 28px; }
+html:has(.booking-stage[data-stage='consent']),
+.desktop-call .consent-review-content { scrollbar-width: none; scrollbar-gutter: auto; }
+html:has(.booking-stage[data-stage='consent'])::-webkit-scrollbar,
+.desktop-call .consent-review-content::-webkit-scrollbar { display: none; }
+
+@media (min-width: 961px) {
+  .desktop-call .consent-map-stage { min-height: var(--stage-height); }
+  .desktop-call .booking-stage .consent-screen-frame .consent-modal {
+    max-height: calc(var(--stage-height) - 28px);
+  }
+  .desktop-call .consent-review-content { padding-top: 14px; }
+  .desktop-call .consent-summary-rows { padding-block: 4px 7px; }
+  .desktop-call .consent-summary-rows > div { min-height: 44px; row-gap: 2px; }
+  .desktop-call .consent-server-summary { margin-bottom: 4px; padding-block: 6px; }
+  .desktop-call .consent-cta-row { margin-top: 7px; }
+  .desktop-call .consent-cta-row button { min-height: 46px; }
+}

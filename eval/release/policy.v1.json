@@ -1,0 +1,8 @@
+{
+  "version": "gsm08-release-v1-draft",
+  "description": "Draft invariant policy. Select required case and mode pairs from the approved dataset before use.",
+  "required_cases": [],
+  "required_metrics": [],
+  "thresholds": {},
+  "allowed_provider_changes": []
+}

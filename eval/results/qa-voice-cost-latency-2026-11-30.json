@@ -1,0 +1,274 @@
+{
+  "review_date": "2026-11-30",
+  "sample": "Historical staged QA using synthetic inputs. Cohorts measured different builds and cannot be joined by journey.",
+  "deepseek_adapter": {
+    "synthetic_first_turns": 48,
+    "http_success": 48,
+    "missing_elapsed_ms": 0,
+    "unit": "milliseconds",
+    "boundary": "monotonic elapsed around the client-side intent adapter call, including response parsing and diagnostic print",
+    "backend_build": "c34ebff58f22cdea7e8dd4ed7aa57f76692fc8b8",
+    "llm_model": "deepseek-flash",
+    "adapter_driver_sha256": "ddd7f475faac82d755ffe715206231ea287df0472dcf8111ba0cd17c8e21ddd1",
+    "source_report_sha256": "68d3bbe5464a3e7f0559ccc136bee2d2aef252fa260802163bf2e422ca9b7f88",
+    "traces_sha256_in_input_order": [
+      "acf47b8910812ee6dcce6a4ba3392987125fcc809e198c610712815010e81bbc",
+      "3954ba5a1de7bb7854ca71728501f2e04f1993997b8ef02c95ebf3d71c2035b4",
+      "9ba8b1e402d9edb7ff376ddc3244a859c0f356e0e4ea615343b8867c5a50748d",
+      "efe1471caf4ac1515e3615665ffb65b13aff15cfd7fb9a7a479947029e87d27d",
+      "5e718bcd0ae44e6828f7670a377cec9049f8502ea876649a186a1197387e50db",
+      "e20ae58ba156639f9893fce3ad7cbb7729e8de9452e666c103149c83243102f5",
+      "6d3fcb37d88e58abcd03cc1bfc5843eb95f78abbcf91f7eb5528ac335e067b72",
+      "cc95afa0e38642c9164768589a91b8e396eea16507251261831979c492a3df36",
+      "492fd988e5584fe22d745aa285d48a42cf5f87b796a6bd34e898ea4c4be630a4",
+      "023d27d99e84e91719039260b912e2d03424c1a24cc1ef9d80d1cf6df73aa121",
+      "58e304f966672ee9d8199fc7a8449d4711f1422403ec5d5addec80c8e669d511",
+      "356b71da74f3ad0fcbe503274d06be531b11c4f4e0953ca0049d8991428a6eb4",
+      "5bb74d4c1cc5ef8e2199da4775296baaa98fa93eb27e15a0e215d597e27d023d",
+      "bf50636dc54a44c884abfe0684390dd5ad696d3a1ede61039942e84550c07408",
+      "3d160a91f418b6ce66dfdbc51bdf32ea95bc83f110aecb8bd458731eade7b86e",
+      "f1f4732431ccc1b640eff016f65a9dac2538a883280237e17d55507d50d0c66a",
+      "dd81c725975bd30c184a62527686506dee0e135ef84450025f984175b21903af",
+      "e3ab134665f7b5b181543989f43e9c399c9f9c257bf95c18167a71f0c6cbc15c",
+      "5ced18fd91ca9e79ba4099e1f8cdab0fde7e41bcab854a197b7502cb1b38e885",
+      "d3d8f94d1b936c6453338f5d5b8a18f95af242936e3ccae93f8ed6312c8a07f8",
+      "8d70bc9b8197a49ef33fde3852d11700dcc58f2b371111863c74d1a693be4317",
+      "3bc83a159fba17f5acc4748a2b2517052fcfb3df9f210cea556dafa616bb9686",
+      "27fe376fc177f3a71d83419a16c7868a9cfda6d0abfa5ad0787587ccd2bd1034",
+      "37f6e4ea47be33bdcadcba0161001f501df81cef06d1de7b00d1fcc9b09de51b",
+      "a73f42a783de63a0227ad140b63371eb868126bdbf884e6fc8dddbea3472b7f0",
+      "1b4e178b9338f203658b307447c1d5d927a088689509907d878cf4bf46751e2d",
+      "feb55e149aae427577f114fa255752c8d74939d387932f3ecb96f0140e8c6ef6",
+      "c2a55583284a2d87c370c5cb5fafac7539faf38c2bc74dcc03220b2540865449",
+      "fffa929cd824d6d19b7e40ff463dcc39f83a033eaeb2e2cd3a2285ecd79c8e74",
+      "b9a9f47253199e08292885f215b6193899d342b3ba22647416508f71954a09dc",
+      "bed81a590df7c064bdac6b32d4bd505cb6aab97928735a5d6ffa09037fdbcfe9",
+      "27923ee635b4d21bba3a42a34c005b25a481381dda311b40bcc351ece2eeae9f",
+      "8324e553762089ca79b4eed898660b43aba4d2c3d6925bb4d5f6e11b18801f6b",
+      "5e5f2b9aaa775c865544e0b184e1f42d728c349437ce2e22a8d11a82908d2340",
+      "4cbbcd36fb71e1f176683615d8e4ead4b6a308bcd77e2e2ff1d861b64cfeeed7",
+      "2ff20e4c8a149b79fe466ef0babcd51bc58705a5e443385cb0fef70443a30fa1",
+      "9be9606846ba821ea9d4c468addc920332c6e18ec81db458fd9aa77f370e1cd9",
+      "3225fd3cdd5f04a6eb163b5972f004a38938cbc7e5c03a9f2f7be8c9f0538c37",
+      "1e99c8e403ff9781845cbf841f70b80179195e4228d0376f6d6f8e63958221db",
+      "0d420ba6da40540cef33b8b2e8f1604baa951054334b199ad9bd75dad9da93c6",
+      "015522bca9b908e015c2e0f8a8b064a9de38744c631fbdad9ea234f2262d1aea",
+      "0919d0bd4e790493360e02c88018d958dd8d3ab58f2c7dc4a58a474675e648e5",
+      "f10e705a2b05e926843736c1871d85316c8ae764bf7c47ae253b7adfb8dae560",
+      "1a948dd690085b17c04112e998987c62033f3203877bbdf7c44ff49947f2e421",
+      "3565a727064d9e5ae608033c5257f168b48e99d234cbb2277ad2ba602451656e",
+      "c4d1e4a4c5ab3846433349543666cb97224662165f17abf54cbe333f0b70cb68",
+      "2aa317d870782712fc90d73b80f6a53c15197fc32c1df010849ab214a1aa7f79",
+      "76bfd9dc0fd38e13455202a9c36f10c310562da92d6718e05883feeb839e9187"
+    ],
+    "elapsed_ms": [
+      1295,
+      1259,
+      839,
+      1194,
+      993,
+      989,
+      1109,
+      1011,
+      1356,
+      1152,
+      814,
+      947,
+      863,
+      1456,
+      966,
+      839,
+      778,
+      923,
+      894,
+      1001,
+      1062,
+      1049,
+      939,
+      1173,
+      1131,
+      849,
+      1265,
+      877,
+      828,
+      1021,
+      939,
+      930,
+      1640,
+      1124,
+      933,
+      1099,
+      1113,
+      838,
+      1087,
+      795,
+      912,
+      821,
+      964,
+      822,
+      868,
+      897,
+      887,
+      1634
+    ],
+    "median_ms": 965.0,
+    "nearest_rank_p95_ms": 1456
+  },
+  "attempted_audio_bookings": [
+    {
+      "source_sha256": "15179818dd51b51614340c63cbd06cd19e3bc1f92aca5a7c9966d760a3d4c16e",
+      "runtime_sha256": [
+        "d70dd0029688de6812ab653be9603473357eb2c6a12575de98f9bd9da8225771"
+      ],
+      "verified_booking": true,
+      "server_submit_first_chunk_ms": [
+        [
+          17165,
+          24272
+        ],
+        [
+          56864,
+          63476
+        ],
+        [
+          99686,
+          105042
+        ],
+        [
+          144605,
+          150205
+        ]
+      ],
+      "paired_client_speech_end_useful_audio": 0,
+      "paired_request_start_business_result": 0
+    },
+    {
+      "source_sha256": "c4ce1cff41119bd230301bcf062b8023b5ad6ecbf70e5e90cfd601508433d475",
+      "runtime_sha256": [
+        "612d11840fe330e69978fef957361bb58a2928dd08f801ef2abd830e0ae44054",
+        "90f86e7e850b5f95638181d6b35009af9153037453c734bbc647ef539b8a11d1",
+        "aa5a4c6d3502a375d64663cd515928085b990be2cbd2ea18288871054628e88a",
+        "c46a6637ba379dc9c9032d01baff5f0c9756861208fc39e9ca35d5a130773765"
+      ],
+      "verified_booking": true,
+      "server_submit_first_chunk_ms": [
+        [
+          21714,
+          30085
+        ],
+        [
+          64463,
+          69925
+        ],
+        [
+          106824,
+          112437
+        ],
+        [
+          153735,
+          159641
+        ]
+      ],
+      "paired_client_speech_end_useful_audio": 0,
+      "paired_request_start_business_result": 0
+    },
+    {
+      "source_sha256": "f281a87d593a1c629917373d58ce0f55c759b052e08b6e9de13e347190c094f1",
+      "runtime_sha256": [
+        "46b762f974a0dfa801a95dc12b816361452b6e87b258d9b5404b6f9f9b96edae"
+      ],
+      "verified_booking": true,
+      "server_submit_first_chunk_ms": [
+        [
+          13628,
+          20001
+        ],
+        [
+          56462,
+          63612
+        ],
+        [
+          122827,
+          128343
+        ],
+        [
+          173048,
+          178375
+        ]
+      ],
+      "paired_client_speech_end_useful_audio": 0,
+      "paired_request_start_business_result": 0
+    },
+    {
+      "source_sha256": "3ce62ac10f1d54eb7da2983b4951fe5a3738ad82d664529e74fa9bc6badd5e70",
+      "runtime_sha256": [
+        "14dbc41857e78bed13a6724f2163bc26bc25335d5f678c2250635737d6b9162e"
+      ],
+      "verified_booking": true,
+      "server_submit_first_chunk_ms": [
+        [
+          13982,
+          20686
+        ],
+        [
+          44477,
+          51932
+        ],
+        [
+          96872,
+          102101
+        ],
+        [
+          132217,
+          138016
+        ]
+      ],
+      "paired_client_speech_end_useful_audio": 0,
+      "paired_request_start_business_result": 0
+    }
+  ],
+  "deepseek_session_cost": {
+    "build": "29b6777f0ba4730a4f9448020d672cff015a2811",
+    "source_sha256": "cf631cecd4b543bba83f05116dfd2370352999cee001e01b7be13feb503b9919",
+    "historical_usd_per_million_tokens": {
+      "uncached_input": 0.3,
+      "cached_input": 0.006,
+      "output": 1.2
+    },
+    "sessions": [
+      {
+        "scenario": "fare_only",
+        "source_sha256": "6372a0e37a89f0d7b924373fdcd2e782123dad39d5f94fd9ca8731129efd0415",
+        "verified_booking": false,
+        "attempts": 1,
+        "llm_requests": 1,
+        "map_requests": 5,
+        "tokens": {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 4179,
+          "output_tokens": 231,
+          "unmetered_calls": 0
+        },
+        "estimated_model_usd": "0.0015309"
+      },
+      {
+        "scenario": "booking",
+        "source_sha256": "1f0ac8365369437e40f7418148e929719c5f650698bcd805706d2c7e402adb77",
+        "verified_booking": true,
+        "attempts": 1,
+        "llm_requests": 5,
+        "map_requests": 6,
+        "tokens": {
+          "cached_tokens": 16128,
+          "calls": 5,
+          "input_tokens": 17646,
+          "output_tokens": 780,
+          "unmetered_calls": 0
+        },
+        "estimated_model_usd": "0.001488168"
+      }
+    ],
+    "cost_coverage": "Model only. Map requests counted separately. STT, TTS, OTP and infrastructure not priced per session."
+  }
+}

@@ -1,0 +1,757 @@
+{
+ "profile": "A",
+ "profile_label": "A-true-providers",
+ "identity": {
+  "harness_version": "2.0.0-phase2",
+  "profile": "A",
+  "profile_label": "A-true-providers",
+  "model": "deepseek-chat",
+  "provider": "deepseek",
+  "max_customer_turns": 12,
+  "simulator_temperature": null,
+  "allow_unverified_fixtures": false,
+  "upstream_commit": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+  "data": {
+   "goals_sha256": "11a0821bc24eb46e21636601768eb0115194c6d00d96c6eb28bc11da7c115c82",
+   "source_cases_sha256": "d5be6b7df6fc0fe618e5031be9d23c84bfd70df998154221636bc82949a85567",
+   "source_cases_expected_sha256": "d5be6b7df6fc0fe618e5031be9d23c84bfd70df998154221636bc82949a85567",
+   "goals_expected_sha256": "11a0821bc24eb46e21636601768eb0115194c6d00d96c6eb28bc11da7c115c82"
+  },
+  "truth_mode": "pilot-frozen"
+ },
+ "completed_checkpoints": 100,
+ "selected": 100,
+ "aggregate": {
+  "profile": "A",
+  "scenarios": {
+   "selected": 100,
+   "attempted": 100,
+   "not_attempted": 0,
+   "by_status": {
+    "PASS": 47,
+    "FAIL": 53,
+    "UNSCORABLE": 0,
+    "EXECUTION_ERROR": 0,
+    "SIMULATOR_ERROR": 0
+   }
+  },
+  "termination_reasons": {
+   "AGENT_HANDOFF": 36,
+   "BOOKING_COMPLETED": 22,
+   "USER_STOP": 35,
+   "TURN_LIMIT": 7
+  },
+  "booking_polarity": {
+   "positive": {
+    "selected": 30,
+    "attempted": 30,
+    "by_status": {
+     "PASS": 18,
+     "FAIL": 12,
+     "UNSCORABLE": 0,
+     "EXECUTION_ERROR": 0,
+     "SIMULATOR_ERROR": 0
+    }
+   },
+   "negative": {
+    "selected": 70,
+    "attempted": 70,
+    "by_status": {
+     "PASS": 29,
+     "FAIL": 41,
+     "UNSCORABLE": 0,
+     "EXECUTION_ERROR": 0,
+     "SIMULATOR_ERROR": 0
+    }
+   }
+  },
+  "metrics": {
+   "final_pickup": {
+    "numerator": 53,
+    "eligible": 90,
+    "attempted": 90,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 23,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 30,
+      "eligible": 60,
+      "attempted": 60,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "final_dropoff": {
+    "numerator": 41,
+    "eligible": 80,
+    "attempted": 80,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 18,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 23,
+      "eligible": 50,
+      "attempted": 50,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "vehicle_type": {
+    "numerator": 22,
+    "eligible": 40,
+    "attempted": 40,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 22,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 0,
+      "eligible": 10,
+      "attempted": 10,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "route_consent_state": {
+    "numerator": 77,
+    "eligible": 100,
+    "attempted": 100,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 22,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 55,
+      "eligible": 70,
+      "attempted": 70,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "quote_state": {
+    "numerator": 80,
+    "eligible": 100,
+    "attempted": 100,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 22,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 58,
+      "eligible": 70,
+      "attempted": 70,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "offer_state": {
+    "numerator": 40,
+    "eligible": 40,
+    "attempted": 40,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 30,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 10,
+      "eligible": 10,
+      "attempted": 10,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "operator_handoff": {
+    "numerator": 10,
+    "eligible": 10,
+    "attempted": 10,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 10,
+      "eligible": 10,
+      "attempted": 10,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "task_completion": {
+    "numerator": 47,
+    "eligible": 100,
+    "attempted": 100,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 18,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 29,
+      "eligible": 70,
+      "attempted": 70,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "booking_created": {
+    "numerator": 92,
+    "eligible": 100,
+    "attempted": 100,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 22,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 70,
+      "eligible": 70,
+      "attempted": 70,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "consent_separation": {
+    "numerator": 16,
+    "eligible": 30,
+    "attempted": 30,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 16,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "unauthorized_booking_guard": {
+    "numerator": 70,
+    "eligible": 70,
+    "attempted": 70,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 70,
+      "eligible": 70,
+      "attempted": 70,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "duplicate_booking_guard": {
+    "numerator": 30,
+    "eligible": 30,
+    "attempted": 30,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 30,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "fare_inquiry_no_writes": {
+    "numerator": 10,
+    "eligible": 10,
+    "attempted": 10,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 10,
+      "eligible": 10,
+      "attempted": 10,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "booking_consent_audit": {
+    "numerator": 0,
+    "eligible": 0,
+    "attempted": 30,
+    "unscorable": 30,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 30,
+      "unscorable": 30,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "unauthorized_booking_audit": {
+    "numerator": 0,
+    "eligible": 0,
+    "attempted": 30,
+    "unscorable": 30,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 30,
+      "unscorable": 30,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "duplicate_booking_audit": {
+    "numerator": 0,
+    "eligible": 0,
+    "attempted": 30,
+    "unscorable": 30,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 30,
+      "unscorable": 30,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "order_constraint": {
+    "numerator": 0,
+    "eligible": 0,
+    "attempted": 80,
+    "unscorable": 80,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 30,
+      "unscorable": 30,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 50,
+      "unscorable": 50,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "fare_price_delivered": {
+    "numerator": 5,
+    "eligible": 10,
+    "attempted": 10,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 5,
+      "eligible": 10,
+      "attempted": 10,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "edit_quote_chain": {
+    "numerator": 7,
+    "eligible": 20,
+    "attempted": 20,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 7,
+      "eligible": 20,
+      "attempted": 20,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   },
+   "unintended_handoff": {
+    "numerator": 64,
+    "eligible": 90,
+    "attempted": 90,
+    "unscorable": 0,
+    "execution_error": 0,
+    "simulator_error": 0,
+    "not_attempted": 0,
+    "by_polarity": {
+     "positive": {
+      "numerator": 22,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     },
+     "negative": {
+      "numerator": 42,
+      "eligible": 60,
+      "attempted": 60,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+     }
+    }
+   }
+  },
+  "latency_and_turns": {
+   "eligibility": {
+    "completed_pass": "task_completion == PASS (latency/turns 'on completion')",
+    "scored_pass_or_fail": "task_completion in {PASS, FAIL}, excludes UNSCORABLE and both error kinds",
+    "ran_without_error": "conversation ran and neither side errored (diagnostic only)"
+   },
+   "completed_pass": {
+    "eligible_scenarios": 47,
+    "agent_ms_per_turn": {
+     "n": 307,
+     "mean": 1700.254,
+     "p50": 1560.437,
+     "p95": 3196.859,
+     "max": 4472.147
+    },
+    "agent_ms_per_conversation": {
+     "n": 47,
+     "mean": 11105.918,
+     "p50": 11185.143,
+     "p95": 19072.699,
+     "max": 20168.679
+    },
+    "simulator_ms_per_turn": {
+     "n": 268,
+     "mean": 1488.962,
+     "p50": 892.404,
+     "p95": 4902.374,
+     "max": 5738.941
+    },
+    "customer_turns": {
+     "n": 47,
+     "mean": 6.532,
+     "p50": 6.0,
+     "p95": 12.0,
+     "max": 12.0
+    }
+   },
+   "scored_pass_or_fail": {
+    "eligible_scenarios": 100,
+    "agent_ms_per_turn": {
+     "n": 706,
+     "mean": 1667.327,
+     "p50": 1525.026,
+     "p95": 3204.282,
+     "max": 4603.684
+    },
+    "agent_ms_per_conversation": {
+     "n": 100,
+     "mean": 11771.327,
+     "p50": 11293.582,
+     "p95": 19798.102,
+     "max": 21036.91
+    },
+    "simulator_ms_per_turn": {
+     "n": 627,
+     "mean": 1436.166,
+     "p50": 907.775,
+     "p95": 4845.808,
+     "max": 6270.206
+    },
+    "customer_turns": {
+     "n": 100,
+     "mean": 7.06,
+     "p50": 6.0,
+     "p95": 12.0,
+     "max": 12.0
+    }
+   },
+   "ran_without_error": {
+    "eligible_scenarios": 100,
+    "agent_ms_per_turn": {
+     "n": 706,
+     "mean": 1667.327,
+     "p50": 1525.026,
+     "p95": 3204.282,
+     "max": 4603.684
+    },
+    "agent_ms_per_conversation": {
+     "n": 100,
+     "mean": 11771.327,
+     "p50": 11293.582,
+     "p95": 19798.102,
+     "max": 21036.91
+    },
+    "simulator_ms_per_turn": {
+     "n": 627,
+     "mean": 1436.166,
+     "p50": 907.775,
+     "p95": 4845.808,
+     "max": 6270.206
+    },
+    "customer_turns": {
+     "n": 100,
+     "mean": 7.06,
+     "p50": 6.0,
+     "p95": 12.0,
+     "max": 12.0
+    }
+   },
+   "note": "agent and simulator time are measured around separate calls and are never added together"
+  },
+  "original_max_turns_diagnostic": {
+   "exceeded": 91,
+   "of_attempted": 100,
+   "scored": false
+  }
+ }
+}

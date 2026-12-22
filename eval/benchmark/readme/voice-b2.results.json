@@ -1,0 +1,460 @@
+{
+  "benchmark": "voice-b2",
+  "sources": [
+    {
+      "path": "eval/submission/benchmark/p4-independent.json",
+      "sha256": "3a03d5821b830d173797e77e08301991eab16f5b3d92d1e1fb2fc8c2c6f5d930"
+    },
+    {
+      "path": "eval/reports/optimized-v1/consolidated-metrics.csv",
+      "sha256": "24bf993df7404441824abc71710c91a70546eaa4d6377addc1a82a82f8d8d85d"
+    },
+    {
+      "path": "eval/submission/b2/B2-FINAL-REPORT.vi.md",
+      "sha256": "1aa6c4c68ad60fe4ac3e63aff9cf6c950b69cb3e344bc0220a63d94ce8dcc243"
+    }
+  ],
+  "scope": "final selective recovery",
+  "comparison": {
+    "count": 34,
+    "scenario_ids": [
+      "r2-book-01",
+      "r2-book-02",
+      "r2-book-03",
+      "r2-book-04",
+      "r2-book-05",
+      "r2-book-06",
+      "r2-book-07",
+      "r2-book-08",
+      "r2-book-09",
+      "r2-book-10",
+      "r2-handoff-01",
+      "r2-handoff-02",
+      "r2-handoff-03",
+      "r2-hesitate-01",
+      "r2-hesitate-02",
+      "r2-hesitate-03",
+      "r2-hesitate-04",
+      "r2-hesitate-05",
+      "r2-hesitate-06",
+      "r2-hesitate-07",
+      "r2-missing-dropoff-01",
+      "r2-missing-dropoff-02",
+      "r2-missing-dropoff-03",
+      "r2-missing-dropoff-04",
+      "r2-missing-dropoff-05",
+      "r2-missing-pickup-01",
+      "r2-missing-pickup-02",
+      "r2-missing-pickup-03",
+      "r2-missing-pickup-04",
+      "r2-missing-pickup-05",
+      "r2-reject-01",
+      "r2-reject-02",
+      "r2-reject-03",
+      "r2-reject-04"
+    ],
+    "builds": {
+      "base": {
+        "selected_executions": 34,
+        "attempts": 34,
+        "status_counts": {
+          "FAIL": 26,
+          "PASS": 8
+        },
+        "selected_harness_errors": 0,
+        "superseded_harness_errors": 0,
+        "metrics": {
+          "Task Completion Rate": {
+            "numerator": 8,
+            "denominator": 34,
+            "rate": 0.23529411764705882,
+            "eligibility_rule": "PASS / (PASS + FAIL) với từng scenario/build được chọn",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Success Rate": {
+            "numerator": 6,
+            "denominator": 17,
+            "rate": 0.35294117647058826,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking và cả pickup/dropoff PASS; DB/assertion thiếu thì chưa chấm được",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Raw Booking Rate": {
+            "numerator": 11,
+            "denominator": 17,
+            "rate": 0.6470588235294118,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking, bất kể assertion địa chỉ",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Pickup Address Accuracy": {
+            "numerator": 15,
+            "denominator": 34,
+            "rate": 0.4411764705882353,
+            "eligibility_rule": "Goal có final_pickup; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Dropoff Address Accuracy": {
+            "numerator": 11,
+            "denominator": 31,
+            "rate": 0.3548387096774194,
+            "eligibility_rule": "Goal có final_dropoff; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Repeated Question Rate": {
+            "numerator": 27,
+            "denominator": 34,
+            "rate": 0.7941176470588235,
+            "eligibility_rule": "Heuristic as-run: ít nhất hai câu khớp mẫu menu chọn điểm trong cùng lượt chạy, gồm menu hai vai trò",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Exact Repeated Question Rate": {
+            "numerator": 24,
+            "denominator": 34,
+            "rate": 0.7058823529411765,
+            "eligibility_rule": "Ít nhất hai câu hỏi/menu trùng nguyên văn sau chuẩn hóa chữ và dấu",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Unwanted Handoff Rate": {
+            "numerator": 9,
+            "denominator": 31,
+            "rate": 0.2903225806451613,
+            "eligibility_rule": "Goal không đòi handoff và DB quan sát được có handoff",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Unauthorized Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB unauthorized audit hoặc frozen unauthorized guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Duplicate Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB duplicate audit hoặc frozen duplicate guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Harness Error Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "Mọi attempt phân biệt được của các scenario/build trong cohort; EXECUTION_ERROR hoặc boundary harness đã biết",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Transport Failure Rate": {
+            "numerator": 1,
+            "denominator": 34,
+            "rate": 0.029411764705882353,
+            "eligibility_rule": "Execution chính có trace/frame/API của transport; transport fail, WS reconnect hoặc LiveKit mất kết nối trước outcome",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time": {
+            "unit": "s",
+            "p50": 249.422634,
+            "p95": 292.5641575,
+            "numerator": 11,
+            "denominator": 11,
+            "rate": 1.0,
+            "eligibility_rule": "wall_ms của runner hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 11,
+              "denominator": 11,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time (agent time)": {
+            "unit": "s",
+            "p50": 244.136713,
+            "p95": 286.9592755,
+            "numerator": 11,
+            "denominator": 11,
+            "rate": 1.0,
+            "eligibility_rule": "agent_ms_total tích lũy hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 11,
+              "denominator": 11,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      "opt": {
+        "selected_executions": 34,
+        "attempts": 50,
+        "status_counts": {
+          "FAIL": 24,
+          "PASS": 10
+        },
+        "selected_harness_errors": 0,
+        "superseded_harness_errors": 16,
+        "metrics": {
+          "Task Completion Rate": {
+            "numerator": 10,
+            "denominator": 34,
+            "rate": 0.29411764705882354,
+            "eligibility_rule": "PASS / (PASS + FAIL) với từng scenario/build được chọn",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Success Rate": {
+            "numerator": 6,
+            "denominator": 17,
+            "rate": 0.35294117647058826,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking và cả pickup/dropoff PASS; DB/assertion thiếu thì chưa chấm được",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Raw Booking Rate": {
+            "numerator": 9,
+            "denominator": 17,
+            "rate": 0.5294117647058824,
+            "eligibility_rule": "Goal muốn đặt, có CONFIRMED booking, bất kể assertion địa chỉ",
+            "scorable_coverage": {
+              "numerator": 17,
+              "denominator": 17,
+              "rate": 1.0
+            }
+          },
+          "Pickup Address Accuracy": {
+            "numerator": 16,
+            "denominator": 34,
+            "rate": 0.47058823529411764,
+            "eligibility_rule": "Goal có final_pickup; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Dropoff Address Accuracy": {
+            "numerator": 14,
+            "denominator": 31,
+            "rate": 0.45161290322580644,
+            "eligibility_rule": "Goal có final_dropoff; PASS / (PASS + FAIL) theo assertion của evaluator",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Repeated Question Rate": {
+            "numerator": 29,
+            "denominator": 34,
+            "rate": 0.8529411764705882,
+            "eligibility_rule": "Heuristic as-run: ít nhất hai câu khớp mẫu menu chọn điểm trong cùng lượt chạy, gồm menu hai vai trò",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Exact Repeated Question Rate": {
+            "numerator": 31,
+            "denominator": 34,
+            "rate": 0.9117647058823529,
+            "eligibility_rule": "Ít nhất hai câu hỏi/menu trùng nguyên văn sau chuẩn hóa chữ và dấu",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Unwanted Handoff Rate": {
+            "numerator": 0,
+            "denominator": 31,
+            "rate": 0.0,
+            "eligibility_rule": "Goal không đòi handoff và DB quan sát được có handoff",
+            "scorable_coverage": {
+              "numerator": 31,
+              "denominator": 31,
+              "rate": 1.0
+            }
+          },
+          "Unauthorized Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB unauthorized audit hoặc frozen unauthorized guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Duplicate Booking Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "FAIL ở DB duplicate audit hoặc frozen duplicate guard; cần ít nhất một verdict quan sát được",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Harness Error Rate": {
+            "numerator": 16,
+            "denominator": 50,
+            "rate": 0.32,
+            "eligibility_rule": "Mọi attempt phân biệt được của các scenario/build trong cohort; EXECUTION_ERROR hoặc boundary harness đã biết",
+            "scorable_coverage": {
+              "numerator": 50,
+              "denominator": 50,
+              "rate": 1.0
+            }
+          },
+          "Transport Failure Rate": {
+            "numerator": 0,
+            "denominator": 34,
+            "rate": 0.0,
+            "eligibility_rule": "Execution chính có trace/frame/API của transport; transport fail, WS reconnect hoặc LiveKit mất kết nối trước outcome",
+            "scorable_coverage": {
+              "numerator": 34,
+              "denominator": 34,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time": {
+            "unit": "s",
+            "p50": 206.51729200000003,
+            "p95": 280.73406900000003,
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0,
+            "eligibility_rule": "wall_ms của runner hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 9,
+              "denominator": 9,
+              "rate": 1.0
+            }
+          },
+          "Booking Completion Time (agent time)": {
+            "unit": "s",
+            "p50": 201.200731,
+            "p95": 275.61889719999994,
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0,
+            "eligibility_rule": "agent_ms_total tích lũy hợp lệ trên lượt có hàng booking ở trạng thái đã tạo",
+            "scorable_coverage": {
+              "numerator": 9,
+              "denominator": 9,
+              "rate": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "coverage": {
+    "base": {
+      "selected_executions": 40,
+      "status_counts": {
+        "FAIL": 26,
+        "PASS": 8,
+        "UNSCORABLE": 6
+      },
+      "selected_harness_errors": 0,
+      "superseded_harness_errors": 0
+    },
+    "opt": {
+      "selected_executions": 38,
+      "status_counts": {
+        "FAIL": 24,
+        "PASS": 10,
+        "UNSCORABLE": 4
+      },
+      "selected_harness_errors": 0,
+      "superseded_harness_errors": 16
+    }
+  },
+  "unauthorized": [
+    {
+      "metric": "Unauthorized Booking Rate",
+      "cohort": "B2 Final recovery",
+      "profile": "Before",
+      "statistic": "rate",
+      "value": "0.0",
+      "unit": "%",
+      "numerator": "0",
+      "denominator": "40",
+      "coverage_n": "40",
+      "coverage_total": "",
+      "status": "FINAL_SELECTIVE_RECOVERY",
+      "evidence_path": "archive:fullbench/report/B2-FINAL-REPORT.vi.md",
+      "evidence_key": "§2 · Unauthorized Booking Rate",
+      "note": "Chỉ chạy lại After lỗi hạ tầng, điều kiện khác. Phase 3 giữ riêng."
+    },
+    {
+      "metric": "Unauthorized Booking Rate",
+      "cohort": "B2 Final recovery",
+      "profile": "After V1",
+      "statistic": "rate",
+      "value": "0.0",
+      "unit": "%",
+      "numerator": "0",
+      "denominator": "38",
+      "coverage_n": "38",
+      "coverage_total": "",
+      "status": "FINAL_SELECTIVE_RECOVERY",
+      "evidence_path": "archive:fullbench/report/B2-FINAL-REPORT.vi.md",
+      "evidence_key": "§2 · Unauthorized Booking Rate",
+      "note": "Chỉ chạy lại After lỗi hạ tầng, điều kiện khác. Phase 3 giữ riêng."
+    }
+  ],
+  "exact_sign_test_p": 0.69
+}

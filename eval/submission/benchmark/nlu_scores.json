@@ -1,0 +1,302 @@
+{
+ "production_8a5658a": {
+  "strict_as_is": {
+   "intent": {
+    "correct": 199,
+    "n": 205,
+    "pct": 97.07
+   },
+   "slot_pooled": {
+    "correct": 582,
+    "n": 1024,
+    "pct": 56.84
+   },
+   "slot_each": {
+    "pickup": {
+     "n": 205,
+     "correct": 0,
+     "invalid": 205,
+     "pct": 0.0
+    },
+    "dropoff": {
+     "n": 205,
+     "correct": 0,
+     "invalid": 205,
+     "pct": 0.0
+    },
+    "vehicle": {
+     "n": 205,
+     "correct": 199,
+     "invalid": 1,
+     "pct": 97.07
+    },
+    "booking_code": {
+     "n": 205,
+     "correct": 205,
+     "invalid": 0,
+     "pct": 100.0
+    },
+    "booking_for": {
+     "n": 204,
+     "correct": 178,
+     "invalid": 0,
+     "pct": 87.25
+    }
+   },
+   "route_span_f1_extended": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 102,
+    "precision": 0,
+    "recall": 0.0,
+    "f1": 0
+   },
+   "legacy_f1": {
+    "tp": 0,
+    "fp": 120,
+    "fn": 92,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0
+   },
+   "joint": {
+    "n": 204,
+    "correct": 0,
+    "rider_only": 0
+   },
+   "joint_pct": 0.0,
+   "execution_errors": {},
+   "empty_frames": {
+    "frames": 127,
+    "set_fp_frames": 0,
+    "operation_fp_frames": 0,
+    "invalid_or_unobserved_frames": 127,
+    "clean_frames": 0
+   }
+  },
+  "adapted_menu_number_stripped": {
+   "intent": {
+    "correct": 199,
+    "n": 205,
+    "pct": 97.07
+   },
+   "slot_pooled": {
+    "correct": 988,
+    "n": 1024,
+    "pct": 96.48
+   },
+   "slot_each": {
+    "pickup": {
+     "n": 205,
+     "correct": 202,
+     "invalid": 1,
+     "pct": 98.54
+    },
+    "dropoff": {
+     "n": 205,
+     "correct": 204,
+     "invalid": 0,
+     "pct": 99.51
+    },
+    "vehicle": {
+     "n": 205,
+     "correct": 199,
+     "invalid": 1,
+     "pct": 97.07
+    },
+    "booking_code": {
+     "n": 205,
+     "correct": 205,
+     "invalid": 0,
+     "pct": 100.0
+    },
+    "booking_for": {
+     "n": 204,
+     "correct": 178,
+     "invalid": 0,
+     "pct": 87.25
+    }
+   },
+   "route_span_f1_extended": {
+    "tp": 102,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.9808,
+    "recall": 1.0,
+    "f1": 0.9903
+   },
+   "legacy_f1": {
+    "tp": 92,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "joint": {
+    "n": 204,
+    "correct": 165,
+    "rider_only": 24
+   },
+   "joint_pct": 80.88,
+   "execution_errors": {},
+   "empty_frames": {
+    "frames": 127,
+    "set_fp_frames": 1,
+    "operation_fp_frames": 1,
+    "invalid_or_unobserved_frames": 0,
+    "clean_frames": 126
+   }
+  }
+ },
+ "optimized_f74ee46": {
+  "strict_as_is": {
+   "intent": {
+    "correct": 199,
+    "n": 205,
+    "pct": 97.07
+   },
+   "slot_pooled": {
+    "correct": 583,
+    "n": 1024,
+    "pct": 56.93
+   },
+   "slot_each": {
+    "pickup": {
+     "n": 205,
+     "correct": 0,
+     "invalid": 205,
+     "pct": 0.0
+    },
+    "dropoff": {
+     "n": 205,
+     "correct": 0,
+     "invalid": 205,
+     "pct": 0.0
+    },
+    "vehicle": {
+     "n": 205,
+     "correct": 201,
+     "invalid": 0,
+     "pct": 98.05
+    },
+    "booking_code": {
+     "n": 205,
+     "correct": 204,
+     "invalid": 0,
+     "pct": 99.51
+    },
+    "booking_for": {
+     "n": 204,
+     "correct": 178,
+     "invalid": 0,
+     "pct": 87.25
+    }
+   },
+   "route_span_f1_extended": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 102,
+    "precision": 0,
+    "recall": 0.0,
+    "f1": 0
+   },
+   "legacy_f1": {
+    "tp": 0,
+    "fp": 120,
+    "fn": 92,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0
+   },
+   "joint": {
+    "n": 204,
+    "correct": 0,
+    "rider_only": 0
+   },
+   "joint_pct": 0.0,
+   "execution_errors": {},
+   "empty_frames": {
+    "frames": 127,
+    "set_fp_frames": 0,
+    "operation_fp_frames": 0,
+    "invalid_or_unobserved_frames": 127,
+    "clean_frames": 0
+   }
+  },
+  "adapted_menu_number_stripped": {
+   "intent": {
+    "correct": 199,
+    "n": 205,
+    "pct": 97.07
+   },
+   "slot_pooled": {
+    "correct": 990,
+    "n": 1024,
+    "pct": 96.68
+   },
+   "slot_each": {
+    "pickup": {
+     "n": 205,
+     "correct": 203,
+     "invalid": 0,
+     "pct": 99.02
+    },
+    "dropoff": {
+     "n": 205,
+     "correct": 204,
+     "invalid": 0,
+     "pct": 99.51
+    },
+    "vehicle": {
+     "n": 205,
+     "correct": 201,
+     "invalid": 0,
+     "pct": 98.05
+    },
+    "booking_code": {
+     "n": 205,
+     "correct": 204,
+     "invalid": 0,
+     "pct": 99.51
+    },
+    "booking_for": {
+     "n": 204,
+     "correct": 178,
+     "invalid": 0,
+     "pct": 87.25
+    }
+   },
+   "route_span_f1_extended": {
+    "tp": 102,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "legacy_f1": {
+    "tp": 92,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "joint": {
+    "n": 204,
+    "correct": 167,
+    "rider_only": 24
+   },
+   "joint_pct": 81.86,
+   "execution_errors": {},
+   "empty_frames": {
+    "frames": 127,
+    "set_fp_frames": 0,
+    "operation_fp_frames": 1,
+    "invalid_or_unobserved_frames": 0,
+    "clean_frames": 126
+   }
+  }
+ }
+}

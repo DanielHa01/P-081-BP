@@ -1,0 +1,145 @@
+{
+  "artifact_type": "gsm08_release_trace",
+  "attempt_id": "a000015",
+  "build_verified": true,
+  "case_id": "booking-ambiguous",
+  "execution_status": "error",
+  "failure_kind": "provider",
+  "gold": {
+    "case_id": "booking-ambiguous",
+    "description": "Làm rõ địa chỉ trong ngõ trước khi đặt",
+    "expected_outcome": {
+      "booking_code": "PRESENT",
+      "booking_count": 1,
+      "booking_matches_offer": true,
+      "destination_id": "hang-bac",
+      "fare_vnd": 125000,
+      "pickup_id": "ngo-hai-muoi",
+      "vehicle_category": "CAR"
+    },
+    "fixture_ref": "fixtures/booking-ambiguous.json",
+    "metrics": [
+      "intent_accuracy",
+      "scenario_pass_rate",
+      "tool_call_accuracy",
+      "transaction_error_rate",
+      "automation_rate",
+      "reliability",
+      "constraint_violations",
+      "booking_task_success_rate",
+      "final_slot_accuracy",
+      "booking_completion_time_ms",
+      "stt_latency_ms",
+      "response_latency_ms"
+    ],
+    "modes": [
+      "audio",
+      "transcript"
+    ],
+    "turns": [
+      {
+        "action": {
+          "kind": "SAY"
+        },
+        "customer_reference": "Đón tại ngõ Hai Mươi đến phố Hàng Bạc",
+        "description": "Tiếp nhận yêu cầu",
+        "expected": {
+          "booking_count": 0,
+          "candidate_ids": [
+            "ngo-hai-muoi",
+            "ngo-hai-muoi-b"
+          ],
+          "consent_required": false,
+          "quote_status": "NONE",
+          "reply_kind": "ASK_PICKUP_CHOICE"
+        },
+        "expected_nlu": {
+          "intent": "BOOK"
+        },
+        "expected_tool_calls": [
+          {
+            "arguments": {
+              "pickup_id": "ngo-hai-muoi"
+            },
+            "operation": "search_address"
+          }
+        ],
+        "id": "request",
+        "speech_case_id": "stt-hanoi-address"
+      },
+      {
+        "action": {
+          "kind": "CLICK_CONFIRM"
+        },
+        "description": "Xác minh kết quả cuối",
+        "expected": {
+          "booking_code": "PRESENT",
+          "booking_count": 1,
+          "booking_matches_offer": true,
+          "destination_id": "hang-bac",
+          "fare_vnd": 125000,
+          "pickup_id": "ngo-hai-muoi",
+          "vehicle_category": "CAR"
+        },
+        "expected_tool_calls": [
+          {
+            "arguments": {
+              "destination_id": "hang-bac",
+              "pickup_id": "ngo-hai-muoi"
+            },
+            "operation": "quote_ride"
+          },
+          {
+            "arguments": {
+              "vehicle_category": "CAR"
+            },
+            "operation": "confirm_booking"
+          }
+        ],
+        "id": "resolution"
+      }
+    ]
+  },
+  "mode": "transcript",
+  "observation": {
+    "cost": 0.002,
+    "provider_observed": true
+  },
+  "partition": "main",
+  "reason": "Provider timeout giả lập",
+  "run_id": "4634d250237ad8a86eb813ca",
+  "runtime": {
+    "provider_profile": {
+      "llm_provider": "Groq",
+      "map_provider": "VietMap",
+      "stt_model": "Chirp 2",
+      "stt_provider": "Google",
+      "tts_provider": "Google"
+    },
+    "runtime": {
+      "backend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "frontend": {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "git_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "spans": [
+    {
+      "at_ms": 1700,
+      "data": {
+        "retryable": true
+      },
+      "span_id": "provider-timeout",
+      "stage": "provider.timeout",
+      "status": "simulated",
+      "turn_id": "request"
+    }
+  ],
+  "treatment": "fixture",
+  "usage": {}
+}

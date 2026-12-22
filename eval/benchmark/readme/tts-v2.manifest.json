@@ -1,0 +1,375 @@
+{
+  "benchmark": "tts-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/dataset.json",
+      "sha256": "e825904619fbc64d0d8404fdae49b71f43eb2dc564b5c9920ebaf9fbc4b3ce9e"
+    }
+  ],
+  "scope": "Matched input text for each of the three arms",
+  "case_count": 30,
+  "cases": [
+    {
+      "id": "short-01",
+      "category": "short",
+      "history_index": 1,
+      "input_scope": "verbatim sentence suffix",
+      "ground_truth_sha256": "c81ba3e98d48a7e226a08a60813ba90b4a330d3ffa5b51f4e2a479c6ea562af9",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "short",
+        "text": "Nói số, tên, hoặc địa chỉ khác để tìm lại."
+      }
+    },
+    {
+      "id": "short-02",
+      "category": "short",
+      "history_index": 5,
+      "input_scope": "verbatim sentence suffix",
+      "ground_truth_sha256": "a0869ca6040ba46f4902fe9163f3f0eaa90751a79c8e2c51f69845159249995c",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "short",
+        "text": "Bác chọn loại nào ạ?"
+      }
+    },
+    {
+      "id": "short-03",
+      "category": "short",
+      "history_index": 7,
+      "input_scope": "verbatim sentence suffix",
+      "ground_truth_sha256": "b2e4b6e6cf777608fcab93d92b0921cf1c7d8be058906b4251808463c64c413b",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "short",
+        "text": "Bác có muốn đặt chuyến này không?"
+      }
+    },
+    {
+      "id": "short-04",
+      "category": "short",
+      "history_index": 9,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "c246e07f3ad53329382177af5396771ed5923473a790717117b2ebab98eb7c0d",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "short",
+        "text": "Đã ghi nhận chuyến."
+      }
+    },
+    {
+      "id": "short-05",
+      "category": "short",
+      "history_index": 9,
+      "input_scope": "full",
+      "ground_truth_sha256": "2d01596c216eaf199e4f58118750aa66a4d71ec89d9b9b9be90e7efebee55341",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "short",
+        "text": "Bác cho em xin tên hoặc địa chỉ điểm đón để em tìm lại nhé."
+      }
+    },
+    {
+      "id": "address-01",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "d228d1920cd8991a10dd34b55aae55f7b72cdddc6733f68c7c3230f3dc9ce5a3",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "address",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "address-02",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "de05f80afcefb35127b5fe9102aec409b4d428603335013f7e82ed5a7ea23df7",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "address",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "address-03",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "46114fdce821ea66af7fbccb62475946109f16ed6cd5907eaf6b533daf5302ac",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "address",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "address-04",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "c54d260e6097f99875f498af704a9e01aeea535c3eaec86add14106333f6de71",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "address",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "address-05",
+      "category": "address",
+      "history_index": 3,
+      "input_scope": "verbatim sentence prefix",
+      "ground_truth_sha256": "d9482bd7368ab30b2eb49f2a19be40db64ba6ccff177d8121e1d0ac8c61aa9d0",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "address",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "menu-01",
+      "category": "menu",
+      "history_index": 1,
+      "input_scope": "full",
+      "ground_truth_sha256": "b3d35cb5009afac205987f99a1a9ea987301a73e514013537cdaf2a7cd71c75b",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "menu",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "menu-02",
+      "category": "menu",
+      "history_index": 1,
+      "input_scope": "full",
+      "ground_truth_sha256": "4f53765a6bd432a7f315e6c8876a2043003c2e4d12a1ca6adc415036ef9d62a9",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "menu",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "menu-03",
+      "category": "menu",
+      "history_index": 3,
+      "input_scope": "full",
+      "ground_truth_sha256": "9f16eac909b093fbffb6206ba6406751d0575f1a8429117c15187f2f715d2e3d",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "menu",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "menu-04",
+      "category": "menu",
+      "history_index": 1,
+      "input_scope": "full",
+      "ground_truth_sha256": "00445f7127ef57813482617b839d8c978c64e2a5a112d40e1ca319acf381d7d1",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "menu",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "menu-05",
+      "category": "menu",
+      "history_index": 3,
+      "input_scope": "full",
+      "ground_truth_sha256": "4f899376c16edd2310511a59d627f638cc89bd3532fc7f78f656d7f069f5fc9e",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "menu",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "route-01",
+      "category": "route",
+      "history_index": 3,
+      "input_scope": "full",
+      "ground_truth_sha256": "40a066ed22dbddee1f086b7030a18b3a6ecc2cd6a027fd9b5b4726b749afa583",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "route",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "route-02",
+      "category": "route",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "a295391be53f2bc8ad0558b688baafdf50925189ba90aebc7e848f080bce8ade",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "route",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "route-03",
+      "category": "route",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "b78e60220be6ac6ed823c203953cce8458120e4c7927fbadf87dcd692cf189ff",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "route",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "route-04",
+      "category": "route",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "09e001bfb9ca516f7932fe02587dfdb72e1bf1481c7cde4e6b84ff090a7262f8",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "route",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "route-05",
+      "category": "route",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "8396bccaf90ecad7e6e8ca6c41753e7d0b07f752838a208ae1719d3fdeae7945",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "route",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "price-01",
+      "category": "price",
+      "history_index": 5,
+      "input_scope": "full",
+      "ground_truth_sha256": "44f741cc18a5f120dc2a388be2d4f8b41061f488ffbf06314d5a6faac7453f43",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "price",
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bốn mươi chín nghìn, đón sau 8 phút. Ô tô 5 chỗ năm mươi tám nghìn, đón sau 8 phút. Ô tô 7 chỗ bảy mươi lăm nghìn, đón sau 8 phút. Xe máy hai mươi bảy nghìn, đón sau 9 phút. Bác chọn loại nào ạ?"
+      }
+    },
+    {
+      "id": "price-02",
+      "category": "price",
+      "history_index": 7,
+      "input_scope": "full",
+      "ground_truth_sha256": "bbc0076eb12969783a276b92154566b92d245ebf60ba782222231ddf5e0e7e6e",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "price",
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco ba mươi bốn nghìn, đón sau 2 phút. Ô tô 5 chỗ bốn mươi nghìn, đón sau 2 phút. Ô tô 7 chỗ năm mươi hai nghìn, đón sau 2 phút. Xe máy mười tám nghìn, đón sau 2 phút. Bác chọn loại nào ạ?"
+      }
+    },
+    {
+      "id": "price-03",
+      "category": "price",
+      "history_index": 7,
+      "input_scope": "full",
+      "ground_truth_sha256": "3d3744309cd4eca0004a58e24706e749fec176bbe1ac83550de916e45145ecfc",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "price",
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bảy mươi mốt nghìn, đón sau 6 phút. Ô tô 5 chỗ tám mươi ba nghìn, đón sau 6 phút. Ô tô 7 chỗ một trăm lẻ tám nghìn, đón sau 6 phút. Xe máy ba mươi sáu nghìn, đón sau 6 phút. Bác chọn loại nào ạ?"
+      }
+    },
+    {
+      "id": "price-04",
+      "category": "price",
+      "history_index": 7,
+      "input_scope": "full",
+      "ground_truth_sha256": "71a6e6a8a49e7d69255d85e139571248d69b8f1670a886e47c6b9b2f282435bc",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "price",
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco bốn mươi mốt nghìn, đón sau 8 phút. Ô tô 5 chỗ bốn mươi tám nghìn, đón sau 8 phút. Ô tô 7 chỗ sáu mươi hai nghìn, đón sau 8 phút. Xe máy hai mươi mốt nghìn, đón sau 8 phút. Bác chọn loại nào ạ?"
+      }
+    },
+    {
+      "id": "price-05",
+      "category": "price",
+      "history_index": 7,
+      "input_scope": "full",
+      "ground_truth_sha256": "d03fbde449984e3725e7d65fb10851504cc814763023afe7ea1af6c00f695d9f",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "price",
+        "text": "Tổng cước khoảng: Ô tô 4 chỗ Eco ba mươi nghìn, đón sau 8 phút. Ô tô 5 chỗ ba mươi sáu nghìn, đón sau 8 phút. Ô tô 7 chỗ bốn mươi sáu nghìn, đón sau 8 phút. Xe máy mười sáu nghìn, đón sau 9 phút. Bác chọn loại nào ạ?"
+      }
+    },
+    {
+      "id": "booking-01",
+      "category": "booking",
+      "history_index": 7,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "5540185c93a31a0c39aec0626ba3b885cafcb7c8daa76d0fb663057b5f700134",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "booking",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "booking-02",
+      "category": "booking",
+      "history_index": 9,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "2542a0b530132c4eb7882efce9d2bea78a884381da29874d990764d4c174447b",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "booking",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "booking-03",
+      "category": "booking",
+      "history_index": 9,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "363188b3fc00688ea54d8979c1bb881e044468274b018cd8b993edb5246d080a",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "booking",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "booking-04",
+      "category": "booking",
+      "history_index": 9,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "7b5de232a951a924203911e487094193e2f57885d0952c137250efac7f0c6e91",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "booking",
+        "text_visibility": "restricted"
+      }
+    },
+    {
+      "id": "booking-05",
+      "category": "booking",
+      "history_index": 9,
+      "input_scope": "full offer confirmation",
+      "ground_truth_sha256": "9ce5713d8913f29f3c4863ead930f94e97adb6ab949dcdc62548ac5096774223",
+      "ground_truth": {
+        "type": "synthesis_input",
+        "category": "booking",
+        "text_visibility": "restricted"
+      }
+    }
+  ],
+  "planned_per_config": 30,
+  "scored_per_config": 30
+}

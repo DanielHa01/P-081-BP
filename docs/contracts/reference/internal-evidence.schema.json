@@ -1,0 +1,382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Server-only evidence persisted in call_events",
+  "description": "Not accepted from browser or arbitrary LLM tool result. event_id/call/seq/time stored in columns, remaining fields in payload_redacted; amounts/address text resolved from immutable authoritative resource, not copied into log.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "context_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_epoch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_type": {
+          "type": "string",
+          "const": "internal.presentation.completed"
+        },
+        "purpose": {
+          "type": "string",
+          "const": "ROUTE"
+        },
+        "pickup_candidate_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "dropoff_candidate_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "summary_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "SCREEN",
+            "AUDIO"
+          ]
+        },
+        "completed": {
+          "const": true
+        },
+        "response_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        }
+      },
+      "required": [
+        "event_id",
+        "call_session_id",
+        "seq",
+        "occurred_at",
+        "context_revision",
+        "audio_epoch",
+        "event_type",
+        "purpose",
+        "pickup_candidate_id",
+        "dropoff_candidate_id",
+        "summary_hash",
+        "channel",
+        "completed",
+        "response_id"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "channel": {
+                "const": "AUDIO"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "response_id": {
+                "type": "string",
+                "format": "uuid"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "context_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_epoch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_type": {
+          "type": "string",
+          "const": "internal.presentation.completed"
+        },
+        "purpose": {
+          "type": "string",
+          "const": "BOOKING"
+        },
+        "confirmation_request_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "summary_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "SCREEN",
+            "AUDIO"
+          ]
+        },
+        "completed": {
+          "const": true
+        },
+        "response_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        }
+      },
+      "required": [
+        "event_id",
+        "call_session_id",
+        "seq",
+        "occurred_at",
+        "context_revision",
+        "audio_epoch",
+        "event_type",
+        "purpose",
+        "confirmation_request_id",
+        "summary_hash",
+        "channel",
+        "completed",
+        "response_id"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "channel": {
+                "const": "AUDIO"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "response_id": {
+                "type": "string",
+                "format": "uuid"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "context_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_epoch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_type": {
+          "type": "string",
+          "const": "internal.customer.confirmed"
+        },
+        "purpose": {
+          "type": "string",
+          "const": "BOOKING"
+        },
+        "confirmation_request_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "summary_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "BUTTON",
+            "VOICE"
+          ]
+        },
+        "customer_final_event_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        },
+        "presentation_event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "decision": {
+          "type": "string",
+          "const": "CONFIRM"
+        }
+      },
+      "required": [
+        "event_id",
+        "call_session_id",
+        "seq",
+        "occurred_at",
+        "context_revision",
+        "audio_epoch",
+        "event_type",
+        "purpose",
+        "confirmation_request_id",
+        "summary_hash",
+        "channel",
+        "customer_final_event_id",
+        "presentation_event_id",
+        "decision"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "channel": {
+                "const": "VOICE"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "customer_final_event_id": {
+                "type": "string",
+                "format": "uuid"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "customer_final_event_id": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "context_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_epoch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_type": {
+          "type": "string",
+          "const": "internal.operator.verbal_consent"
+        },
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "ROUTE",
+            "BOOKING"
+          ]
+        },
+        "summary_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "channel": {
+          "type": "string",
+          "const": "OPERATOR_VERBAL"
+        },
+        "decision": {
+          "type": "string",
+          "const": "CONFIRM"
+        }
+      },
+      "required": [
+        "event_id",
+        "call_session_id",
+        "seq",
+        "occurred_at",
+        "context_revision",
+        "audio_epoch",
+        "event_type",
+        "purpose",
+        "summary_hash",
+        "channel",
+        "decision"
+      ]
+    }
+  ]
+}

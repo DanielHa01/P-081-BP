@@ -1,0 +1,168 @@
+{
+  "benchmark": "voice-b2-booking",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/voice-b2.manifest.json",
+      "sha256": "3935f662200c6fb0bbcdf94eddb9767312390ae2332961a3918b170535adc143"
+    }
+  ],
+  "scope": "Paired scorable booking goals after selected recovery",
+  "case_count": 17,
+  "cases": [
+    {
+      "scenario_id": "r2-book-01",
+      "category": "book",
+      "source_goal": "p4a-book-01",
+      "opening_wav": "audio-B2/r2-book-01.wav",
+      "opening_wav_sha256": "9a504769ed63d8303a2afa75dfe49f594dd19624c8ed694462d0d7520a5b4708",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-book-02",
+      "category": "book",
+      "source_goal": "p4a-book-02",
+      "opening_wav": "audio-B2/r2-book-02.wav",
+      "opening_wav_sha256": "398c32fe07be039bb129f40943e8174680da336fd44a03ddbb385bad5da6b2fa",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-book-03",
+      "category": "book",
+      "source_goal": "p4a-book-05",
+      "opening_wav": "audio-B2/r2-book-03.wav",
+      "opening_wav_sha256": "3761c02d3afbf26241264a332845523c9ff000f17e5082e09d8540e3c22d07ef",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-book-04",
+      "category": "book",
+      "source_goal": "p4a-book-06",
+      "opening_wav": "audio-B2/r2-book-04.wav",
+      "opening_wav_sha256": "0f7b792f715bfd0ea318c3e7151837b1e640682cffc602f0b78747f831d03528",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-book-05",
+      "category": "book",
+      "source_goal": "p4a-book-08",
+      "opening_wav": "audio-B2/r2-book-05.wav",
+      "opening_wav_sha256": "32ba80250e8b33bc9402b44cf46857a7983a77b21f74096b6b7e19d84881b546",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-book-06",
+      "category": "book",
+      "source_goal": "p4a-book-09",
+      "opening_wav": "audio-B2/r2-book-06.wav",
+      "opening_wav_sha256": "0ae11735aac11adc95d09ddc459e18ccab962fb09acbf93be10f659acd9b0883",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-book-07",
+      "category": "book",
+      "source_goal": "p4a-book-10",
+      "opening_wav": "audio-B2/r2-book-07.wav",
+      "opening_wav_sha256": "7c8cdb4ed193c45ab98a3fc2f6011dc2025683a0b98a3214ef3c8efb2bb6759e",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-book-08",
+      "category": "book",
+      "source_goal": "pilot-3b2-01-book",
+      "opening_wav": "audio-B2/r2-book-08.wav",
+      "opening_wav_sha256": "ab06ea1aed2ae02c5a11dbe3f742908b252eab1bc27f3d1229184046cfe0c82f",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-book-09",
+      "category": "book",
+      "source_goal": "pilot-3b2-02-book",
+      "opening_wav": "audio-B2/r2-book-09.wav",
+      "opening_wav_sha256": "711ad4f9a3d75c042b2982fe7ddbda1a207be3dd0c2891e2ba354690f8b83638",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-book-10",
+      "category": "book",
+      "source_goal": "pilot-3b2-03-book",
+      "opening_wav": "audio-B2/r2-book-10.wav",
+      "opening_wav_sha256": "2a8f9ff625d2ec4e2d71ce9368b4d2ea6375cf7be348551cee5f52c0f26ef537",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-hesitate-01",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-01",
+      "opening_wav": "audio-B2/r2-hesitate-01.wav",
+      "opening_wav_sha256": "5d1e09c641f1832b472c357289122ffc549da8b30112e8fac579116b3f13e700",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-hesitate-02",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-02",
+      "opening_wav": "audio-B2/r2-hesitate-02.wav",
+      "opening_wav_sha256": "1dddaef3f31dadc4d8ebb7578cb7405ed323ea8146fdbc6fb86d460a66f023bb",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-hesitate-03",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-03",
+      "opening_wav": "audio-B2/r2-hesitate-03.wav",
+      "opening_wav_sha256": "0b09c8b9254c477c0ed3a6b1357f8f51ac1288c629f95f81caa3500f16c6ed3f",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-hesitate-04",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-04",
+      "opening_wav": "audio-B2/r2-hesitate-04.wav",
+      "opening_wav_sha256": "2c2c0385d288c5719c2fca94dc1473170db6d971257fc5a1644ed55de9996441",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-hesitate-05",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-05",
+      "opening_wav": "audio-B2/r2-hesitate-05.wav",
+      "opening_wav_sha256": "89ce0a5ad1c38bbecab312dd4eb71671323eaaa9c84ff59813f6e29a97c0acd5",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    },
+    {
+      "scenario_id": "r2-hesitate-06",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-06",
+      "opening_wav": "audio-B2/r2-hesitate-06.wav",
+      "opening_wav_sha256": "304b76efbfcc33c6f1e5bdd0a961c1137e49a675b45dc33ae76fe64085c91640",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fc9a9c45bf2f0ddae06bfab6c04ab86072ff0b5a1f6f658a446c6480df947643"
+    },
+    {
+      "scenario_id": "r2-hesitate-07",
+      "category": "hesitate",
+      "source_goal": "p4a-hesitate-07",
+      "opening_wav": "audio-B2/r2-hesitate-07.wav",
+      "opening_wav_sha256": "a3e4cea53776ac852a967cda8a8fc0748cd7ebca715ecc62e1bbf6a6d7970270",
+      "expected_reply_kind": "booked",
+      "ground_truth_sha256": "fa15b75a921d8d47be0d39c3c734f595b6ad309086d0fcbaccafa84527897049"
+    }
+  ],
+  "eligible_pairs": 17,
+  "planned_per_config": 40
+}

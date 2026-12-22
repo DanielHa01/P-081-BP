@@ -1,0 +1,34 @@
+# Same production-safe Ops Agent receivers as bootstrap.sh plus the worker spool.
+# Review and merge on the target host during the approved release.
+logging:
+  receivers:
+    gsm08:
+      type: files
+      include_paths:
+        - /var/lib/gsm08-observability/operational.jsonl
+        - /var/lib/gsm08-observability/diagnostic.jsonl
+        - /var/lib/gsm08-observability/worker-operational.jsonl
+  processors:
+    gsm08_json:
+      type: parse_json
+  service:
+    pipelines:
+      gsm08:
+        receivers: [gsm08]
+        processors: [gsm08_json]
+combined:
+  receivers:
+    otlp:
+      type: otlp
+      grpc_endpoint: 127.0.0.1:4317
+      metrics_mode: googlecloudmonitoring
+metrics:
+  service:
+    pipelines:
+      otlp:
+        receivers: [otlp]
+traces:
+  service:
+    pipelines:
+      otlp:
+        receivers: [otlp]

@@ -1,0 +1,24 @@
+defaults
+    mode tcp
+    timeout connect 5s
+    timeout client 5m
+    timeout server 5m
+    timeout tunnel 1h
+
+frontend public_tls
+    bind @EDGE_BIND_IPV4@:443
+    tcp-request inspect-delay 5s
+    acl tls_hello req.ssl_hello_type 1
+    acl web_sni req.ssl_sni -i @WEB_HOST@
+    acl turn_sni req.ssl_sni -i @TURN_HOST@
+    tcp-request content reject if tls_hello !web_sni !turn_sni
+    tcp-request content accept if tls_hello
+    tcp-request content reject if WAIT_END
+    use_backend web_tls if web_sni
+    use_backend turn_tls if turn_sni
+
+backend web_tls
+    server caddy 127.0.0.1:8443 send-proxy-v2
+
+backend turn_tls
+    server livekit 127.0.0.1:5349

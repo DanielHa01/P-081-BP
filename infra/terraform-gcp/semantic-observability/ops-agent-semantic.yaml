@@ -1,0 +1,48 @@
+# Ops Agent configuration for the QA semantic telemetry. PREPARED, NOT APPLIED.
+# Replaces /etc/google-cloud-ops-agent/config.yaml on the isolated QA host only. The first receiver/pipeline is the
+# existing production-safe one from bootstrap.sh, unchanged; the semantic files go to their own log so they can be
+# routed to a restricted bucket and excluded from _Default.
+logging:
+  receivers:
+    gsm08:
+      type: files
+      include_paths:
+        - /var/lib/gsm08-observability/operational.jsonl
+        - /var/lib/gsm08-observability/diagnostic.jsonl
+    gsm08_semantic:                       # log name: projects/<project>/logs/gsm08_semantic
+      type: files
+      include_paths:
+        - /var/lib/gsm08-observability/semantic.jsonl          # API process
+        - /var/lib/gsm08-observability/worker-semantic.jsonl   # LiveKit QA worker (same host, or its own host's copy)
+      record_log_file_path: false
+  processors:
+    gsm08_json:
+      type: parse_json
+    gsm08_semantic_json:
+      # The records carry logging.googleapis.com/trace, /spanId and /trace_sampled, which the agent promotes to the
+      # LogEntry fields so Logs Explorer links to Cloud Trace. They require GSM_OBS_GCP_PROJECT on the producer.
+      type: parse_json
+  service:
+    pipelines:
+      gsm08:
+        receivers: [gsm08]
+        processors: [gsm08_json]
+      gsm08_semantic:
+        receivers: [gsm08_semantic]
+        processors: [gsm08_semantic_json]
+combined:
+  receivers:
+    otlp:
+      type: otlp
+      grpc_endpoint: 127.0.0.1:4317
+      metrics_mode: googlecloudmonitoring
+metrics:
+  service:
+    pipelines:
+      otlp:
+        receivers: [otlp]
+traces:
+  service:
+    pipelines:
+      otlp:
+        receivers: [otlp]

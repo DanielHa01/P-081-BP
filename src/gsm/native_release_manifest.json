@@ -1,0 +1,106 @@
+{
+  "schema": "gsm08-native-release-v1",
+  "fixed": {
+    "shared": {
+      "APP_ENV": "production",
+      "GSM_ENABLE_MOCK": "false",
+      "GSM_LIVEKIT_ENABLED": "true",
+      "GSM_LIVEKIT_APPLICATION_EVENTS": "1",
+      "GOOGLE_TTS_STREAMING": "1",
+      "GOOGLE_TTS_VOICE": "vi-VN-Chirp3-HD-Aoede",
+      "GOOGLE_TTS_DISABLE_LOCAL_CAP": "0"
+    },
+    "api": {
+      "GSM_RELEASE_VOICE_MODE": "FULL",
+      "GSM_WEB_SESSION_ALLOW_HTTP_LOOPBACK": "false",
+      "GSM_STRUCTURED_DIALOGUE": "1",
+      "GSM_MANUAL_INPUT_POLICY": "NONVOICE_PILOT",
+      "GSM_NLU_MAP_JUDGE_PROVIDER": "DEEPSEEK",
+      "GSM_NLU_CONSENT_PROVIDER": "JEV",
+      "GSM_MAP_PROVIDER": "VIETMAP",
+      "GSM_LIVEKIT_API_URL": "http://livekit:7880"
+    },
+    "worker": {
+      "GSM_LIVEKIT_WEBRTC_BARGE_IN": "1",
+      "LIVEKIT_URL": "ws://livekit:7880"
+    },
+    "frontend": {
+      "VITE_API_BASE_URL": "",
+      "VITE_GSM_WEB_SESSION": "1",
+      "VITE_GSM_STAGING_LIVEKIT": "0",
+      "VITE_QA_LIVEKIT": "0",
+      "VITE_QA_DIAGNOSTICS": "0",
+      "VITE_QA_CONTROLS": "0"
+    }
+  },
+  "disabled_flags": [
+    "GSM_LIVEKIT_PIPELINE_QA", "GSM_LIVEKIT_NATIVE_GRAPH_QA", "GSM_LIVEKIT_CONSENT_QA",
+    "GSM_LIVEKIT_AOEDE_QA", "GSM_HUMAN_RELAY_QA", "GSM_HUMAN_RELAY_ENABLED",
+    "GSM_LIVEKIT_PIPECAT_SHADOW", "GSM_B3_SHADOW_RECOVERY",
+    "GSM_OBS_SEMANTIC_DEBUG", "GSM_LIVEKIT_SEMANTIC_CONTENT", "GSM_VOICE_TRACE"
+  ],
+  "empty_for_release": [
+    "GSM_LIVEKIT_WORKER_QA", "GSM_LIVEKIT_BASELINE_MODE",
+    "GSM_LIVEKIT_BASELINE_WAV", "GSM_LIVEKIT_VIETNOTE_TRACE"
+  ],
+  "environment_specific": {
+    "shared": [
+      "GSM_NATIVE_RELEASE_ENVIRONMENT", "GSM_RELEASE_SHA", "GSM_LIVEKIT_AGENT_NAME",
+      "GSM_NATIVE_WORKER_ATTESTATION", "GSM_VOICE_USAGE_DIR", "GOOGLE_TTS_LIMIT_CHARACTERS"
+    ],
+    "api": [
+      "CORS_ORIGINS", "GSM_WEB_SESSION_ORIGINS", "GSM_VOICE_PILOT_CAPTION_ORIGIN",
+      "GSM_VOICE_WS_URL", "GSM_LIVEKIT_URL", "SMTP_HOST"
+    ],
+    "worker": [
+      "GSM_LIVEKIT_BACKEND_URL", "GSM_LIVEKIT_CHUNKFORMER_MODEL_DIR",
+      "GSM_LIVEKIT_CHUNKFORMER_MAX_TURN_SECONDS"
+    ],
+    "frontend": ["VITE_VOICE_WS_ORIGIN", "VITE_GSM_RELEASE_SHA", "VITE_VIETMAP_TILEMAP_KEY"],
+    "adc_overrides": ["GOOGLE_CLOUD_PROJECT", "GOOGLE_CLOUD_QUOTA_PROJECT"],
+    "api_quota": ["GSM_NLU_REQUESTS_PER_CALL", "GSM_NLU_REQUESTS_PER_DAY"],
+    "observability": ["GSM_OBS_GCP_PROJECT", "GSM_OBS_OTLP_ENDPOINT", "GSM_OBS_SPOOL_DIRECTORY",
+                      "GSM_OBS_SAMPLING_RATE"],
+    "operator_preflight": [
+      "Public DNS and web certificate", "TURN DNS and certificate", "External UDP and TURN-only smoke",
+      "Container CPU and memory budgets", "Disk and model mount headroom",
+      "Actual provider quotas, credential grants and destination project",
+      "Explicit SIMULATED dispatch approval", "Existing authentication and session policy"
+    ]
+  },
+  "secret_references": {
+    "api": [
+      "DATABASE_URL", "REDIS_URL", "GSM_JWT_SECRET", "OTP_HMAC_SECRET", "SMTP_APP_PASSWORD",
+      "GSM_LIVEKIT_API_KEY", "GSM_LIVEKIT_API_SECRET", "GSM_LIVEKIT_WORKER_TOKEN",
+      "DEEPSEEK_API_KEY", "TYPESAFE_API_KEY", "VIETMAP_API_KEY"
+    ],
+    "worker": ["LIVEKIT_API_KEY", "LIVEKIT_API_SECRET", "GSM_LIVEKIT_WORKER_TOKEN"],
+    "worker_forbidden": [
+      "DATABASE_URL", "REDIS_URL", "GSM_JWT_SECRET", "OTP_HMAC_SECRET", "SMTP_APP_PASSWORD",
+      "GSM_VOICE_SERVICE_SECRET", "DEEPSEEK_API_KEY", "TYPESAFE_API_KEY", "VIETMAP_API_KEY"
+    ]
+  },
+  "profiles": {
+    "staging": {"min_chunkformer_turn_seconds": 0},
+    "production": {"min_chunkformer_turn_seconds": 1, "disabled_flags": ["GSM_OBS_QA_FULL_SAMPLE", "GSM_NLU_DISABLE_LOCAL_CAP"]}
+  },
+  "artifacts": {
+    "require_full_git_sha": true,
+    "frontend_evidence": ["lockfile SHA-256", "served HTML SHA-256", "served JS SHA-256"],
+    "image_evidence": ["API digest", "worker digest", "SFU digest", "OCI source revision"],
+    "sfu": "livekit/livekit-server:v1.13.11",
+    "chunkformer_revision": "9863592e00d6c02634c4ce2db8a4f3414f1ba7d6",
+    "chunkformer_files": ["config.yaml", "global_cmvn", "pytorch_model.pt", "vocab.txt"],
+    "worker_health_port": 17891
+  },
+  "network": {
+    "public_https_wss_tcp": 443,
+    "sfu_internal": 7880,
+    "rtc_udp": 7882,
+    "rtc_tcp_optional": 7881,
+    "turn_udp": 3478,
+    "turn_tls_tcp": 443,
+    "worker_backend": "http://127.0.0.1:8000"
+  },
+  "execution": {"dispatch_mode": "SIMULATED", "worker_idle_processes": 1, "worker_init_seconds": 90, "chunkformer_threads": 2}
+}

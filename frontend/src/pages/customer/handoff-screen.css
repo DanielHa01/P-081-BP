@@ -1,0 +1,341 @@
+/* H1 keeps one page background behind both content columns. */
+.desktop-call .call-grid[data-support-view='true'] {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: var(--stage-height);
+  padding: 28px max(28px, calc((100% - 1280px) / 2));
+  grid-template-columns: minmax(0, 328px) minmax(0, 1fr);
+  gap: 26px;
+  align-content: center;
+  align-items: center;
+  background: radial-gradient(ellipse at 50% 44%, #f0fcf8 12%, #ddf5ee 100%);
+}
+[data-theme='dark'] .desktop-call .call-grid[data-support-view='true'] {
+  background: radial-gradient(ellipse at 50% 43%, #0c3038, #071f26 75%);
+}
+.desktop-call .call-grid[data-support-view='true'] > :is(.call-main, .booking-column) {
+  position: relative;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: var(--call-ink);
+}
+.desktop-call .call-grid[data-support-view='true'] > .booking-column {
+  display: grid;
+  align-content: center;
+  min-height: 440px;
+}
+
+.desktop-call .call-grid[data-support-view='true'] > .call-main > .voice-panel { display: none; }
+.desktop-call .waiting-intro.human-wait-context {
+  display: block;
+  padding: clamp(20px, 2vw, 24px);
+  color: var(--call-ink);
+  border: 1px solid #bfe7dd;
+  border-radius: 24px;
+  box-shadow: 0 16px 42px #174f4914;
+}
+[data-theme='dark'] .desktop-call .waiting-intro.human-wait-context {
+  border-color: #2dd4bf38;
+  box-shadow: 0 16px 42px #020b0e55;
+}
+.desktop-call .context-transfer-card h2 {
+  margin: 0;
+  color: var(--call-muted);
+  font-size: .8rem;
+  text-transform: uppercase;
+}
+.desktop-call .context-summary,
+.desktop-call .wait-privacy-note {
+  margin: 8px 0 0;
+  color: var(--call-muted);
+  font-size: .875rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.desktop-call .context-details { margin-top: 12px; border-top: 1px solid var(--call-line); }
+.desktop-call .context-details summary {
+  padding: 9px 0 3px;
+  color: var(--call-ink);
+  font-size: .875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.desktop-call .context-details dl { display: grid; gap: 8px; margin: 8px 0 0; }
+.desktop-call .context-details dt { color: var(--call-muted); font-size: .8rem; }
+.desktop-call .context-details dd { margin: 2px 0 0; font-size: .875rem; overflow-wrap: anywhere; }
+.desktop-call .wait-privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--call-muted);
+}
+.desktop-call .wait-privacy-note > svg { flex: none; margin-top: 2px; }
+
+.support-context-heading { margin-bottom: 16px; color: var(--call-ink); }
+.support-context-heading > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: .8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.support-context-heading h2 { margin: 5px 0 0; font-size: 1.375rem; }
+.desktop-call .context-details .support-route-points { gap: 12px; }
+.desktop-call .support-route-points dt { color: var(--call-ink); font-weight: 700; }
+.support-route-points > div { position: relative; padding-inline-start: 24px; }
+.support-route-points > div::before {
+  content: '';
+  position: absolute;
+  inset: .28em auto auto 0;
+  width: 13px;
+  aspect-ratio: 1;
+  border: 3px solid var(--call-muted);
+  border-radius: 50%;
+}
+.support-route-points > div:first-child::after {
+  content: '';
+  position: absolute;
+  inset: calc(.28em + 15px) auto -12px 5px;
+  border-inline-start: 2px dashed var(--call-line);
+}
+.support-route-points > div[data-present='true']::before { border-color: var(--call-accent); }
+.support-route-points > div:nth-child(2)[data-present='true']::before { border-color: var(--call-end); }
+.desktop-call .support-route-points dd { font-size: 1rem; font-weight: 700; }
+.human-wait-context .context-details .support-context-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--call-line);
+}
+.support-context-facts > div + div { padding-inline-start: 10px; border-inline-start: 1px solid var(--call-line); }
+.support-context-facts dd { font-weight: 700; }
+
+.support-missing-slots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  padding: 3px 7px;
+  color: #815014;
+  background: #fff3d5;
+  border: 1px solid #e8c584;
+  border-radius: 7px;
+  font-size: .75rem;
+}
+[data-theme='dark'] .support-missing-slots { color: #ffe1a4; background: #4b361d; border-color: #896227; }
+.support-route-points dd[data-updated='true'] { background: var(--call-selected); border-radius: 5px; }
+.support-journey-actions { display: grid; gap: 8px; margin-top: 16px; }
+.support-booking-receipt { margin: 8px 0; padding: 8px 12px; border-inline-start: 3px solid var(--call-accent); background: var(--call-soft); color: var(--call-ink); overflow-wrap: anywhere; }
+.support-journey-actions .button { justify-content: flex-start; text-align: start; min-height: 44px; background: var(--call-glass); }
+.support-journey-actions p { margin: 0; color: var(--call-ink); font-size: .8125rem; }
+.support-map-dialog {
+  width: min(800px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: clamp(14px, 3vw, 24px);
+  color: var(--call-ink);
+  background: var(--call-form);
+  border: 1px solid var(--call-line);
+  border-radius: 24px;
+}
+.support-map-dialog::backdrop { background: #061a2380; }
+.support-map-dialog :is(header, footer) { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.support-map-dialog header { margin-bottom: 14px; }
+.support-map-dialog h2 { margin: 0; }
+.support-map-dialog .route-map { min-height: clamp(220px, 42dvh, 420px); }
+.support-map-points { display: grid; gap: 8px; }
+.support-map-points dt { font-weight: 700; }
+.support-map-points dd { margin: 0; overflow-wrap: anywhere; }
+.support-map-dialog .map-point-label.shared { inset-block: calc(100% + 4px) auto; }
+.support-map-dialog .map-point-label.shared::before { border-radius: 50%; background: #2563eb; }
+.support-page-art { position: absolute; inset: 0; pointer-events: none; }
+.support-page-art > .urban-map-art {
+  z-index: 0;
+  display: block;
+  mask-image: radial-gradient(ellipse at 50% 44%, #0005, #000 77%);
+}
+.support-page-art > .urban-map-art::before,
+.support-page-art > .urban-map-art::after,
+.support-page-art .urban-corner-route { display: none; }
+.support-page-art .urban-streets {
+  color: #178c83;
+  opacity: .17;
+  filter: drop-shadow(.8px .8px 0 #fff);
+}
+.support-page-art .topographic-contours {
+  opacity: .22;
+  --contour-north-width: clamp(320px, 62%, 1060px);
+  --contour-south-width: clamp(375px, 76%, 1170px);
+}
+.support-page-art .contour-north { left: auto; right: 0; transform: scaleX(-1); }
+.support-page-art .contour-south { right: auto; left: 0; transform: scaleX(-1); }
+
+.desktop-call .handoff-stage.calm-wait-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  min-width: 0;
+  padding: 20px;
+  color: var(--call-ink);
+  background: var(--call-form);
+  border: 1px solid var(--call-line);
+  border-radius: 24px;
+  overflow-wrap: anywhere;
+}
+.desktop-call .handoff-stage.calm-wait-card:is([data-status='WAITING'], [data-status='CLAIMED']) {
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px;
+  gap: 20px;
+  background: linear-gradient(149deg, #f1fcf9, #fff 44%, #f8fffd);
+  border-color: #bee5de;
+  box-shadow: 0 16px 42px #174f4914;
+}
+[data-theme='dark'] .desktop-call .handoff-stage.calm-wait-card:is([data-status='WAITING'], [data-status='CLAIMED']) {
+  background: linear-gradient(149deg, #12343c, #0c252d 72%);
+  border-color: #2dd4bf38;
+  box-shadow: 0 16px 42px #020b0e55;
+}
+
+.desktop-call .handoff-card-heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+}
+.desktop-call .handoff-card-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  color: var(--call-accent);
+  background: var(--call-soft);
+  border: 1px solid var(--call-line);
+  border-radius: 15px;
+}
+.desktop-call .handoff-card-kicker {
+  color: var(--call-accent);
+  font-weight: 800;
+  font-size: .8rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.desktop-call .handoff-card-heading h2 { margin: 4px 0 0; color: inherit; font-size: 1.3rem; line-height: 1.2; }
+.desktop-call .calm-wait-card:is([data-status='WAITING'], [data-status='CLAIMED']) .handoff-card-heading h2 { font-size: 1.75rem; letter-spacing: -.025em; }
+.desktop-call .handoff-card-heading p { margin: 6px 0 0; color: var(--call-muted); line-height: 1.5; }
+.desktop-call .handoff-queue-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: stretch;
+  margin: 0;
+  width: 100%;
+  padding: 16px 0;
+  border-block: 1px solid var(--call-line);
+}
+.desktop-call .handoff-queue-info > div + div { border-inline-start: 1px solid var(--call-line); padding-inline-start: 20px; }
+.desktop-call .handoff-queue-info dt { font-weight: 700; font-size: .95rem; }
+.desktop-call .handoff-queue-info dd { margin: 6px 0 0; color: var(--call-muted); font-size: .875rem; line-height: 1.5; }
+.desktop-call .handoff-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  color: var(--call-muted);
+  font-size: .875rem;
+  list-style: none;
+}
+.desktop-call .handoff-meta > li { display: flex; align-items: center; gap: 7px; }
+.desktop-call .handoff-meta svg { flex: none; color: var(--call-accent); }
+.desktop-call .handoff-actions { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; }
+.desktop-call .handoff-actions .button { min-height: 46px; min-width: 12rem; margin: 0; }
+.desktop-call .handoff-actions .button[aria-busy='true'] { cursor: wait; }
+.desktop-call .handoff-actions .button:focus-visible,
+.desktop-call .context-details summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.desktop-call .withdraw-help { flex-basis: 100%; color: var(--call-muted); font-size: .8125rem; }
+.desktop-call .calm-wait-card > p { margin: 0; }
+.desktop-call .calm-wait-card > [role='alert'] { color: var(--danger); }
+
+.desktop-call .call-grid[data-support-active='true'] > .booking-column { min-width: 0; }
+.desktop-call .handoff-conversation { width: 100%; }
+.desktop-call .handoff-stage.calm-wait-card[data-status='CLAIMED']:has(.handoff-conversation-heading) {
+  padding: clamp(18px, 3vw, 32px);
+  gap: 14px;
+}
+.handoff-conversation-heading {
+  display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  justify-self: stretch; padding-bottom: 14px; border-bottom: 1px solid var(--call-line);
+}
+.handoff-conversation-heading h2 { margin: 0; font-size: clamp(1.1rem, 2vw, 1.65rem); }
+.support-staff-name { margin: 5px 0 0; color: var(--call-muted); }
+.support-call-duration { padding: 4px 10px; background: var(--call-soft); border-radius: 999px; font: 600 .875rem ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+[data-conversation-state='connected'] .handoff-conversation-heading h2::before {
+  content: '';
+  display: inline-block;
+  width: .53em;
+  aspect-ratio: 1;
+  margin-inline-end: .55em;
+  border-radius: 50%;
+  background: #0a9f55;
+  box-shadow: 0 0 9px #22c55e66;
+}
+[data-theme='dark'] [data-conversation-state='connected'] .handoff-conversation-heading h2::before { background: #39e681; }
+.desktop-call .handoff-conversation-actions { justify-content: center; }
+.desktop-call .handoff-actions .call-end { gap: 8px; max-width: 260px; color: var(--call-end); background: var(--call-end-hover); border-color: color-mix(in srgb, var(--call-end) 30%, transparent); }
+.desktop-call .handoff-actions .call-end:hover { border-color: currentColor; }
+.handoff-header-button { position: relative; }
+.desktop-workspace .sidebar #customer-call-header-actions .handoff-header-button[aria-current='page'] {
+  background: var(--call-selected);
+  color: var(--call-accent);
+}
+.handoff-unread {
+  position: absolute;
+  inset: -6px -6px auto auto;
+  display: grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding-inline: 3px;
+  border: 2px solid var(--call-form);
+  border-radius: 999px;
+  background: #be123c;
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.handoff-invitation.feedback-surface {
+  position: fixed;
+  z-index: 110;
+  inset: calc(var(--ride-header-height, 80px) + 10px) max(16px, env(safe-area-inset-right)) auto auto;
+  display: grid;
+  gap: 12px;
+  padding: 15px 22px 23px;
+  font-size: 18px;
+  pointer-events: auto;
+}
+.handoff-invitation-title { display: flex; gap: 12px; align-items: center; }
+.handoff-invitation p { margin: 0; font-size: .875rem; color: inherit; }
+.handoff-invitation-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.handoff-invitation-actions .button { min-height: 44px; }
+.handoff-invitation-actions .button-secondary { background: transparent; color: inherit; border-color: #9ae7dc80; }
+.handoff-invitation-actions .button-secondary:hover { background: #a0f8e924; }
+.handoff-invitation-actions .button:focus-visible { outline-color: #b8fff0; }
+
+@media (max-width: 960px) {
+  .desktop-call .call-grid[data-support-view='true'] { align-content: start; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 16px; reading-flow: grid-rows; }
+  .desktop-call .call-grid[data-support-view='true'] > .booking-column { grid-row: 1; min-height: 0; }
+  .desktop-call .call-grid[data-support-view='true'] > .call-main { grid-row: 2; }
+  .desktop-call .handoff-stage.calm-wait-card:is([data-status='WAITING'], [data-status='CLAIMED']) { padding: 18px; gap: 16px; }
+  .desktop-call .calm-wait-card:is([data-status='WAITING'], [data-status='CLAIMED']) .handoff-card-heading h2 { font-size: 1.5rem; }
+  .desktop-call .handoff-card-icon { width: 48px; height: 48px; }
+}
+@media (max-width: 480px) {
+  .desktop-call .handoff-queue-info > div + div { padding-inline-start: 10px; }
+  .desktop-call .handoff-actions .button { width: 100%; min-width: 0; }
+}

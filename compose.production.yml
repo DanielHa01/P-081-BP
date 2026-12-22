@@ -1,0 +1,38 @@
+# Apply after compose.pilot.yml. Terminate TLS at the chosen ingress.
+x-production: &production
+  APP_ENV: production
+  GSM_WEB_SESSION_ORIGINS: ${GSM_RELEASE_ORIGIN:-https://gsm-va2.duckdns.org}
+  CORS_ORIGINS: ${GSM_RELEASE_ORIGIN:-https://gsm-va2.duckdns.org}
+  GSM_WEB_SESSION_ALLOW_HTTP_LOOPBACK: "false"
+  GSM_PHONE_AUTH_MODE: DISABLED
+  GSM_PRODUCTION_SMS_ENABLED: "false"
+  GSM_ENABLE_MOCK: "false"
+  GSM_MANUAL_INPUT_POLICY: NONVOICE_PILOT
+  GSM_RELEASE_VOICE_MODE: ${GSM_RELEASE_VOICE_MODE:-FULL}
+  GSM_VOICE_WS_URL: ${GSM_VOICE_WS_URL:-wss://gsm-va2.duckdns.org/api/v1/voice-stream}
+  GSM_HUMAN_RELAY_ENABLED: "false"
+  GSM_HUMAN_RELAY_QA: "false"
+  GSM_VOICE_USAGE_DIR: /app/data
+
+x-release-backend: &release-backend
+  image: ${GSM_RELEASE_IMAGE:?set the release image tag or digest}
+  build:
+    context: .
+    args:
+      GSM_INCLUDE_VOICE: "1"
+  environment: *production
+
+services:
+  migrate:
+    <<: *release-backend
+  api:
+    <<: *release-backend
+    init: true
+    command: ["uvicorn", "src.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--ws-max-size", "4096", "--ws-max-queue", "16", "--no-access-log"]
+    volumes:
+      - pilot_voice_usage:/app/data
+  worker:
+    <<: *release-backend
+
+volumes:
+  pilot_voice_usage:

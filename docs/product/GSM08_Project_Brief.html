@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>GSM-08 Project Brief</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style id="doc-ui-style">
+:root{--doc-ink:#17353b;--doc-accent:#087f75;--doc-nav:#eef6f3;--doc-paper:#fff;--doc-line:#d8e7e2;--doc-muted:#5d7678;--doc-side:280px;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:0;background:var(--doc-paper)}
+body{max-width:none!important;margin:0!important;padding:0!important;background:var(--doc-paper);color:var(--doc-ink);font:16px/1.75 "Segoe UI Variable","Segoe UI",Arial,sans-serif;overflow-wrap:break-word;hyphens:none}
+*{box-sizing:border-box}
+a{color:var(--doc-accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #d38a28;outline-offset:4px;border-radius:3px}
+.doc-skip{position:fixed;top:10px;left:300px;z-index:40;transform:translateY(-150%);padding:9px 16px;background:var(--doc-ink);color:#fff;border-radius:5px}
+.doc-skip:focus{transform:none}
+.doc-sidebar{position:fixed;inset:0 auto 0 0;z-index:30;width:var(--doc-side);background:var(--doc-nav);border-right:1px solid var(--doc-line);display:flex;flex-direction:column;padding:30px 24px 18px}
+.doc-brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--doc-ink);font-size:20px;font-weight:750;letter-spacing:-.6px}
+.doc-brand svg{width:34px;height:34px;color:var(--doc-accent);flex-shrink:0}
+.doc-brand-note{font-size:13px;color:var(--doc-muted);margin:4px 0 26px 46px}
+.doc-switcher{display:grid;gap:5px;padding-bottom:24px;border-bottom:1px solid var(--doc-line)}
+.doc-switcher a{display:flex;gap:10px;align-items:center;min-height:42px;padding:9px 11px;border-radius:6px;text-decoration:none;font-size:14px;color:var(--doc-muted)}
+.doc-switcher svg{width:17px;height:17px;flex-shrink:0;opacity:.7}
+.doc-switcher a:hover{background:#e2efea;color:var(--doc-ink)}
+.doc-switcher a[aria-current=page]{background:#d9ece5;color:#075e54;font-weight:650}
+.doc-toc-label{font-size:12px;font-weight:650;color:var(--doc-muted);margin:24px 10px 12px}
+.doc-toc{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;min-height:0;flex:1;padding-bottom:16px}
+.doc-toc ol{margin:0;padding:0;list-style:none}
+.doc-toc a{display:block;text-decoration:none;color:var(--doc-muted);font-size:13px;line-height:1.5;padding:8px 10px 8px 13px;border-left:2px solid transparent;transition:color .12s,background .12s}
+.doc-toc a:hover{color:var(--doc-ink);background:#e4f0eb}
+.doc-toc a[aria-current=location]{color:#075e54;border-left-color:var(--doc-accent);font-weight:650;background:#e0eee8}
+.doc-toc .doc-sub a{font-size:12px;padding-left:24px}
+.doc-sidebar-footer{border-top:1px solid var(--doc-line);padding:16px 10px 0;margin:0;font-size:12px;color:var(--doc-muted)}
+.doc-sidebar-footer a{color:inherit;text-decoration:none}
+.doc-layout{margin-left:var(--doc-side);min-width:0}
+.doc-toolbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--doc-line);height:70px;padding:0 clamp(24px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.doc-breadcrumb{font-size:13px;color:var(--doc-muted);display:flex;gap:12px;align-items:center;margin:0;min-width:0}
+.doc-breadcrumb span:last-child{color:var(--doc-ink);font-weight:600;white-space:nowrap}
+.doc-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.doc-button{display:inline-flex;align-items:center;gap:8px;color:var(--doc-ink);background:#fff;border:1px solid #cbded6;border-radius:6px;padding:8px 12px;font-size:13px;line-height:1.4;min-height:38px}
+.doc-button:hover{background:#f1f7f4;border-color:#85b3a1}
+.doc-button svg{width:16px;height:16px;flex-shrink:0}
+.doc-menu-button{display:none}
+.doc-progress{position:absolute;bottom:-1px;left:0;width:100%;height:3px;transform:scaleX(0);transform-origin:left;background:var(--doc-accent);pointer-events:none}
+.doc-main{border:0;border-radius:0;background:transparent;line-height:inherit;margin:0 auto;max-width:1280px;padding:clamp(36px,4.5vw,64px) clamp(24px,4vw,64px) 90px}
+#doc-content{scroll-margin-top:96px;min-width:0;color:var(--doc-ink)}
+#doc-content #title-block-header{display:none}
+#doc-content h1,#doc-content h2,#doc-content h3,#doc-content h4{font-family:inherit;color:var(--doc-ink);line-height:1.35;text-wrap:balance;font-weight:650;letter-spacing:-.025em;scroll-margin-top:100px}
+#doc-content h1{font-size:clamp(30px,3.2vw,46px);line-height:1.22;margin:0 0 24px;max-width:27ch;letter-spacing:-.045em;font-weight:700}
+#doc-content h2{font-size:25px;border-top:1px solid var(--doc-line);padding-top:34px;margin:52px 0 20px}
+#doc-content h3{font-size:19px;margin:32px 0 14px}
+#doc-content h4{font-size:17px;margin:26px 0 12px}
+#doc-content p{max-width:76ch;margin:0 0 18px;line-height:1.8;font-size:16px}
+#doc-content h1+p{color:var(--doc-muted);font-size:15px;line-height:1.85;margin-bottom:32px}
+#doc-content h1+p strong{font-weight:500}
+#doc-content strong{font-weight:650}
+#doc-content ul,#doc-content ol{max-width:78ch;margin:14px 0 24px;padding-left:25px}
+#doc-content li{padding-left:4px;margin:9px 0;line-height:1.75}
+#doc-content li>p{margin-bottom:8px}
+#doc-content blockquote{margin:24px 0;padding:16px 22px;border:0;border-left:3px solid var(--doc-accent);background:#f0f7f3;color:#335a55;border-radius:0 6px 6px 0}
+#doc-content blockquote p:last-child{margin-bottom:0}
+#doc-content hr{height:1px;background:var(--doc-line);border:0;margin:36px 0}
+#doc-content code{font:13px/1.5 Consolas,"Cascadia Code",monospace;background:#edf4f1;color:#22594e;padding:2px 5px;border-radius:3px}
+#doc-content pre{padding:22px 24px;background:#f4f8f6;border:1px solid var(--doc-line);border-radius:7px;overflow:auto;margin:24px 0;white-space:pre;line-height:1.6}
+#doc-content pre code{padding:0;background:none;color:var(--doc-ink)}
+.doc-table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;margin:22px 0 30px;border:1px solid var(--doc-line);border-radius:7px;scrollbar-width:thin}
+#doc-content table{display:table;overflow:visible;max-width:none;border-collapse:collapse;border-spacing:0;width:100%;margin:0;font-size:14px;line-height:1.65;table-layout:auto;min-width:560px;border:0}
+#doc-content table.doc-compact{min-width:0}
+#doc-content td,#doc-content th{border:0;border-bottom:1px solid #e1ebe6;padding:13px 16px;text-align:left;vertical-align:top;overflow-wrap:normal;word-break:normal}
+#doc-content th{font-size:13px;font-weight:650;line-height:1.55;background:#eaf3ee;color:#31564d}
+#doc-content thead th:first-child{width:auto}
+#doc-content td:first-child{font-weight:550;color:#244e47}
+#doc-content tbody tr:nth-child(even){background:#f8fbf9}
+#doc-content tbody tr:last-child td{border-bottom:0}
+#doc-content tbody tr:hover{background:#edf6f1}
+#doc-content td p,#doc-content th p{font-size:inherit;line-height:inherit;margin:0 0 6px;max-width:none}
+#doc-content td p:last-child,#doc-content th p:last-child{margin-bottom:0}
+#doc-content td.priority{color:#076353;font-weight:700}
+#doc-content figure{margin:24px 0 32px;max-width:100%}
+#doc-content img{display:block;max-width:100%;height:auto;border:1px solid var(--doc-line);border-radius:7px}
+#doc-content figcaption{margin:10px 0 0;font-size:13px;color:var(--doc-muted);line-height:1.6}
+#doc-content .diagram{overflow-x:auto;background:#f7fafc;border:1px solid var(--doc-line);border-radius:7px;margin:24px 0 30px;scrollbar-width:thin;overscroll-behavior-x:contain}
+#doc-content .flow{margin:auto;max-width:none;height:auto}
+.doc-overlay{position:fixed;inset:70px 0 0;z-index:25;background:rgba(16,45,42,.25);border:0;width:100%;padding:0}
+.doc-overlay[hidden]{display:none}
+@media(min-width:1700px){.doc-main{padding-left:82px;padding-right:82px}}
+@media(max-width:1050px){:root{--doc-side:248px}.doc-sidebar{padding:26px 18px 16px}.doc-main{padding:36px 28px 70px}.doc-toolbar{padding:0 28px}#doc-content h1{font-size:34px}}
+@media(max-width:820px){
+ :root{--doc-side:280px}
+ .doc-layout{margin-left:0}
+ .doc-toolbar{height:64px;padding:0 18px}
+ .doc-breadcrumb{font-size:12px;gap:8px}
+ .doc-breadcrumb span:first-child,.doc-breadcrumb .doc-divider{display:none}
+ .doc-menu-button{display:inline-flex}
+ .doc-sidebar{top:64px;width:min(320px,88vw);padding:24px 22px 16px;transform:translateX(-102%);visibility:hidden;transition:transform .18s ease,visibility .18s}
+ body.doc-menu-open .doc-sidebar{transform:none;visibility:visible;box-shadow:10px 0 35px rgba(16,45,42,.12)}
+ body.doc-menu-open{overflow:hidden}
+ .doc-sidebar .doc-brand{font-size:18px}.doc-brand-note{margin-bottom:18px}
+ .doc-overlay{top:64px}
+ .doc-main{padding:32px 20px 56px}
+ #doc-content h1{font-size:32px;max-width:25ch;margin-bottom:20px}
+ #doc-content h2{font-size:23px;margin-top:40px;padding-top:27px}
+ #doc-content h3{font-size:19px}
+ #doc-content p{font-size:15px;line-height:1.8}
+ #doc-content h1+p{font-size:14px;margin-bottom:26px}
+ #doc-content td,#doc-content th{padding:11px 13px}
+ #doc-content pre{padding:18px;font-size:12px}
+ #doc-content .flow{min-width:700px}
+ .doc-skip{left:16px}
+ .doc-print-label{display:none}
+ .doc-button{padding:8px 10px;min-height:38px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.doc-sidebar,.doc-toc a{transition:none}}
+@media print{
+ @page{size:A4;margin:15mm 13mm}
+ html,body{background:#fff!important;color:#000!important;font-size:10pt!important;overflow:visible!important}
+ .doc-sidebar,.doc-toolbar,.doc-overlay,.doc-skip{display:none!important}
+ .doc-layout{margin:0!important}.doc-main{max-width:none!important;margin:0!important;padding:0!important}
+ #doc-content h1{font-size:25pt;max-width:none;margin-bottom:16pt}#doc-content h2{font-size:16pt;margin:22pt 0 12pt;padding-top:14pt}#doc-content h3{font-size:12pt}
+ #doc-content h1,#doc-content h2,#doc-content h3{break-after:avoid;page-break-after:avoid}
+ #doc-content p,#doc-content h1+p{font-size:10pt;max-width:none;line-height:1.6}
+ .doc-table-wrap{overflow:visible;border-radius:0;margin:14pt 0}
+ #doc-content table{min-width:0!important;width:100%!important;font-size:8pt;table-layout:fixed}
+ #doc-content col{width:auto!important}
+ #doc-content td,#doc-content th{padding:6pt 7pt;overflow-wrap:anywhere;word-break:normal}
+ #doc-content tr{break-inside:avoid}#doc-content thead{display:table-header-group}
+ #doc-content pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:8pt;padding:12pt}
+ #doc-content .diagram{overflow:visible;break-inside:avoid;background:#fff}
+ #doc-content .flow{min-width:0!important;width:100%!important;max-width:100%!important}
+ #doc-content img{max-width:100%;break-inside:avoid}
+ #doc-content a{color:inherit;text-decoration:none}
+}
+
+</style><noscript><style>@media(max-width:820px){.doc-sidebar{position:static;transform:none;visibility:visible;width:100%;max-height:none}.doc-toc{max-height:260px}.doc-menu-button,.doc-overlay{display:none}}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23087f75%22%2F%3E%3Cpath%20d%3D%22M9%2012v8m7-14v20m7-14v8%22%20stroke%3D%22white%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"/>
+<style id="mermaid-fix-style">#doc-content .diagram-source{margin:12px 0 28px;font-size:13px;color:var(--doc-muted)}#doc-content .diagram-source summary{cursor:pointer;width:fit-content;padding:6px 0}#doc-content .diagram-source summary:focus-visible{outline:3px solid #d38a28;outline-offset:3px}#doc-content .diagram-source pre{margin-top:12px}@media print{#doc-content .diagram-source{display:none}#doc-content #project-flow{min-width:0!important}}</style>
+</head>
+<body>
+<a class="doc-skip" href="#doc-content">Đến nội dung tài liệu</a>
+<aside class="doc-sidebar" id="doc-sidebar" aria-label="Điều hướng tài liệu">
+<a class="doc-brand" href="#document-top"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M5 15v6m6-12v18m7-23v28m7-22v16m6-12v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>GSM-08</span></a><p class="doc-brand-note">Tài liệu sản phẩm</p>
+<nav class="doc-switcher" aria-label="Chọn tài liệu"><a href="GSM08_Project_Brief.html" aria-current="page"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4m-4 3h4"/></svg><span>Tóm tắt dự án</span></a><a href="GSM08_PRD.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4m-4 3h4"/></svg><span>Yêu cầu sản phẩm</span></a><a href="GSM08_UI_Flow_Wireframe.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4m-4 3h4"/></svg><span>Luồng và wireframe</span></a></nav>
+<p class="doc-toc-label" id="doc-toc-label">Nội dung tài liệu</p>
+<nav class="doc-toc" aria-labelledby="doc-toc-label"><ol><li><a href="#t%C3%B3m-t%E1%BA%AFt-n%E1%BB%99p-gate-1">Tóm tắt nộp Gate 1</a></li><li><a href="#ph%E1%BA%A1m-vi-v%C3%A0-k%E1%BA%BF-ho%E1%BA%A1ch-chi-ti%E1%BA%BFt">Phạm vi và kế hoạch chi tiết</a></li><li class="doc-sub"><a href="#t%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n">Tổng quan dự án</a></li><li class="doc-sub"><a href="#b%E1%BB%91i-c%E1%BA%A3nh-v%C3%A0-v%E1%BA%A5n-%C4%91%E1%BB%81-c%E1%BA%A7n-gi%E1%BA%A3i-quy%E1%BA%BFt">Bối cảnh và vấn đề cần giải quyết</a></li><li class="doc-sub"><a href="#gi%E1%BA%A3i-ph%C3%A1p-%C4%91%E1%BB%81-xu%E1%BA%A5t">Giải pháp đề xuất</a></li><li class="doc-sub"><a href="#s%C6%A1-%C4%91%E1%BB%93-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-t%E1%BB%95ng-quan">Sơ đồ hoạt động tổng quan</a></li><li class="doc-sub"><a href="#gi%C3%A1-tr%E1%BB%8B-k%E1%BB%B3-v%E1%BB%8Dng">Giá trị kỳ vọng</a></li><li class="doc-sub"><a href="#ph%E1%BA%A1m-vi-v%C3%A0-l%E1%BB%99-tr%C3%ACnh-ph%C3%A1t-tri%E1%BB%83n">Phạm vi và lộ trình phát triển</a></li><li class="doc-sub"><a href="#ph%E1%BA%A1m-vi-poc--ng%C3%A0y-12">Phạm vi POC — Ngày 1–2</a></li><li class="doc-sub"><a href="#ph%E1%BA%A1m-vi-mvp--ho%C3%A0n-th%C3%A0nh-ng%C3%A0y-7">Phạm vi MVP — Hoàn thành ngày 7</a></li><li class="doc-sub"><a href="#%C4%91%E1%BB%8Bnh-h%C6%B0%E1%BB%9Bng-ho%C3%A0n-thi%E1%BB%87n-sau-mvp--tu%E1%BA%A7n-24">Định hướng hoàn thiện sau MVP — Tuần 2–4</a></li><li class="doc-sub"><a href="#ti%C3%AAu-ch%C3%AD-th%C3%A0nh-c%C3%B4ng">Tiêu chí thành công</a></li><li class="doc-sub"><a href="#vai-tr%C3%B2-v%C3%A0-tr%C3%A1ch-nhi%E1%BB%87m-nh%C3%B3m">Vai trò và trách nhiệm nhóm</a></li><li class="doc-sub"><a href="#gi%E1%BB%9Bi-h%E1%BA%A1n-v%C3%A0-gi%E1%BA%A3-%C4%91%E1%BB%8Bnh">Giới hạn và giả định</a></li></ol></nav>
+<p class="doc-sidebar-footer"><a href="#document-top">Về đầu tài liệu</a></p></aside>
+<button type="button" class="doc-overlay" id="doc-overlay" aria-label="Đóng mục lục" hidden></button>
+<div class="doc-layout" id="document-top"><div class="doc-toolbar">
+<p class="doc-breadcrumb"><span>Tài liệu sản phẩm</span><span class="doc-divider" aria-hidden="true">/</span><span>Project Brief</span></p>
+<div class="doc-actions"><button type="button" class="doc-button doc-menu-button" id="doc-menu" aria-controls="doc-sidebar" aria-expanded="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span>Mục lục</span></button>
+<button type="button" class="doc-button" id="doc-print" aria-label="In tài liệu hoặc lưu PDF"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 7V2.5h10V7M5 14H2V7h16v7h-3M5 11h10v6.5H5zM14 9h1"/></svg><span class="doc-print-label">In / Lưu PDF</span></button></div><div class="doc-progress" id="doc-progress" aria-hidden="true"></div></div>
+<main class="doc-main"><article id="doc-content" tabindex="-1">
+
+<p><strong>Bản local ngày 05/12/2026.</strong> Phần dưới ghi lại thiết kế ban đầu. Xem <a href="../../PROJECT_CONTEXT.md">phạm vi và tiến độ hiện hành</a> và <a href="../project/MVP_FLOW.md">luồng đặt xe, hủy chuyến và xem xe đến đón</a>.</p>
+<header id="title-block-header">
+<h1 class="title">GSM-08 Project Brief</h1>
+</header>
+<h1 id="gsm-08--tóm-tắt-đề-xuất-dự-án-project-brief">GSM-08 — Tóm tắt đề
+xuất dự án (Project Brief)</h1>
+<p><strong>Đề tài</strong> · AI Agent Tổng đài giọng nói đặt xe và tra
+cứu dịch vụ gọi xe</p>
+<h2 id="tóm-tắt-nộp-gate-1">Tóm tắt nộp Gate 1</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Thông tin</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lĩnh vực</td>
+<td>Kinh doanh và vận hành dịch vụ gọi xe công nghệ</td>
+</tr>
+<tr class="even">
+<td>Nhóm và thời gian</td>
+<td>4 thành viên, 4 tuần</td>
+</tr>
+<tr class="odd">
+<td>Nền tảng</td>
+<td>Website hỗ trợ thoại tiếng Việt trên điện thoại và máy tính</td>
+</tr>
+<tr class="even">
+<td>Mốc nội bộ</td>
+<td>POC ngày 1–2, MVP đặt xe ngày 3–7, hoàn thiện tuần 2–4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bài toán.</strong> Khách quen gọi tổng đài có thể chờ lâu khi
+quá tải. Nhân viên phải xác nhận địa chỉ và báo giá nhiều lần. Với đội
+xe điện, việc nhận chuyến còn phụ thuộc tuyến, trạng thái xe và năng
+lượng.</p>
+<p><strong>Giải pháp.</strong> Khách đăng nhập và nói yêu cầu tại Trang
+gọi. AI hỏi lại khi thông tin chưa rõ, mở nhập tay dự phòng khi cần và
+chuyển người hỗ trợ kèm ngữ cảnh khi có chức năng bàn giao. Sau khi chốt
+<strong>điểm đón và điểm đến</strong>, backend kiểm tra khả năng phục vụ
+và trả <strong>1–3 phương án kèm cước</strong> nếu khả thi. Khách chọn
+và xác nhận bằng lời hoặc nút. Backend ghi nhận yêu cầu, tìm xe và trả
+<strong>mã chuyến khi xác nhận thành công</strong>. Lỗi hoặc hết xe đã
+xác định được thông báo trước khi quay về Trang gọi. Khi mất phản hồi
+sau gửi, hệ thống đối soát yêu cầu đã gửi.</p>
+<p><strong>Phạm vi.</strong> MVP ngày 7 tập trung đặt xe bằng giọng nói
+chạy xuyên suốt. Giai đoạn hoàn thiện bổ sung chỉ hỏi cước, tra cứu và
+<strong>đặt lại theo giá hiện tại</strong>, bàn giao và vận hành xe điện
+theo ưu tiên PRD.</p>
+<p><strong>Đánh giá.</strong> Đo độ đúng địa chỉ, tỷ lệ hoàn thành, độ
+trễ, lỗi giao dịch, bàn giao và chi phí. Mục tiêu định hướng là AI tự
+hoàn thành ít nhất <strong>85% yêu cầu tiêu chuẩn</strong> và xử lý ca
+đặt xe thông thường <strong>dưới 90 giây</strong>. Kết quả sẽ được kiểm
+chứng trên mẫu thử của nhóm. Mức tích hợp GSM phụ thuộc dữ liệu và API
+được cấp.</p>
+<hr />
+<h2 id="phạm-vi-và-kế-hoạch-chi-tiết">Phạm vi và kế hoạch chi tiết</h2>
+<h3 id="tổng-quan-dự-án">Tổng quan dự án</h3>
+<p>GSM-08 hướng tới một tổng đài AI tiếp nhận yêu cầu đặt xe, hỏi cước
+và tra cứu chuyến qua giọng nói tiếng Việt. Mỗi yêu cầu được làm rõ, xác
+nhận và xử lý qua công cụ nghiệp vụ trước khi trả kết quả cho khách. Sản
+phẩm sau bốn tuần cần trình diễn được luồng thực tế của hệ thống thử
+nghiệm, kèm dữ liệu đánh giá và phương án mở rộng tích hợp GSM.</p>
+<p>MVP kiểm chứng quy trình đặt xe cốt lõi trên hệ thống nghiệp vụ của
+nhóm. Các tuần tiếp theo bổ sung nghiệp vụ, nâng chất lượng hội thoại và
+đánh giá tốt hơn các điều kiện vận hành xe điện dựa trên tuyến, vị trí
+và năng lượng.</p>
+<h3 id="bối-cảnh-và-vấn-đề-cần-giải-quyết">Bối cảnh và vấn đề cần giải
+quyết</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Thách thức</th>
+<th>Ảnh hưởng cần kiểm chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chi phí vận hành</td>
+<td>Nhân viên dành thời gian cho các việc lặp lại như hỏi địa chỉ, đọc
+giá và cập nhật chuyến.</td>
+</tr>
+<tr class="even">
+<td>Khả năng tiếp nhận</td>
+<td>Khi cuộc gọi tăng, số người có thể được hỗ trợ bị giới hạn bởi số
+nhân viên và thời gian xử lý.</td>
+</tr>
+<tr class="odd">
+<td>Chất lượng thông tin</td>
+<td>Tiếng ồn, giọng vùng miền và địa chỉ giống nhau có thể làm sai dữ
+liệu đặt xe.</td>
+</tr>
+<tr class="even">
+<td>Khả năng tiếp cận</td>
+<td>Khách không quen ứng dụng, trong đó có người lớn tuổi, cần câu hướng
+dẫn và thao tác đơn giản.</td>
+</tr>
+<tr class="odd">
+<td>Vận hành xe điện</td>
+<td>Khả năng phục vụ thay đổi theo vị trí, tuyến, loại xe, tình trạng
+hoạt động và mức năng lượng.</td>
+</tr>
+</tbody>
+</table>
+<p>Bài toán trọng tâm là tự động hóa phần tiếp nhận và xử lý có thể kiểm
+chứng, đồng thời xác nhận đúng dữ liệu, ghi giao dịch chính xác và
+chuyển người thật cho những ca cần hỗ trợ.</p>
+<h3 id="giải-pháp-đề-xuất">Giải pháp đề xuất</h3>
+<p><strong>Tiếp nhận và hiểu yêu cầu bằng giọng nói.</strong> Website
+nhận tiếng Việt qua micro, kết hợp VAD và STT để phát hiện lượt nói và
+chuyển thành văn bản. AI nhận diện ý định, trích xuất hai địa điểm và ưu
+tiên loại xe nếu khách nêu. Khi thiếu hoặc mơ hồ, AI hỏi lại. Nếu vẫn
+chưa rõ hoặc không thu được âm thanh, giao diện mở nhập tay dự phòng và
+giữ thông tin đã chốt.</p>
+<p><strong>Thực hiện nghiệp vụ đặt xe.</strong> Công cụ xác minh địa
+chỉ, tuyến và khả năng phục vụ hoạt động trước bước báo giá. Khách nhận
+1–3 phương án gồm loại xe, giá do backend trả và ETA nếu có dữ liệu. Lời
+xác nhận và nút bấm cùng áp dụng lên phương án đang chọn. Backend chống
+ghi trùng, kiểm tra lại điều kiện xe khi phân xe, và lưu kết quả để đối
+soát khi mạng mất phản hồi.</p>
+<p><strong>Tra cứu và đặt lại.</strong> Tài khoản khách chỉ xem được
+chuyến thuộc quyền. Khi chọn chuyến, giao diện hiện chi tiết và cước đã
+ghi nhận. Khách có thể chọn Đặt lại, chốt hai địa điểm và nhận báo giá
+mới theo điều kiện hiện tại. Tạo và phân xe qua cùng bước xác nhận như
+chuyến mới.</p>
+<p><strong>Bàn giao và vận hành.</strong> Tài khoản nhân viên vào Hàng
+chờ khi tính năng đã triển khai. Nhân viên nhận tóm tắt, dữ liệu đã chốt
+và tình trạng giao dịch. Backend kiểm tra xe sẵn sàng, đúng loại và đủ
+năng lượng, sau đó chọn xe khả thi theo tiêu chí của nhóm. Phần dự báo
+và tối ưu mở rộng theo dữ liệu, tiến độ và phạm vi đã thống nhất với
+mentor.</p>
+<h3 id="sơ-đồ-hoạt-động-tổng-quan">Sơ đồ hoạt động tổng quan</h3>
+<figure class="diagram" id="project-flow-figure">
+<svg id="project-flow" class="flow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 850" role="img" aria-labelledby="project-flow-title project-flow-desc">
+<title id="project-flow-title">Luồng hoạt động tổng quan</title>
+<desc id="project-flow-desc">Khách đăng nhập, AI làm rõ, backend báo giá hoặc tra cứu. Hỏi lại khi thiếu thông tin; khách xác nhận thì tạo yêu cầu và phân xe. Có nhánh chỉ xem thông tin và nhánh cần nhân viên hỗ trợ.</desc>
+<defs><marker id="project-flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#55736e"/></marker></defs>
+<style>
+#project-flow{display:block;width:100%;min-width:900px;height:auto;font-family:"Segoe UI",Arial,sans-serif}
+#project-flow .edge{fill:none;stroke:#55736e;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#project-flow-arrow)}
+#project-flow .node{fill:#edf6f2;stroke:#8fb8aa;stroke-width:1.4}
+#project-flow .node.decision{fill:#fff7e9;stroke:#d1b87e}
+#project-flow .node.support{fill:#f0f2fa;stroke:#a8afd0}
+#project-flow .node.end{fill:#dff1e7;stroke:#73a88e}
+#project-flow text{fill:#21473f;font-size:17px;font-weight:600;text-anchor:middle}
+#project-flow .label{font-size:14px;font-weight:400;paint-order:stroke;stroke:#f7fafc;stroke-width:5;stroke-linejoin:round}
+</style>
+<g aria-hidden="true">
+<path class="edge" data-edge="A-B" d="M570 96V150"/>
+<path class="edge" data-edge="B-C" d="M570 212V240"/>
+<path class="edge" data-edge="C-D" d="M460 300H325"/>
+<path class="edge" data-edge="D-B" d="M175 267V181H390"/>
+<path class="edge" data-edge="C-E" d="M570 360V410"/>
+<path class="edge" data-edge="E-F" d="M570 480V560"/>
+<path class="edge" data-edge="F-G" d="M570 630V740"/>
+<path class="edge" data-edge="E-G" d="M750 445H790V775H750"/>
+<path class="edge" data-edge="B-H" d="M750 181H955V267"/>
+<path class="edge" data-edge="H-G" d="M955 337V775H750"/>
+<text class="label" x="392" y="285">Chưa</text>
+<text class="label" x="593" y="390">Có</text>
+<text class="label" x="661" y="525">Khách xác nhận</text>
+<text class="label" x="850" y="530"><tspan x="850">Chỉ xem</tspan><tspan x="850" dy="20">thông tin</tspan></text>
+<text class="label" x="853" y="164">Cần người hỗ trợ</text>
+</g>
+<g data-node="A"><rect class="node" x="390" y="32" width="360" height="64" rx="11"/><text x="570" y="71">Khách đăng nhập và nói yêu cầu</text></g>
+<g data-node="B"><rect class="node" x="390" y="150" width="360" height="62" rx="11"/><text x="570" y="188">VAD, STT và AI làm rõ</text></g>
+<g data-node="C"><path class="node decision" d="M570 240L680 300L570 360L460 300Z"/><text x="570" y="307">Có đủ thông tin?</text></g>
+<g data-node="D"><rect class="node" x="25" y="267" width="300" height="70" rx="11"/><text x="175" y="296"><tspan x="175">Hỏi lại hoặc nhập tay</tspan><tspan x="175" dy="24">khi cần</tspan></text></g>
+<g data-node="E"><rect class="node" x="390" y="410" width="360" height="70" rx="11"/><text x="570" y="452">Backend báo giá hoặc tra cứu</text></g>
+<g data-node="F"><rect class="node" x="390" y="560" width="360" height="70" rx="11"/><text x="570" y="602">Tạo yêu cầu và phân xe</text></g>
+<g data-node="G"><rect class="node end" x="390" y="740" width="360" height="70" rx="11"/><text x="570" y="782">Trả đúng kết quả cho khách</text></g>
+<g data-node="H"><rect class="node support" x="815" y="267" width="280" height="70" rx="11"/><text x="955" y="309">Hàng chờ và tiếp quản</text></g>
+</svg></figure>
+<details class="diagram-source" data-mermaid-source="project-flow"><summary>Xem mã Mermaid gốc</summary><pre class="mermaid"><code>flowchart TD
+    A[&quot;Khách đăng nhập và nói yêu cầu&quot;] --&gt; B[&quot;VAD, STT và AI làm rõ&quot;]
+    B --&gt; C{&quot;Có đủ thông tin?&quot;}
+    C --&gt;|Chưa| D[&quot;Hỏi lại hoặc nhập tay khi cần&quot;]
+    D --&gt; B
+    C --&gt;|Có| E[&quot;Backend báo giá hoặc tra cứu&quot;]
+    E --&gt;|Khách xác nhận| F[&quot;Tạo yêu cầu và phân xe&quot;]
+    F --&gt; G[&quot;Trả đúng kết quả cho khách&quot;]
+    E --&gt;|Chỉ xem thông tin| G
+    B --&gt;|Cần người hỗ trợ| H[&quot;Hàng chờ và tiếp quản&quot;]
+    H --&gt; G</code></pre></details>
+<h3 id="giá-trị-kỳ-vọng">Giá trị kỳ vọng</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Đối tượng</th>
+<th>Giá trị cần kiểm chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Doanh nghiệp</td>
+<td>Giảm phần việc thủ công và có số liệu để đánh giá chi phí, chất
+lượng.</td>
+</tr>
+<tr class="even">
+<td>Khách hàng</td>
+<td>Đặt xe và tra cứu bằng hội thoại đơn giản, biết giá và trạng thái rõ
+ràng.</td>
+</tr>
+<tr class="odd">
+<td>Tổng đài viên</td>
+<td>Nhận các trường hợp cần xử lý với thông tin đã được xác nhận.</td>
+</tr>
+<tr class="even">
+<td>Vận hành</td>
+<td>Kiểm tra khả năng phục vụ và đánh giá phương án trên cùng dữ
+liệu.</td>
+</tr>
+</tbody>
+</table>
+<p>Các giá trị trên là giả thuyết cần kiểm chứng trong thử nghiệm của
+nhóm. Báo cáo kết quả dựa trên phạm vi pilot và dữ liệu được phép sử
+dụng.</p>
+<h3 id="phạm-vi-và-lộ-trình-phát-triển">Phạm vi và lộ trình phát
+triển</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Giai đoạn</th>
+<th>Mốc</th>
+<th>Trọng tâm</th>
+<th>Kết quả dự kiến</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>POC</td>
+<td>Ngày 1–2</td>
+<td>Kiểm chứng voice tiếng Việt trong nhiều điều kiện.</td>
+<td>Bản thử nghiệm, tập nhãn, báo cáo chỉ số và quyết định lựa chọn giải
+pháp.</td>
+</tr>
+<tr class="even">
+<td>MVP</td>
+<td>Ngày 3–7</td>
+<td>Một luồng đặt xe xuyên suốt từ thoại đến kết quả backend.</td>
+<td>Website demo trên dữ liệu nghiệp vụ thử nghiệm, kịch bản và đầu ra
+thực.</td>
+</tr>
+<tr class="odd">
+<td>Hoàn thiện</td>
+<td>Tuần 2–4</td>
+<td>Mở rộng theo ưu tiên, cải thiện voice, đánh giá vận hành và trải
+nghiệm.</td>
+<td>Bản triển khai trình diễn, kết quả pilot và báo cáo giới hạn tích
+hợp.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="phạm-vi-poc--ngày-12">Phạm vi POC — Ngày 1–2</h3>
+<ul>
+<li>Thu âm, phát hiện lượt nói, STT tiếng Việt, nhận diện ý định và
+trích xuất các trường thông tin. Đánh dấu dữ liệu thiếu hoặc chưa
+rõ.</li>
+<li>Hiển thị văn bản STT, ý định, thông tin trích xuất và thời gian xử
+lý trên giao diện kiểm thử. Ghi đáp án chuẩn và lỗi theo trường
+hợp.</li>
+<li>Thử trên giọng vùng miền, nhiễu, địa chỉ khó, lời nói ngập ngừng và
+nhiều thông tin trong một câu.</li>
+<li>Bàn giao tập kiểm thử, WER, Intent Accuracy, Slot Accuracy, Address
+Accuracy và STT Latency. Ghi nhận lỗi phát hiện lượt nói và chọn cấu
+hình triển khai MVP.</li>
+</ul>
+<h3 id="phạm-vi-mvp--hoàn-thành-ngày-7">Phạm vi MVP — Hoàn thành ngày
+7</h3>
+<ol type="1">
+<li>Khách dùng tài khoản thử nghiệm, vào Trang gọi, nói yêu cầu và duy
+trì hội thoại nhiều lượt.</li>
+<li>AI dùng công cụ xác minh địa chỉ. Khách chốt điểm đón và điểm đến,
+được sửa hoặc nhập tay khi cần.</li>
+<li>Backend kiểm tra tuyến và khả năng phục vụ ở mức cơ bản. Giao diện
+hiển thị 1–3 phương án khả thi kèm giá nếu có. Khách chọn và xác
+nhận.</li>
+<li>Backend ghi nhận, tìm xe, cập nhật trạng thái và trả kết quả. UI và
+TTS phản hồi đúng trạng thái. Thành công có mã chuyến, lỗi hoặc hết xe
+đã xác định báo rồi về Trang gọi, timeout được đối soát.</li>
+<li>Kiểm thử gửi lặp, phân quyền phiên, sai địa chỉ, mất kết nối và lỗi
+nhận diện. Ghi log cần thiết cho báo cáo chất lượng và giao dịch.</li>
+</ol>
+<p>Điều phối nâng cao, tra cứu và đặt lại độc lập, bàn giao đầy đủ và
+quản trị nằm trong lộ trình theo ưu tiên sau mốc đặt xe lõi.</p>
+<h3 id="định-hướng-hoàn-thiện-sau-mvp--tuần-24">Định hướng hoàn thiện
+sau MVP — Tuần 2–4</h3>
+<ul>
+<li>Cải thiện chất lượng tiếng Việt trong điều kiện nhiễu, giọng vùng
+miền, độ trễ và khả năng xử lý ngắt lời.</li>
+<li>Mở nhánh <strong>chỉ hỏi cước</strong> dùng chung báo giá hành
+trình. Bổ sung tra cứu đúng quyền và đặt lại với giá hiện hành theo ưu
+tiên PRD.</li>
+<li>Hoàn thiện Hàng chờ, tiếp quản kèm ngữ cảnh, quyền truy cập và thống
+kê cơ bản theo phạm vi đã chốt.</li>
+<li>Bổ sung dữ liệu GPS, tuyến, trạng thái xe, pin và điều kiện sạc
+trong bài toán vận hành ưu tiên. So sánh thuật toán với phương án cơ sở
+trên cùng dữ liệu.</li>
+<li>Kiểm thử với người dùng mục tiêu, ghi nhận khó khăn khi dùng web và
+micro, điều chỉnh sản phẩm và chuẩn bị bản trình diễn doanh nghiệp.</li>
+</ul>
+<h3 id="tiêu-chí-thành-công">Tiêu chí thành công</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Giai đoạn</th>
+<th>Chỉ số ưu tiên</th>
+<th>Bằng chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>POC</td>
+<td>WER, độ đúng ý định, độ đúng trường và địa chỉ, phát hiện lượt nói
+và STT Latency.</td>
+<td>Tập đáp án chuẩn, kết quả theo điều kiện và quyết định triển
+khai.</td>
+</tr>
+<tr class="even">
+<td>MVP</td>
+<td>Booking Task Success Rate, Final Slot Accuracy, Tool Call Accuracy,
+Response Latency và Transaction Error Rate.</td>
+<td>Demo từ thoại đến kết quả backend, kịch bản, đầu ra thực và lỗi đã
+ghi nhận.</td>
+</tr>
+<tr class="odd">
+<td>Sản phẩm cuối</td>
+<td>Automation Rate, Human Handoff Rate, chi phí mỗi yêu cầu thành công,
+độ ổn định và metrics vận hành.</td>
+<td>Báo cáo pilot với người dùng mục tiêu, danh sách cải tiến, kết quả
+đo và so sánh phương án vận hành.</td>
+</tr>
+</tbody>
+</table>
+<p>Mục tiêu ≥85% và dưới 90 giây là định hướng để kiểm chứng. Cách tính,
+số mẫu và điều kiện nghiệm thu cụ thể được quy định ở PRD.</p>
+<h3 id="vai-trò-và-trách-nhiệm-nhóm">Vai trò và trách nhiệm nhóm</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Phần công việc</th>
+<th>Trách nhiệm</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Điều phối và AI Agent</td>
+<td>Làm rõ phạm vi, thiết kế hội thoại, xây agent và tích hợp công
+cụ.</td>
+</tr>
+<tr class="even">
+<td>Voice AI</td>
+<td>VAD, STT, TTS, đo chất lượng tiếng Việt và độ trễ.</td>
+</tr>
+<tr class="odd">
+<td>Backend và vận hành</td>
+<td>API báo giá, xác nhận, giao dịch, phân xe và dữ liệu nghiệp vụ.</td>
+</tr>
+<tr class="even">
+<td>Frontend và kiểm thử</td>
+<td>Web call, phương án, kết quả, giao diện hỗ trợ và kiểm thử xuyên
+suốt.</td>
+</tr>
+</tbody>
+</table>
+<p>Các vai trò là nhóm trách nhiệm. Một thành viên có thể phụ trách cả
+frontend và backend theo phân công nội bộ.</p>
+<h3 id="giới-hạn-và-giả-định">Giới hạn và giả định</h3>
+<ul>
+<li>Quyền truy cập API và dữ liệu GSM cần được xác nhận. Phần đầu dùng
+hệ thống nghiệp vụ thử nghiệm và công bố rõ dữ liệu, mức kết nối và giới
+hạn.</li>
+<li>Phân biệt dữ liệu giọng nói, địa chỉ, tuyến, giá, pin và phương tiện
+được phép dùng với dữ liệu mô phỏng. Ghi nguồn và điều kiện đánh
+giá.</li>
+<li>Quyền truy cập, mục đích thu âm và thời hạn lưu giữ được xác định
+cho pilot. Hạn chế thông tin cá nhân trong log và dữ liệu dùng để trình
+diễn.</li>
+<li>Ưu tiên luồng đặt xe lõi trong phạm vi bốn thành viên, bốn tuần.
+Hình thức trực tổng đài, vùng phục vụ, nguồn giá và phương án tối ưu
+được thống nhất theo tiến độ và dữ liệu được cấp.</li>
+</ul>
+<p><strong>Tài liệu liên quan</strong> · PRD · UI Flow / Wireframe · Tài
+liệu thiết kế kỹ thuật</p>
+</article></main></div>
+<script id="doc-ui-script">(() => {
+  'use strict';
+  const content = document.getElementById('doc-content');
+  const sidebar = document.getElementById('doc-sidebar');
+  const menu = document.getElementById('doc-menu');
+  const overlay = document.getElementById('doc-overlay');
+  const narrow = window.matchMedia('(max-width: 820px)');
+  const links = Array.from(document.querySelectorAll('.doc-toc a'));
+  const sections = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+  const progress = document.getElementById('doc-progress');
+  let open = false;
+  function syncMenu() {
+    const visible = !narrow.matches || open;
+    document.body.classList.toggle('doc-menu-open', narrow.matches && open);
+    menu.setAttribute('aria-expanded', String(narrow.matches && open));
+    sidebar.inert = !visible;
+    sidebar.setAttribute('aria-hidden', String(!visible));
+    overlay.hidden = !(narrow.matches && open);
+  }
+  function closeMenu(restoreFocus = false) {
+    open = false;
+    syncMenu();
+    if (restoreFocus) menu.focus();
+  }
+  menu.addEventListener('click', () => {
+    open = !open;
+    syncMenu();
+    if (open) sidebar.querySelector('a')?.focus();
+  });
+  overlay.addEventListener('click', () => closeMenu(true));
+  document.addEventListener('keydown', event => {
+    if (!narrow.matches || !open) return;
+    if (event.key === 'Escape') closeMenu(true);
+    if (event.key === 'Tab') {
+      const focusable = [menu, ...sidebar.querySelectorAll('a,button')];
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (!event.shiftKey && document.activeElement === first) {event.preventDefault();focusable[1].focus();}
+      else if (event.shiftKey && document.activeElement === focusable[1]) {event.preventDefault();first.focus();}
+      else if (event.shiftKey && document.activeElement === first) {event.preventDefault();last.focus();}
+      else if (!event.shiftKey && document.activeElement === last) {event.preventDefault();first.focus();}
+    }
+  });
+  sidebar.addEventListener('click', event => {if (event.target.closest('a[href^="#"]')) closeMenu();});
+  narrow.addEventListener('change', () => {open = false;syncMenu();});
+  document.getElementById('doc-print').addEventListener('click', () => window.print());
+  content.querySelectorAll('table').forEach((table, index) => {
+    if (table.rows[0]?.cells.length <= 2) table.classList.add('doc-compact');
+    const wrapper = document.createElement('div');
+    wrapper.className = 'doc-table-wrap';
+    wrapper.tabIndex = 0;
+    wrapper.setAttribute('role', 'region');
+    wrapper.setAttribute('aria-label', 'Bảng dữ liệu ' + (index + 1) + ', cuộn ngang khi cần');
+    table.before(wrapper);
+    wrapper.append(table);
+    table.querySelectorAll('td').forEach(cell => {if (/^P[012]$/.test(cell.textContent.trim())) cell.classList.add('priority');});
+  });
+  content.querySelectorAll('.diagram,pre').forEach(element => {
+    element.tabIndex = 0;
+    element.setAttribute('role', 'region');
+    element.setAttribute('aria-label', element.matches('.diagram') ? 'Sơ đồ, cuộn ngang để xem đầy đủ' : 'Sơ đồ văn bản, cuộn ngang khi cần');
+  });
+  let scheduled = false;
+  function updateReading() {
+    scheduled = false;
+    const range = document.documentElement.scrollHeight - innerHeight;
+    progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, range > 0 ? scrollY / range : 0)) + ')';
+    let active = 0;
+    sections.forEach((section, index) => {if (section && section.getBoundingClientRect().top <= 150) active = index;});
+    links.forEach((link, index) => {if (index === active) link.setAttribute('aria-current', 'location');else link.removeAttribute('aria-current');});
+  }
+  function schedule() {if (!scheduled) {scheduled = true;requestAnimationFrame(updateReading);}}
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule);
+  content.querySelectorAll('img').forEach(img => img.addEventListener('load', schedule));
+  syncMenu();updateReading();
+})();
+</script>
+</body>
+</html>

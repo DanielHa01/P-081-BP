@@ -1,0 +1,24 @@
+{
+  "benchmark": "nlu-intent",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/nlu-205.results.json",
+      "sha256": "3eda3bf109f84e3a702eab64cbd88466806e68a0922e11903e657858313e056b"
+    },
+    {
+      "path": "eval/benchmark/readme/nlu-v2.results.json",
+      "sha256": "039b100ec0c204af2193bd877f1d25a2ce18b1e80f3e9698d9cb5eb8412245ac"
+    }
+  ],
+  "cohorts": {
+    "historical": {
+      "correct": 200,
+      "scored": 205,
+      "accuracy_percent": 97.56
+    },
+    "optimize_v2": {
+      "correct": 49,
+      "n": 50
+    }
+  }
+}

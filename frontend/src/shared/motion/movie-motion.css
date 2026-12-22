@@ -1,0 +1,81 @@
+/* ReviewSection.jsx · expanded replies. */
+@keyframes cv-fade-down {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.movie-disclosure { animation: cv-fade-down .2s ease-out; }
+
+/* Navbar.jsx · hover underline and color transition. */
+.desktop-workspace .nav-item {
+  position: relative;
+  transition: color .2s cubic-bezier(.4, 0, .2, 1), background-color .2s cubic-bezier(.4, 0, .2, 1);
+}
+.desktop-workspace .nav-item::after {
+  content: ''; position: absolute; inset: auto 12px 5px; height: 2px; transform: scaleX(0); transform-origin: left;
+  border-radius: 999px; background: linear-gradient(90deg, var(--gsm-cyan), var(--gsm-teal));
+  transition: transform .3s cubic-bezier(.4, 0, .2, 1);
+}
+.desktop-workspace .nav-item:is(.active, :focus-visible)::after { transform: scaleX(1); }
+@media (hover: hover) {
+  .desktop-workspace .nav-item:hover::after { transform: scaleX(1); }
+}
+
+/* Navbar.jsx · fade backdrop and slide the reveal from the left. */
+@keyframes movie-menu-enter {
+  from { opacity: 0; translate: 0 -5px; }
+  to { opacity: 1; translate: 0 0; }
+}
+.movie-account-menu[open] > .account-menu-panel {
+  animation: movie-menu-enter .15s cubic-bezier(.4, 0, .2, 1);
+}
+.trip-master-column h1:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+/* NotificationBell.jsx and WarningModal.jsx · color/brightness transitions on actionable items. */
+.movie-account-menu :is(button, a), .movie-warning-dialog .button {
+  transition: color .15s cubic-bezier(.4, 0, .2, 1), border-color .15s cubic-bezier(.4, 0, .2, 1),
+    background-color .15s cubic-bezier(.4, 0, .2, 1), filter .15s cubic-bezier(.4, 0, .2, 1);
+}
+.movie-warning-dialog .button-primary:not(:disabled):hover { filter: brightness(1.1); }
+
+/* MovieCard.jsx · lift on hover and reveal the overlay transition in the card affordance. */
+.desktop-trip-card {
+  transition: transform .15s cubic-bezier(.4, 0, .2, 1), box-shadow .15s cubic-bezier(.4, 0, .2, 1);
+}
+.desktop-trip-card .master-card-arrow {
+  opacity: .65; transition: opacity .3s cubic-bezier(.4, 0, .2, 1);
+}
+.desktop-trip-card:is(.selected, :focus-within) .master-card-arrow { opacity: 1; }
+@media (hover: hover) {
+  .desktop-trip-card:hover { transform: translateY(-4px); box-shadow: 0 6px 20px #0f172a1f; }
+  .desktop-trip-card:hover .master-card-arrow { opacity: 1; }
+}
+
+/* LoadingIcon.jsx / AdminTableSkeleton.jsx · Tailwind animate-spin and animate-pulse. */
+@keyframes movie-spin { to { transform: rotate(360deg); } }
+@keyframes movie-pulse { 50% { opacity: .5; } }
+.movie-spinner { flex: none; animation: movie-spin 1s linear infinite; }
+.movie-loading-bar {
+  display: inline-block; width: 2rem; height: .55rem; margin-inline-end: .55rem;
+  border-radius: 999px; background: var(--green); animation: movie-pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .movie-motion { opacity: 1 !important; transform: none !important; }
+  .movie-disclosure, .movie-account-menu[open] > .account-menu-panel, .movie-spinner, .movie-loading-bar { animation: none; }
+  .desktop-workspace .nav-item, .desktop-workspace .nav-item::after, .movie-account-menu :is(button, a),
+  .movie-warning-dialog .button, .desktop-trip-card, .desktop-trip-card .master-card-arrow { transition: none; }
+  .desktop-trip-card:hover { transform: none; }
+}
+
+@keyframes gsm-dialog-arrive {
+  from { opacity: 0; transform: translateY(10px) scale(.985); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes gsm-veil-arrive { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .call-recovery-dialog[open] { animation: gsm-dialog-arrive 220ms var(--motion-ease); }
+  .call-recovery-dialog[open]::backdrop { animation: gsm-veil-arrive 180ms ease-out; }
+  .desktop-workspace .button:not(:disabled):active, .product-topbar button:not(:disabled):active {
+    translate: 0 1px;
+  }
+}

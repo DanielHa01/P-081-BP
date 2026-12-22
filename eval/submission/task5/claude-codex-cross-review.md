@@ -1,0 +1,19 @@
+# GSM-08 · Đối chiếu độc lập Claude–Codex
+
+**Task 5 · 09/12/2026 · Phạm vi đối chiếu tài liệu**
+
+Claude tra cứu tài liệu và biểu giá công khai trước khi đọc bản nháp Codex. Codex trích xuất bằng chứng GSM-08, tự đọc lại nguồn chính thức và lập ma trận. Claude đối chiếu bản nháp với báo cáo GSM-08 và tái kiểm các nguồn có điểm chưa rõ. Codex áp dụng các sửa đổi dưới đây rồi đối chiếu nguồn, tệp và số liệu trên bộ giao nộp. [Nghiên cứu độc lập của Claude](claude-research.md) · [Nhận xét bản nháp của Claude](claude-draft-review.md)
+
+| Hạng mục | Phán quyết và thay đổi cuối |
+|---|---|
+| Chương 10 | Hai bên cùng xác nhận mục 10.5 nêu phép thử cùng Golden Dataset nếu có thể trial và phương án đối chiếu tính năng, benchmark công khai, phân tích khoảng trống khi không trial. Task 5 giới hạn ở phương án tài liệu. Bản nháp không suy diễn rằng các hãng không có trial. |
+| B1 và cách tính độ trễ | Khớp n = 40 trên dữ liệu gốc, p50 8.749,607 → 4.268,789 ms, p95 10.701,6 → 5.878,2 ms và tỷ số p50 giảm 51,2%. Bổ sung WAV tổng hợp, mốc waveform ước lượng và sink Chromium/Pulse. P50 lịch sử 4,558 s là phép đo khác. |
+| Nhận dạng và turn-taking GSM-08 | Sửa phạm vi STT thành Chirp 2 unary so với VietNote streaming local, giữ 585 clip và xác minh lại hai tỷ lệ SyER từ số lỗi âm tiết. Giữ 5/40 → 21/40 chốt sớm. Ghi đầy đủ 0/15 (công bố) hoặc 0/14 (archive) → 17/17 cho ngắt đúng và 0/23 → 3/6 cho ngắt nhầm. Mẫu After nhỏ và cấu hình Before tắt tự ngắt. |
+| B2 và Golden | Khớp Task Completion 8/34 → 10/34, Booking Success 6/17 → 6/17, Unwanted Handoff 9/37 → 0/35 sau phục hồi. Giữ 6/17 → 3/17 đúng booking ở Phase 3 gốc cho rõ lịch sử độ phủ. Nêu chỉ After bị lỗi hạ tầng được chạy lại và kiểm định dấu p = 0,6875 trên 6 cặp bất đồng. Golden khớp 36/50 và 35/50, Pass@2 37/50, Pass^2 34/50 và giới hạn graph/fixture. |
+| PolyAI và tiếng Việt | Kết luận ban đầu của Claude được thay thế sau khi đối chiếu cả hai trang. Danh mục nền tảng có Vietnamese, danh sách voice của riêng Dialog-RSN-1 không gồm Vietnamese. WER 3,7% là kết quả hãng công bố cho full conversation chưa xác định phạm vi ngôn ngữ. |
+| PolyAI latency, pricing và handoff | Codex xác nhận mốc first token chỉ tới khi có đủ text cho TTS, tách khỏi median full turn được hãng nêu. Không gán ngôn ngữ hoặc harness cụ thể cho toàn bộ claim khi trang chưa đủ chi tiết. Pricing xác nhận PAYG tính thời gian kết nối và Model API 2 cent cộng text tokens. Ghi giới hạn Scale/Enterprise cho các tích hợp live-agent liệt kê trong bảng gói. |
+| Retell AI và Vapi | Đồng thuận Retell 600 ms là mức hãng nêu thấp tới, còn Vapi `turnLatency` dừng ở lúc gửi audio. Retell ghi rõ Vietnamese với provider và model phù hợp. Codex xác nhận Microsoft liệt kê `vi-VN-HoaiMyNeural` và `vi-VN-NamMinhNeural` trong bảng TTS. Vapi có trang tích hợp Azure nhưng trang đó không liệt kê các ID Việt cụ thể, nên báo cáo chỉ ghi nhận đường cấu hình và giữ khoảng trống xác minh thực tế. |
+| Chi phí | Tính lại các tỷ số từ tổng numerator/mẫu số của 38 cặp. Khớp 0,02020 → 0,02127 USD/phút cho AI ước tính, không dùng chỉ số phút chỉ có customer audio và không so trực tiếp với giá hosting hoặc bundle. Chưa định giá compute theo phiên để tính total operating cost. |
+| Tệp cuối | Codex kiểm tra 36 hàng CSV cho 9 tiêu chí và 4 giải pháp, 29 mã nguồn, liên kết nội bộ, ngày truy cập và công thức số chính. Bản nhận xét của Claude ghi nhận các tệp phụ chưa có trong thời điểm đánh giá bản nháp; bước cuối đã đối chiếu các tệp đó với ma trận và sổ nguồn. |
+
+Chưa có benchmark đối thủ trên cùng Golden Dataset, cùng phiên bản tiếng Việt và cùng kênh thoại. Chênh lệch mẫu số B4a giữa bản công bố và archive được giữ nguyên theo nguồn. Báo cáo không xếp hạng tốc độ, tỷ lệ thành công, an toàn hay chi phí giữa các giải pháp. [Báo cáo](COMPETITOR-COMPARISON.vi.md) · [Sổ nguồn](source-evidence.md) · [CSV](competitor-comparison.csv)

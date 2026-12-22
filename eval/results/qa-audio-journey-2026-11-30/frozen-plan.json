@@ -1,0 +1,67 @@
+{
+  "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+  "clips": {
+    "route": {
+      "sha256": "d4283d3367216b0826ac80c3284ddddbe223de090b0473f208478d85bd5014c1",
+      "source_rate_hz": 24000,
+      "seconds": 3.5,
+      "oracle": "Noi Bai airport to VinUni (VinUniversity), Hanoi"
+    },
+    "first": {
+      "sha256": "e7db098028272b4a5d8c8f4a48d429ef3133c28ccd5e331a90ca9e2232041328",
+      "source_rate_hz": 24000,
+      "seconds": 1.06,
+      "oracle": "Toi chon so mot (I choose number one)"
+    },
+    "yes": {
+      "sha256": "eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765",
+      "source_rate_hz": 24000,
+      "seconds": 1.52,
+      "oracle": "Da dung roi a (yes, correct)"
+    }
+  },
+  "case": "One synthetic Hanoi audio booking attempt from Noi Bai airport to VinUni on a fresh seeded simulated fleet.",
+  "transitions": [
+    "route: both public landmarks, correct direction; never accept ambiguous route",
+    "first: once, only after explicit numbered pickup list for Noi Bai, with choice one at the requested airport",
+    "yes: only after the correct route readback and its question",
+    "first: only if current quote explicitly offers numbered vehicle choices; otherwise stop",
+    "yes: only after the current booking offer containing both places; never resubmit or authorize an unrelated scope",
+    "stop on unexpected state, declined/disallowed provider, unknown or missing clip; exactly one correctly confirmed DB booking required for success"
+  ],
+  "endpoints": {
+    "source": "single client monotonic clock; last outbound 20 ms source frame with RMS >=160 PCM16 sent; end-of-input commit also reported",
+    "response": "first received frame, first received frame with RMS >=160, linked final turn and response id. Semantic usefulness only if received caption is appropriate for that turn. Wire evidence, not a human speech endpoint or speaker timing.",
+    "booking": "first input send to received confirmed booking or end of attempt. Simulated release playback ACKs."
+  },
+  "caps": {
+    "attempts": 1,
+    "stt_calls": 6,
+    "tts_calls": 14,
+    "stt_rounded_seconds": 45,
+    "tts_chars": 2000,
+    "model_calls": 12,
+    "model_input_tokens": 175000,
+    "model_output_tokens": 24576,
+    "max_output_per_request": 2048,
+    "maps_transactions": 30,
+    "automatic_retries": 0
+  },
+  "price_card": {
+    "stt": "V2 Chirp 3 US synchronous standard mono, 0.016 USD/minute, nearest second up",
+    "tts": "Chirp 3 HD Aoede, 30 USD per million characters",
+    "deepseek": "Flash peak cache hit/miss/output 0.006/0.30/1.20 USD per million, off-peak half price",
+    "maps": "VietMap first tier 50 VND per transaction. Autocomplete, Place, reverse and two-point route each 1 transaction."
+  },
+  "ceilings": {
+    "usd": 0.1539912,
+    "vnd": 1500
+  },
+  "links": [
+    "https://cloud.google.com/speech-to-text/pricing",
+    "https://cloud.google.com/text-to-speech/pricing",
+    "https://api-docs.deepseek.com/quick_start/pricing/",
+    "https://maps.vietmap.vn/web",
+    "https://maps.vietmap.vn/docs/vi/map-api/console/request-to-transaction/"
+  ]
+}

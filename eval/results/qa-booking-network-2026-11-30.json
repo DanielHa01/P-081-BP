@@ -1,0 +1,284 @@
+{
+  "pins": {
+    "release": "b52399b31996d9b5d304555143b97a9b630ec316",
+    "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+    "oracle_sha256": "449568cb6395f82ed0c2c0fe1cd55315067a33c70a190d273869c6cab3b6d99d",
+    "sha256": {
+      "src/agents/voice_booking_graph.py": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+      "src/services/voice_booking/host.py": "9e626d4e0617410d841bc678517eaeee944bc1366d2a17df9f2d07107e383050",
+      "src/services/voice_booking/gsm_backend.py": "976a4ab19a48776ee7acf28d32a1715c4cc0dd3f94ac02fe6646943e34dcd9bb",
+      "eval/voice/voice_replay.py": "ebe1da69be59a0d709fbbbcb477ed627dc65c9de20ad446bedb68798d3693e2f",
+      "tests/test_api/test_voice_host_postgres.py": "fdae9468d233df24ca32647a901f6bc31b120276c9ed6d03ebac0699fd2e359b",
+      "tests/test_api/test_voice_booking_consent_gate.py": "c35017153e46431ed96adaed5268691f56d8c75aaeac5cc8c3b9e65cd7fe744d",
+      "frontend/tests/voice/wire.spec.ts": "52360065cc7b26577273017899d920884695904d8fac07c510b07e603f589e49",
+      "frontend/tests/voice/real-peer-check.mjs": "b6704ad22609418beb877a644c0280ba0872af461d55f28bb6cdf1e5839b2aa9",
+      "docs/contracts/voicecontract.md": "a7b2865a6619acf865fa116e191db5d54f128bc91af0a97e833c97db45c2fa5f"
+    }
+  },
+  "evidence_sha256": "7e3befbc7d699c1af85e08c8980a7cc9001c99992637a6d4a09cf1d84ac1b3e5",
+  "observed_cases": [
+    {
+      "case": "normal",
+      "played_offer_verified": true,
+      "presented_vehicle": "MOTORBIKE",
+      "offer_pcm_frames": 1,
+      "final_pcm_frames": 1,
+      "final_caption_exact_code": true,
+      "post_ack_call_refresh_hints": 1,
+      "original_received_close_frame": false,
+      "original_close": 1006,
+      "assent_inputs": 1,
+      "status_at_recovery": "ENDED",
+      "workflow_at_recovery": "BOOKING_CONFIRMED",
+      "original_booking_updates": 1,
+      "fresh_ticket_http": 409,
+      "fresh_ticket_error": "CALL_NOT_ACTIVE",
+      "reconnect_booking_updates": null,
+      "status_after_customer_reads": "ENDED",
+      "customer_event_history_booking_updates": 1,
+      "history_rows_for_call": 1,
+      "confirmation_status": "CONFIRMED",
+      "operation_http": 200,
+      "snapshot_has_booking": true,
+      "booking_rows": 1,
+      "durable_booking_updates": 1,
+      "successful_operations": 1,
+      "booking_backend_attempts": 1,
+      "customer_event_matches_single_durable_event": true,
+      "verified_current_receipt_and_final": true,
+      "same_booking_id_all_sources": true,
+      "same_booking_code_all_sources": true,
+      "same_played_confirmation_id": true,
+      "customer_detail_status": "CONFIRMED",
+      "dispatch_mode": "SIMULATED",
+      "operation_status": "SUCCEEDED",
+      "reconciliation_booking_submissions": 0
+    },
+    {
+      "case": "postwrite",
+      "played_offer_verified": true,
+      "presented_vehicle": "MOTORBIKE",
+      "offer_pcm_frames": 1,
+      "before_reset": {
+        "committed_rows": 1,
+        "withheld_booking_updates": 1,
+        "withheld_final_caption_exact_code": true,
+        "withheld_final_response_finishes": 1,
+        "downstream_bytes_withheld": 3273,
+        "downstream_bytes_forwarded_after_arm": 0,
+        "websocket_close_frames_from_server": 0
+      },
+      "original_close": 1006,
+      "original_received_close_frame": false,
+      "client_clock_ms_since_arm": {
+        "gate_armed": 0.0,
+        "assent_input_commit_sent": 0.537,
+        "server_booking_update_withheld": 183.285,
+        "agent_caption_withheld": 184.838,
+        "server_response_finished_withheld": 184.986,
+        "independent_sql_proof_observed": 195.934,
+        "tcp_reset_requested": 195.956,
+        "client_observed_abnormal_close": 196.422
+      },
+      "final_caption_exact_code": false,
+      "final_pcm_frames": 0,
+      "assent_inputs": 1,
+      "status_at_recovery": "ACTIVE",
+      "workflow_at_recovery": "BOOKING_CONFIRMED",
+      "original_booking_updates": 0,
+      "fresh_ticket_http": 200,
+      "reconnect_ready": "RESYNC_REQUIRED",
+      "reconnect_same_revision": true,
+      "reconnect_response_finishes_within_1500ms": 0,
+      "reconnect_booking_updates": 0,
+      "status_after_customer_reads": "ACTIVE",
+      "customer_event_history_booking_updates": 1,
+      "history_rows_for_call": 1,
+      "confirmation_status": "CONFIRMED",
+      "operation_http": 200,
+      "snapshot_has_booking": true,
+      "booking_rows": 1,
+      "durable_booking_updates": 1,
+      "successful_operations": 1,
+      "booking_backend_attempts": 1,
+      "customer_event_matches_single_durable_event": true,
+      "verified_current_receipt_and_final": true,
+      "same_booking_id_all_sources": true,
+      "same_booking_code_all_sources": true,
+      "same_played_confirmation_id": true,
+      "customer_detail_status": "CONFIRMED",
+      "dispatch_mode": "SIMULATED",
+      "operation_status": "SUCCEEDED",
+      "reconciliation_booking_submissions": 0
+    },
+    {
+      "case": "preconsent",
+      "played_offer_verified": true,
+      "presented_vehicle": "MOTORBIKE",
+      "offer_pcm_frames": 1,
+      "original_close": 1000,
+      "assent_inputs": 0,
+      "status_at_recovery": "ACTIVE",
+      "workflow_at_recovery": "AWAITING_CONFIRMATION",
+      "original_booking_updates": 0,
+      "fresh_ticket_http": 200,
+      "reconnect_ready": "RESYNC_REQUIRED",
+      "reconnect_same_revision": true,
+      "reconnect_response_finishes_within_1500ms": 0,
+      "reconnect_booking_updates": 0,
+      "status_after_customer_reads": "ACTIVE",
+      "customer_event_history_booking_updates": 0,
+      "history_rows_for_call": 0,
+      "confirmation_status": "PENDING",
+      "operation_http": 404,
+      "snapshot_has_booking": false,
+      "booking_rows": 0,
+      "durable_booking_updates": 0,
+      "successful_operations": 0,
+      "booking_backend_attempts": 0
+    }
+  ],
+  "existing_tests": {
+    "exit_code": 0,
+    "summary": "5 passed in 9.95s"
+  },
+  "chromium": {
+    "pins": {
+      "release": "e904cb5628717104991fca8cd1bde566f0a8d29f",
+      "frontend_tree": "71ca94a831436fa094f587fea1b4866b606be697",
+      "graph_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+      "oracle_sha256": "1d5b89c87488c2086006d3ef05c72f1bb4bd798e9edbbedcb6aa9d08db506ff4",
+      "files": {
+        "frontend/tests/voice/real-peer-check.mjs": "b6704ad22609418beb877a644c0280ba0872af461d55f28bb6cdf1e5839b2aa9",
+        "tests/test_api/test_voice_host_postgres.py": "fdae9468d233df24ca32647a901f6bc31b120276c9ed6d03ebac0699fd2e359b",
+        "frontend/src/modules/voice/transport/WebSocketVoiceTransport.ts": "12bd445feca0aff94325a45893e0a25dc86ddba9b735ae1f20da0422819fbf52",
+        "frontend/src/modules/booking/model/useBookingController.ts": "c26c3b3bd48b31c32323eb97aa0f75ae910d794b4d37b4881007d41745f6cc76",
+        "frontend/src/modules/booking/ui/BookingPanel.tsx": "901578b57c5cbd6a76cb15ffc72884896e4b9a54ae658fc505d514a2db03e0fd",
+        "frontend/src/pages/customer/TripPage.tsx": "7191b207e5384062a1421ac1153bdf34a9da52c0c66e89f4ef339c287d3deb9f",
+        "frontend/package-lock.json": "8b2693a3d13e88058bda73c1fac53d432052f5f501ecc67faa2fb7c25c3a8d15",
+        "src/services/voice_booking/host.py": "9e626d4e0617410d841bc678517eaeee944bc1366d2a17df9f2d07107e383050",
+        "src/agents/voice_booking_graph.py": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+        "eval/voice/voice_replay.py": "ebe1da69be59a0d709fbbbcb477ed627dc65c9de20ad446bedb68798d3693e2f"
+      }
+    },
+    "evidence_sha256": "481d9af20ccf1a2bdaa48f286fc29b74b41af1878e527ce74701302c50327bb8",
+    "cases": [
+      {
+        "case": "healthy",
+        "chromium": "158.0.8127.37",
+        "clock_origin": "final synthetic utterance start",
+        "transport": {
+          "socket_count": 1,
+          "second_connect_ms": null,
+          "second_ready_ms": null,
+          "original_booking_updates": 1,
+          "original_final_acks": 1,
+          "original_post_offer_responses": 1,
+          "original_post_offer_pcm_responses": 1,
+          "page_booking_posts": 0,
+          "external_browser_requests_blocked": 0,
+          "booking_bearing_http_pre_close": null
+        },
+        "checks": {
+          "assent_inputs": 1,
+          "confirmed_rows": 1,
+          "backend_booking_attempts": 1,
+          "succeeded_operations": 1,
+          "current_playback_and_consent_match_sql": true,
+          "db_call_status_at_end": "ENDED"
+        },
+        "manual": {
+          "actions": [
+            "Chuyến của tôi",
+            "Xem chi tiết <mã chuyến>"
+          ],
+          "elapsed_to_detail_ms": 171,
+          "route": "/customer/trips",
+          "labels": [
+            "Chuyến của tôi",
+            "Đang xử lý",
+            "Đã xác nhận"
+          ],
+          "blocker": null,
+          "code_matches_sql": true,
+          "url_booking_id_matches_sql": true,
+          "detail_heading_matches_sql": true
+        },
+        "automatic": {
+          "window_ms": 3263,
+          "route": "/customer/trips",
+          "has_detail_query": true,
+          "first_code_ms": 2162,
+          "first_detail_url_ms": 3182,
+          "final_labels": [
+            "Chuyến của tôi",
+            "Đang xử lý",
+            "Đã xác nhận"
+          ],
+          "first_booking_bearing_http_ms": 2080,
+          "code_matches_sql": true,
+          "url_booking_id_matches_sql": true
+        }
+      },
+      {
+        "case": "loss",
+        "chromium": "158.0.8127.37",
+        "clock_origin": "original socket close",
+        "transport": {
+          "socket_count": 2,
+          "second_connect_ms": 583,
+          "second_ready_ms": 696,
+          "original_booking_updates": 0,
+          "original_final_acks": 0,
+          "original_post_offer_responses": 0,
+          "original_post_offer_pcm_responses": 0,
+          "page_booking_posts": 0,
+          "external_browser_requests_blocked": 0,
+          "booking_bearing_http_pre_close": 0
+        },
+        "checks": {
+          "assent_inputs": 1,
+          "confirmed_rows": 1,
+          "backend_booking_attempts": 1,
+          "succeeded_operations": 1,
+          "current_playback_and_consent_match_sql": true,
+          "db_call_status_at_end": "ACTIVE"
+        },
+        "manual": {
+          "actions": [
+            "Chuyến của tôi",
+            "Xem chi tiết <mã chuyến>"
+          ],
+          "elapsed_to_detail_ms": 916,
+          "route": "/customer/trips",
+          "labels": [
+            "Chuyến của tôi",
+            "Đang xử lý",
+            "Đã xác nhận"
+          ],
+          "blocker": null,
+          "code_matches_sql": true,
+          "url_booking_id_matches_sql": true,
+          "detail_heading_matches_sql": true
+        },
+        "automatic": {
+          "window_ms": 8029,
+          "route": "/customer/call",
+          "has_detail_query": false,
+          "first_code_ms": 1343,
+          "first_detail_url_ms": null,
+          "final_labels": [
+            "Chuyến của tôi",
+            "Chuyến đi của bác đã được xác nhận",
+            "Mic đang thu âm",
+            "Xem chi tiết chuyến",
+            "Đặt xe thành công"
+          ],
+          "first_booking_bearing_http_ms": 779,
+          "code_matches_sql": true,
+          "url_booking_id_matches_sql": null
+        }
+      }
+    ]
+  }
+}

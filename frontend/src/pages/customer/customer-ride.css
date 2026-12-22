@@ -1,0 +1,69 @@
+.customer-ride {
+  --ride-action: var(--gsm-cyan);
+  --ride-action-hover: #76e7e8;
+  --ride-action-ink: var(--gsm-ink);
+  --ride-hero: var(--green-soft);
+}
+
+.customer-ride .page-heading p { font-size: 16px; }
+.customer-ride .button { min-height: 48px; font-size: 16px; }
+.customer-ride .button-primary:not(:disabled) {
+  color: var(--ride-action-ink);
+  background: var(--ride-action);
+  border-color: var(--ride-action);
+}
+.customer-ride .button-primary:not(:disabled):hover { background: var(--ride-action-hover); }
+.customer-ride .voice-stage {
+  min-height: 0;
+  align-items: flex-start;
+  text-align: left;
+  gap: 20px;
+  padding: clamp(20px, 4vw, 42px);
+  background: var(--ride-hero);
+}
+.customer-ride .call-start-copy h2 { margin-bottom: 8px; font-size: clamp(24px, 3vw, 32px); }
+.customer-ride .call-start-copy p { max-width: 42ch; font-size: 16px; }
+.call-start-actions { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; }
+.customer-ride .voice-panel { background: var(--surface); }
+.customer-ride .call-end { margin-block: 8px; }
+.customer-ride .pilot-address p { margin-bottom: 8px; }
+.customer-ride .route-summary { gap: 10px; }
+.customer-ride .route-summary p { padding-block: 4px; overflow-wrap: anywhere; }
+.customer-ride .quote-layout > section {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--canvas);
+}
+.customer-ride .quote-layout > section p { margin: 8px 2px 0; }
+.customer-ride .quote-layout > section [role='status'] button { margin: 8px 2px 0; }
+.customer-ride .option-card {
+  display: grid;
+  grid-template-columns: 20px 48px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding: 13px;
+  border-width: 2px;
+}
+.customer-ride .option-card input { margin: 9px 0 0; accent-color: var(--green); }
+.customer-ride .service-icon {
+  width: 48px;
+  height: 48px;
+  padding: 8px;
+  border-radius: 12px;
+  background: var(--canvas);
+}
+.customer-ride .option-info { display: grid; gap: 4px; }
+.customer-ride .option-name { font-size: 18px; }
+.customer-ride .option-fare { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.customer-ride .option-info small { font-size: 14px; }
+.customer-ride .option-info .option-selected { color: var(--green-dark); font-weight: 700; }
+.customer-ride .option-list .button-primary { width: 100%; margin-top: 4px; }
+@media (max-width: 760px) {
+  .customer-ride .call-grid { gap: 14px; }
+  .call-start-actions .button { flex: 1 1 100%; }
+  .customer-ride .voice-panel { padding: 14px; }
+  .customer-ride .voice-panel .section-heading { flex-wrap: wrap; gap: 6px; }
+  .customer-ride .quote-layout { gap: 14px; }
+  .customer-ride .route-map { min-height: 220px; }
+}

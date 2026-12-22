@@ -1,0 +1,35 @@
+﻿review_copy,legacy_href,link_label,availability
+golden/CHANGELOG-2.1.vi.md,../claude-task2.1-independent.md,Claude độc lập,Not bundled; see original/archive provenance
+golden/CHANGELOG-2.1.vi.md,../claude-task2.1-cross-review.md,Claude đối chiếu,Not bundled; see original/archive provenance
+stt/consolidated/EXECUTIVE-SUMMARY.vi.md,REAL-SPEECH-PAIRED-FINAL.vi.md,So sánh đầy đủ,Not bundled; see original/archive provenance
+stt/consolidated/EXECUTIVE-SUMMARY.vi.md,../followup-fp32/CHIRP-AUDIT.vi.md,Audit Chirp 3,Not bundled; see original/archive provenance
+stt/consolidated/EXECUTIVE-SUMMARY.vi.md,PRESENTATION-KEY-FINDINGS.md,Nội dung trình bày,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,BENCHMARK-CLOSURE.md,Biên bản đóng,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../evidence.jsonl,Raw lịch sử,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../followup-fp32/evidence-fp32.jsonl,Raw FP32,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../followup-fp32/paired-three.csv,Bảng ghép,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json,Score FP32 local,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/fp32-reference-01/rtf.json,Profile,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/owner-scoped-01/scope.json,Scope,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl,170 raw trace,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json,Kết quả từng lượt,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json,Score và trạng thái,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json,Bằng chứng ca bị loại,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,REPRODUCIBILITY.md,Tái lập,Not bundled; see original/archive provenance
+stt/consolidated/FINAL-INDEPENDENT-REVIEW.md,plot_figures.py,Script hình,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,REVIEW-LEDGER.md#chỉ-đạo-mới-của-người-dùng--sửa-đổi-phương-pháp-trước-kết-quả,Chỉ đạo,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,SPEC.md,SPEC,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,PLAN.md,PLAN,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,history/pre-amendment-01/SPEC.md,SPEC cũ,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,history/pre-amendment-01/PLAN.md,PLAN cũ,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,AMENDMENT-01-OPERATIONS.md,Đối soát cước và quyền,Not bundled; see original/archive provenance
+stt/final-acceptance/AMENDMENT-01.md,phase2-assets/freeze-candidate.json,Candidate,Not bundled; see original/archive provenance
+task3/GOLDEN-EVALUATION-REPORT.vi.md,round-1-results.jsonl,Vòng 1,Not bundled; see original/archive provenance
+task3/GOLDEN-EVALUATION-REPORT.vi.md,round-2-results.jsonl,Vòng 2,Not bundled; see original/archive provenance
+task4/claude-codex-cross-review.md,pass2_pg_clone_stalled_verbose.log,Log bị chặn,Not bundled; see original/archive provenance
+task4/claude-codex-cross-review.md,pass2_pg_clone_stalled_faulthandler.err.log,Trace,Not bundled; see original/archive provenance
+task4/TEST-COVERAGE-REPORT.vi.md,pytest-full.log,Log,Not bundled; see original/archive provenance
+task4/TEST-COVERAGE-REPORT.vi.md,junit.xml,JUnit,Not bundled; see original/archive provenance
+task4/TEST-COVERAGE-REPORT.vi.md,pass2_pg_clone_stalled_verbose.log,Log lần chạy bị chặn,Not bundled; see original/archive provenance
+task4/TEST-COVERAGE-REPORT.vi.md,pass2_pg_clone_stalled_faulthandler.err.log,Trace,Not bundled; see original/archive provenance
+task4/TEST-COVERAGE-REPORT.vi.md,codex-pg-supplement/pytest.log,Log PostgreSQL,Not bundled; see original/archive provenance

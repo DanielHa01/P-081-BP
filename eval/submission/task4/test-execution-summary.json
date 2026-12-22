@@ -1,0 +1,689 @@
+{
+  "profile": "archive pin 9972d194c0a7451a5bbe0881e4f424c4c502ab60 (git archive, no .git), no PostgreSQL, py3.13, pytest 9.2.0, pytest-cov 7.1.0, coverage 7.18.0, --cov=src",
+  "junit_testcase_outcomes": {
+    "passed": 1106,
+    "failure": 12,
+    "skipped": 154
+  },
+  "junit_attrs": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "12",
+    "skipped": "154",
+    "tests": "1650",
+    "time": "190.402",
+    "timestamp": "2026-12-09T17:12:48.256022+07:00",
+    "hostname": "Ama"
+  },
+  "pytest_summary": "12 failed, 1106 passed, 154 skipped, 378 subtests passed in 191.02s",
+  "coverage_totals": {
+    "num_statements": 11850,
+    "covered_lines": 8696,
+    "missing_lines": 3154,
+    "percent_covered": 73.38396624472574
+  },
+  "failed_nodes": [
+    "tests.test_address_judge_comparison::test_jev_maps_only_answers_for_the_active_endpoint",
+    "tests.test_release_benchmark::test_partitioned_qa_path_verifies_driver_usage_and_exports_shareable_report",
+    "tests.test_reliability_edge_cases::test_out_of_scope_question_is_redirected_to_supported_services",
+    "tests.test_reliability_edge_cases::test_map_provider_timeout_gives_an_understandable_reply_not_silence",
+    "tests.test_reliability_edge_cases::test_empty_and_oversized_transcripts_never_reach_the_llm",
+    "tests.test_transcript_eval::test_mismatched_labels_do_not_steer_graph_or_hide_missing_turns",
+    "tests.test_transcript_eval::test_wording_controls_preserve_legacy_verdict[{text}-0-failures0]",
+    "tests.test_transcript_eval::test_wording_controls_preserve_legacy_verdict[{text} {text}-4-failures1]",
+    "tests.test_transcript_eval::test_wording_controls_preserve_legacy_verdict[{text} GHIM!-0-failures2]",
+    "tests.test_transcript_eval::test_real_graph_skips_clarification_for_single_pin",
+    "tests.test_transcript_fares::test_current_backend_ids_and_nondefault_gold_amounts_reach_the_stored_score",
+    "tests.test_transcript_fares::test_only_the_subset_actually_rendered_counts"
+  ],
+  "skip_reasons": {
+    "GSM_TEST_DATABASE_URL is required for PostgreSQL transaction tests": 146,
+    "opt-in synthetic Groq inference": 1,
+    "Opt in with Chromium and npm ci installed": 7
+  },
+  "module_totals": {
+    "src\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\booking_consent.py": {
+      "num_statements": 52,
+      "covered_lines": 49,
+      "missing_lines": 3,
+      "percent_covered": 94.23076923076923
+    },
+    "src\\agents\\booking_understanding.py": {
+      "num_statements": 95,
+      "covered_lines": 86,
+      "missing_lines": 9,
+      "percent_covered": 90.52631578947368
+    },
+    "src\\agents\\graph.py": {
+      "num_statements": 62,
+      "covered_lines": 62,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\gsm_voice_understanding.py": {
+      "num_statements": 79,
+      "covered_lines": 78,
+      "missing_lines": 1,
+      "percent_covered": 98.73417721518987
+    },
+    "src\\agents\\guardrails.py": {
+      "num_statements": 36,
+      "covered_lines": 36,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\nodes\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\nodes\\act_node.py": {
+      "num_statements": 25,
+      "covered_lines": 20,
+      "missing_lines": 5,
+      "percent_covered": 80.0
+    },
+    "src\\agents\\nodes\\assess_node.py": {
+      "num_statements": 9,
+      "covered_lines": 9,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\nodes\\finalize_node.py": {
+      "num_statements": 32,
+      "covered_lines": 27,
+      "missing_lines": 5,
+      "percent_covered": 84.375
+    },
+    "src\\agents\\nodes\\human_review_node.py": {
+      "num_statements": 29,
+      "covered_lines": 27,
+      "missing_lines": 2,
+      "percent_covered": 93.10344827586206
+    },
+    "src\\agents\\nodes\\reason_node.py": {
+      "num_statements": 27,
+      "covered_lines": 23,
+      "missing_lines": 4,
+      "percent_covered": 85.18518518518519
+    },
+    "src\\agents\\nodes\\retrieve_node.py": {
+      "num_statements": 10,
+      "covered_lines": 0,
+      "missing_lines": 10,
+      "percent_covered": 0.0
+    },
+    "src\\agents\\nodes\\safety_node.py": {
+      "num_statements": 10,
+      "covered_lines": 10,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\nodes\\synthesize_node.py": {
+      "num_statements": 46,
+      "covered_lines": 0,
+      "missing_lines": 46,
+      "percent_covered": 0.0
+    },
+    "src\\agents\\nodes\\validate_node.py": {
+      "num_statements": 26,
+      "covered_lines": 14,
+      "missing_lines": 12,
+      "percent_covered": 53.84615384615385
+    },
+    "src\\agents\\personas.py": {
+      "num_statements": 11,
+      "covered_lines": 11,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\pii.py": {
+      "num_statements": 78,
+      "covered_lines": 78,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\prompts.py": {
+      "num_statements": 19,
+      "covered_lines": 16,
+      "missing_lines": 3,
+      "percent_covered": 84.21052631578948
+    },
+    "src\\agents\\route_slot_checker.py": {
+      "num_statements": 203,
+      "covered_lines": 191,
+      "missing_lines": 12,
+      "percent_covered": 94.08866995073892
+    },
+    "src\\agents\\state.py": {
+      "num_statements": 16,
+      "covered_lines": 16,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\tools\\__init__.py": {
+      "num_statements": 5,
+      "covered_lines": 5,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\tools\\knowledge.py": {
+      "num_statements": 32,
+      "covered_lines": 26,
+      "missing_lines": 6,
+      "percent_covered": 81.25
+    },
+    "src\\agents\\tools\\mcp_tool.py": {
+      "num_statements": 15,
+      "covered_lines": 14,
+      "missing_lines": 1,
+      "percent_covered": 93.33333333333333
+    },
+    "src\\agents\\tools\\risky_tools.py": {
+      "num_statements": 5,
+      "covered_lines": 5,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\agents\\voice_address_judge.py": {
+      "num_statements": 218,
+      "covered_lines": 194,
+      "missing_lines": 24,
+      "percent_covered": 88.9908256880734
+    },
+    "src\\agents\\voice_address_recovery.py": {
+      "num_statements": 155,
+      "covered_lines": 153,
+      "missing_lines": 2,
+      "percent_covered": 98.70967741935483
+    },
+    "src\\agents\\voice_booking_graph.py": {
+      "num_statements": 2572,
+      "covered_lines": 2374,
+      "missing_lines": 198,
+      "percent_covered": 92.30171073094868
+    },
+    "src\\agents\\voice_turn_semantics.py": {
+      "num_statements": 165,
+      "covered_lines": 159,
+      "missing_lines": 6,
+      "percent_covered": 96.36363636363636
+    },
+    "src\\api\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\api\\routes.py": {
+      "num_statements": 40,
+      "covered_lines": 34,
+      "missing_lines": 6,
+      "percent_covered": 85.0
+    },
+    "src\\config.py": {
+      "num_statements": 164,
+      "covered_lines": 159,
+      "missing_lines": 5,
+      "percent_covered": 96.95121951219512
+    },
+    "src\\gsm\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\gsm\\address_labels.py": {
+      "num_statements": 89,
+      "covered_lines": 84,
+      "missing_lines": 5,
+      "percent_covered": 94.38202247191012
+    },
+    "src\\gsm\\agent_tools.py": {
+      "num_statements": 71,
+      "covered_lines": 12,
+      "missing_lines": 59,
+      "percent_covered": 16.901408450704224
+    },
+    "src\\gsm\\api.py": {
+      "num_statements": 224,
+      "covered_lines": 77,
+      "missing_lines": 147,
+      "percent_covered": 34.375
+    },
+    "src\\gsm\\auth.py": {
+      "num_statements": 94,
+      "covered_lines": 41,
+      "missing_lines": 53,
+      "percent_covered": 43.61702127659574
+    },
+    "src\\gsm\\bookings.py": {
+      "num_statements": 273,
+      "covered_lines": 54,
+      "missing_lines": 219,
+      "percent_covered": 19.78021978021978
+    },
+    "src\\gsm\\calls.py": {
+      "num_statements": 222,
+      "covered_lines": 31,
+      "missing_lines": 191,
+      "percent_covered": 13.963963963963964
+    },
+    "src\\gsm\\contract.py": {
+      "num_statements": 11,
+      "covered_lines": 10,
+      "missing_lines": 1,
+      "percent_covered": 90.9090909090909
+    },
+    "src\\gsm\\coverage.py": {
+      "num_statements": 57,
+      "covered_lines": 57,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\gsm\\db.py": {
+      "num_statements": 94,
+      "covered_lines": 22,
+      "missing_lines": 72,
+      "percent_covered": 23.404255319148938
+    },
+    "src\\gsm\\dispatch.py": {
+      "num_statements": 61,
+      "covered_lines": 15,
+      "missing_lines": 46,
+      "percent_covered": 24.59016393442623
+    },
+    "src\\gsm\\email_otp.py": {
+      "num_statements": 126,
+      "covered_lines": 38,
+      "missing_lines": 88,
+      "percent_covered": 30.158730158730158
+    },
+    "src\\gsm\\fleet.py": {
+      "num_statements": 74,
+      "covered_lines": 27,
+      "missing_lines": 47,
+      "percent_covered": 36.486486486486484
+    },
+    "src\\gsm\\fleet_import.py": {
+      "num_statements": 130,
+      "covered_lines": 40,
+      "missing_lines": 90,
+      "percent_covered": 30.76923076923077
+    },
+    "src\\gsm\\idempotency.py": {
+      "num_statements": 53,
+      "covered_lines": 11,
+      "missing_lines": 42,
+      "percent_covered": 20.754716981132077
+    },
+    "src\\gsm\\map_projection.py": {
+      "num_statements": 36,
+      "covered_lines": 13,
+      "missing_lines": 23,
+      "percent_covered": 36.111111111111114
+    },
+    "src\\gsm\\openapi.py": {
+      "num_statements": 21,
+      "covered_lines": 20,
+      "missing_lines": 1,
+      "percent_covered": 95.23809523809524
+    },
+    "src\\gsm\\operator_consent.py": {
+      "num_statements": 19,
+      "covered_lines": 5,
+      "missing_lines": 14,
+      "percent_covered": 26.31578947368421
+    },
+    "src\\gsm\\operator_workspace.py": {
+      "num_statements": 31,
+      "covered_lines": 7,
+      "missing_lines": 24,
+      "percent_covered": 22.580645161290324
+    },
+    "src\\gsm\\otp_mail.py": {
+      "num_statements": 44,
+      "covered_lines": 39,
+      "missing_lines": 5,
+      "percent_covered": 88.63636363636364
+    },
+    "src\\gsm\\otp_store.py": {
+      "num_statements": 39,
+      "covered_lines": 25,
+      "missing_lines": 14,
+      "percent_covered": 64.1025641025641
+    },
+    "src\\gsm\\phone_auth.py": {
+      "num_statements": 136,
+      "covered_lines": 48,
+      "missing_lines": 88,
+      "percent_covered": 35.294117647058826
+    },
+    "src\\gsm\\profile.py": {
+      "num_statements": 28,
+      "covered_lines": 7,
+      "missing_lines": 21,
+      "percent_covered": 25.0
+    },
+    "src\\gsm\\provider_http.py": {
+      "num_statements": 42,
+      "covered_lines": 41,
+      "missing_lines": 1,
+      "percent_covered": 97.61904761904762
+    },
+    "src\\gsm\\providers.py": {
+      "num_statements": 166,
+      "covered_lines": 132,
+      "missing_lines": 34,
+      "percent_covered": 79.51807228915662
+    },
+    "src\\gsm\\quotes.py": {
+      "num_statements": 556,
+      "covered_lines": 145,
+      "missing_lines": 411,
+      "percent_covered": 26.07913669064748
+    },
+    "src\\gsm\\retention.py": {
+      "num_statements": 49,
+      "covered_lines": 19,
+      "missing_lines": 30,
+      "percent_covered": 38.775510204081634
+    },
+    "src\\gsm\\routing.py": {
+      "num_statements": 46,
+      "covered_lines": 44,
+      "missing_lines": 2,
+      "percent_covered": 95.65217391304348
+    },
+    "src\\gsm\\seed_data\\fleet\\build_fleet.py": {
+      "num_statements": 106,
+      "covered_lines": 34,
+      "missing_lines": 72,
+      "percent_covered": 32.075471698113205
+    },
+    "src\\gsm\\seed_data\\fleet\\build_national_fleet.py": {
+      "num_statements": 61,
+      "covered_lines": 45,
+      "missing_lines": 16,
+      "percent_covered": 73.77049180327869
+    },
+    "src\\gsm\\seed_history.py": {
+      "num_statements": 35,
+      "covered_lines": 0,
+      "missing_lines": 35,
+      "percent_covered": 0.0
+    },
+    "src\\gsm\\state.py": {
+      "num_statements": 56,
+      "covered_lines": 28,
+      "missing_lines": 28,
+      "percent_covered": 50.0
+    },
+    "src\\gsm\\tickets.py": {
+      "num_statements": 66,
+      "covered_lines": 23,
+      "missing_lines": 43,
+      "percent_covered": 34.84848484848485
+    },
+    "src\\gsm\\vietmap.py": {
+      "num_statements": 433,
+      "covered_lines": 402,
+      "missing_lines": 31,
+      "percent_covered": 92.8406466512702
+    },
+    "src\\gsm\\vietmap_cache.py": {
+      "num_statements": 66,
+      "covered_lines": 64,
+      "missing_lines": 2,
+      "percent_covered": 96.96969696969697
+    },
+    "src\\gsm\\vietnam.py": {
+      "num_statements": 23,
+      "covered_lines": 23,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\gsm\\voice.py": {
+      "num_statements": 66,
+      "covered_lines": 19,
+      "missing_lines": 47,
+      "percent_covered": 28.78787878787879
+    },
+    "src\\gsm\\voice_capabilities.py": {
+      "num_statements": 27,
+      "covered_lines": 25,
+      "missing_lines": 2,
+      "percent_covered": 92.5925925925926
+    },
+    "src\\gsm\\voice_text.py": {
+      "num_statements": 183,
+      "covered_lines": 180,
+      "missing_lines": 3,
+      "percent_covered": 98.36065573770492
+    },
+    "src\\gsm\\web_session.py": {
+      "num_statements": 84,
+      "covered_lines": 29,
+      "missing_lines": 55,
+      "percent_covered": 34.523809523809526
+    },
+    "src\\main.py": {
+      "num_statements": 86,
+      "covered_lines": 79,
+      "missing_lines": 7,
+      "percent_covered": 91.86046511627907
+    },
+    "src\\models\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\models\\schemas.py": {
+      "num_statements": 42,
+      "covered_lines": 41,
+      "missing_lines": 1,
+      "percent_covered": 97.61904761904762
+    },
+    "src\\observability\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\observability\\events.py": {
+      "num_statements": 60,
+      "covered_lines": 53,
+      "missing_lines": 7,
+      "percent_covered": 88.33333333333333
+    },
+    "src\\observability\\outcomes.py": {
+      "num_statements": 81,
+      "covered_lines": 57,
+      "missing_lines": 24,
+      "percent_covered": 70.37037037037037
+    },
+    "src\\observability\\runtime.py": {
+      "num_statements": 373,
+      "covered_lines": 340,
+      "missing_lines": 33,
+      "percent_covered": 91.15281501340482
+    },
+    "src\\services\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\llm.py": {
+      "num_statements": 12,
+      "covered_lines": 12,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\voice_booking\\__init__.py": {
+      "num_statements": 0,
+      "covered_lines": 0,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\voice_booking\\audio.py": {
+      "num_statements": 154,
+      "covered_lines": 131,
+      "missing_lines": 23,
+      "percent_covered": 85.06493506493507
+    },
+    "src\\services\\voice_booking\\audit.py": {
+      "num_statements": 66,
+      "covered_lines": 66,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\voice_booking\\contracts.py": {
+      "num_statements": 79,
+      "covered_lines": 79,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\voice_booking\\deepseek.py": {
+      "num_statements": 81,
+      "covered_lines": 71,
+      "missing_lines": 10,
+      "percent_covered": 87.65432098765432
+    },
+    "src\\services\\voice_booking\\flow.py": {
+      "num_statements": 120,
+      "covered_lines": 116,
+      "missing_lines": 4,
+      "percent_covered": 96.66666666666667
+    },
+    "src\\services\\voice_booking\\google.py": {
+      "num_statements": 170,
+      "covered_lines": 155,
+      "missing_lines": 15,
+      "percent_covered": 91.17647058823529
+    },
+    "src\\services\\voice_booking\\groq.py": {
+      "num_statements": 23,
+      "covered_lines": 21,
+      "missing_lines": 2,
+      "percent_covered": 91.30434782608695
+    },
+    "src\\services\\voice_booking\\gsm_backend.py": {
+      "num_statements": 202,
+      "covered_lines": 57,
+      "missing_lines": 145,
+      "percent_covered": 28.217821782178216
+    },
+    "src\\services\\voice_booking\\gsm_turns.py": {
+      "num_statements": 37,
+      "covered_lines": 37,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\voice_booking\\host.py": {
+      "num_statements": 1253,
+      "covered_lines": 868,
+      "missing_lines": 385,
+      "percent_covered": 69.27374301675978
+    },
+    "src\\services\\voice_booking\\runtime.py": {
+      "num_statements": 72,
+      "covered_lines": 69,
+      "missing_lines": 3,
+      "percent_covered": 95.83333333333333
+    },
+    "src\\services\\voice_booking\\stt.py": {
+      "num_statements": 87,
+      "covered_lines": 82,
+      "missing_lines": 5,
+      "percent_covered": 94.25287356321839
+    },
+    "src\\services\\voice_booking\\support.py": {
+      "num_statements": 79,
+      "covered_lines": 74,
+      "missing_lines": 5,
+      "percent_covered": 93.67088607594937
+    },
+    "src\\services\\voice_booking\\timing.py": {
+      "num_statements": 54,
+      "covered_lines": 54,
+      "missing_lines": 0,
+      "percent_covered": 100.0
+    },
+    "src\\services\\voice_booking\\tools.py": {
+      "num_statements": 130,
+      "covered_lines": 120,
+      "missing_lines": 10,
+      "percent_covered": 92.3076923076923
+    },
+    "src\\services\\voice_booking\\tts.py": {
+      "num_statements": 161,
+      "covered_lines": 129,
+      "missing_lines": 32,
+      "percent_covered": 80.12422360248448
+    },
+    "src\\services\\voice_booking\\turn_session.py": {
+      "num_statements": 161,
+      "covered_lines": 144,
+      "missing_lines": 17,
+      "percent_covered": 89.44099378881988
+    },
+    "src\\services\\voice_booking\\voice_pcm.py": {
+      "num_statements": 33,
+      "covered_lines": 29,
+      "missing_lines": 4,
+      "percent_covered": 87.87878787878788
+    }
+  },
+  "pass2_pg_clone": "pinned detached clone + loopback postgres:16 (127.0.0.1 dynamic port, synthetic creds, bridge, no volumes) STALLED, killed; no reports. Reached tests/test_api/test_voice_host_postgres.py::test_live_ticket_audio_drain_barge_in_and_booking_share_postgres[False] (faulthandler: test line 133 read() awaiting WebSocket, CPU flat). Earlier attempt stalled ~44% (log pass2_first_attempt_hung_at44pct.log). Container removed.",
+  "codex_pg_supplement": {
+    "profile": "9 existing pytest functions, 14 collected parameter cases, pinned git archive, locally isolated postgres:16 with synthetic credentials, no model/map calls",
+    "line_coverage": {
+      "covered_lines": 4219,
+      "num_statements": 11683,
+      "percent_covered": 36.11229992296499,
+      "percent_covered_display": "36",
+      "missing_lines": 7464,
+      "excluded_lines": 33,
+      "percent_statements_covered": 36.11229992296499,
+      "percent_statements_covered_display": "36"
+    },
+    "testcase_outcomes": {
+      "passed": 12,
+      "failure": 2
+    },
+    "failed_nodes": [
+      "tests.test_api.test_gsm_maps_postgres::test_voice_can_distinguish_rollback_from_lost_commit_result[before-commit]",
+      "tests.test_api.test_gsm_maps_postgres::test_voice_can_distinguish_rollback_from_lost_commit_result[after-commit]"
+    ],
+    "pytest_summary": "2 failed, 12 passed in 33.03s",
+    "scope_note": "Separate focused profile; no union total. Both failing branches reached the one booking row, SUCCEEDED idempotency and linked session snapshot assertions. Final spoken booking-code assertion failed.",
+    "evidence_files": [
+      "codex-pg-supplement/coverage.json",
+      "codex-pg-supplement/coverage.xml",
+      "codex-pg-supplement/junit.xml",
+      "codex-pg-supplement/pytest.log"
+    ]
+  },
+  "test_revision": "9972d194c0a7451a5bbe0881e4f424c4c502ab60",
+  "coverage_branch_measurement": false,
+  "coverage_artifact_sha256": {
+    "coverage.json": "cbe7c6edfdadcfbb9e098892055673d43753a12c2d26bc1384841da8494bbcd5",
+    "coverage.xml": "d76cc39c5c4570c12cb055480831d57416e9152439e84336d4edaca7cd3813b9",
+    "junit.xml": "ea3d90d0b1d2674c553d48b8a197379b0a498bba1b66a9448171b49a3f5cd92b"
+  }
+}

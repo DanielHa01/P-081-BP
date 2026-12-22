@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 491" width="1040" height="491" font-family="'Noto Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="t-05-deploy-observability">
+<title id="t-05-deploy-observability">Triển khai production</title>
+<defs><marker id="ah-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="as-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="ah-162c46" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#162c46"/></marker><marker id="as-162c46" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#162c46"/></marker><marker id="ah-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="as-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="ah-69788e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788e"/></marker><marker id="as-69788e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788e"/></marker><marker id="ah-b9690a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b9690a"/></marker><marker id="as-b9690a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b9690a"/></marker></defs>
+<rect width="1040" height="491" fill="#fbfdff"/>
+<text x="520.0" y="40" font-size="27" font-weight="800" fill="#162c46" text-anchor="middle">Triển khai production</text>
+<text x="520.0" y="64" font-size="13.5" fill="#5b6b80" text-anchor="middle">Ứng dụng, media và xử lý giọng nói chạy trên Google Cloud</text>
+<rect x="220" y="95" width="610" height="365" rx="14" fill="#eaf6f2" stroke="#008a73" stroke-opacity=".35" stroke-width="1.5"/>
+<text x="236" y="119" font-size="15" font-weight="700" fill="#008a73" letter-spacing=".3" text-anchor="start">Google Cloud · VM Singapore</text>
+<rect x="32" y="148" width="156" height="72" rx="13" fill="#eef2f7" stroke="#162c46" stroke-width="1.5"/>
+<rect x="249" y="148" width="195" height="72" rx="13" fill="#eef2f7" stroke="#162c46" stroke-width="1.5"/>
+<rect x="557" y="148" width="240" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="249" y="258" width="195" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="557" y="258" width="240" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="249" y="369" width="195" height="72" rx="13" fill="#f1f4f8" stroke="#69788e" stroke-width="1.5"/>
+<rect x="557" y="369" width="240" height="72" rx="13" fill="#f1f4f8" stroke="#69788e" stroke-width="1.5"/>
+<rect x="866" y="148" width="142" height="72" rx="13" fill="#fdf5e7" stroke="#b9690a" stroke-width="1.5"/>
+<rect x="866" y="369" width="142" height="72" rx="13" fill="#fdf5e7" stroke="#b9690a" stroke-width="1.5"/>
+<text x="110.0" y="178" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Trình duyệt</text>
+<text x="110.0" y="201" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Khách · hỗ trợ</text>
+<text x="346.5" y="178" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">HTTPS ingress</text>
+<text x="346.5" y="201" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Nginx · Caddy</text>
+<text x="677.0" y="178" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">API &amp; Agent</text>
+<text x="677.0" y="201" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">FastAPI · LangGraph</text>
+<text x="346.5" y="288" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">LiveKit SFU</text>
+<text x="346.5" y="311" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">WebRTC media</text>
+<text x="677.0" y="288" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Voice Worker</text>
+<text x="677.0" y="311" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">STT · TTS cục bộ</text>
+<text x="346.5" y="399" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Lưu trữ</text>
+<text x="346.5" y="422" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">PostgreSQL · Redis</text>
+<text x="677.0" y="399" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">OpenTelemetry</text>
+<text x="677.0" y="422" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Sự kiện tại VM</text>
+<text x="937.0" y="178" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Tích hợp</text>
+<text x="937.0" y="201" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Bản đồ · AI</text>
+<text x="937.0" y="399" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Giám sát</text>
+<text x="937.0" y="422" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Xuất qua relay</text>
+<path d="M188.0 184.0 L218.5 184.0 L249.0 184.0" fill="none" stroke="#162c46" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-162c46)" marker-start="url(#as-162c46)"/>
+<path d="M444.0 184.0 L500.5 184.0 L557.0 184.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)" marker-start="url(#as-2459e0)"/>
+<path d="M797.0 184.0 L831.5 184.0 L866.0 184.0" fill="none" stroke="#b9690a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-b9690a)" marker-start="url(#as-b9690a)"/>
+<path d="M110.0 220.0 L110.0 294.0 L249.0 294.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)" marker-start="url(#as-008a73)"/>
+<path d="M444.0 294.0 L500.5 294.0 L557.0 294.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)" marker-start="url(#as-008a73)"/>
+<path d="M677.0 258.0 L677.0 239.0 L677.0 220.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)" marker-start="url(#as-2459e0)"/>
+<path d="M557.0 199.0 L506.0 199.0 L506.0 405.0 L444.0 405.0" fill="none" stroke="#69788e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-69788e)"/>
+<path d="M755.0 220.0 L755.0 240.0 L815.0 240.0 L815.0 405.0 L797.0 405.0" fill="none" stroke="#69788e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-69788e)"/>
+<path d="M677.0 330.0 L677.0 349.5 L677.0 369.0" fill="none" stroke="#69788e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-69788e)"/>
+<path d="M797.0 405.0 L831.5 405.0 L866.0 405.0" fill="none" stroke="#b9690a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#ah-b9690a)"/>
+</svg>

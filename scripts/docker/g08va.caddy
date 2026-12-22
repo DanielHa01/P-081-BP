@@ -1,0 +1,2 @@
+# Import inside the existing gsm-va2.duckdns.org site block.
+reverse_proxy {$GSM08_WEB_UPSTREAM:127.0.0.1:8080}

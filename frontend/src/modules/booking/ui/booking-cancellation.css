@@ -1,0 +1,35 @@
+@import "tailwindcss/theme.css" layer(theme) prefix(gsm);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(gsm) source(none);
+@source "./BookingCancellation.tsx";
+
+.gsm-booking-cancellation .button {
+  @apply gsm:min-w-0 gsm:gap-1.5 gsm:rounded-xl gsm:px-2 gsm:font-bold;
+}
+
+.gsm-booking-cancellation .button svg {
+  @apply gsm:shrink-0;
+}
+
+.gsm-booking-cancellation .cancellation-keep {
+  background: var(--gsm-dialog-cta);
+  color: var(--gsm-ink);
+  border-color: var(--gsm-teal);
+}
+
+.gsm-booking-cancellation .button-danger:enabled {
+  background: linear-gradient(105deg, #fff1f2, #fecdd8);
+  color: #8f1736;
+  border-color: #ba4a62;
+}
+
+[data-theme='dark'] .gsm-booking-cancellation .button-danger:enabled {
+  background: linear-gradient(105deg, #402334, #593041);
+  color: var(--danger);
+  border-color: #c37a86;
+}
+
+.gsm-booking-cancellation .button:is(:disabled, [aria-disabled='true']) {
+  background: var(--canvas);
+  color: var(--muted);
+  border-color: var(--control-border);
+}

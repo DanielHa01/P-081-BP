@@ -1,0 +1,1955 @@
+{
+  "checked_utc": "2026-12-09T12:20:27+00:00",
+  "scope": "Active candidate docs, Markdown/HTML evaluation report packages and teammate pilot docs. Local file targets and Markdown/HTML fragments resolved; fenced recipes omitted.",
+  "chapter10_headings_exact": true,
+  "readme_direct_navigation": {
+    "consolidated_report": "eval/results/report.md",
+    "production_baseline": "eval/reports/production-baseline/README.md",
+    "optimized_v1": "eval/reports/optimized-v1/README.md",
+    "evidence_index": "eval/submission/EVIDENCE-INDEX.md"
+  },
+  "historical_inbound_report_anchors": [
+    "khách-nói-số-sau-khi-đã-nghe-tuyến",
+    "khôi-phục-hội-thoại-khi-deepseek-trả-sai-cấu-trúc-đánh-giá-địa-chỉ",
+    "nghiệm-thu-gate-3",
+    "đối-chiếu-phạm-vi-đã-giao-ngày-3011"
+  ],
+  "groups": {
+    "teammate_pilot_read_only": {
+      "local_verified": 30,
+      "external_references": 3
+    },
+    "unchanged_report_packages": {
+      "local_verified": 875,
+      "special_ignored": 54,
+      "local_missing_fragment": 11,
+      "external_references": 1,
+      "local_missing_path": 274
+    },
+    "candidate_active_docs": {
+      "local_verified": 546,
+      "external_references": 99
+    }
+  },
+  "machine_claim_source_paths_checked": 109,
+  "inherited_stt_archive_only_index_occurrences": 79,
+  "missing_link_occurrences": [
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B01",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B02",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B03",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B04",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B05",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B06",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B07",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B03",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B04",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B08",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/optimized-v1/GSM08-OPTIMIZATION.vi.md",
+      "href": "#B09",
+      "status": "MISSING_FRAGMENT",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chunkformer-benchmark/REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/REPRODUCIBILITY.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/PIPECAT-VALIDATION-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/CROSS-HARNESS-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/PER-SAMPLE-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/frozen-inputs.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/panel.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/panel.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/panel.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/output/8/vietnote-paced-scores.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/output/16/vietnote-paced-scores.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/CROSS-HARNESS-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/PER-SAMPLE-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/PRODUCTION-STT-CONFIG.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../benchmark.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/run_vm.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_runner.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_chirp_live.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/upstream/src/stt_benchmark/evals/manifest.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/models_adapter.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/clip_bot.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/controlled_bot.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/models_adapter.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/models_adapter.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/clip_bot.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/corrected-per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/raw-evidence.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/analyze.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/output/16/chirp-paced-scores.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/output/16/chunkformer-full-t8.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/PIPECAT-VALIDATION-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pipecat-validation/final-validation/corrected-per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/controlled_bot.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../evidence.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/evidence-fp32.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/EXTENDED-MATCHED-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../chirp2-production-baseline/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "REAL-SPEECH-PAIRED-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/OWNER-ATTESTATION-REAL-SPEECH.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../../P-081/docs/product/reference-metrics.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../manifest.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_owner_results.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../metrics.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/chirp-truncation.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/review-12-final-preflight.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md#v%C3%AD-d%E1%BB%A5-l%E1%BB%97i-tr%C3%AAn-audio-t%E1%BB%95ng-h%E1%BB%A3p",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/google-live.sqlite",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/AMENDMENT-01.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/review-12-final-preflight.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "artifact-integrity.tsv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../manifest.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../pcm",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../evidence.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../metrics.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../paired.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../benchmark.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../requirements.txt",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../upstream-sha256.txt",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/chirp-truncation.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/evidence-fp32.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/invalid-setup-attempt.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/compare.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/audit_chirp.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/run_fp32.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/model-hashes.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/model",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../model",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/PLAN.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/AMENDMENT-01.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/candidate-index.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/run-plan-offset-repair.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/history",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/A/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/B/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/B/selection-plan.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/candidate-overlap-audit.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/C/prompt-candidate.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/C/preset-evidence.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/C",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/C/noise-sources/provenance.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/preflight-acoustic-01.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/local-listening-queue.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/capture-lock.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/archived-smoke.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/smoke.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/paired-01-log.txt",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/rtf.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/prepared-plan.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/google-live.sqlite",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/preflight-cost.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_owner_run.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_chirp_live.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_runner.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_score.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_owner_results.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/REVIEW-LEDGER.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/review-12-final-preflight.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/figures",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "build_evidence.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "plot_figures.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "artifact-integrity.tsv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "index_integrity.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../requirements.txt",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../upstream-sha256.txt",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "artifact-integrity.tsv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../manifest.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../evidence.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../benchmark.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/evidence-fp32.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/chirp-truncation.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/compare.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/audit_chirp.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/run-plan-offset-repair.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_owner_run.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_owner_results.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/rtf.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_runner.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_launch.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/C/prompt-candidate.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/C/noise-sources/provenance.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2-assets/preflight-acoustic-01.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_tts_assets.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_noise.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/phase2_score.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/AMENDMENT-01.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/review-12-final-preflight.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../evidence.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/evidence-fp32.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../followup-fp32/chirp-truncation.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/rtf.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "artifact-integrity.tsv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+      "href": "plot_figures.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../../P-081/docs/product/reference-metrics.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../manifest.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/SPEC.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/phase2_owner_results.py",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../metrics.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/comparison.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/chirp-truncation.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/CHIRP-AUDIT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../followup-fp32/paired-three.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/review-12-final-preflight.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-real-speech-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-real-speech-01/attempts.raw.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-real-speech-01/per-sample-pairs.jsonl",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/OWNER-ATTESTATION-REAL-SPEECH.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "REAL-SPEECH-PAIRED-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md#ví-dụ-lỗi-trên-audio-tổng-hợp",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../METHOD.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/google-live.sqlite",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/AMENDMENT-01.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/REPORT-FINAL.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../chunkformer-benchmark/REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../hardware-scaling/figures/01-thread-scaling.svg",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../hardware-scaling/figures/02-laptop-c4-compute.svg",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../hardware-scaling/figures/03-streaming-common.svg",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../pipecat-validation/PIPECAT-VALIDATION-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../pipecat-validation/CROSS-HARNESS-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-REPORT.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-COMPARISON.csv",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "BENCHMARK-CLOSURE.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "EXECUTIVE-SUMMARY.vi.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "PRESENTATION-KEY-FINDINGS.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "BENCHMARK-CLOSURE.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "REPRODUCIBILITY.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    },
+    {
+      "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+      "href": "FINAL-INDEPENDENT-REVIEW.md",
+      "status": "MISSING_PATH",
+      "classification": "UNCHANGED_REPORT_LINK"
+    }
+  ],
+  "missing_totals_by_classification": {
+    "UNCHANGED_REPORT_LINK": 285
+  },
+  "count_unique_external_references": 93,
+  "drive_access": {
+    "scope": "Anonymous HTTPS GET on existing view links, without credentials, ACL changes or provider API calls. Actual reviewer access unverified.",
+    "checked_utc": "2026-12-09T12:10:14+00:00",
+    "summary": {
+      "LOGIN_REQUIRED": 5,
+      "ANONYMOUS_NOT_VERIFIED": 20
+    },
+    "links": [
+      {
+        "url": "https://drive.google.com/drive/folders/15_By5t34TleEUyAAOFS7k5t2mTlBPhU3",
+        "http_status": 200,
+        "final_host": "accounts.google.com",
+        "observed_status": "LOGIN_REQUIRED"
+      },
+      {
+        "url": "https://drive.google.com/drive/folders/1bqK-1FbrdgM0VfLpuFPQUME37rXGgXzO",
+        "http_status": 200,
+        "final_host": "accounts.google.com",
+        "observed_status": "LOGIN_REQUIRED"
+      },
+      {
+        "url": "https://drive.google.com/drive/folders/1dhjXqzrKy5FmjM61RKgjGTiTA2vxbGRj",
+        "http_status": 200,
+        "final_host": "accounts.google.com",
+        "observed_status": "LOGIN_REQUIRED"
+      },
+      {
+        "url": "https://drive.google.com/drive/folders/1mAz3kuvQJQ0DJ-juAN6YpNsDDsl7YOEG",
+        "http_status": 200,
+        "final_host": "accounts.google.com",
+        "observed_status": "LOGIN_REQUIRED"
+      },
+      {
+        "url": "https://drive.google.com/drive/folders/1x4FhQXY4Pbtsz0m-eJ4HC0ilsAhzkAQX",
+        "http_status": 200,
+        "final_host": "accounts.google.com",
+        "observed_status": "LOGIN_REQUIRED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/150gxJPIGaDo09TvVE0i-HjWfbkKqA6Fz/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/154kibR3xGe3mMCPLljOCvpvFQhCPOkGX/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1GEx6VAvfXbxJm1Ak2hbDXqpGgLQK7qIh/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1GbBjpwRsLSh97L1dQKzItzrFRRIsTlfR/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1IEqtCBKBOAOvH4YcpaihWkJj33KkDx_0/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1NS1MYdnFev4mrfzAw5fFYPlmPeupimif/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1Oi48kHic6O3F_8LedRqliu83uAIEUW0h/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1P9GK2E1F8X63lY8zieQUiCFbrRHpMjVt/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1RHV90VlUHTe1GrNrnW1Xu6HgBKEK_LZd/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1SszIWR8lqJ6O-xyK2UJLChlBVILJPWrI/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1UnhDTEh8GUI4A5QXawB5zm27KFf6oiYE/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1ccW2xW8ADh96tOzW3ldM29VbD5qNivNs/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1fAiLTykvC3YfStm61rKyXfpQhqPumkE4/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1gvPVXIwgG_j6P-tRA45R17FLWsFA67fr/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1hwbGO5FH8TC44qfzXlOSQLqUtIaGWUC6/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1laH5yay2W_AIcNc7wwzLEsqX5ibY1t0W/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1n256YHS38Zmj2H7whI-ZT4Pggdf8a3uK/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1pyqxgyYgo6l3wpf_91Y8Ri42XCVIBDPE/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1tqlLgy_uMoQ5ZfqwiuljqhkzjFdv69b1/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1yhn6mIJrHtE4Lv7xaxNOUe9GFohcRq2P/view",
+        "http_status": 401,
+        "final_host": "drive.google.com",
+        "observed_status": "ANONYMOUS_NOT_VERIFIED"
+      }
+    ]
+  },
+  "reviewer_permissions_verified": false,
+  "post_audit_editorial_preview": {
+    "checked_utc": "2026-12-09T12:34:48+00:00",
+    "report_sha256": "da133c55034dfd017a0944be0225b33683b06735fdc9183dd85b2b2c068dd6d0",
+    "scope": "Only the revised Markdown report and its local targets. Task 8 repository and external permission check above is historical.",
+    "local_link_occurrences": 67,
+    "local_fragments": 3,
+    "markdown_preview": {
+      "renderer": "Pandoc GFM + Chromium local in-memory preview",
+      "assets": [
+        "../reports/optimized-v1/figures/production-template/01-e2e.png",
+        "../reports/optimized-v1/figures/production-template/04b-voice-outcomes.png",
+        "../reports/optimized-v1/figures/production-template/02-stt-error.png",
+        "../reports/optimized-v1/figures/production-template/07b-endpoint-early.png"
+      ],
+      "viewports": [
+        {
+          "width": 1280,
+          "documentWidth": 1265,
+          "tables": 9,
+          "scrollable_tables": 0,
+          "images": 4
+        },
+        {
+          "width": 390,
+          "documentWidth": 375,
+          "tables": 9,
+          "scrollable_tables": 4,
+          "images": 4
+        }
+      ],
+      "headings": [
+        "1. Benchmark spec 4-tuple",
+        "2. Golden dataset",
+        "3. Kết quả định lượng",
+        "4. So sánh",
+        "5. Feedback user thật",
+        "6. Before/after arc"
+      ],
+      "details_toggle_verified": true,
+      "inbound_anchors_visible": true
+    }
+  }
+}

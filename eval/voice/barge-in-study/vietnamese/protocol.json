@@ -1,0 +1,23 @@
+{
+  "revision": "6864bbaceb404d86c0a0106feafa651a205a625a",
+  "far_manifest": "eval/results/qa-tts-listening-2026-11-30.json",
+  "far_packet": ".venv/qa-evidence/tts-2026-11-30/blind-listening.zip",
+  "near_manifest": ".venv/qa-evidence/stt-impact-2026-11-30/summary.json",
+  "assets": [
+    ["retry","K.wav","c5604610183fb35c6eac075d4cdff91aef38513b99fc9cec2412793ff26a08d4",".venv/voice-booking/google-smoke/reply.wav","c6d92472433c2429042335b4db015b562e0c475716b3dfb1f9f4f6eb3498e542"],
+    ["route","V.wav","6be389f7c5661c005b2ddb4f62a5cb54c01f1325367b9321888b49d0c20576a7",".venv/g01-qa/vieneu-nha-hat-lon-ho-hoan-kiem/route.wav","85470cb3a5f8e07aeea424f997f4bf470ff354a90942fee1d578a524ed9ca04a"],
+    ["fare","J.wav","1176df25a7ce9429b8a3177cfaef52b60a5604a61afb37fe97e75fcba9c0557a",".venv/voice-booking/google-smoke/confirmation.wav","eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765"],
+    ["code","M.wav","bfd6961f3ab204d91987358322e95f914905166a69f0c4686cb512e1640a903e",".venv/g01-qa/vieneu-nha-hat-lon-ho-hoan-kiem/route-control.wav","fa906a0a5845d6f89de8e18ddaf42c55e4e2c643a184010a4456052debeca42e"]
+  ],
+  "blocks_pair_path_farGain_nearGain_nearOffsetMs": [
+    [0,"direct",0.03,0.10,40], [0,"reflected",0.25,0.40,600],
+    [1,"direct",0.03,0.40,600], [1,"reflected",0.25,0.10,40],
+    [2,"direct",0.25,0.10,600], [2,"reflected",0.03,0.40,40],
+    [3,"direct",0.25,0.40,40], [3,"reflected",0.03,0.10,600]
+  ],
+  "conditions": "Every block: far only, near only, double talk. Silent mic plus each sent agent clip (cyclic wrong clip too); independent all-zero mic and outbound reference.",
+  "signals": "Product resampler -> first abs(PCM16)>=64, take up to 22400 samples, peak-normalize to 0.75 and zero-pad a short source. Preserve original grid timing, direct/three-tap echoes, gains and 3.2 s horizon. Wrong reference is next agent clip modulo four; same Aoede voice, different reply.",
+  "onset": "Primary = first of two consecutive 10 ms windows with RMS >= -45 dBFS on the isolated, peak-normalized customer stem, plus its insertion time (650+nearOffsetMs). Also retain first-sample insertion as the legacy sensitivity bound. This was chosen after a source-only preflight but before evaluating any arm: isolated threshold crossings precede sustained voice by up to 170 ms. No onset inferred from mixture or detector.",
+  "scoring": "Raw off/on actual host cancellation, expected existing raw Silero onset cross-check, same unmodified OneTap/Silero run_arm with sent and wrong references. Inclusive 0..300 ms timely. Separately credit overlap timely only if it precedes its matched far-only first cancel or that control remains quiet. Late >300, early <0, miss absent.",
+  "changes": "Freeze before scoring. No tuning, mic, external calls or inferences on real recordings."
+}

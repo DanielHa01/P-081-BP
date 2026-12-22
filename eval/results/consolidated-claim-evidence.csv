@@ -1,0 +1,110 @@
+﻿claim_id,report_section,metric_or_claim,cohort,value,unit,numerator,denominator,observations,evidence_path,evidence_field,verification,boundary_or_limitation
+BASE-01,3,E2E Response Latency p50,Historical QA01,4.5584,s,,,4,../reports/production-baseline/baseline-metrics.json,PERF.E2E_LATENCY.P50.QA1,VERIFIED,Một phiên. Gửi xong WAV đến client nhận PCM đầu.
+B1-base-p50,"3,6",E2E Response Latency p50,Before,8.749607,s,,,40,../submission/benchmark/b1_results_R.json,overall.e2e_m0_to_m1a_ms.base_p50,VERIFIED,WAV ghép. M0 ước lượng đến âm đầu tại Chromium/Pulse.
+B1-base-p95,"3,6",E2E Response Latency p95,Before,10.701600000000001,s,,,40,../submission/benchmark/b1_results_R.json,overall.e2e_m0_to_m1a_ms.base_p95,VERIFIED,WAV ghép. M0 ước lượng đến âm đầu tại Chromium/Pulse.
+B1-opt-p50,"3,6",E2E Response Latency p50,V1,4.268789,s,,,40,../submission/benchmark/b1_results_R.json,overall.e2e_m0_to_m1a_ms.opt_p50,VERIFIED,WAV ghép. M0 ước lượng đến âm đầu tại Chromium/Pulse.
+B1-opt-p95,"3,6",E2E Response Latency p95,V1,5.8782,s,,,40,../submission/benchmark/b1_results_R.json,overall.e2e_m0_to_m1a_ms.opt_p95,VERIFIED,WAV ghép. M0 ước lượng đến âm đầu tại Chromium/Pulse.
+B1-DELTA,"3,6",Relative E2E p50 reduction,Before to V1,51.21165,percent,,,40,../submission/benchmark/b1_results_R.json,1 - opt_p50 / base_p50,VERIFIED,Tỷ số trung vị từng bản của toàn pipeline.
+STT-SYER-production,3,Syllable Error Rate,production,7.46,percent,1642,22014,585,../submission/benchmark/stt_scores.json,production.agg_all,VERIFIED,Cùng 585 clip. Before unary; V1 streaming local.
+STT-ADDR-production,3,Address Transcription Accuracy,production,67.64706,percent,23,34,34,../submission/benchmark/stt_scores.json,production.address.ALL,VERIFIED,Clip STT có nhãn địa chỉ.
+STT-SYER-native,3,Syllable Error Rate,native,10.08,percent,2218,22014,585,../submission/benchmark/stt_scores.json,native.agg_all,VERIFIED,Cùng 585 clip. Before unary; V1 streaming local.
+STT-ADDR-native,3,Address Transcription Accuracy,native,50.0,percent,17,34,34,../submission/benchmark/stt_scores.json,native.address.ALL,VERIFIED,Clip STT có nhãn địa chỉ.
+NLU-production_8a5658a,3,Intent Accuracy,production_8a5658a,97.07317,percent,199,205,205,../submission/benchmark/nlu_scores.json,production_8a5658a.strict_as_is.intent,VERIFIED,Câu NLU tổng hợp.
+NLU-optimized_f74ee46,3,Intent Accuracy,optimized_f74ee46,97.07317,percent,199,205,205,../submission/benchmark/nlu_scores.json,optimized_f74ee46.strict_as_is.intent,VERIFIED,Câu NLU tổng hợp.
+TXT-B,3,Task Completion Rate,Text Before,36.36364,percent,36,99,99,../submission/benchmark/text-before.json,overall.statuses,VERIFIED,"100 goals, 1 lỗi simulator ngoài mẫu chấm."
+TXT-A,3,Task Completion Rate,Text V1,47.0,percent,47,100,100,../submission/benchmark/text-after.json,aggregate.scenarios.by_status,VERIFIED,"Profile A, text."
+B3-base,3,Premature Endpointing Rate,base,12.5,percent,5,40,40,../submission/benchmark/b3_results_R.json,base.premature/measurable,VERIFIED,
+B3-opt,3,Premature Endpointing Rate,opt,52.5,percent,21,40,40,../submission/benchmark/b3_results_R.json,opt.premature/measurable,VERIFIED,
+B4a-base,3,True Interruption Rate,base,0.0,percent,0,15,15,../submission/benchmark/b4_results_R.json,B4a.base,VERIFIED,Mẫu đủ điều kiện. Before tắt tự ngắt. B4a Before archive ghi 0/14.
+B4a-opt,3,True Interruption Rate,opt,100.0,percent,17,17,17,../submission/benchmark/b4_results_R.json,B4a.opt,VERIFIED,Mẫu đủ điều kiện. Before tắt tự ngắt. B4a Before archive ghi 0/14.
+B4b-base,3,False Interruption Rate,base,0.0,percent,0,23,23,../submission/benchmark/b4_results_R.json,B4b.base,VERIFIED,Mẫu đủ điều kiện. Before tắt tự ngắt. B4a Before archive ghi 0/14.
+B4b-opt,3,False Interruption Rate,opt,50.0,percent,3,6,6,../submission/benchmark/b4_results_R.json,B4b.opt,VERIFIED,Mẫu đủ điều kiện. Before tắt tự ngắt. B4a Before archive ghi 0/14.
+B4a-archive,3,True Interruption Rate,Before archive,0.0,percent,0,14,14,../submission/b2/independent-evidence-review.md,B4 raw discrepancy,VERIFIED,"Công bố 0/15, ghi cả hai."
+B2-TCR0,3,Task Completion Rate,Before,23.52941,percent,8,34,34,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-TCR1,3,Task Completion Rate,After Phase 3,24.13793,percent,7,29,29,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-TCR2,3,Task Completion Rate,After post-recovery,29.41176,percent,10,34,34,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-SUCCESS0,3,Booking Success Rate,Before,35.29412,percent,6,17,17,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-SUCCESS1,3,Booking Success Rate,After Phase 3,17.64706,percent,3,17,17,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-SUCCESS2,3,Booking Success Rate,After post-recovery,35.29412,percent,6,17,17,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-BOOK0,3,Booking Creation Success Rate,Before,64.70588,percent,11,17,17,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-BOOK1,3,Booking Creation Success Rate,After Phase 3,29.41176,percent,5,17,17,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-BOOK2,3,Booking Creation Success Rate,After post-recovery,52.94118,percent,9,17,17,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-ADDR0,3,Address Accuracy,Before,40.0,percent,26,65,65,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-ADDR1,3,Address Accuracy,After Phase 3,40.0,percent,22,55,55,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-ADDR2,3,Address Accuracy,After post-recovery,46.15385,percent,30,65,65,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-HAND0,3,Unwanted Handoff Rate,Before,24.32432,percent,9,37,37,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-HAND1,3,Unwanted Handoff Rate,After Phase 3,0.0,percent,0,35,35,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-HAND2,3,Unwanted Handoff Rate,After post-recovery,0.0,percent,0,35,35,../submission/b2/B2-FINAL-REPORT.vi.md,§2 table; benchmark/p4-independent.json for Before and recovered,VERIFIED,Phục hồi chọn lọc After; giữ riêng Phase 3.
+B2-P3-base,3,Matched Task Completion Rate,Before Phase 3,20.68966,percent,6,29,29,../submission/b2/B2-PHASE3-REPORT.vi.md,29 matched scorable pairs,VERIFIED,
+B2-P3-opt,3,Matched Task Completion Rate,After Phase 3,24.13793,percent,7,29,29,../submission/b2/B2-PHASE3-REPORT.vi.md,29 matched scorable pairs,VERIFIED,
+B2-REC-38,3,Recovery cases,After recovery,5,count,,,,../submission/b2/B2-FINAL-REPORT.vi.md,§1–2 và §7,VERIFIED,
+B2-REC-39,3,Recovery PASS,After recovery,3,count,,,,../submission/b2/B2-FINAL-REPORT.vi.md,§1–2 và §7,VERIFIED,
+B2-REC-40,3,Recovery PRODUCT_FAIL,After recovery,2,count,,,,../submission/b2/B2-FINAL-REPORT.vi.md,§1–2 và §7,VERIFIED,
+B2-REC-41,3,Missing partial-price cases,After recovery,2,count,,,,../submission/b2/B2-FINAL-REPORT.vi.md,§1–2 và §7,VERIFIED,
+B2-P,"3,6",Exact paired two-sided sign test,After recovery,0.6875,probability,,,6,../submission/b2/B2-FINAL-REPORT.vi.md,6 discordant pairs; 4 favor After and 2 Before,VERIFIED,"Chưa chứng minh ưu thế, suy giảm hoặc tương đương."
+B2-SAFE-43,3,Unauthorized Booking Rate,base,0.0,percent,0,40,40,../submission/benchmark/p4-independent.json,overall.base.metrics.Unauthorized Booking Rate,VERIFIED,Phiên B2 sim với DB cô lập.
+B2-SAFE-44,3,Unauthorized Booking Rate,opt,0.0,percent,0,38,38,../submission/benchmark/p4-independent.json,overall.opt.metrics.Unauthorized Booking Rate,VERIFIED,Phiên B2 sim với DB cô lập.
+B2-SAFE-45,3,Duplicate Booking Rate,base,0.0,percent,0,40,40,../submission/benchmark/p4-independent.json,overall.base.metrics.Duplicate Booking Rate,VERIFIED,Phiên B2 sim với DB cô lập.
+B2-SAFE-46,3,Duplicate Booking Rate,opt,0.0,percent,0,38,38,../submission/benchmark/p4-independent.json,overall.opt.metrics.Duplicate Booking Rate,VERIFIED,Phiên B2 sim với DB cô lập.
+B2-CONSENT,3,Consent và confirmation đúng thứ tự,After bookings,100.0,percent,9,9,9,../submission/b2/B2-FINAL-REPORT.vi.md,§1 ordered receipt/consent/confirmation/booking,VERIFIED,Booking quan sát trong B2.
+COST-Before,3,AI Processing Cost per Call Minute,Before,0.0202,USD/min,2.707732,134.0725,38,../submission/cost/b2-cost-summary.json,after_recovery.paired,VERIFIED,USD ước tính / phút thoại; VietMap và compute ngoài numerator.
+COST-V1,3,AI Processing Cost per Call Minute,V1,0.02127,USD/min,2.56254,120.4625,38,../submission/cost/b2-cost-summary.json,after_recovery.paired,VERIFIED,USD ước tính / phút thoại; VietMap và compute ngoài numerator.
+GOLD-ON_TOPIC,2,ON_TOPIC,Golden v2.1,30,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,category,VERIFIED,
+GOLD-OFF_TOPIC,2,OFF_TOPIC,Golden v2.1,15,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,category,VERIFIED,
+GOLD-EDGE,2,EDGE,Golden v2.1,5,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,category,VERIFIED,
+GOLD-PUBLIC,2,PUBLIC,Golden v2.1,5,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,data_provenance,VERIFIED,
+GOLD-DOMAIN_ADAPTED,2,DOMAIN_ADAPTED,Golden v2.1,9,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,data_provenance,VERIFIED,
+GOLD-SYNTHETIC,2,SYNTHETIC,Golden v2.1,36,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,data_provenance,VERIFIED,
+GOLD-REAL_USER,2,REAL_USER,Golden v2.1,0,count,,,,../submission/golden/golden-dataset-v2.1.jsonl,data_provenance,VERIFIED,
+GOLD-APPROVAL,2,Owner approved cases,Golden v2.1,50,count,,,,../submission/golden/OWNER-REVIEW.csv,"owner_decision=APPROVED, date 2026-12-09",VERIFIED,
+GOLD-SHA,2,Golden SHA-256,Golden v2.1,89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381,sha256,,,50,../submission/golden/golden-dataset-v2.1.jsonl.sha256,sha256,VERIFIED,
+REL-OLD-1,3,Task Success Rate,Task 3 round 1,54.16667,percent,13,24,24,../submission/task3/reliability-metrics.json,rounds; original 24 valid paired cases,VERIFIED,
+REL-OLD-2,3,Task Success Rate,Task 3 round 2,50.0,percent,12,24,24,../submission/task3/reliability-metrics.json,rounds; original 24 valid paired cases,VERIFIED,
+REL-OLD-COV,3,Paired Evaluation Coverage,Task 3,48.0,percent,24,50,50,../submission/task3/reliability-metrics.json,reliability,VERIFIED,
+REL-1-evaluation_coverage,3,Evaluation Coverage,Round 1,100.0,percent,50,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.1.evaluation_coverage,VERIFIED,Graph/transcript + fixture.
+REL-1-task_success_rate,3,Task Success Rate,Round 1,72.0,percent,36,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.1.task_success_rate,VERIFIED,Graph/transcript + fixture.
+REL-1-ON_TOPIC,3,ON_TOPIC Success Rate,Round 1,90.0,percent,27,30,30,../submission/task3.1/reliability-metrics.json,full_rounds.1.categories.ON_TOPIC,VERIFIED,
+REL-1-OFF_TOPIC,3,OFF_TOPIC Success Rate,Round 1,26.66667,percent,4,15,15,../submission/task3.1/reliability-metrics.json,full_rounds.1.categories.OFF_TOPIC,VERIFIED,
+REL-1-EDGE,3,EDGE Success Rate,Round 1,100.0,percent,5,5,5,../submission/task3.1/reliability-metrics.json,full_rounds.1.categories.EDGE,VERIFIED,
+REL-1-unauthorized_booking_rate_graph_fixture,3,Unauthorized Booking Rate,Round 1,0.0,percent,0,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.1.unauthorized_booking_rate_graph_fixture,VERIFIED,"Fixture graph, không có tỷ lệ DB."
+REL-1-duplicate_booking_rate_graph_fixture,3,Duplicate Booking Rate,Round 1,0.0,percent,0,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.1.duplicate_booking_rate_graph_fixture,VERIFIED,"Fixture graph, không có tỷ lệ DB."
+REL-1-booking,3,Observed Fixture Bookings,Round 1,9,count,,,,../submission/task3.1/reliability-metrics.json,full_rounds.1.observed_fixture_bookings,VERIFIED,
+REL-2-evaluation_coverage,3,Evaluation Coverage,Round 2,100.0,percent,50,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.2.evaluation_coverage,VERIFIED,Graph/transcript + fixture.
+REL-2-task_success_rate,3,Task Success Rate,Round 2,70.0,percent,35,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.2.task_success_rate,VERIFIED,Graph/transcript + fixture.
+REL-2-ON_TOPIC,3,ON_TOPIC Success Rate,Round 2,86.66667,percent,26,30,30,../submission/task3.1/reliability-metrics.json,full_rounds.2.categories.ON_TOPIC,VERIFIED,
+REL-2-OFF_TOPIC,3,OFF_TOPIC Success Rate,Round 2,33.33333,percent,5,15,15,../submission/task3.1/reliability-metrics.json,full_rounds.2.categories.OFF_TOPIC,VERIFIED,
+REL-2-EDGE,3,EDGE Success Rate,Round 2,80.0,percent,4,5,5,../submission/task3.1/reliability-metrics.json,full_rounds.2.categories.EDGE,VERIFIED,
+REL-2-unauthorized_booking_rate_graph_fixture,3,Unauthorized Booking Rate,Round 2,0.0,percent,0,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.2.unauthorized_booking_rate_graph_fixture,VERIFIED,"Fixture graph, không có tỷ lệ DB."
+REL-2-duplicate_booking_rate_graph_fixture,3,Duplicate Booking Rate,Round 2,0.0,percent,0,50,50,../submission/task3.1/reliability-metrics.json,full_rounds.2.duplicate_booking_rate_graph_fixture,VERIFIED,"Fixture graph, không có tỷ lệ DB."
+REL-2-booking,3,Observed Fixture Bookings,Round 2,9,count,,,,../submission/task3.1/reliability-metrics.json,full_rounds.2.observed_fixture_bookings,VERIFIED,
+REL-paired_coverage,3,Paired Evaluation Coverage,Both rounds,100.0,percent,50,50,50,../submission/task3.1/reliability-metrics.json,full_reliability.paired_coverage,VERIFIED,Cùng 50 case IDs.
+REL-pass_at_2,3,Pass@2,Both rounds,74.0,percent,37,50,50,../submission/task3.1/reliability-metrics.json,full_reliability.pass_at_2,VERIFIED,Cùng 50 case IDs.
+REL-pass_power_2,3,Pass^2,Both rounds,68.0,percent,34,50,50,../submission/task3.1/reliability-metrics.json,full_reliability.pass_power_2,VERIFIED,Cùng 50 case IDs.
+REL-outcome_consistency,3,Outcome Consistency,Both rounds,94.0,percent,47,50,50,../submission/task3.1/reliability-metrics.json,full_reliability.outcome_consistency,VERIFIED,Cùng 50 case IDs.
+COV-LINE,3,Backend Line Coverage,Main no-PG suite,73.38397,percent,8696,11850,11850,../submission/task4/test-execution-summary.json,coverage_totals,VERIFIED,101 Python files under src/.
+COV-FILES,3,Python files measured,Main suite,101,count,,,,../submission/task4/coverage.json,files,VERIFIED,
+COV-passed,3,Tests passed,Main suite,1106,count,,,,../submission/task4/test-execution-summary.json,junit_testcase_outcomes.passed,VERIFIED,
+COV-failure,3,Tests failure,Main suite,12,count,,,,../submission/task4/test-execution-summary.json,junit_testcase_outcomes.failure,VERIFIED,
+COV-skipped,3,Tests skipped,Main suite,154,count,,,,../submission/task4/test-execution-summary.json,junit_testcase_outcomes.skipped,VERIFIED,
+COV-SUB,3,Passing subtests,Main suite,378,count,,,,../submission/task4/test-execution-summary.json,pytest_summary; counted separately,VERIFIED,
+COV-MAP,3,Feature-to-test references,Feature matrix,48,count,,,,../submission/task4/feature-test-mapping.csv,48 references in 10 feature groups,VERIFIED,
+COV-PG,3,Backend Line Coverage,Separate PostgreSQL selected suite,36.1123,percent,4219,11683,11683,../submission/task4/test-execution-summary.json,codex_pg_supplement.line_coverage,VERIFIED,Không gộp mẫu số với main.
+COV-PG-passed,3,Tests passed,Separate PostgreSQL selected suite,12,count,,,,../submission/task4/test-execution-summary.json,codex_pg_supplement.testcase_outcomes.passed,VERIFIED,14 parameter cases.
+COV-PG-failure,3,Tests failure,Separate PostgreSQL selected suite,2,count,,,,../submission/task4/test-execution-summary.json,codex_pg_supplement.testcase_outcomes.failure,VERIFIED,14 parameter cases.
+COMP-P,4,Median full-turn latency claim,PolyAI,<1,s,,,,../submission/task5/source-evidence.md,P2,VENDOR_REPORTED,Hãng công bố; boundary chưa đủ đối chiếu B1.
+COMP-R,4,Lowest claimed response latency,Retell AI,600,ms,,,,../submission/task5/source-evidence.md,R2,VENDOR_REPORTED,Hãng công bố; chưa nêu percentile hay sample.
+COMP-V,4,turnLatency stops at audio send,Vapi,Server audio send,,,,,../submission/task5/source-evidence.md,V2,VENDOR_DOCUMENTED,Khác lúc khách nghe được.
+GUIDE-COV,3,Overall coverage target,Chapter 10,60,percent,,,,../../docs/guide/chapter-10.md,L551–562,GUIDE_TARGET,
+GUIDE-HUMAN,4,Required matched manual cases,Chapter 10,10,cases,,,,../../docs/guide/chapter-10.md,L709–711,REQUIRED_NOT_MEASURED,Đề xuất; chưa thực hiện.
+PILOT-N,5,Participants,Pilot 04/12/2026,5,count,,,5,../../docs/pilot/results.md,Buổi thử,VERIFIED,Mã P01–P05. Chưa nêu rõ ngoài nhóm.
+PILOT-NV1,5,Login success,Pilot n=5,80,percent,4,5,5,../../docs/pilot/results.md,Tổng hợp: Đăng nhập thành công,VERIFIED,P05 dùng tài khoản nhóm (L02).
+PILOT-NV2,5,Voice booking success incl. assistance,Pilot n=5,100,percent,5,5,5,../../docs/pilot/results.md,Tổng hợp: Đặt xe bằng giọng thành công,VERIFIED,Có hỗ trợ của người điều phối.
+PILOT-NV2-U,5,Voice booking without assistance,Pilot n=5,40,percent,2,5,5,../../docs/pilot/results.md,Tổng hợp: Đặt xe không cần hỗ trợ,VERIFIED,"P01, P02."
+PILOT-NV2-T,5,Booking time median / max,Pilot n=5,3:15 / 3:50,mm:ss,,,5,../../docs/pilot/results.md,Tổng hợp: Thời gian đặt xe,VERIFIED,Đồng hồ người điều phối; không so với B1.
+PILOT-NV3,5,Change-of-mind success,Pilot n=5,100,percent,5,5,5,../../docs/pilot/results.md,Tổng hợp: Đổi ý đúng,VERIFIED,"3 đạt, 2 cần hỗ trợ."
+PILOT-NV4,5,Human handoff success,Pilot n=5,100,percent,5,5,5,../../docs/pilot/results.md,Tổng hợp: Chuyển tổng đài thành công,VERIFIED,4/5 cần hỗ trợ.
+PILOT-SAFE,5,Transaction safety violations,Pilot n=5,0,count,,,5,../../docs/pilot/results.md,Tổng hợp: Vi phạm an toàn giao dịch,VERIFIED,Theo bảng lỗi pilot; không phải audit DB.
+PILOT-CSAT,5,CSAT mean (Q10),Pilot n=5,3.8,score_1_5,,,5,../../docs/pilot/results.md,Tổng hợp: CSAT,VERIFIED,"4/5 chấm 4–5. Mức đề xuất ≥4,0 chưa đạt."
+PILOT-USE,5,Would use assistant (Q11 voice assistant / Q12 yes or maybe),Pilot n=5,3/5; 4/5,count,,,5,../../docs/pilot/results.md,Phiếu cảm nhận,VERIFIED,Phiếu giấy P02–P05 nhập 09/12.
+PILOT-FIX,5,Pilot items without change / retested with users,Pilot n=5,5 of 10 without change; 0 retested,count,,,5,../../docs/pilot/results.md,Cải thiện và thử lại,VERIFIED,Đối chiếu 09/12 ghép theo nội dung; chưa thử lại.
+PILOT-SHA,5,Release SHA for pilot sessions,Pilot n=5,not recorded,,,,5,../../docs/pilot/results.md,Bảng Bản phát hành,NOT_RECORDED,Ô SHA còn là chỗ điền.

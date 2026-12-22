@@ -1,0 +1,21 @@
+{
+  "revision": "9a520c05a2692bdb99d6dc597ffa9658e0abbe0d",
+  "eligible": "All four far-role Vietnamese Chirp Aoede excerpts in the original transfer protocol, in pair order; exact original excerpt PCM and same sent reference for each triad; no customer or noise.",
+  "gains": [0.03, 0.25],
+  "paths_ms_factor": {"direct": [[45, 1.0]], "delayed": [[120, 1.0]], "reflected": [[120, 1.0], [168, 0.38], [216, 0.18]]},
+  "clock": "16 kHz, 3.2 s capture with 20 ms reporting grid and first send at sample zero; add each arrival at 650 ms plus its tap delay. Do not renormalize a mix after adding taps.",
+  "arms": "Ordinary host with auto enabled (stubbed cancel); raw online Silero and original OneTap plus online Silero (detector onsets). Check raw Silero agrees with host cancel.",
+  "contrasts": ["direct -> delayed (75 ms shift only)", "delayed -> reflected (add exactly two fixed taps to same primary)"],
+  "outcome": "First frame-end decision in ms from sample zero; null if none. All input is echo so any decision is false. Each contrast separately tabulates 0->0, 0->1, 1->0, 1->1 within 8 clip-by-gain blocks, with timestamp differences for 1->1.",
+  "pins": {
+    "eval/voice/barge-in-study/vietnamese/protocol.json": "085610ba083d92bcd5729f9ff975b7b0c9ca7aec0aba09b22f6cc4049b5c1912",
+    "eval/voice/barge-in-study/vietnamese/results.json": "9add6404ac1a171ff658ca69dc3a96f9837da242ad231fe499da11fc9f9b9c73",
+    "eval/voice/barge-in-study/vietnamese/replay.py": "b4f5dc3690e9fd89e0d1d776169c0b7bb3e6d9b8f2046ecbf2a609aef5c1835b",
+    "eval/voice/barge-in-study/reference/frozen.json": "9b1f359725e056e032baf3907de38eee1242a57c1e730d0dd02db389bdd100ae",
+    "eval/voice/barge-in-study/reference/run.py": "a96fa4d65a8d9656832b49e24cfa93b0289c46020f0569d4e5048c55ae3811d2",
+    "eval/voice/barge-in-study/probe.py": "be58379981bf3875da94b686e95c9dc96ef51c118680d694a22740097bb2cc8f",
+    "src/services/voice_booking/audio.py": "7a8b48db7406a00c7b922cfe7bed57df794a706ee04904a4e92ee7c52529d695",
+    "src/services/voice_booking/host.py": "9e626d4e0617410d841bc678517eaeee944bc1366d2a17df9f2d07107e383050"
+  },
+  "audio_pins": "Check historical far packet, all four WAV and excerpt SHA256 digests and model SHA256 from pinned results before scoring. Reconcile all eight overlapping far-only conditions against frozen observation hashes and decisions."
+}

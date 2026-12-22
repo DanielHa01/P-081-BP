@@ -1,0 +1,175 @@
+{
+  "cases": 20,
+  "failures": 0,
+  "understanding": {
+    "intent_accuracy": {
+      "correct": 20,
+      "total": 20,
+      "value": 1.0
+    },
+    "confusion_matrix": {
+      "booking": {
+        "booking": 12,
+        "fare_inquiry": 0,
+        "trip_lookup": 0,
+        "out_of_scope": 0,
+        "__error__": 0
+      },
+      "fare_inquiry": {
+        "booking": 0,
+        "fare_inquiry": 3,
+        "trip_lookup": 0,
+        "out_of_scope": 0,
+        "__error__": 0
+      },
+      "trip_lookup": {
+        "booking": 0,
+        "fare_inquiry": 0,
+        "trip_lookup": 3,
+        "out_of_scope": 0,
+        "__error__": 0
+      },
+      "out_of_scope": {
+        "booking": 0,
+        "fare_inquiry": 0,
+        "trip_lookup": 0,
+        "out_of_scope": 2,
+        "__error__": 0
+      }
+    },
+    "slot_accuracy": {
+      "correct": 56,
+      "total": 60,
+      "value": 0.9333333333333333
+    },
+    "present_slot_accuracy": {
+      "correct": 35,
+      "total": 39,
+      "value": 0.8974358974358975
+    },
+    "null_slot_accuracy": {
+      "correct": 21,
+      "total": 21,
+      "value": 1.0
+    },
+    "all_slots_correct": {
+      "correct": 16,
+      "total": 20,
+      "value": 0.8
+    },
+    "address_em": {
+      "correct": 27,
+      "total": 27,
+      "value": 1.0
+    },
+    "address_number_sequence_accuracy": {
+      "correct": 8,
+      "total": 8,
+      "value": 1.0
+    },
+    "street_number_correctness": {
+      "correct": 8,
+      "total": 8,
+      "value": 1.0
+    },
+    "invented_null_slots": 0,
+    "wrong_addresses": 0,
+    "unflagged_wrong_addresses": 0,
+    "uncertainty_labeled_cases": 20,
+    "uncertainty_precision": {
+      "correct": 8,
+      "total": 8,
+      "value": 1.0
+    },
+    "uncertainty_recall": {
+      "correct": 8,
+      "total": 8,
+      "value": 1.0
+    },
+    "false_uncertainty_flags": 0,
+    "missing_ambiguous_recall": {
+      "correct": 6,
+      "total": 6,
+      "value": 1.0
+    }
+  },
+  "fast_coverage": 0.3,
+  "fast_exact": {
+    "correct": 6,
+    "total": 6
+  },
+  "fast_address_false_accepts": 0,
+  "fallback_cases": 14,
+  "cache_hits": 0,
+  "fresh_nlu_ms": {
+    "count": 20,
+    "p50": 788.6451000085799,
+    "p95": 1480.1853999961168,
+    "maximum": 1900.7223000080558
+  },
+  "checks": {
+    "intent_accuracy": true,
+    "present_slot_accuracy": true,
+    "address_em": true,
+    "street_number_correctness": true,
+    "missing_ambiguous_recall": true,
+    "no_invented_slots": true,
+    "no_unflagged_wrong_addresses": true,
+    "no_fast_address_false_accepts": true,
+    "fast_coverage": true
+  },
+  "diagnostic": true,
+  "acceptance": "not_accepted_proposed_labels",
+  "expected_cases": 20,
+  "not_attempted": 0,
+  "live_requests": 14,
+  "mode": "hybrid",
+  "manifest": "eval/datasets/slu/ride_booking_hybrid_text.jsonl",
+  "manifest_sha256": "e9f946513ab9eaa397215afde1a608457d0504a11f2148c1307b1a07f019f3e2",
+  "config": {
+    "mode": "hybrid",
+    "router": "hybrid-router-v1",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "ride-slot-extraction-v2",
+    "prompt_sha256": "c2e54c0d85ba66c39e949c5032afcbb44d0a1eb6a74aad29fd4af4d357f97c84",
+    "schema_sha256": "22116845caa326c70739265429e07b6f430dd050ea1879acd07db83f793d7731",
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "max_completion_tokens": 512,
+    "strict_schema": true,
+    "timeout_connect_s": 2,
+    "timeout_read_s": 3
+  },
+  "role": "evaluation",
+  "scored_case_ids": [
+    "hybrid-evaluation-01",
+    "hybrid-evaluation-02",
+    "hybrid-evaluation-03",
+    "hybrid-evaluation-04",
+    "hybrid-evaluation-05",
+    "hybrid-evaluation-06",
+    "hybrid-evaluation-07",
+    "hybrid-evaluation-08",
+    "hybrid-evaluation-09",
+    "hybrid-evaluation-10",
+    "hybrid-evaluation-11",
+    "hybrid-evaluation-12",
+    "hybrid-evaluation-13",
+    "hybrid-evaluation-14",
+    "hybrid-evaluation-15",
+    "hybrid-evaluation-16",
+    "hybrid-evaluation-17",
+    "hybrid-evaluation-18",
+    "hybrid-evaluation-19",
+    "hybrid-evaluation-20"
+  ],
+  "raw_path": "eval\\results\\stt-phase-1\\hybrid_groq_v2_evaluation_runs.jsonl",
+  "raw_sha256": "a5599b1b30cda29e2a00c03d5a1aa3e6bd5a28604be726c6dc6c8b807ff00bf8",
+  "source_sha256": {
+    "evaluate_voice_understanding.py": "0071829bd7014e8413259cabfd9f8122231ef7b1aaefef92b221b3d00370d635",
+    "voice_understanding.py": "180e6fea066c498f9e0687ee2d48f7d15a7605b3206b0f207c6160390078f576",
+    "llm_understanding.py": "a84ed28d5862d9e0dc451c2bb56df36fbe5052a942718ddeade511e9e8292fcb",
+    "voice_poc.py": "364b490fe18b4e5ef158883d1be1085bcda2f109067cccd2925a0285f26b2c9e"
+  }
+}

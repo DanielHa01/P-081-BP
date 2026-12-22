@@ -1,0 +1,1712 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GSM08 MVP Voice WebSocket event contract v1.0",
+  "description": "Project contract, not Green SM API. Base64 PCM transport for MVP; durable state events carry revision pointers, not full PII. Delivery profile: mandatory voice core and deferred advanced tuning are specified in voicecontract.md, release 1.1.0. Client and server must not advertise deferred capabilities as implemented.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/client_session_start"
+    },
+    {
+      "$ref": "#/$defs/client_audio_start"
+    },
+    {
+      "$ref": "#/$defs/client_audio_append"
+    },
+    {
+      "$ref": "#/$defs/client_audio_commit"
+    },
+    {
+      "$ref": "#/$defs/client_interrupt"
+    },
+    {
+      "$ref": "#/$defs/client_playback_finished"
+    },
+    {
+      "$ref": "#/$defs/client_text_submit"
+    },
+    {
+      "$ref": "#/$defs/client_ping"
+    },
+    {
+      "$ref": "#/$defs/server_session_ready"
+    },
+    {
+      "$ref": "#/$defs/server_input_started"
+    },
+    {
+      "$ref": "#/$defs/server_input_retry"
+    },
+    {
+      "$ref": "#/$defs/server_input_confirmation"
+    },
+    {
+      "$ref": "#/$defs/server_transcript_partial"
+    },
+    {
+      "$ref": "#/$defs/server_transcript_caption"
+    },
+    {
+      "$ref": "#/$defs/server_transcript_final"
+    },
+    {
+      "$ref": "#/$defs/server_state_updated"
+    },
+    {
+      "$ref": "#/$defs/server_human_peer"
+    },
+    {
+      "$ref": "#/$defs/server_response_started"
+    },
+    {
+      "$ref": "#/$defs/server_audio_chunk"
+    },
+    {
+      "$ref": "#/$defs/server_response_finished"
+    },
+    {
+      "$ref": "#/$defs/server_audio_cancelled"
+    },
+    {
+      "$ref": "#/$defs/server_confirmation_ready"
+    },
+    {
+      "$ref": "#/$defs/server_booking_updated"
+    },
+    {
+      "$ref": "#/$defs/server_handoff_updated"
+    },
+    {
+      "$ref": "#/$defs/server_error"
+    },
+    {
+      "$ref": "#/$defs/server_pong"
+    },
+    {
+      "$ref": "#/$defs/server_telemetry_ready"
+    },
+    {
+      "$ref": "#/$defs/server_telemetry_speech_end"
+    },
+    {
+      "$ref": "#/$defs/client_telemetry_playback"
+    }
+  ],
+  "$defs": {
+    "client_session_start": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.session.start"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ticket": {
+              "type": "string",
+              "minLength": 24,
+              "maxLength": 512
+            },
+            "resume_after_seq": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "ticket",
+            "resume_after_seq"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_audio_start": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.audio.start"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "relay_generation": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "continuation_of": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          "required": [
+            "turn_id"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_audio_append": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.audio.append"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "relay_generation": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "chunk_index": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pcm_s16le_base64": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+              "minLength": 856,
+              "maxLength": 856,
+              "description": "Base64 of exactly640bytes PCM16LE:320samples mono at16kHz =20ms. Decode and verify length; regex alone is insufficient."
+            }
+          },
+          "required": [
+            "turn_id",
+            "chunk_index",
+            "pcm_s16le_base64"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_audio_commit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.audio.commit"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "relay_generation": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "last_chunk_index": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "turn_id",
+            "last_chunk_index"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_interrupt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.interrupt"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_playback_finished": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.playback.finished"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "last_chunk_index": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "last_chunk_index"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_text_submit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.text.submit"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "expected_context_revision": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "text",
+            "expected_context_revision"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "client_ping": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.ping"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "nonce": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "nonce"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    },
+    "server_session_ready": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.session.ready"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "actor_role": {
+              "type": "string",
+              "enum": [
+                "CUSTOMER",
+                "OPERATOR"
+              ]
+            },
+            "controller": {
+              "type": "string",
+              "enum": [
+                "AGENT",
+                "WAITING_HUMAN",
+                "HUMAN"
+              ]
+            },
+            "context_revision": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "last_event_seq": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "replay_status": {
+              "type": "string",
+              "enum": [
+                "OK",
+                "RESYNC_REQUIRED"
+              ]
+            },
+            "codec": {
+              "type": "string",
+              "const": "pcm_s16le"
+            },
+            "sample_rate_hz": {
+              "type": "integer",
+              "const": 16000
+            },
+            "channels": {
+              "type": "integer",
+              "const": 1
+            },
+            "frame_ms": {
+              "type": "integer",
+              "const": 20
+            }
+          },
+          "required": [
+            "actor_role",
+            "controller",
+            "context_revision",
+            "audio_epoch",
+            "last_event_seq",
+            "replay_status",
+            "codec",
+            "sample_rate_hz",
+            "channels",
+            "frame_ms"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_input_started": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.input.started"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "speaker": {
+              "type": "string",
+              "enum": [
+                "CUSTOMER",
+                "OPERATOR"
+              ]
+            }
+          },
+          "required": [
+            "turn_id",
+            "speaker"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_input_confirmation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": { "const": "1.0" },
+        "type": { "const": "server.input.confirmation" },
+        "event_id": { "type": "string", "format": "uuid" },
+        "call_session_id": { "type": "string", "format": "uuid" },
+        "occurred_at": { "type": "string", "format": "date-time" },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": { "type": "string", "format": "uuid" },
+            "audio_epoch": { "type": "integer", "minimum": 0 },
+            "context_revision": { "type": "integer", "minimum": 0 },
+            "status": { "enum": ["READING", "READY", "UNAVAILABLE"] }
+          },
+          "required": ["response_id", "audio_epoch", "context_revision", "status"]
+        }
+      },
+      "required": ["version", "type", "event_id", "call_session_id", "occurred_at", "payload"]
+    },
+    "server_input_retry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": { "const": "1.0" },
+        "type": { "const": "server.input.retry" },
+        "event_id": { "type": "string", "format": "uuid" },
+        "call_session_id": { "type": "string", "format": "uuid" },
+        "occurred_at": { "type": "string", "format": "date-time" },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "turn_id": { "type": "string", "format": "uuid" } },
+          "required": ["turn_id"]
+        }
+      },
+      "required": ["version", "type", "event_id", "call_session_id", "occurred_at", "payload"]
+    },
+    "server_transcript_partial": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.transcript.partial"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "text": {
+              "type": "string",
+              "maxLength": 4000
+            }
+          },
+          "required": [
+            "turn_id",
+            "text"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_transcript_caption": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": { "const": "1.0" },
+        "type": { "const": "server.transcript.caption" },
+        "event_id": { "type": "string", "format": "uuid" },
+        "call_session_id": { "type": "string", "format": "uuid" },
+        "occurred_at": { "type": "string", "format": "date-time" },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "speaker": { "enum": ["CUSTOMER", "AGENT"] },
+            "text": { "type": "string", "minLength": 1, "maxLength": 2000 },
+            "audio_epoch": { "type": "integer", "minimum": 0 }
+          },
+          "required": ["speaker", "text", "audio_epoch"]
+        }
+      },
+      "required": ["version", "type", "event_id", "call_session_id", "occurred_at", "payload"]
+    },
+    "server_transcript_final": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.transcript.final"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "message_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "speaker": {
+              "type": "string",
+              "enum": [
+                "CUSTOMER",
+                "OPERATOR"
+              ]
+            },
+            "text_redacted": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "confidence": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "turn_id",
+            "message_id",
+            "speaker",
+            "text_redacted",
+            "confidence"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at",
+        "seq"
+      ]
+    },
+    "server_state_updated": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.state.updated"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "context_revision": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "resource": {
+              "type": "string",
+              "const": "CALL"
+            }
+          },
+          "required": [
+            "context_revision",
+            "audio_epoch",
+            "resource"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at",
+        "seq"
+      ],
+      "description": "Refresh authorized GET call for canonical DialogueStateSnapshot (openapi.json), including booking_for SELF/OTHER; no addresses or raw Google content in this event. Wire version stays 1.0."
+    },
+    "server_human_peer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {"const": "1.0"},
+        "type": {"const": "server.human.peer"},
+        "event_id": {"type": "string", "format": "uuid"},
+        "call_session_id": {"type": "string", "format": "uuid"},
+        "occurred_at": {"type": "string", "format": "date-time"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "audio_epoch": {"type": "integer", "minimum": 0},
+            "relay_generation": {"type": ["string", "null"], "format": "uuid"}
+          },
+          "required": ["audio_epoch", "relay_generation"]
+        }
+      },
+      "required": ["version", "type", "event_id", "call_session_id", "occurred_at", "payload"]
+    },
+    "server_response_started": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.response.started"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "AGENT_TTS",
+                "HUMAN_AUDIO"
+              ]
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "kind"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_audio_chunk": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.audio.chunk"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "chunk_index": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pcm_s16le_base64": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+              "minLength": 856,
+              "maxLength": 856,
+              "description": "Base64 of exactly640bytes PCM16LE:320samples mono at16kHz =20ms. Decode and verify length; regex alone is insufficient."
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "chunk_index",
+            "pcm_s16le_base64"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_response_finished": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.response.finished"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "last_chunk_index": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "last_chunk_index"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_audio_cancelled": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.audio.cancelled"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "reason": {
+              "type": "string",
+              "enum": [
+                "BARGE_IN",
+                "HUMAN_TAKEOVER",
+                "CALL_ENDED",
+                "RECONNECTED",
+                "CONTEXT_CHANGED"
+              ]
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "reason"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at",
+        "seq"
+      ]
+    },
+    "server_confirmation_ready": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.confirmation.ready"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "confirmation_request_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "quote_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "selected_option_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "amount_vnd": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "summary_hash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "context_revision": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "expires_at": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "required": [
+            "confirmation_request_id",
+            "quote_id",
+            "selected_option_id",
+            "amount_vnd",
+            "summary_hash",
+            "context_revision",
+            "expires_at"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at",
+        "seq"
+      ]
+    },
+    "server_booking_updated": {
+      "type": "object",
+      "description": "New bookings emit CONFIRMED in the creation transaction in REST 1.4. Legacy pending bookings may still emit a later terminal update.",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.booking.updated"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "booking_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "booking_code": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "PENDING_DISPATCH",
+                "CONFIRMED",
+                "NO_VEHICLE",
+                "FAILED",
+                "CANCELLED"
+              ]
+            },
+            "fare_vnd": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "dispatch_mode": {
+              "type": "string",
+              "const": "SIMULATED"
+            }
+          },
+          "required": [
+            "booking_id",
+            "booking_code",
+            "status",
+            "fare_vnd",
+            "dispatch_mode"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at",
+        "seq"
+      ]
+    },
+    "server_handoff_updated": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.handoff.updated"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "handoff_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "WAITING",
+                "CLAIMED",
+                "RESOLVED",
+                "CANCELLED"
+              ]
+            },
+            "operator_id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uuid"
+            }
+          },
+          "required": [
+            "handoff_id",
+            "status",
+            "operator_id"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at",
+        "seq"
+      ]
+    },
+    "server_error": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.error"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "type": "string",
+              "minLength": 1
+            },
+            "message": {
+              "type": "string",
+              "minLength": 1
+            },
+            "retryable": {
+              "type": "boolean"
+            },
+            "recovery_action": {
+              "type": "string",
+              "enum": [
+                "RETRY",
+                "RESYNC",
+                "REPEAT_UTTERANCE",
+                "REQUEST_HUMAN",
+                "RETURN_TO_CALL",
+                "RECONCILE_BOOKING",
+                "REAUTHENTICATE"
+              ]
+            },
+            "trace_id": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          "required": [
+            "code",
+            "message",
+            "retryable",
+            "recovery_action",
+            "trace_id"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_pong": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.pong"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "nonce": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "nonce"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_telemetry_ready": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.telemetry.ready"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {},
+          "required": []
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "server_telemetry_speech_end": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "server.telemetry.speech_end"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "turn_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "speech_end_sample": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1920000
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "turn_id",
+            "speech_end_sample"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload",
+        "occurred_at"
+      ]
+    },
+    "client_telemetry_playback": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "type": {
+          "type": "string",
+          "const": "client.telemetry.playback"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "call_session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "response_id": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "audio_epoch": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "stage": {
+              "type": "string",
+              "enum": [
+                "first_received",
+                "playback_started",
+                "playback_completed"
+              ]
+            },
+            "clock": {
+              "type": "string",
+              "enum": [
+                "browser_monotonic",
+                "audio_output_estimate",
+                "audio_schedule_estimate"
+              ]
+            },
+            "since_first_received_ms": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 120000
+            },
+            "since_speech_end_ms": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 120000
+            }
+          },
+          "required": [
+            "response_id",
+            "audio_epoch",
+            "stage",
+            "clock",
+            "since_first_received_ms"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "type",
+        "event_id",
+        "call_session_id",
+        "payload"
+      ]
+    }
+  }
+}

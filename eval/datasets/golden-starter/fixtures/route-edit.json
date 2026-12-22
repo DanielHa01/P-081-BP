@@ -1,0 +1,62 @@
+{
+  "fixture_id": "route-edit",
+  "description": "Cuộc gọi thử có báo giá ô tô còn hạn trên tuyến cũ, cùng seed cho tuyến mới.",
+  "initial_state": {
+    "clock_utc": "2026-11-26T09:00:00Z",
+    "call": {
+      "pickup_id": "fixture-ga-ha-noi",
+      "destination_id": "fixture-noi-bai",
+      "quote_id": "quote-old"
+    },
+    "places": [
+      {
+        "id": "fixture-ga-ha-noi",
+        "display_name": "Ga Hà Nội"
+      },
+      {
+        "id": "fixture-noi-bai",
+        "display_name": "Sân bay Nội Bài"
+      },
+      {
+        "id": "fixture-nha-hat-lon",
+        "display_name": "Nhà Hát Lớn Hà Nội"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "quote-old",
+        "status": "ACTIVE",
+        "pickup_id": "fixture-ga-ha-noi",
+        "destination_id": "fixture-noi-bai",
+        "options": [
+          {
+            "id": "option-car-old",
+            "vehicle_category": "CAR",
+            "fare_vnd": 290000
+          }
+        ]
+      },
+      {
+        "id": "quote-new",
+        "status": "FIXTURE_RESPONSE",
+        "pickup_id": "fixture-ga-ha-noi",
+        "destination_id": "fixture-nha-hat-lon",
+        "options": [
+          {
+            "id": "option-car-new",
+            "vehicle_category": "CAR",
+            "fare_vnd": 65000
+          }
+        ]
+      }
+    ],
+    "fleet": [
+      {
+        "id": "fixture-car-01",
+        "vehicle_category": "CAR",
+        "available": true
+      }
+    ]
+  },
+  "faults": []
+}

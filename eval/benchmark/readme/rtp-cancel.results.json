@@ -1,0 +1,38 @@
+{
+  "benchmark": "rtp-cancel",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/LIVE-RTP-VALIDATION.md",
+      "sha256": "c56079ce460a7186cf16eda35b64cb140c65bbe73385dd40e30fd1eb9def5175"
+    },
+    {
+      "path": "eval/reports/optimized-v2/EVIDENCE.vi.md",
+      "sha256": "c1273e52793464e3491687674f8733bfc6068e92b3ce54201f0f08b56c6a79c8"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/verify.out",
+      "sha256": "e76ad27df92bbb6ba6cb12f7387f06926be61c2402fb13eb508d5142ce09a3f6"
+    }
+  ],
+  "cases": [
+    {
+      "config": "Frozen V4",
+      "run": "rtp-control/r2-book-03-2026-12-13T17-45-51-595Z",
+      "worker_stop_ms": 2104
+    },
+    {
+      "config": "RTP cancel overlay",
+      "run": "rtp-cancel/r2-book-03-2026-12-13T17-49-26-702Z",
+      "worker_stop_ms": 326
+    }
+  ],
+  "integrated_smoke": {
+    "config": "Integrated PCM/RTP worker 907d279e",
+    "run": "rtp-integrated2/r2-book-03-2026-12-13T18-08-26-429Z",
+    "turn": 5,
+    "fixture": "r2-book-03",
+    "worker_stop_ms": 248,
+    "trials": 1,
+    "quiet_next_300ms": true
+  }
+}

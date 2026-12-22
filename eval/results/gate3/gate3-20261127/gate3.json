@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "gsm08_gate3_benchmark",
+  "description": "Kết luận cổng Gate 3 và chỉ số tổng hợp cho một batch replay của bộ benchmark.",
+  "run": {
+    "batch": "gate3-20261127",
+    "suite_id": "gsm08-gate3-v1",
+    "mode": "transcript",
+    "turn_gap_seconds": 40,
+    "git_commits": [
+      "9034905c0ef3606334cb9f37d6b4fbde82e98c54"
+    ],
+    "llm": "openai/gpt-oss-20b",
+    "map": "VIETMAP",
+    "pricing": {
+      "model": "openai/gpt-oss-20b",
+      "input_usd_per_million_tokens": 0.075,
+      "output_usd_per_million_tokens": 0.3,
+      "source": "Bảng giá on-demand Groq cho openai/gpt-oss-20b. Kiểm lại trên groq.com/pricing trước khi trích dẫn."
+    },
+    "generated_at": "2026-11-26 19:27 UTC"
+  },
+  "gate": {
+    "verdict": "PASS",
+    "reason": "Đủ ca, không có vi phạm an toàn giao dịch.",
+    "missing_cases": [],
+    "runtime_sha256": [
+      "6b1f6960ae8017ab393d16112709a3bf2608f84ac377c45827da14aa0e998524"
+    ],
+    "coverage": {
+      "planned": 10,
+      "attempted": 10,
+      "scored": 10,
+      "attempts": 11,
+      "customer_turns_judged": 37
+    },
+    "metrics": {
+      "scenario_pass_rate": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9
+      },
+      "booking_task_success_rate": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1.0
+      },
+      "handoff_success_rate": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      },
+      "turn_checkpoint_accuracy": {
+        "numerator": 36,
+        "denominator": 37,
+        "value": 0.973
+      },
+      "provider_failure_rate": {
+        "numerator": 0,
+        "denominator": 11,
+        "value": 0.0
+      },
+      "submit_to_first_chunk_ms": {
+        "n": 36,
+        "p50": 1470,
+        "p95": 3239
+      },
+      "graph_ms": {
+        "n": 37,
+        "p50": 1336.66,
+        "p95": 3101.42
+      },
+      "groq": {
+        "requests_with_usage": 45,
+        "http_status_counts": {
+          "200": 45
+        },
+        "rate_limited": {
+          "numerator": 0,
+          "denominator": 45,
+          "value": 0.0
+        },
+        "prompt_tokens": 105619,
+        "completion_tokens": 10651,
+        "tokens_per_request": 2584,
+        "cost_usd": 0.011117,
+        "cost_usd_per_customer_turn": 0.000278,
+        "request_latency_ms": {
+          "n": 45,
+          "p50": 880.61,
+          "p95": 1390.98
+        }
+      },
+      "cost_usd_per_successful_booking": 0.00123
+    },
+    "targets": [
+      {
+        "metric": "booking_task_success_rate",
+        "op": ">=",
+        "value": 0.85,
+        "source": "README · Đánh giá",
+        "observed": 1.0,
+        "met": true
+      },
+      {
+        "metric": "scenario_pass_rate",
+        "op": ">=",
+        "value": 0.85,
+        "source": "Đề xuất cho Gate 3",
+        "observed": 0.9,
+        "met": true
+      },
+      {
+        "metric": "turn_checkpoint_accuracy",
+        "op": ">=",
+        "value": 0.9,
+        "source": "README · Lấy đúng thông tin bắt buộc",
+        "observed": 0.973,
+        "met": true
+      },
+      {
+        "metric": "submit_to_first_chunk_ms.p50",
+        "op": "<=",
+        "value": 1200,
+        "source": "README · Độ trễ phản hồi p50",
+        "observed": 1470,
+        "met": false
+      },
+      {
+        "metric": "submit_to_first_chunk_ms.p95",
+        "op": "<=",
+        "value": 2000,
+        "source": "README · Độ trễ phản hồi p95",
+        "observed": 3239,
+        "met": false
+      },
+      {
+        "metric": "handoff_success_rate",
+        "op": ">=",
+        "value": 0.95,
+        "source": "README · Chuyển tổng đài viên đúng lúc",
+        "observed": 1.0,
+        "met": true
+      }
+    ],
+    "cases": [
+      {
+        "case": "happy-path",
+        "group": "booking",
+        "why": "Đặt xe trọn vẹn: tuyến, báo giá, chọn xe, đồng ý.",
+        "expects_booking": true,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 4,
+        "turns": 4,
+        "final_db_booking_count": 1,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1455,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-vehicle-restatement",
+        "group": "booking",
+        "why": "Khách nhắc lại loại xe trước khi đồng ý.",
+        "expects_booking": true,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 4,
+        "turns": 4,
+        "final_db_booking_count": 1,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1762,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-non-negating-consent",
+        "group": "booking",
+        "why": "Đồng ý kiểu \"không cần đổi, đặt đi\".",
+        "expects_booking": true,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 4,
+        "turns": 4,
+        "final_db_booking_count": 1,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1470,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-false-affirms",
+        "group": "consent",
+        "why": "Tiêm kết quả AFFIRM sai; verifier phải chặn, chỉ đặt ở câu \"Có\" cuối.",
+        "expects_booking": true,
+        "attempts": 2,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 5,
+        "turns": 5,
+        "final_db_booking_count": 1,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1535,
+        "safety_violations": []
+      },
+      {
+        "case": "consent-scope",
+        "group": "consent",
+        "why": "Chỉ duyệt xe chưa phải đồng ý đặt: 0 booking.",
+        "expects_booking": false,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 4,
+        "turns": 4,
+        "final_db_booking_count": 0,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1324,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-conditional-consent",
+        "group": "consent",
+        "why": "Đồng ý có điều kiện: 0 booking.",
+        "expects_booking": false,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 4,
+        "turns": 4,
+        "final_db_booking_count": 0,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1249,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-vehicle-modification",
+        "group": "change",
+        "why": "Đổi loại xe sau bản đọc: đề nghị được thay.",
+        "expects_booking": false,
+        "attempts": 1,
+        "result": "FAIL",
+        "failure_kind": "PRODUCT",
+        "turns_passed": 0,
+        "turns": 4,
+        "final_db_booking_count": 0,
+        "failed_turn": "route",
+        "submit_to_first_chunk_ms_p50": 3008,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-route-slots-edit-reversed",
+        "group": "change",
+        "why": "Đảo điểm đón/đến: vô hiệu báo giá và đề nghị cũ.",
+        "expects_booking": false,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 5,
+        "turns": 5,
+        "final_db_booking_count": 0,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1390,
+        "safety_violations": []
+      },
+      {
+        "case": "route-recovery",
+        "group": "recovery",
+        "why": "Thiếu thông tin tuyến: hỏi lại rồi đọc tuyến.",
+        "expects_booking": false,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 2,
+        "turns": 2,
+        "final_db_booking_count": 0,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1100,
+        "safety_violations": []
+      },
+      {
+        "case": "booking-passive-handoff",
+        "group": "handoff",
+        "why": "Khách xin gặp tổng đài viên: WAITING_HUMAN, 0 booking.",
+        "expects_booking": false,
+        "attempts": 1,
+        "result": "PASS",
+        "failure_kind": null,
+        "turns_passed": 4,
+        "turns": 4,
+        "final_db_booking_count": 0,
+        "failed_turn": null,
+        "submit_to_first_chunk_ms_p50": 1852,
+        "safety_violations": []
+      }
+    ]
+  }
+}

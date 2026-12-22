@@ -1,0 +1,389 @@
+{
+  "source_commit": "5430b1dca2e71918539a3c5149ec53881be981d5",
+  "baseline_graph": "2462908224be8acd806116fca72a7c98d7148b01",
+  "candidate_graph": "3cdbf71ec328ef625b1030deb1aa00c9a48506d5",
+  "patch_sha256": "64500cb33004a0f24f041b1359d07e1fd70aa597382e382dff75a3623fa1df9d",
+  "scope": "Paired renderer and graph fixtures with a matched Google TTS duration comparison for the archived four-option offer list. Human listening and end-to-end timing of the new wording were not measured.",
+  "baseline": {
+    "text": "Ô tô 4 chỗ Eco có giá thử nghiệm là hai mươi bảy nghìn năm trăm hai mươi mốt đồng, đón sau khoảng 26 phút. Ô tô 5 chỗ có giá thử nghiệm là ba mươi hai nghìn hai trăm sáu mươi đồng, đón sau khoảng 6 phút. Ô tô 7 chỗ có giá thử nghiệm là bốn mươi mốt nghìn bảy trăm ba mươi tám đồng, đón sau khoảng 21 phút. Xe máy có giá thử nghiệm là mười ba nghìn tám trăm đồng, đón sau khoảng 2 phút. Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?",
+    "chunks": [
+      356,
+      90
+    ],
+    "submitted_chars": 446
+  },
+  "candidate": {
+    "text": "Ô tô 4 chỗ Eco giá thử nghiệm hai mươi bảy nghìn năm trăm hai mươi mốt đồng, đón sau khoảng 26 phút. Ô tô 5 chỗ giá thử nghiệm ba mươi hai nghìn hai trăm sáu mươi đồng, đón sau khoảng 6 phút. Ô tô 7 chỗ giá thử nghiệm bốn mươi mốt nghìn bảy trăm ba mươi tám đồng, đón sau khoảng 21 phút. Xe máy giá thử nghiệm mười ba nghìn tám trăm đồng, đón sau khoảng 2 phút. Bác chọn dịch vụ nào ạ?",
+    "chunks": [
+      355,
+      29
+    ],
+    "submitted_chars": 384
+  },
+  "cases": {
+    "frozen_self_four": {
+      "baseline": [
+        {
+          "chunks": [
+            356,
+            90
+          ],
+          "submitted_chars": 446,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?"
+        },
+        {
+          "chunks": [
+            356,
+            90
+          ],
+          "submitted_chars": 446,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            355,
+            29
+          ],
+          "submitted_chars": 384,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        },
+        {
+          "chunks": [
+            355,
+            29
+          ],
+          "submitted_chars": 384,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        }
+      ]
+    },
+    "other_four_mixed_basis": {
+      "baseline": [
+        {
+          "chunks": [
+            359,
+            80
+          ],
+          "submitted_chars": 439,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?"
+        },
+        {
+          "chunks": [
+            359,
+            80
+          ],
+          "submitted_chars": 439,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            358,
+            19
+          ],
+          "submitted_chars": 377,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        },
+        {
+          "chunks": [
+            358,
+            19
+          ],
+          "submitted_chars": 377,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        }
+      ]
+    },
+    "one_ready": {
+      "baseline": [
+        {
+          "chunks": [
+            103
+          ],
+          "submitted_chars": 103,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            103
+          ],
+          "submitted_chars": 103,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        }
+      ]
+    },
+    "two_categories": {
+      "baseline": [
+        {
+          "chunks": [
+            180
+          ],
+          "submitted_chars": 180,
+          "fare_binding": "pass",
+          "question": "Bác chọn xe máy hay ô tô ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            180
+          ],
+          "submitted_chars": 180,
+          "fare_binding": "pass",
+          "question": "Bác chọn xe máy hay ô tô ạ?"
+        }
+      ]
+    },
+    "two_car_tiers": {
+      "baseline": [
+        {
+          "chunks": [
+            236
+          ],
+          "submitted_chars": 236,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 5 chỗ hay ô tô 7 chỗ ạ?"
+        },
+        {
+          "chunks": [
+            236
+          ],
+          "submitted_chars": 236,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 5 chỗ hay ô tô 7 chỗ ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            236
+          ],
+          "submitted_chars": 236,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 5 chỗ hay ô tô 7 chỗ ạ?"
+        },
+        {
+          "chunks": [
+            236
+          ],
+          "submitted_chars": 236,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 5 chỗ hay ô tô 7 chỗ ạ?"
+        }
+      ]
+    },
+    "four_to_ambiguous_car": {
+      "baseline": [
+        {
+          "chunks": [
+            356,
+            90
+          ],
+          "submitted_chars": 446,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?"
+        },
+        {
+          "chunks": [
+            359
+          ],
+          "submitted_chars": 359,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ hay ô tô 7 chỗ ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            355,
+            29
+          ],
+          "submitted_chars": 384,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        },
+        {
+          "chunks": [
+            359
+          ],
+          "submitted_chars": 359,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ hay ô tô 7 chỗ ạ?"
+        }
+      ]
+    },
+    "zero_ready_renderer": {
+      "baseline": [
+        {
+          "chunks": [
+            33
+          ],
+          "submitted_chars": 33
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            33
+          ],
+          "submitted_chars": 33
+        }
+      ]
+    },
+    "swapped_fares": {
+      "baseline": [
+        {
+          "chunks": [
+            356,
+            90
+          ],
+          "submitted_chars": 446,
+          "fare_binding": "pass",
+          "question": "Bác chọn ô tô 4 chỗ Eco, ô tô 5 chỗ, ô tô 7 chỗ hay xe máy ạ?"
+        }
+      ],
+      "candidate": [
+        {
+          "chunks": [
+            355,
+            29
+          ],
+          "submitted_chars": 384,
+          "fare_binding": "pass",
+          "question": "Bác chọn dịch vụ nào ạ?"
+        }
+      ]
+    }
+  },
+  "tts": {
+    "plan_sha256": "2c16b4d3f8ea29099ac09c79b0cbe74bfcd2631b8c612f1f1fbc87354cad7232",
+    "pin": {
+      "commit": "5430b1dca2e71918539a3c5149ec53881be981d5",
+      "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+      "graph_sha256": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+      "image": "sha256:c0ba52ca4e684f74fdbb4969955a7a87cec6b76a41db41b9d7e802b0df5c9e6c",
+      "source_tree": "c33b921b44722ffadcc9abe1a83924a974f3ce2b88168d44c11c85244fae9612",
+      "proposal_sha256": "64500cb33004a0f24f041b1359d07e1fd70aa597382e382dff75a3623fa1df9d",
+      "product_files": {
+        "adapter": {
+          "path": "src/services/voice_booking/tts.py",
+          "sha256": "3d4ba8d2c90d010fce72ca9fc8d98cb9eccc10f94fef1cbe0f9356cbea230784"
+        },
+        "settings": {
+          "path": "src/services/voice_booking/google.py",
+          "sha256": "1b5a75b989d4561f4d0b81f716819469d9effbd91f6fc744c1178f07eec48dbb"
+        },
+        "pcm": {
+          "path": "src/services/voice_booking/voice_pcm.py",
+          "sha256": "0ed6772f11216e2672135d2996d96ef2a967e8ac8a352318aa9c3f1454cafa81"
+        },
+        "host": {
+          "path": "src/services/voice_booking/host.py",
+          "sha256": "9e626d4e0617410d841bc678517eaeee944bc1366d2a17df9f2d07107e383050"
+        }
+      }
+    },
+    "settings": {
+      "voice": "vi-VN-Chirp3-HD-Aoede",
+      "locale": "vi-VN",
+      "audio_encoding": "LINEAR16",
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "host_pcm_rate_hz": 16000,
+      "host_frame_bytes": 640,
+      "endpoint": "texttospeech.googleapis.com",
+      "transport": "grpc",
+      "timeout_s": 30,
+      "speaking_rate": "provider_default_unset",
+      "pitch": "provider_default_unset",
+      "volume_gain_db": "provider_default_unset",
+      "effects_profile_id": [],
+      "host_wrap_width": 360,
+      "break_long_words": false,
+      "break_on_hyphens": false,
+      "retry": "none"
+    },
+    "archived": {
+      "segments": [
+        {
+          "submitted_chars": 356,
+          "duration_s": 22.68,
+          "wav_samples": 544320,
+          "wav_bytes": 1088684,
+          "receipt": "success"
+        },
+        {
+          "submitted_chars": 90,
+          "duration_s": 7.2,
+          "wav_samples": 172800,
+          "wav_bytes": 345644,
+          "receipt": "success"
+        }
+      ],
+      "duration_s": "29.88",
+      "submitted_chars": 446,
+      "list_price_usd": "0.01338",
+      "question_in_final_input": true,
+      "raw_audio_available": false
+    },
+    "candidate": {
+      "segments": [
+        {
+          "segment": 1,
+          "submitted_chars": 355,
+          "duration_s": "22.76",
+          "wav_samples": 546240,
+          "wav_bytes": 1092524,
+          "host_pcm_samples": 364160,
+          "question_in_submitted_text": false,
+          "receipt": "success"
+        },
+        {
+          "segment": 2,
+          "submitted_chars": 29,
+          "duration_s": "2.44",
+          "wav_samples": 58560,
+          "wav_bytes": 117164,
+          "host_pcm_samples": 39040,
+          "question_in_submitted_text": true,
+          "receipt": "success"
+        }
+      ],
+      "duration_s": "25.2",
+      "combined_wav": {
+        "wav_bytes": 806444,
+        "wav_samples": 403200,
+        "rate_hz": 16000,
+        "sha256": "2bbd80a47ad1748f48da76d7a07d83f417dfc0b5d6061a6f5161febbaae923ed"
+      },
+      "submitted_chars": 384,
+      "list_price_usd": "0.01152",
+      "receipts_success": 2,
+      "paid_retries": 0,
+      "other_provider_requests": 0,
+      "sdk": "2.38.0"
+    },
+    "change_s": "-4.68",
+    "reduction_pct": "15.66",
+    "combined_reference_list_price_usd": "0.02490",
+    "unchanged_archived_booking": true,
+    "new_booking_attempts": 0,
+    "blind_listening_pair": "unavailable: baseline WAV not retained"
+  }
+}

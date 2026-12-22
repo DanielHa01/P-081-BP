@@ -1,0 +1,223 @@
+@reference "./workspace-action-utilities.css";
+
+/* Desktop workspace palette follows the login surfaces in both themes. */
+.desktop-workspace {
+  --call-header: #ffffffbf;
+  --call-page: #f0fdfa;
+  --call-form: #fff;
+  --call-rail: linear-gradient(115deg,#b5f6e9,#42ded6 55%,#08d4c4);
+  --call-glass: #ffffffe6;
+  --call-panel: #ffffffd9;
+  --call-soft: #f0fdfae6;
+  --call-hover: #ccfbf1;
+  --call-line: #14b8a633;
+  --call-ink: #0f172a;
+  --call-hero-ink: #042f2e;
+  --call-muted: #334155;
+  --call-accent: #0f766e;
+  --call-focus: #0f766e;
+  --call-control-line: #628c88;
+  --call-selected: #ccfbf1;
+  --call-disabled: #00c4b433;
+  --call-disabled-text: #386561;
+  --call-active: linear-gradient(90deg, var(--gsm-brand-teal), var(--gsm-brand-cyan));
+  --call-active-text: #042f2e;
+  --call-active-hover: linear-gradient(90deg,#2dd4bf,#22d3ee);
+  --call-end: #be123c;
+  --call-end-hover: #fff1f2;
+  --call-shadow: 0 10px 28px #042f2e1a;
+  --canvas: var(--call-page);
+  --surface: var(--call-form);
+  --surface-hover: var(--call-hover);
+  --ink: var(--call-ink);
+  --ink-strong: var(--call-ink);
+  --muted: var(--call-muted);
+  --border: var(--call-line);
+  --control-border: var(--call-control-line);
+  --focus: var(--call-focus);
+  --green-soft: var(--call-selected);
+  --green-dark: var(--call-accent);
+  background: var(--call-page);
+  color: var(--call-ink);
+}
+[data-theme=dark] .desktop-workspace {
+  --call-header: #07191ecc;
+  --call-page: #081c22;
+  --call-form: #0b2229;
+  --call-rail: linear-gradient(135deg,#0e2e36,#081c22);
+  --call-glass: #123842cc;
+  --call-panel: #123842cc;
+  --call-soft: #0b2229;
+  --call-hover: #174652;
+  --call-line: #2dd4bf33;
+  --call-ink: #e2f7f5;
+  --call-hero-ink: #e2f7f5;
+  --call-muted: #b6cbd1;
+  --call-accent: #5eead4;
+  --call-focus: #5eead4;
+  --call-control-line: #568780;
+  --call-selected: #164a49;
+  --call-disabled: #123936;
+  --call-disabled-text: #81b4ae;
+  --call-active: #14b8a6;
+  --call-active-text: #07181d;
+  --call-active-hover: #2dd4bf;
+  --call-end: #fda4af;
+  --call-end-hover: #62142b;
+  --call-shadow: 0 10px 28px #0006;
+}
+.desktop-workspace .sidebar {
+  background: var(--call-header); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--call-line); box-shadow: 0 1px 3px #042f2e10;
+  & .call-support-button, & .account-menu summary {
+    border: 1px solid var(--call-line); border-radius: 999px; background: var(--call-soft);
+  }
+  & .nav-list { padding: 4px; gap: 12px; }
+  & .nav-list .nav-item { background: transparent; color: var(--call-muted); }
+  & .call-support-button:hover { background: var(--call-hover); color: var(--call-accent); }
+  & .nav-list .nav-item:is(.active, :hover, :focus-visible) { color: var(--call-accent); }
+  & .nav-item.active::after { display: none; }
+  & .call-support-button, & .account-menu summary { padding: 6px 14px; color: var(--call-ink); }
+  & .theme-switch button[aria-pressed=true] { color: var(--call-accent); background: var(--call-panel); box-shadow: 0 1px 4px #134e4a22; }
+}
+
+.desktop-workspace .button.button-primary:not(:disabled) {
+  background: var(--call-active);
+  color: var(--call-active-text);
+  border-color: transparent;
+}
+.desktop-workspace .button.button-primary:not(:disabled):hover {
+  background: var(--call-active-hover);
+}
+.desktop-workspace .button.button-primary:disabled {
+  opacity: 1;
+  background: var(--call-disabled);
+  color: var(--call-disabled-text);
+  border-color: transparent;
+}
+
+.desktop-workspace > .sidebar .account-menu summary { @apply gsm:inline-flex gsm:min-h-11 gsm:items-center gsm:justify-center gsm:gap-2 gsm:list-none gsm:whitespace-nowrap gsm:font-semibold; }
+.header-account-avatar { @apply gsm:inline-grid gsm:size-8 gsm:shrink-0 gsm:place-items-center gsm:rounded-full; }
+.header-account-avatar img { @apply gsm:block gsm:size-full gsm:rounded-full gsm:object-cover; border: 1px solid var(--call-line); }
+.desktop-workspace > .sidebar .account-menu summary::-webkit-details-marker { display: none; }
+.account-menu-panel {
+  @apply gsm:absolute gsm:z-10 gsm:flex gsm:flex-col gsm:gap-1 gsm:p-1.5 gsm:rounded-xl;
+  inset-block-start: calc(100% + 6px);
+  inset-inline-end: 0;
+  inline-size: min(14rem, calc(100vw - 2rem));
+  background: var(--call-form);
+  border: 1px solid var(--call-line);
+  box-shadow: var(--call-shadow);
+}
+.account-menu-panel > :is(button, a) {
+  @apply gsm:flex gsm:items-center gsm:gap-2 gsm:min-h-11 gsm:px-3 gsm:rounded-lg gsm:text-sm gsm:font-semibold;
+  border: 0;
+  background: transparent;
+  color: var(--call-ink);
+  text-align: start;
+  text-decoration: none;
+}
+.account-menu-panel > :is(button, a):not(:disabled):is(:hover, :focus-visible) { background: var(--call-hover); }
+.account-menu-panel > button:disabled { color: var(--call-muted); opacity: .65; }
+@media (max-width: 1100px) {
+  .desktop-workspace .account-menu { margin-inline-start: auto; }
+}
+
+/* Include native dialogs portaled to the body. Opt in the map zoom buttons
+   while leaving SDK markers, canvas controls and transparent hit targets alone. */
+:is(#root, body > dialog) summary:has(> .disclosure-label) {
+  @apply gsm:min-h-11 gsm:cursor-pointer;
+}
+.disclosure-label {
+  @apply gsm:inline-block gsm:rounded-full gsm:px-2 gsm:py-1;
+}
+:is(#root, body > dialog, body > .call-pending-actions) :is(
+  button, .account-menu > summary, .disclosure-label,
+  a:is(.button, .nav-item, .back-list-button, .profile-trips, .success-primary-action, .trip-list-help), .desktop-trip-card
+):where(
+  :not(.trip-card-open, .Toastify__close-button, .vietmapgl-map :not(.vietmapgl-ctrl-zoom-in, .vietmapgl-ctrl-zoom-out))
+) {
+  --button-hover-start: #b5f6e9;
+  --button-hover-middle: #42ded6;
+  --button-hover-end: #22d3ee;
+  --button-hover-ink: #052026;
+  --button-hover-scale: 1.045;
+  --button-hover-gradient: linear-gradient(100deg, var(--button-hover-start), var(--button-hover-middle), var(--button-hover-end), var(--button-hover-start));
+
+  &:is(.button-danger, .call-end, .mini-call-end) {
+    --button-hover-start: #ffe4e9;
+    --button-hover-middle: #fecdd8;
+    --button-hover-end: #fda4af;
+    --button-hover-ink: #65102b;
+  }
+  &:is(.mini-call-mic[aria-pressed='true'], .pet-mic-stage[data-wave-source='customer'] .pet-mic-button[data-capturing='true']) {
+    --button-hover-start: #18488a;
+    --button-hover-middle: #155b9c;
+    --button-hover-end: #1769aa;
+    --button-hover-ink: #f0f9ff;
+  }
+  &:is(.pet-mic-button.off, [data-theme='dark'] .support-voice[data-capturing='false'] .support-mic-button, .success-code-block button.copied) {
+    --button-hover-start: #344b5e;
+    --button-hover-middle: #425d72;
+    --button-hover-end: #4b657b;
+    --button-hover-ink: #f0f9ff;
+  }
+  &:is([data-theme='light'] .support-voice[data-capturing='false'] .support-mic-button) {
+    --button-hover-start: #f0f9ff;
+    --button-hover-middle: #dbeafe;
+    --button-hover-end: #bfdbfe;
+  }
+  &:is(.account-menu-panel > *, .theme-options > *, .auth-steps button, .desktop-trip-card, .trip-list-help, .profile-trips,
+    .vietmapgl-ctrl-zoom-in, .vietmapgl-ctrl-zoom-out) {
+    --button-hover-scale: 1.015;
+  }
+  &:is(.desktop-trip-card, .trip-list-help) {
+    --button-hover-start: #b5f6e926;
+    --button-hover-middle: #42ded62e;
+    --button-hover-end: #22d3ee33;
+  }
+  &.disclosure-label { --button-hover-scale: 1; }
+
+  &:where(:not(:disabled, [aria-disabled='true'], .desktop-trip-card)):is(
+    .sidebar .nav-item, .sidebar .call-support-button, .sidebar .account-menu summary,
+    .sidebar .theme-switch button, .sidebar .theme-trigger, .trip-support-button
+  ):focus-visible {
+    color: var(--button-hover-ink);
+    background: var(--button-hover-gradient) 100% 50% / 240% 100%;
+  }
+  summary:focus-visible > &.disclosure-label {
+    color: var(--button-hover-ink);
+    background: var(--button-hover-gradient) 100% 50% / 240% 100%;
+  }
+
+  @media (hover: hover) {
+    &:where(:not(:disabled, [aria-disabled='true'])):is(:not(.desktop-trip-card, .disclosure-label):hover, summary:hover > .disclosure-label, .desktop-trip-card:has(.trip-card-open:enabled:hover)) {
+      background-image: var(--button-hover-gradient);
+      background-position: 100% 50%;
+      background-size: 240% 100%;
+      background-repeat: no-repeat;
+      &:not(.desktop-trip-card, .trip-list-help) {
+        color: var(--button-hover-ink);
+        background-color: var(--button-hover-middle);
+      }
+      &.role-card small { color: #174a4b; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      &:not(.pet-mic-button) {
+        @apply gsm:transition-[scale,transform,border-color,box-shadow,filter] gsm:duration-[170ms] gsm:ease-[ease];
+      }
+      &:where(:not(:disabled, [aria-disabled='true'])):is(:not(.desktop-trip-card, .disclosure-label):hover, summary:hover > .disclosure-label, .desktop-trip-card:has(.trip-card-open:enabled:hover)) {
+        animation: support-gradient-sweep 550ms ease-out both;
+        &:not(.pet-mic-button) { scale: var(--button-hover-scale); }
+        &.role-card { animation: var(--role-card-enter), support-gradient-sweep 550ms ease-out both; }
+        &:is(.success-code-block button.copied) { animation: var(--copy-button-feedback), support-gradient-sweep 550ms ease-out both; }
+      }
+      &.desktop-trip-card:hover { transform: none; }
+    }
+  }
+}
+@keyframes support-gradient-sweep {
+  from { background-position: 100% 50%; }
+  to { background-position: 0 50%; }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thử đặt xe bằng transcript</title>
+  <link rel="stylesheet" href="./ui.css">
+  <script type="module" src="./ui.mjs"></script>
+</head>
+<body>
+  <main class="transcript-probe">
+    <header>
+      <h1>Thử đặt xe bằng transcript</h1>
+      <p id="profile">Đặt xe mô phỏng. Trang hiển thị lời đáp và mô phỏng xác nhận đã phát.</p>
+    </header>
+    <section aria-labelledby="call-heading">
+      <h2 id="call-heading">Phiên đặt xe</h2>
+      <div class="controls">
+        <button id="start" type="button">Bắt đầu phiên</button>
+        <button id="end" class="secondary" type="button" disabled>Kết thúc</button>
+      </div>
+      <p id="status" role="status">Chưa kết nối</p>
+      <p id="call-id" class="mono"></p>
+    </section>
+    <section aria-labelledby="dialogue-heading">
+      <h2 id="dialogue-heading">Hội thoại</h2>
+      <ol id="dialogue" aria-live="polite"></ol>
+      <p id="booking" role="status"></p>
+      <form id="transcript-form" class="transcript-input">
+        <label for="transcript">Transcript của bạn</label>
+        <textarea id="transcript" maxlength="2000" rows="3" required disabled autocomplete="off"
+          placeholder="Đặt xe từ cổng đón trả khách Nhà hát Lớn đến Hồ Hoàn Kiếm."></textarea>
+        <button id="send-transcript" type="submit" disabled>Gửi lượt</button>
+      </form>
+    </section>
+    <section aria-labelledby="trace-heading">
+      <h2 id="trace-heading">Trạng thái backend</h2>
+      <details><summary>Sự kiện WebSocket</summary><ol id="events" class="mono"></ol></details>
+      <details><summary>Snapshot cuộc gọi</summary><pre id="snapshot"></pre></details>
+    </section>
+  </main>
+</body>
+</html>

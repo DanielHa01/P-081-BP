@@ -1,0 +1,31 @@
+group,attempt,fixture,sha256,gap_ms,intervals,n_submits,n_cancels,output_frames,expected_frames,natural_finish,wait_for_agent,vad_onset,speech_during_output,max_pacer_late_ms,reference_end_sample,decision_sample,reason,vad_end_offset_ms,vad_wait_ms,endpoint_ms,paced_endpoint_ms,premature
+endpoint,1,fixture-00,e25d73c3b7937c2e48d5813c93c64b4d9a88c567c08e4344aa2fdb125512995b,[],"[[0, 52644]]",1,0,0,,False,False,True,False,38.9386,52644,73216,silence,5.75,1280.0,1285.75,1292.3804,False
+endpoint,2,fixture-05,7141c87aa1c4bdff1f9244c3f933eef50055e59ef63b7cae73692e4c320d25ad,[],"[[0, 48812]]",1,0,0,,False,False,True,False,23.723,48812,69632,silence,21.25,1280.0,1301.25,1313.9108,False
+endpoint,3,fixture-00,e25d73c3b7937c2e48d5813c93c64b4d9a88c567c08e4344aa2fdb125512995b,[],"[[0, 52644]]",1,0,0,,False,False,True,False,20.6462,52644,73216,silence,5.75,1280.0,1285.75,1286.3572,False
+endpoint,4,fixture-05,7141c87aa1c4bdff1f9244c3f933eef50055e59ef63b7cae73692e4c320d25ad,[],"[[0, 48812]]",1,0,0,,False,False,True,False,23.721,48812,69632,silence,21.25,1280.0,1301.25,1311.8953,False
+endpoint,5,fixture-00,e25d73c3b7937c2e48d5813c93c64b4d9a88c567c08e4344aa2fdb125512995b,[],"[[0, 52644]]",1,0,0,,False,False,True,False,19.4473,52644,73216,silence,5.75,1280.0,1285.75,1280.3501,False
+endpoint,6,fixture-05,7141c87aa1c4bdff1f9244c3f933eef50055e59ef63b7cae73692e4c320d25ad,[],"[[0, 48812]]",1,0,0,,False,False,True,False,22.0601,48812,69632,silence,21.25,1280.0,1301.25,1309.3582,False
+endpoint,7,fixture-00,e25d73c3b7937c2e48d5813c93c64b4d9a88c567c08e4344aa2fdb125512995b,[],"[[0, 52644]]",1,0,0,,False,False,True,False,21.3417,52644,73216,silence,5.75,1280.0,1285.75,1289.218,False
+endpoint,8,fixture-05,7141c87aa1c4bdff1f9244c3f933eef50055e59ef63b7cae73692e4c320d25ad,[],"[[0, 48812]]",1,0,0,,False,False,True,False,19.6873,48812,69632,silence,21.25,1280.0,1301.25,1312.5875,False
+endpoint,9,fixture-00,e25d73c3b7937c2e48d5813c93c64b4d9a88c567c08e4344aa2fdb125512995b,[],"[[0, 52644]]",1,0,0,,False,False,True,False,18.0514,52644,73216,silence,5.75,1280.0,1285.75,1286.9002,False
+endpoint,10,fixture-05,7141c87aa1c4bdff1f9244c3f933eef50055e59ef63b7cae73692e4c320d25ad,[],"[[0, 48812]]",1,0,0,,False,False,True,False,22.7591,48812,69632,silence,21.25,1280.0,1301.25,1307.5458,False
+pause,1,fixture-01,4ce9b3bb97cd6d20ea7b9a58dcc4f6001f8d4bb9217afd7cd3aa32b6f94e7790,[700],"[[0, 64409], [75609, 144095]]",1,0,0,,False,False,True,False,20.7034,144095,164864,silence,18.0625,1280.0,1298.0625,1325.0307,False
+pause,2,fixture-02,ffb623ff07cce3dca01711d6457a03eb7976166b0c787e1b21f7d65efba32b85,[1150],"[[0, 64182], [82582, 143895]]",1,0,0,,False,False,True,False,16.4402,143895,164864,silence,30.5625,1280.0,1310.5625,1330.937,False
+pause,3,fixture-03,a2c264f352df2cc33c8616af45369510bc6212d16d7247fb2c79e2cd47ef0bac,[1250],"[[0, 50756], [70756, 136223]]",1,0,0,,False,False,True,False,18.0687,136223,157184,silence,30.0625,1280.0,1310.0625,1329.172,False
+pause,4,fixture-04,cda22e9a4c139bd50dc8a405b90b9e483a56a1b0680032480a8fb08c1a881bca,[850],"[[0, 58589], [72189, 137300]]",1,0,0,,False,False,True,False,17.3517,137300,157696,silence,-5.25,1280.0,1274.75,1291.7457,False
+pause,5,fixture-06,c6d1dc095042ea7713a0c8575717f077e78975f7ce84b68a95ebfa3868a2c731,"[600, 1000]","[[0, 38600], [48200, 110747], [126747, 174592]]",1,0,0,,False,False,True,False,17.6499,174592,195584,silence,32.0,1280.0,1312.0,1325.3366,False
+pause,6,fixture-01,4ce9b3bb97cd6d20ea7b9a58dcc4f6001f8d4bb9217afd7cd3aa32b6f94e7790,[700],"[[0, 64409], [75609, 144095]]",1,0,0,,False,False,True,False,20.9631,144095,164864,silence,18.0625,1280.0,1298.0625,1319.8698,False
+pause,7,fixture-02,ffb623ff07cce3dca01711d6457a03eb7976166b0c787e1b21f7d65efba32b85,[1150],"[[0, 64182], [82582, 143895]]",1,0,0,,False,False,True,False,36.0915,143895,164864,silence,30.5625,1280.0,1310.5625,1327.8914,False
+pause,8,fixture-03,a2c264f352df2cc33c8616af45369510bc6212d16d7247fb2c79e2cd47ef0bac,[1250],"[[0, 50756], [70756, 136223]]",1,0,0,,False,False,True,False,23.2434,136223,157184,silence,30.0625,1280.0,1310.0625,1315.3793,False
+pause,9,fixture-04,cda22e9a4c139bd50dc8a405b90b9e483a56a1b0680032480a8fb08c1a881bca,[850],"[[0, 58589], [72189, 137300]]",1,0,0,,False,False,True,False,24.724,137300,157696,silence,-5.25,1280.0,1274.75,1283.7614,False
+pause,10,fixture-06,c6d1dc095042ea7713a0c8575717f077e78975f7ce84b68a95ebfa3868a2c731,"[600, 1000]","[[0, 38600], [48200, 110747], [126747, 174592]]",1,0,0,,False,False,True,False,23.3876,174592,195584,silence,32.0,1280.0,1312.0,1329.694,False
+barge,1,audio/retake-9057bb49f0c4fb78b327.wav,984c815fba8c4e0707bfbef9eff93ce31bb48e1c8a19523e8f19352a815c203c,,,0,0,200,200,True,True,True,True,17.9149,,,,,,,,
+barge,2,audio/rapid-9613c747de73860d64e7.wav,09b655b4aed1bf395d2a5e301a7c6336438b9e400d2866ecb0eacba8a06c9444,,,0,0,200,200,True,True,True,True,17.9273,,,,,,,,
+barge,3,audio/retake-9057bb49f0c4fb78b327.wav,984c815fba8c4e0707bfbef9eff93ce31bb48e1c8a19523e8f19352a815c203c,,,0,0,200,200,True,True,True,True,21.4417,,,,,,,,
+barge,4,audio/rapid-9613c747de73860d64e7.wav,09b655b4aed1bf395d2a5e301a7c6336438b9e400d2866ecb0eacba8a06c9444,,,0,0,200,200,True,True,True,True,16.9842,,,,,,,,
+barge,5,audio/retake-9057bb49f0c4fb78b327.wav,984c815fba8c4e0707bfbef9eff93ce31bb48e1c8a19523e8f19352a815c203c,,,0,0,200,200,True,True,True,True,16.3581,,,,,,,,
+barge,6,audio/rapid-9613c747de73860d64e7.wav,09b655b4aed1bf395d2a5e301a7c6336438b9e400d2866ecb0eacba8a06c9444,,,0,0,200,200,True,True,True,True,15.832,,,,,,,,
+barge,7,audio/retake-9057bb49f0c4fb78b327.wav,984c815fba8c4e0707bfbef9eff93ce31bb48e1c8a19523e8f19352a815c203c,,,0,0,200,200,True,True,True,True,17.0706,,,,,,,,
+barge,8,audio/rapid-9613c747de73860d64e7.wav,09b655b4aed1bf395d2a5e301a7c6336438b9e400d2866ecb0eacba8a06c9444,,,0,0,200,200,True,True,True,True,16.2739,,,,,,,,
+barge,9,audio/retake-9057bb49f0c4fb78b327.wav,984c815fba8c4e0707bfbef9eff93ce31bb48e1c8a19523e8f19352a815c203c,,,0,0,200,200,True,True,True,True,16.0586,,,,,,,,
+barge,10,audio/rapid-9613c747de73860d64e7.wav,09b655b4aed1bf395d2a5e301a7c6336438b9e400d2866ecb0eacba8a06c9444,,,0,0,200,200,True,True,True,True,19.1618,,,,,,,,

@@ -1,0 +1,39 @@
+{
+  "model": "khanhld/chunkformer-rnnt-large-vie",
+  "revision": "9863592e00d6c02634c4ce2db8a4f3414f1ba7d6",
+  "weight_sha256": "9f69dd80aad5b5a0c56f6444ac16ff4b721b5f1359ae99a469ec32a6a4c92057",
+  "upstream_revision": "24b12583947d2338bb39f005637ee43a64c364e7",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "torch": "2.5.1+cpu",
+  "torchaudio": "2.5.1+cpu",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 16,
+  "physical_cpus": 12,
+  "threads": 2,
+  "interop_threads": 1,
+  "dtype": "float32",
+  "parameters": 112895048,
+  "mode": "offline chunked",
+  "decoder": "upstream optimized_search RNN-T greedy",
+  "configuration": {
+    "chunk_size": 64,
+    "left_context_size": 128,
+    "right_context_size": 128,
+    "total_batch_duration": 1800,
+    "return_timestamps": false
+  },
+  "original_rate": 16000,
+  "padding_samples": 10560,
+  "subsampling": 8,
+  "frontend_right_context": 14,
+  "encoder_blocks": 12,
+  "model_file_bytes": 472262669,
+  "inference_asset_bytes": 472279481,
+  "initialization_seconds": 3.6476480000128504,
+  "rss_loaded": 832073728,
+  "input_manifests": {
+    "manifest.json": "60bdba6a298dec2dd9300b4f3f206af546cb470f1e649d6c105988fb50dd6774",
+    "final-acceptance\\phase2-assets\\run-plan-offset-repair.json": "3eb34edd1ef6ed5a47bd666fbfc41ea2c0f8c423eb8f7ce2c0bef924e315738f"
+  }
+}

@@ -1,0 +1,10 @@
+# Final override for gsm08-native-rc-24h running 03ce1f2.
+services:
+  backend:
+    environment:
+      GSM_LIVEKIT_APPLICATION_EVENTS: "1"
+      GSM_VOICE_PILOT_CAPTION_ORIGIN: https://136-110-4-28.sslip.io
+      GSM_MANUAL_INPUT_POLICY: NONVOICE_PILOT
+  worker:
+    environment:
+      GSM_LIVEKIT_APPLICATION_EVENTS: "1"

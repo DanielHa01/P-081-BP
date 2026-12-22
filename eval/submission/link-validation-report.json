@@ -1,0 +1,1494 @@
+{
+  "snapshot": "9972d194c0a7451a5bbe0881e4f424c4c502ab60",
+  "validated_at_local": "2026-12-09 Asia/Ho_Chi_Minh",
+  "artifacts": {
+    "repo_manifest_rows": 282,
+    "repo_manifest_bytes": 18537527,
+    "new_submission_payload_files_excluding_two_generated_catalogs": 94,
+    "new_submission_payload_bytes_excluding_two_generated_catalogs": 4215835,
+    "manifest_rows": 315,
+    "external_drive_files": 20,
+    "external_drive_folders": 5,
+    "restricted_local_originals": 8,
+    "representation": {
+      "existing_repository": 187,
+      "review_copy_locator_or_layout_edits": 21,
+      "task6_generated": 11,
+      "byte_identical": 63,
+      "original_drive_file": 20,
+      "drive_folder_no_single_hash": 5,
+      "transcripts or logged payloads, withheld": 4,
+      "raw operational log, withheld": 3,
+      "raw test log, withheld": 1
+    }
+  },
+  "golden": {
+    "sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381",
+    "composition": {
+      "ON_TOPIC": 30,
+      "OFF_TOPIC": 15,
+      "EDGE": 5
+    },
+    "approved": 50,
+    "provenance": {
+      "DOMAIN_ADAPTED": 9,
+      "SYNTHETIC": 36,
+      "PUBLIC": 5
+    }
+  },
+  "verification": {
+    "primary_links": {
+      "unchanged_report_packages": {
+        "same_document_anchor": 747,
+        "local_ok": 139,
+        "external": 1,
+        "local_missing": 274
+      },
+      "review_entrypoints_and_bundle": {
+        "local_ok": 216,
+        "external": 70
+      }
+    },
+    "structured_relative_references_checked": 94,
+    "missing_local_hrefs_by_document": {
+      "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html": 217,
+      "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md": 57
+    },
+    "missing_local_hrefs": [
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chunkformer-benchmark/REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/REPRODUCIBILITY.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/PIPECAT-VALIDATION-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/CROSS-HARNESS-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/PER-SAMPLE-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/frozen-inputs.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/panel.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/panel.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/panel.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/output/8/vietnote-paced-scores.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/output/16/vietnote-paced-scores.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/CROSS-HARNESS-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/PER-SAMPLE-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/PRODUCTION-STT-CONFIG.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../benchmark.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/run_vm.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_runner.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_chirp_live.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/upstream/src/stt_benchmark/evals/manifest.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/models_adapter.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/clip_bot.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/controlled_bot.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/models_adapter.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/models_adapter.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/clip_bot.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/corrected-per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/raw-evidence.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/analyze.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/output/16/chirp-paced-scores.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/output/16/chunkformer-full-t8.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/PIPECAT-VALIDATION-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pipecat-validation/final-validation/corrected-per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/controlled_bot.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../evidence.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/evidence-fp32.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/EXTENDED-MATCHED-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../chirp2-production-baseline/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "REAL-SPEECH-PAIRED-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/OWNER-ATTESTATION-REAL-SPEECH.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../../P-081/docs/product/reference-metrics.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../manifest.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_owner_results.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../metrics.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/chirp-truncation.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/review-12-final-preflight.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md#v%C3%AD-d%E1%BB%A5-l%E1%BB%97i-tr%C3%AAn-audio-t%E1%BB%95ng-h%E1%BB%A3p",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/google-live.sqlite",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/AMENDMENT-01.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/review-12-final-preflight.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "artifact-integrity.tsv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../manifest.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../pcm",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../evidence.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../metrics.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../paired.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../benchmark.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../requirements.txt",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../upstream-sha256.txt",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/chirp-truncation.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/evidence-fp32.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/invalid-setup-attempt.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/compare.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/audit_chirp.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/run_fp32.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/model-hashes.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/model",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../model",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/PLAN.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/AMENDMENT-01.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/candidate-index.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/run-plan-offset-repair.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/history",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/A/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/B/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/B/selection-plan.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/candidate-overlap-audit.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/C/prompt-candidate.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/C/preset-evidence.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/C",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/C/noise-sources/provenance.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/preflight-acoustic-01.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/local-listening-queue.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/capture-lock.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/archived-smoke.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/smoke.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/paired-01-log.txt",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/rtf.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/prepared-plan.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/google-live.sqlite",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/preflight-cost.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_owner_run.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_chirp_live.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_runner.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_score.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_owner_results.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/REVIEW-LEDGER.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/review-12-final-preflight.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/figures",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "build_evidence.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "plot_figures.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "artifact-integrity.tsv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "index_integrity.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../requirements.txt",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../upstream-sha256.txt",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "artifact-integrity.tsv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../manifest.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../evidence.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../benchmark.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/evidence-fp32.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/chirp-truncation.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/compare.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/audit_chirp.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/run-plan-offset-repair.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_owner_run.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_owner_results.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/rtf.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_runner.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_launch.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/C/prompt-candidate.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/C/noise-sources/provenance.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2-assets/preflight-acoustic-01.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_tts_assets.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_noise.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/phase2_score.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/AMENDMENT-01.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/review-12-final-preflight.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../evidence.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/evidence-fp32.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../followup-fp32/chirp-truncation.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/rtf.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/attempts.raw.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "artifact-integrity.tsv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.html",
+        "target": "plot_figures.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../../P-081/docs/product/reference-metrics.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../manifest.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/OWNER-EXECUTION-SCOPE.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/SPEC.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/phase2_owner_results.py",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../metrics.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/comparison.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/chirp-truncation.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/CHIRP-AUDIT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../followup-fp32/paired-three.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/per-sample.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-local-scoring/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/fp32-reference-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/review-12-final-preflight.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-real-speech-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-real-speech-01/attempts.raw.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-real-speech-01/per-sample-pairs.jsonl",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/OWNER-ATTESTATION-REAL-SPEECH.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "REAL-SPEECH-PAIRED-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/summary.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md#ví-dụ-lỗi-trên-audio-tổng-hợp",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../METHOD.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/google-live.sqlite",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/AMENDMENT-01.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/REPORT-FINAL.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../final-acceptance/.local-preflight/owner-scoped-01/scope.json",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../chunkformer-benchmark/REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../hardware-scaling/HARDWARE-SCALING-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../hardware-scaling/figures/01-thread-scaling.svg",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../hardware-scaling/figures/02-laptop-c4-compute.svg",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../hardware-scaling/figures/03-streaming-common.svg",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../pipecat-validation/PIPECAT-VALIDATION-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../pipecat-validation/CROSS-HARNESS-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-REPORT.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "../pipecat-validation/final-validation/FINAL-CROSS-HARNESS-COMPARISON.csv",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "BENCHMARK-CLOSURE.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "EXECUTIVE-SUMMARY.vi.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "PRESENTATION-KEY-FINDINGS.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "BENCHMARK-CLOSURE.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "REPRODUCIBILITY.md",
+        "group": "unchanged_report_packages"
+      },
+      {
+        "document": "eval/reports/stt-benchmark/STT-BENCHMARK-FINAL.vi.md",
+        "target": "FINAL-INDEPENDENT-REVIEW.md",
+        "group": "unchanged_report_packages"
+      }
+    ],
+    "stt_original_index_link_occurrences": {
+      "REPOINTED_REPO": 24,
+      "ORIGINAL_ARCHIVE_ONLY": 79,
+      "EXISTING_REPO": 3
+    },
+    "stt_crosswalk_rows": 267,
+    "archive_locator_rows_for_copied_reports": 34,
+    "direct_external_urls_grouped": {
+      "unchanged_report_packages": 1,
+      "review_entrypoints_and_bundle": 68
+    },
+    "anchor_scope": "Checked link targets and recorded same-document anchors. HTML/Markdown anchor contents were not independently resolved.",
+    "repo_stt_old_primary_reports_kept_byte_identical": true
+  },
+  "external": {
+    "drive_ids_source": "Authenticated Drive Desktop mount metadata",
+    "sha_basis": "SHA-256 over mounted file bytes",
+    "reviewer_permissions": "UNVERIFIED",
+    "connector_exact_id_tests_http_404": 6,
+    "public_vendor_docs": "Task 5 source evidence accessed 2026-12-09; links catalogued without a second site-wide fetch",
+    "permission_changes": 0
+  },
+  "scan": {
+    "scanned_text": {
+      "new_evidence": 94,
+      "existing_report_packages": 95
+    },
+    "binary_files_metadata_only": {
+      "new_evidence": 2,
+      "existing_report_packages": 87
+    },
+    "matches": [
+      {
+        "path": "eval/submission/golden/golden-dataset-v2.1.jsonl",
+        "group": "new_evidence",
+        "type": "machine_path",
+        "occurrences": 7,
+        "first_lines": [
+          1,
+          2,
+          5,
+          6,
+          14,
+          23,
+          26
+        ]
+      },
+      {
+        "path": "eval/submission/golden/source-ref-rows.jsonl",
+        "group": "new_evidence",
+        "type": "machine_path",
+        "occurrences": 16,
+        "first_lines": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "active_missing": 0
+}

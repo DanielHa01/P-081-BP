@@ -1,0 +1,22 @@
+{
+  "benchmark": "local-interruption",
+  "sources": [
+    {
+      "path": "docs/history/livekit-session-local.md",
+      "sha256": "2565ecbd0ab614f9e0f30f6f59feff205285b7e24159a8913d2ca440dd1aec36"
+    }
+  ],
+  "scope": "Two live interruptions in Chromium local QA",
+  "case_count": 2,
+  "cases": [
+    {
+      "trial_label": "Ngắt thật 1"
+    },
+    {
+      "trial_label": "Ngắt thật 2"
+    }
+  ],
+  "observed": 2,
+  "oracle": "Real interrupt and browser audio-end tap",
+  "unavailable": "Raw audio and technical run IDs not recorded in the cited QA table"
+}

@@ -1,0 +1,159 @@
+{
+  "study": "historical-synthetic-stt-entity-impact",
+  "audit_base": "56b9f2cc38945ddad74c83bffe5f7ecde3ffc991",
+  "date": "2026-11-30",
+  "selection": "retrospective, successful and linkable synthetic QA recordings; repeated inputs and a known incident included",
+  "audit_script_sha256": "1077dcef585b44fc441c84c290b3790e85ee6e33f562ad9a1a0ac8b4d379238e",
+  "cohorts": {
+    "legacy": {
+      "ledger_requests": 8,
+      "successes": 6,
+      "errors": 2,
+      "linked_successes": 5,
+      "observed_replies": 4,
+      "distinct_wavs": 2,
+      "critical_edits_scored": 0,
+      "route_reference": "published direct smoke source text, same route WAV reused in E2E",
+      "confirmation_label": "retrospective SHA-bound"
+    },
+    "matched_theatre": {
+      "observed": 2,
+      "wavs": 2,
+      "entity_form_edits": 1,
+      "other_normalized_edit_tokens": 0,
+      "error_pickup_dropoff_counts": [
+        0,
+        1
+      ],
+      "control_pickup_dropoff_counts": [
+        3,
+        1
+      ],
+      "bookings": 0
+    },
+    "city_suffix": {
+      "observed": 4,
+      "wavs": 1,
+      "distinct_hypotheses": 1,
+      "provider_unavailable_replies": 2,
+      "pickup_choices_replies": 2,
+      "model_without_per_rpc_receipt": 1
+    },
+    "airport": {
+      "observed": 2,
+      "wavs": 2,
+      "verified_replies": 2,
+      "independent_verbatim_gold": 0
+    }
+  },
+  "coding_controls": {
+    "equivalences": 6,
+    "contrasts": 6
+  },
+  "total": {
+    "materialized_successes": 13,
+    "distinct_wavs": 7,
+    "with_actual_reply": 12,
+    "provider_calls_now": 0
+  },
+  "limitations": [
+    "No independently frozen acoustic reference for the same-prompt pair",
+    "Historical search query missing",
+    "A distinct waveform was used in each arm",
+    "No measured failure rate or isolated causal effect"
+  ],
+  "current_transcript_pair": {
+    "source_commit": "a7099ad43b9535cd00c106472422e979460181b3",
+    "protocol": "two saved synthetic final transcripts in separate PostgreSQL clones via VoiceHost; one live first turn per arm; exact upstream responses replayed offline",
+    "live_arms": {
+      "repeated": {
+        "provider_units": {
+          "model": 3,
+          "input": 6864,
+          "output": 336,
+          "cached_input": 5376,
+          "autocomplete": 2,
+          "place": 1
+        },
+        "roles": {
+          "pickup": {
+            "raw": 5,
+            "before_judge": 5,
+            "selected": 1,
+            "place_verified": 1,
+            "error": null,
+            "judge_action": "PROPOSE",
+            "retained_in_final_state": 0
+          },
+          "dropoff": {
+            "raw": 6,
+            "before_judge": 6,
+            "selected": 0,
+            "place_verified": 0,
+            "error": "JUDGE_INVALID_RESPONSE",
+            "judge_action": null,
+            "retained_in_final_state": 0
+          }
+        },
+        "exact_reply_replayed": true,
+        "bookings": 0
+      },
+      "single": {
+        "provider_units": {
+          "model": 3,
+          "input": 6946,
+          "output": 336,
+          "cached_input": 5504,
+          "autocomplete": 1,
+          "map_cache_hits": 2,
+          "place": 4
+        },
+        "roles": {
+          "pickup": {
+            "raw": 6,
+            "before_judge": 6,
+            "selected": 3,
+            "place_verified": 3,
+            "error": null,
+            "judge_action": "ASK",
+            "retained_in_final_state": 3
+          },
+          "dropoff": {
+            "raw": 6,
+            "before_judge": 6,
+            "selected": 2,
+            "place_verified": 2,
+            "error": null,
+            "judge_action": "ASK",
+            "retained_in_final_state": 2
+          }
+        },
+        "exact_reply_replayed": true,
+        "bookings": 0
+      }
+    },
+    "totals": {
+      "model": 6,
+      "input": 13810,
+      "output": 672,
+      "cached_input": 10880,
+      "autocomplete": 3,
+      "place": 5
+    },
+    "actual_next_reply_kind": {
+      "repeated": "map_unavailable",
+      "single": "choose_pickup"
+    },
+    "judge_output_kind_on_invalid_dropoff": "JSON schema object instead of a slot assessment",
+    "matching_initial_state": true,
+    "identical_dropoff_candidates_in_order": true,
+    "dropoff_judge_identical_except_for_utterance": true,
+    "map_transactions": 8,
+    "peak_model_cost_estimate_usd": "0.001750680",
+    "published_map_cost_estimate_vnd": 400,
+    "replayed_replies": 2,
+    "retries": 0,
+    "google_units": 0,
+    "limits": "one pair, no acoustic reference, independent model completions and no pinned provider index version; prices are estimates"
+  }
+}

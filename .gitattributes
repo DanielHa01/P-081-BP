@@ -1,0 +1,23 @@
+# Preserve frozen manifests, measurements and source snapshots byte for byte.
+/eval/address_ab/cases.jsonl text eol=lf
+/eval/voice/playback-lead/observations.json text eol=lf
+/eval/voice/barge-in-study/*.py text eol=lf
+/eval/voice/barge-in-study/heldout.json text eol=lf
+/eval/voice/barge-in-study/result.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/eval/datasets/vn-transcript-v1/cases.jsonl text eol=lf
+/eval/datasets/vn-transcript-v1/offer-corrections.jsonl text eol=lf
+/eval/datasets/slu/*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/eval/datasets/template/*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/eval/results/hybrid/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/eval/results/hybrid/*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Keep executable sources consistent between working tree and Git.
+/scripts/voice_poc.py text eol=lf
+/eval/voice/*.py text eol=lf
+/scripts/voice_demo.py text eol=lf
+/scripts/voice_demo.html text eol=lf
+/scripts/docker/auth-entrypoint.sh text eol=lf
+
+# Generated fixture and pinned coverage projection must have identical bytes after checkout.
+/src/gsm/seed_data/fleet/fleet_vietnam.csv text eol=lf
+/src/gsm/seed_data/coverage/vietnam.json text eol=lf

@@ -1,0 +1,110 @@
+@import "tailwindcss/theme.css" layer(theme) prefix(gsm);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(gsm) source(none);
+@source "./SidebarControls.tsx";
+
+.floating-sidebar-controls[hidden] { display: none; }
+
+@media (min-width: 961px) {
+  :is(.call-grid, .route-planner-layout, .fare-screen-layout, .scan-flow-layout, .final-success-layout, .my-trips-layout, .operator-queue-desktop, .operator-call-desktop):has(> * > .floating-sidebar-controls:not([hidden])) {
+    --floating-rail: var(--floating-expanded, 440px);
+    --sidebar-seam: 50px;
+    grid-template-columns: minmax(0, var(--floating-rail)) minmax(0, 1fr) !important;
+    column-gap: var(--sidebar-seam);
+    @apply gsm:transition-[grid-template-columns,column-gap] gsm:duration-[290ms] gsm:ease-[cubic-bezier(.22,1,.36,1)];
+  }
+  .desktop-call .call-grid:has(> [data-desktop-voice]) { --floating-expanded: clamp(320px, 26%, 720px); }
+  /* The call-map cards measure their gutters from the visible sidebar edge. */
+  .desktop-call .call-grid:has(> [data-desktop-voice] > .floating-sidebar-controls:not([hidden]))
+    .booking-stage[data-stage='call'] {
+    margin-inline-start: calc(-12px - var(--sidebar-seam));
+  }
+  .desktop-call .call-grid[data-support-view='true'] { --floating-expanded: 328px; }
+  .route-planner-layout, .scan-flow-layout { --floating-expanded: var(--stage-rail, clamp(320px, 31%, 440px)); }
+  .fare-screen-frame:has(.fare-route-map) .fare-screen-layout { --floating-expanded: max(320px, 42%); }
+  .my-trips-layout { --floating-expanded: 320px; }
+  .operator-queue-desktop { --floating-expanded: max(180px, 16%); }
+  .operator-workspace.operator-call-desktop[data-frame='O2']:has(> * > .floating-sidebar-controls:not([hidden])) {
+    --floating-expanded: clamp(300px, 25%, 390px);
+    grid-template-columns: minmax(0, var(--floating-rail)) minmax(0, 1fr) minmax(0, var(--floating-end, clamp(340px, 30%, 560px))) !important;
+  }
+  .operator-call-desktop:has(> * > .floating-sidebar-controls[data-sidebar-side='end'][data-collapsed='true']) {
+    --floating-end: 92px;
+  }
+  :is(.call-grid, .route-planner-layout, .fare-screen-layout, .scan-flow-layout, .final-success-layout, .my-trips-layout, .operator-queue-desktop, .operator-call-desktop):has(> * > .floating-sidebar-controls[data-sidebar-side='start'][data-collapsed='true']) {
+    --floating-rail: 92px;
+  }
+  :is(.call-grid, .route-planner-layout, .fare-screen-layout, .scan-flow-layout, .final-success-layout, .my-trips-layout, .operator-queue-desktop):has(> * > .floating-sidebar-controls[data-collapsed='true']) {
+    --sidebar-seam: 0px;
+  }
+  :is(.my-trips-layout, .call-grid[data-support-view='true']):has(> * > .floating-sidebar-controls[data-collapsed='true']) {
+    --floating-rail: 76px;
+  }
+  .desktop-workspace :is(.call-main, .directions-sidebar, .fare-voice-panel, .scan-sidebar, .success-control-panel, .trip-master-column, .operator-sidebar, .operator-call-column):has(> .floating-sidebar-controls:not([hidden])) {
+    position: relative;
+    z-index: 6;
+    min-inline-size: 0;
+    margin: 10px 12px 10px 10px;
+    border: 1px solid var(--call-line);
+    border-radius: 30px;
+    box-shadow: 0 12px 28px color-mix(in srgb, var(--call-ink) 11%, transparent), inset 0 1px color-mix(in srgb, var(--call-form) 70%, transparent);
+  }
+  .desktop-workspace :is(.trip-master-column, .call-grid[data-support-view='true'] > .call-main):has(> .floating-sidebar-controls:not([hidden])) { margin: 0; }
+  .desktop-call .call-grid[data-support-view='true'] > .call-main:has(> .floating-sidebar-controls:not([hidden])) { padding: 10px; }
+  .desktop-call .call-main[data-ai-call]:has(> .floating-sidebar-controls:not([hidden])) {
+    padding: clamp(8px, 1.1vh, 16px) clamp(12px, 1.1vw, 20px);
+  }
+  .desktop-workspace :has(> .floating-sidebar-controls:not([hidden])) > .urban-map-art { border-radius: inherit; overflow: clip; }
+  .floating-sidebar-controls { position: absolute; inset: 0; z-index: 8; pointer-events: none; }
+  .floating-sidebar-controls .floating-sidebar-toggle {
+    display: grid; place-items: center; inline-size: 44px; block-size: 44px; padding: 0; border-radius: 50%;
+    position: absolute; inset: 50% -51px auto auto; translate: 0 -50%; pointer-events: auto; cursor: pointer;
+    border: 1px solid var(--call-line); color: var(--call-ink); background: var(--call-form);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--call-ink) 14%, transparent);
+  }
+  .floating-sidebar-toggle:hover { border-color: var(--call-accent); }
+  .floating-sidebar-toggle:focus-visible { outline: 2px solid var(--call-focus); outline-offset: 2px; }
+  .floating-sidebar-controls[data-collapsed='false'] .floating-sidebar-toggle svg { rotate: 180deg; }
+  .desktop-workspace :has(> .floating-sidebar-controls[data-collapsed='true']) {
+    min-inline-size: 0; min-block-size: 236px; padding-inline: 0; overflow: clip;
+  }
+  .desktop-workspace :has(> .floating-sidebar-controls[data-collapsed='true']) > :not(.floating-sidebar-controls, .urban-map-art) {
+    position: absolute; visibility: hidden; inset-inline: 0;
+  }
+  .floating-sidebar-controls[data-collapsed='true'] .floating-sidebar-toggle { inset-inline: 50% auto; translate: -50% -50%; }
+  .floating-sidebar-icons { padding: 16px 4px 0; color: var(--call-ink); }
+  .floating-sidebar-state { max-inline-size: 100%; display: grid; justify-items: center; gap: 4px; color: var(--call-accent); font-size: .75rem; font-weight: 700; line-height: 1.25; text-align: center; }
+  .operator-call-desktop > .operator-actions.operator-action-column:has(> .floating-sidebar-controls:not([hidden])) {
+    position: relative;
+    margin: 10px 10px 10px 8px;
+    border: 1px solid var(--call-line);
+    border-radius: 30px;
+    box-shadow: 0 12px 28px color-mix(in srgb, var(--call-ink) 11%, transparent);
+  }
+  .operator-call-desktop .floating-sidebar-controls[data-sidebar-side='end'][data-collapsed='false'] .floating-sidebar-toggle {
+    inset-inline: -51px auto;
+  }
+  .floating-sidebar-controls[data-sidebar-side='end'][data-collapsed='false'] .floating-sidebar-toggle svg { rotate: 0deg; }
+  .floating-sidebar-controls[data-sidebar-side='end'][data-collapsed='true'] .floating-sidebar-toggle svg { rotate: 180deg; }
+  .desktop-call .call-main:has(> .floating-sidebar-controls:not([hidden])) :is(.pet-control-dock, .transcript-panel) {
+    border-radius: 22px; box-shadow: 0 6px 15px color-mix(in srgb, var(--call-ink) 9%, transparent);
+  }
+  .desktop-call .call-main:has(> .floating-sidebar-controls:not([hidden])) .call-end { border-radius: 16px; }
+  .desktop-workspace :is(.fare-voice-panel, .directions-sidebar, .success-control-panel):has(> .floating-sidebar-controls:not([hidden]))
+    :is(.fare-route-map, .quote-validity, .connected-address-box, .success-white-card) { border-radius: 22px; }
+  .operator-actions:has(> .floating-sidebar-controls:not([hidden])) { z-index: 6; }
+  .desktop-workspace :is(.fare-screen-layout, .operator-queue-desktop, .my-trips-layout):has(> * > .floating-sidebar-controls:not([hidden])) {
+    background: var(--call-page);
+  }
+}
+
+@media (min-width: 961px) and (min-height: 500px) and (max-height: 820px) {
+  .desktop-call [data-ai-call]:has(> .floating-sidebar-controls:not([hidden]))
+    .voice-panel:has(.call-voice-actions .route-entry > *) .voice-mascot .pet-mascot {
+    inline-size: clamp(70px, calc(23vh - 60px), 168px) !important;
+    block-size: clamp(70px, calc(23vh - 60px), 168px) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.call-grid, .route-planner-layout, .fare-screen-layout, .scan-flow-layout, .final-success-layout, .my-trips-layout, .operator-queue-desktop, .operator-call-desktop):has(> * > .floating-sidebar-controls:not([hidden])) { transition: none; }
+}

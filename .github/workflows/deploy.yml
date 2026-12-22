@@ -1,0 +1,261 @@
+name: GSM-08 CI/CD
+
+on:
+  push:
+    branches: [main, develop, Quoosc]
+  pull_request:
+    branches: [main, develop, Quoosc]
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Production operation
+        type: choice
+        options: [verify-iap, deploy]
+        default: verify-iap
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    runs-on: [self-hosted, linux]
+    timeout-minutes: 25
+    if: github.event_name != 'workflow_dispatch' || inputs.operation == 'deploy'
+    services:
+      redis:
+        image: redis:7.4-alpine
+        ports:
+          - 6379/tcp
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: gsm_test
+          POSTGRES_PASSWORD: gsm_ci_only
+          POSTGRES_DB: gsm_test
+        ports:
+          - 5432/tcp
+        options: >-
+          --health-cmd "pg_isready -U gsm_test -d gsm_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            eval/voice/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r eval/voice/requirements.txt -r src/services/livekit_worker/requirements.txt
+
+      - name: Lint with ruff
+        run: ruff check src/ tests/ infra/terraform-gcp/deploy-production.py
+
+      - name: Run tests
+        timeout-minutes: 15
+        run: pytest tests/ -v --tb=short -o faulthandler_timeout=60
+        env:
+          APP_ENV: test
+          GSM_REQUIRE_POSTGRES_TESTS: "1"
+          GSM_TEST_DATABASE_URL: postgresql://gsm_test:gsm_ci_only@127.0.0.1:${{ job.services.postgres.ports['5432'] }}/gsm_test
+          GSM_REQUIRE_REDIS_TESTS: "1"
+          GSM_TEST_REDIS_URL: redis://127.0.0.1:${{ job.services.redis.ports['6379'] }}/0
+          OPENAI_API_KEY: test-key
+
+      - name: Validate canonical contract fixtures
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from src.gsm.contract import validator
+          examples = Path("docs/contracts/reference/examples.json")
+          for fixture in json.loads(examples.read_text(encoding="utf8"))["fixtures"]:
+              validator({"$ref": fixture["schema"]}).validate(fixture["value"])
+          PY
+
+      - name: Set up Docker Buildx
+        if: github.ref != 'refs/heads/main'
+        uses: docker/setup-buildx-action@v4
+
+      - name: Build backend image
+        if: github.ref != 'refs/heads/main'
+        run: docker buildx build --load --tag gsm08-ci .
+
+  checks:
+    runs-on: [self-hosted, linux]
+    timeout-minutes: 20
+    if: github.event_name != 'workflow_dispatch' || inputs.operation == 'deploy'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run frontend checks in a disposable container
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Stream tracked source without mounting the runner workspace.
+          git archive HEAD | docker run --rm --init -i -e CI=true \
+            mcr.microsoft.com/playwright:v1.60.0-noble bash -euc '
+              mkdir /tmp/gsm08
+              tar -xf - -C /tmp/gsm08
+              cd /tmp/gsm08/frontend
+              node --version
+              npm ci
+              npm run check
+              npm run test:e2e
+              npm run test:e2e:live
+            '
+
+  stage-candidate:
+    runs-on: [self-hosted, linux]
+    timeout-minutes: 25
+    needs: [lint-and-test, checks]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    environment: pilot-staging
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Build the same-origin web client
+        working-directory: frontend
+        env:
+          VITE_API_BASE_URL: ''
+          VITE_GSM_WEB_SESSION: '1'
+          VITE_VOICE_WS_ORIGIN: ${{ vars.VITE_VOICE_WS_ORIGIN || 'wss://gsm08-p081.duckdns.org' }}
+          VITE_VOICE_TURN_TAKING: '1'
+          VITE_VIETMAP_TILEMAP_KEY: ${{ vars.VITE_VIETMAP_TILEMAP_KEY || secrets.VITE_VIETMAP_TILEMAP_KEY }}
+          VITE_CLOUDINARY_CLOUD_NAME: ${{ vars.VITE_CLOUDINARY_CLOUD_NAME || 'kvl1ks7t' }}
+          VITE_CLOUDINARY_UPLOAD_PRESET: ${{ vars.VITE_CLOUDINARY_UPLOAD_PRESET || 'gsm08_customer_avatars' }}
+          VITE_CLOUDINARY_FOLDER: ${{ vars.VITE_CLOUDINARY_FOLDER || 'gsm-08/avatars' }}
+          VITE_GSM_RELEASE_SHA: ${{ github.sha }}
+        run: |
+          test -n "$VITE_VIETMAP_TILEMAP_KEY" || { echo 'Configure the public VietMap display key in pilot-staging'; exit 1; }
+          npm ci
+          npm run build
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+
+      - name: Build release candidate
+        run: |
+          docker buildx build --load --build-arg GSM_INCLUDE_VOICE=1 --build-arg "GSM_RELEASE_SHA=$GITHUB_SHA" \
+            --build-arg "GSM_RELEASE_BUILT_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)" -t "gsm08:$GITHUB_SHA" .
+      - name: Rehearse migration and readiness
+        shell: bash
+        run: |
+          set -euo pipefail
+          image="gsm08:$GITHUB_SHA"
+          python scripts/rehearse_pilot_release.py "$image" --web --expected-sha "$GITHUB_SHA"
+          docker save "$image" | gzip -1 > gsm08-image.tar.gz
+          tar -C frontend/dist -czf gsm08-web.tar.gz .
+          printf '%s\n' "$GITHUB_SHA" > REVISION
+          sha256sum gsm08-image.tar.gz gsm08-web.tar.gz REVISION > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gsm08-release-${{ github.sha }}
+          if-no-files-found: error
+          compression-level: 0
+          overwrite: true
+          path: |
+            gsm08-image.tar.gz
+            gsm08-web.tar.gz
+            REVISION
+            SHA256SUMS
+            frontend/dist/
+            compose.pilot.yml
+            compose.production.yml
+            compose.google-adc.yml
+            compose.web.yml
+            scripts/docker/nginx.conf
+            scripts/docker/g08va.caddy
+
+  production:
+    runs-on: [self-hosted, linux]
+    timeout-minutes: 20
+    needs: stage-candidate
+    if: >-
+      ${{ !cancelled() && github.event_name == 'workflow_dispatch' &&
+      github.ref == 'refs/heads/main' &&
+      (inputs.operation == 'verify-iap' ||
+       (inputs.operation == 'deploy' && needs.stage-candidate.result == 'success')) }}
+    environment: production
+    concurrency:
+      group: gsm08-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+      actions: read
+    env:
+      GCP_PROJECT: gsm-08
+      GCP_ZONE: asia-southeast1-a
+      GCP_VM: gsm08-production-migration
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Isolate gcloud configuration and SSH keys
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          config_dir="$(mktemp -d "$RUNNER_TEMP/gsm08-gcloud.XXXXXX")"
+          printf 'CLOUDSDK_CONFIG=%s\n' "$config_dir" >> "$GITHUB_ENV"
+          ssh_dir="$(mktemp -d "$RUNNER_TEMP/gsm08-iap.XXXXXX")"
+          printf 'SSH_KEY=%s/ssh\n' "$ssh_dir" >> "$GITHUB_ENV"
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/994920290558/locations/global/workloadIdentityPools/gsm08-github-cd/providers/github
+          service_account: gsm08-github-deploy@gsm-08.iam.gserviceaccount.com
+      - uses: google-github-actions/setup-gcloud@v3
+      - name: Verify IAP and OS Login
+        shell: bash
+        run: |
+          gcloud compute ssh "$GCP_VM" --project="$GCP_PROJECT" --zone="$GCP_ZONE" \
+            --tunnel-through-iap --quiet --ssh-key-file="$SSH_KEY" --ssh-key-expire-after=10m \
+            --command='hostname && id -un'
+      - name: Deploy the rehearsed SHA through IAP
+        if: inputs.operation == 'deploy'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          args=(--project="$GCP_PROJECT" --zone="$GCP_ZONE" --tunnel-through-iap --quiet
+                --ssh-key-file="$SSH_KEY" --ssh-key-expire-after=10m)
+          gcloud compute ssh "$GCP_VM" "${args[@]}" \
+            --command='sudo -n /usr/local/sbin/gsm08-deploy-production check'
+          printf '%s\n' "$GH_TOKEN" |
+            gcloud compute ssh "$GCP_VM" "${args[@]}" \
+              --command="sudo -n /usr/local/sbin/gsm08-deploy-production deploy '$GITHUB_SHA' '$GITHUB_RUN_ID' '$GITHUB_RUN_ATTEMPT'" \
+              -- -T
+      - name: Remove temporary local credentials
+        if: always()
+        shell: bash
+        run: |
+          if [[ -n "${SSH_KEY:-}" ]]; then
+            rm -f -- "$SSH_KEY" "$SSH_KEY.pub"
+            rmdir -- "$(dirname "$SSH_KEY")"
+          fi
+          if [[ -n "${CLOUDSDK_CONFIG:-}" ]]; then rm -rf -- "$CLOUDSDK_CONFIG"; fi

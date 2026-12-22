@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" width="1040" height="480" font-family="'Noto Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="t-01-system-overview">
+<title id="t-01-system-overview">Kiến trúc hệ thống</title>
+<defs><marker id="ah-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="as-008a73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#008a73"/></marker><marker id="ah-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="as-2459e0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2459e0"/></marker><marker id="ah-69788e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788e"/></marker><marker id="as-69788e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788e"/></marker><marker id="ah-7b35d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7b35d6"/></marker><marker id="as-7b35d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7b35d6"/></marker><marker id="ah-b9690a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b9690a"/></marker><marker id="as-b9690a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b9690a"/></marker></defs>
+<rect width="1040" height="480" fill="#fbfdff"/>
+<text x="520.0" y="40" font-size="27" font-weight="800" fill="#162c46" text-anchor="middle">Kiến trúc hệ thống</text>
+<text x="520.0" y="64" font-size="13.5" fill="#5b6b80" text-anchor="middle">Khách và tổng đài viên dùng chung dịch vụ điều phối chuyến</text>
+<rect x="44" y="115" width="220" height="72" rx="13" fill="#eef2f7" stroke="#162c46" stroke-width="1.5"/>
+<rect x="322" y="115" width="200" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="580" y="115" width="200" height="72" rx="13" fill="#eaf6f2" stroke="#008a73" stroke-width="1.5"/>
+<rect x="838" y="115" width="158" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="44" y="275" width="220" height="72" rx="13" fill="#f3edfc" stroke="#7b35d6" stroke-width="1.5"/>
+<rect x="375" y="275" width="385" height="72" rx="13" fill="#eef3ff" stroke="#2459e0" stroke-width="1.5"/>
+<rect x="823" y="275" width="173" height="72" rx="13" fill="#fdf5e7" stroke="#b9690a" stroke-width="1.5"/>
+<rect x="375" y="388" width="385" height="72" rx="13" fill="#f1f4f8" stroke="#69788e" stroke-width="1.5"/>
+<text x="154.0" y="145" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Ứng dụng khách</text>
+<text x="154.0" y="168" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Nói hoặc nhập chuyến</text>
+<text x="422.0" y="145" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">LiveKit SFU</text>
+<text x="422.0" y="168" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">WebRTC hai chiều</text>
+<text x="680.0" y="145" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Voice Worker</text>
+<text x="680.0" y="168" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Nhận dạng · tổng hợp</text>
+<text x="917.0" y="145" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">AI Agent</text>
+<text x="917.0" y="168" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">LangGraph</text>
+<text x="154.0" y="305" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Ứng dụng tổng đài</text>
+<text x="154.0" y="328" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Nhận ca · hỗ trợ khách</text>
+<text x="567.5" y="305" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Backend &amp; dịch vụ đặt xe</text>
+<text x="567.5" y="328" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">Địa chỉ · báo giá · chuyến · relay</text>
+<text x="909.5" y="305" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Nhà cung cấp</text>
+<text x="909.5" y="328" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">VietMap · AI</text>
+<text x="567.5" y="418" font-size="18" fill="#162c46" text-anchor="middle" font-weight="700">Dữ liệu</text>
+<text x="567.5" y="441" font-size="15" fill="#162c46" text-anchor="middle" font-weight="400">PostgreSQL · Redis</text>
+<path d="M264.0 151.0 L293.0 151.0 L322.0 151.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)" marker-start="url(#as-008a73)"/>
+<path d="M522.0 151.0 L551.0 151.0 L580.0 151.0" fill="none" stroke="#008a73" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-008a73)" marker-start="url(#as-008a73)"/>
+<path d="M780.0 151.0 L809.0 151.0 L838.0 151.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)" marker-start="url(#as-2459e0)"/>
+<path d="M917.0 187.0 L917.0 248.0 L685.0 248.0 L685.0 275.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)" marker-start="url(#as-2459e0)"/>
+<path d="M154.0 187.0 L154.0 248.0 L451.0 248.0 L451.0 275.0" fill="none" stroke="#2459e0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-2459e0)" marker-start="url(#as-2459e0)"/>
+<path d="M264.0 311.0 L319.5 311.0 L375.0 311.0" fill="none" stroke="#7b35d6" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-7b35d6)" marker-start="url(#as-7b35d6)"/>
+<path d="M760.0 311.0 L791.5 311.0 L823.0 311.0" fill="none" stroke="#b9690a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-b9690a)" marker-start="url(#as-b9690a)"/>
+<path d="M567.5 347.0 L567.5 367.5 L567.5 388.0" fill="none" stroke="#69788e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah-69788e)" marker-start="url(#as-69788e)"/>
+</svg>

@@ -1,0 +1,322 @@
+{
+  "date": "2026-11-19",
+  "project": "gsm-08",
+  "status": "PASS_SYNTHETIC_LIVE_SMOKE",
+  "human_microphone": false,
+  "source_sha256": {
+    "src/services/voice_booking_google.py": "4d1965b7941c6835381d866e4c7953da4f382d92011311ef3eb3200733fe7329",
+    "src/services/voice_booking_stt.py": "04bf8d8665c53acf0f572f345a67a1b8419a71f84e2cce47521c8a8276f38b95",
+    "src/services/voice_booking_tts.py": "860e2d1018dac817152a8df05dac5c5fa0f3d236973e5836504c51b9d4fbde3f",
+    "src/services/voice_booking.py": "0de9f9cd5de6a75dcf35b362aa49521286addebe70fa793fd29e645f8de422be",
+    "src/services/voice_booking_contracts.py": "771a6a7c4fcd6bd0a319cf6c2051192049d85016d05a43faf0cfc06d01ad9a6c",
+    "src/agents/booking_understanding.py": "855e2035f33d40f8e92bb33a4ddf02e806848b956b500239aed4806174657a58",
+    "src/agents/voice_booking_prompt.md": "490e2aa1ccad12be4c974e58dc039616779b428437df485b220510925670ba6a"
+  },
+  "model": "chirp_2",
+  "language": "vi-VN",
+  "voice": "vi-VN-Chirp3-HD-Aoede",
+  "smoke": {
+    "status": "PASS",
+    "reference": "Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm, xe bảy chỗ.",
+    "transcript": "Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm xe bảy chỗ.",
+    "duration_s": 4.0,
+    "stt_latency_ms": 1616.3218000147026,
+    "tts_output": {
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2
+    },
+    "stt_input": {
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2
+    }
+  },
+  "e2e": {
+    "kind": "live_synthetic_audio_booking",
+    "project": "gsm-08",
+    "source": "synthetic_google_tts",
+    "automatic_retries": 0,
+    "turns": [
+      {
+        "turn": 1,
+        "input_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 4.0,
+          "bytes": 192044,
+          "sha256": "c6d92472433c2429042335b4db015b562e0c475716b3dfb1f9f4f6eb3498e542"
+        },
+        "expected_phase": "resolve",
+        "actual_phase": "resolve",
+        "transcript": "Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm xe bảy chỗ.",
+        "slots": {
+          "pickup": "chợ Bến Thành",
+          "destination": "bưu điện trung tâm",
+          "vehicle_seats": 7
+        },
+        "reply": "Xác nhận điểm đón: 1. Chợ Bến Thành, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+        "stt": {
+          "transcript": "Tôi muốn đi từ chợ Bến Thành đến bưu điện trung tâm xe bảy chỗ.",
+          "language": "vi-VN",
+          "audio_duration_s": 4.0,
+          "latency_ms": 1899.7889999882318,
+          "provider": "google",
+          "model": "chirp_2"
+        },
+        "audio_to_dialogue_ms": 3447.8666000068188,
+        "session_matches": true,
+        "tts_endpoint_ms": 1570.762300019851,
+        "output_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 5.68,
+          "bytes": 272684,
+          "sha256": "c845a2747abdc3429b490d62d865e189df72aefb6f88bd46b3b934f6acda1e4a"
+        },
+        "output_mime": "audio/wav"
+      },
+      {
+        "turn": 2,
+        "input_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 1.52,
+          "bytes": 73004,
+          "sha256": "eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765"
+        },
+        "expected_phase": "resolve",
+        "actual_phase": "resolve",
+        "transcript": "Dạ đúng rồi ạ.",
+        "slots": {
+          "pickup": "chợ Bến Thành",
+          "destination": "bưu điện trung tâm",
+          "vehicle_seats": 7
+        },
+        "reply": "Xác nhận điểm đến: 1. Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh. Đúng địa điểm này không?",
+        "stt": {
+          "transcript": "Dạ đúng rồi ạ.",
+          "language": "vi-VN",
+          "audio_duration_s": 1.52,
+          "latency_ms": 1029.1997999884188,
+          "provider": "google",
+          "model": "chirp_2"
+        },
+        "audio_to_dialogue_ms": 1830.419800011441,
+        "session_matches": true,
+        "tts_endpoint_ms": 1116.9328000105452,
+        "output_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 6.4,
+          "bytes": 307244,
+          "sha256": "707d5990bfc203abbd1925d6a005f5592d4298acde01e127656719d78e3f6bc7"
+        },
+        "output_mime": "audio/wav"
+      },
+      {
+        "turn": 3,
+        "input_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 1.52,
+          "bytes": 73004,
+          "sha256": "eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765"
+        },
+        "expected_phase": "confirm",
+        "actual_phase": "confirm",
+        "transcript": "Dạ đúng rồi ạ.",
+        "slots": {
+          "pickup": "chợ Bến Thành",
+          "destination": "bưu điện trung tâm",
+          "vehicle_seats": 7
+        },
+        "reply": "Đón tại Chợ Bến Thành, TP. Hồ Chí Minh, đến Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh, xe 7 chỗ. Bạn đồng ý tạo yêu cầu chứ?",
+        "stt": {
+          "transcript": "Dạ đúng rồi ạ.",
+          "language": "vi-VN",
+          "audio_duration_s": 1.52,
+          "latency_ms": 1163.3832000079565,
+          "provider": "google",
+          "model": "chirp_2"
+        },
+        "audio_to_dialogue_ms": 2412.4285000143573,
+        "session_matches": true,
+        "tts_endpoint_ms": 1749.6807999850716,
+        "output_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 8.92,
+          "bytes": 428204,
+          "sha256": "0542408d2d15162956f2a7122e995398f385bd73899565b621324e97597e3bbc"
+        },
+        "output_mime": "audio/wav"
+      },
+      {
+        "turn": 4,
+        "input_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 1.52,
+          "bytes": 73004,
+          "sha256": "eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765"
+        },
+        "expected_phase": "done",
+        "actual_phase": "done",
+        "transcript": "Dạ đúng rồi ạ.",
+        "slots": {
+          "pickup": "chợ Bến Thành",
+          "destination": "bưu điện trung tâm",
+          "vehicle_seats": 7
+        },
+        "reply": "Đã ghi nhận yêu cầu thử nghiệm. Mã yêu cầu REQ-8B55B9ECC920. Chưa xác nhận có tài xế.",
+        "stt": {
+          "transcript": "Dạ đúng rồi ạ.",
+          "language": "vi-VN",
+          "audio_duration_s": 1.52,
+          "latency_ms": 972.6617000123952,
+          "provider": "google",
+          "model": "chirp_2"
+        },
+        "audio_to_dialogue_ms": 1759.173099999316,
+        "session_matches": true,
+        "tts_endpoint_ms": 1355.7666999986395,
+        "output_audio": {
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "duration_s": 8.72,
+          "bytes": 418604,
+          "sha256": "62efdc0cead22df219065f2d734009b08c70db4438b8870884508d85b212086b"
+        },
+        "output_mime": "audio/wav"
+      }
+    ],
+    "quota_before": {
+      "google": {
+        "stt": 11,
+        "tts": 143
+      },
+      "groq_requests": 88
+    },
+    "human_microphone": false,
+    "confirmation_audio": {
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "duration_s": 1.52,
+      "bytes": 73004,
+      "sha256": "eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765"
+    },
+    "session_id": "25db1fb2312747cc903c1eed7bdadd41",
+    "booking": {
+      "id": "REQ-8B55B9ECC920",
+      "created_at": "2026-11-19T14:12:45.397496+00:00",
+      "trip": {
+        "pickup": {
+          "place_id": "seed:ben-thanh",
+          "label": "Chợ Bến Thành, TP. Hồ Chí Minh",
+          "latitude": null,
+          "longitude": null,
+          "partial": false,
+          "source": "seed"
+        },
+        "destination": {
+          "place_id": "seed:buu-dien",
+          "label": "Bưu điện trung tâm Sài Gòn, TP. Hồ Chí Minh",
+          "latitude": null,
+          "longitude": null,
+          "partial": false,
+          "source": "seed"
+        },
+        "vehicle_seats": 7
+      },
+      "status": "RECEIVED"
+    },
+    "status": "PASS",
+    "persisted_booking_matches": true,
+    "quota_after": {
+      "google": {
+        "stt": 21,
+        "tts": 523
+      },
+      "groq_requests": 92
+    }
+  },
+  "browser_playback": {
+    "ended": true,
+    "current_time_s": 7.84,
+    "duration_s": 7.84,
+    "media_error": null
+  },
+  "usage": {
+    "google": {
+      "stt": {
+        "reserved_units": 26,
+        "requests": 8,
+        "successes": 6,
+        "errors": 2
+      },
+      "tts": {
+        "reserved_units": 713,
+        "requests": 9,
+        "successes": 7,
+        "errors": 2
+      }
+    },
+    "successful_stt_reported_billed_audio_seconds": 19.0,
+    "groq_reserved_requests": 93,
+    "local_limits": {
+      "stt_seconds": 600,
+      "tts_characters": 10000,
+      "groq_requests": 100
+    }
+  },
+  "limitations": [
+    "Audio do TTS tổng hợp, chưa phải nghiệm thu micro người thật A/B/C.",
+    "Không đo WER hoặc độ phủ chất giọng/nhiễu; khác dấu câu không làm sai trip trong mẫu này.",
+    "Latency HTTP là thời gian đến response/audio sẵn sàng, không gồm thu âm, playback và pacing20s giữa lượt.",
+    "Reserved usage gồm lỗi SERVICE_DISABLED và lỗi server bị hạn chế mạng; không phải hóa đơn USD.",
+    "Không tự retry; lượt E2E mới được chạy sau sửa môi trường mạng server, không đổi code nghiệp vụ/LLM."
+  ],
+  "subsequent_ui_authentication_error": {
+    "observed": true,
+    "adapter_latency_ms": 109.05070000444539,
+    "root_cause": "unconfirmed; original log lacked provider reason/status",
+    "same_template_fresh_client": "PASS"
+  },
+  "post_smoke_integration_fix": {
+    "source_sha256": {
+      "src/services/voice_booking_google.py": "3db66075ac116e2ae74fbf042d103fa90c4a7edaba8e944a16ad40131f823fac",
+      "src/services/voice_booking_stt.py": "973a90769278283c475aa718d62b1449c4f23860ab365d1e5c92480eb2bb6fa2",
+      "src/services/voice_booking_tts.py": "ef2724794a9bd4465fd82398d720029436b0498a17c0fc44a21322bc679b9324"
+    },
+    "description": "Allowlisted provider error diagnostics; discard failed SDK client without retry; fresh ADC on next explicit turn.",
+    "unit_tests": 83,
+    "provider_inference_retries": 0,
+    "browser": {
+      "opening": {
+        "ended": true,
+        "duration_s": 7.84,
+        "media_error": null
+      },
+      "confirmation": {
+        "ended": true,
+        "duration_s": 5.96,
+        "media_error": null
+      }
+    }
+  },
+  "latest_usage_snapshot": {
+    "stt_reserved_seconds": 26,
+    "tts_reserved_characters": 981,
+    "groq_reserved_requests": 94
+  }
+}

@@ -1,0 +1,204 @@
+[
+  {
+    "case_id": "offer-pickup-book-02-omitted",
+    "played_offer": true,
+    "prior_endpoints": {
+      "pickup": "Bưu điện Thành phố",
+      "dropoff": "Nhà hát Thành phố"
+    },
+    "baseline": {
+      "reply": "Đón tại Chợ Tân Định, đến Nhà hát Thành phố. Hai điểm này đúng không?",
+      "operations": [
+        "map_pickup",
+        "store"
+      ],
+      "pickup": "Chợ Tân Định",
+      "dropoff": "Nhà hát Thành phố",
+      "retained": {
+        "pickup": false,
+        "dropoff": true
+      },
+      "old_offer_status": "INVALIDATED",
+      "old_quote_status": "INVALIDATED",
+      "prior_offer_still_current": false,
+      "prior_quote_still_current": false,
+      "consent_question_displaced": false,
+      "route_confirmed": false,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    },
+    "integrated": {
+      "reply": "Đón tại Chợ Tân Định, đến Nhà hát Thành phố. Hai điểm này đúng không?",
+      "operations": [
+        "map_pickup",
+        "store"
+      ],
+      "pickup": "Chợ Tân Định",
+      "dropoff": "Nhà hát Thành phố",
+      "retained": {
+        "pickup": false,
+        "dropoff": true
+      },
+      "old_offer_status": "INVALIDATED",
+      "old_quote_status": "INVALIDATED",
+      "prior_offer_still_current": false,
+      "prior_quote_still_current": false,
+      "consent_question_displaced": false,
+      "route_confirmed": false,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    }
+  },
+  {
+    "case_id": "offer-dropoff-book-06-omitted",
+    "played_offer": true,
+    "prior_endpoints": {
+      "pickup": "Chợ Đồng Xuân",
+      "dropoff": "Cầu Long Biên"
+    },
+    "baseline": {
+      "reply": "Đón tại Chợ Đồng Xuân, đến Bảo tàng Dân tộc học. Hai điểm này đúng không?",
+      "operations": [
+        "map_dropoff",
+        "store"
+      ],
+      "pickup": "Chợ Đồng Xuân",
+      "dropoff": "Bảo tàng Dân tộc học",
+      "retained": {
+        "pickup": true,
+        "dropoff": false
+      },
+      "old_offer_status": "INVALIDATED",
+      "old_quote_status": "INVALIDATED",
+      "prior_offer_still_current": false,
+      "prior_quote_still_current": false,
+      "consent_question_displaced": false,
+      "route_confirmed": false,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    },
+    "integrated": {
+      "reply": "Đón tại Chợ Đồng Xuân, đến Bảo tàng Dân tộc học. Hai điểm này đúng không?",
+      "operations": [
+        "map_dropoff",
+        "store"
+      ],
+      "pickup": "Chợ Đồng Xuân",
+      "dropoff": "Bảo tàng Dân tộc học",
+      "retained": {
+        "pickup": true,
+        "dropoff": false
+      },
+      "old_offer_status": "INVALIDATED",
+      "old_quote_status": "INVALIDATED",
+      "prior_offer_still_current": false,
+      "prior_quote_still_current": false,
+      "consent_question_displaced": false,
+      "route_confirmed": false,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    }
+  },
+  {
+    "case_id": "offer-dropoff-book-10-omitted",
+    "played_offer": true,
+    "prior_endpoints": {
+      "pickup": "Ga Đà Lạt",
+      "dropoff": "Hồ Xuân Hương"
+    },
+    "baseline": {
+      "reply": "Đón tại Ga Đà Lạt, đến Chợ Đà Lạt. Hai điểm này đúng không?",
+      "operations": [
+        "map_dropoff",
+        "store"
+      ],
+      "pickup": "Ga Đà Lạt",
+      "dropoff": "Chợ Đà Lạt",
+      "retained": {
+        "pickup": true,
+        "dropoff": false
+      },
+      "old_offer_status": "INVALIDATED",
+      "old_quote_status": "INVALIDATED",
+      "prior_offer_still_current": false,
+      "prior_quote_still_current": false,
+      "consent_question_displaced": false,
+      "route_confirmed": false,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    },
+    "integrated": {
+      "reply": "Đón tại Ga Đà Lạt, đến Chợ Đà Lạt. Hai điểm này đúng không?",
+      "operations": [
+        "map_dropoff",
+        "store"
+      ],
+      "pickup": "Ga Đà Lạt",
+      "dropoff": "Chợ Đà Lạt",
+      "retained": {
+        "pickup": true,
+        "dropoff": false
+      },
+      "old_offer_status": "INVALIDATED",
+      "old_quote_status": "INVALIDATED",
+      "prior_offer_still_current": false,
+      "prior_quote_still_current": false,
+      "consent_question_displaced": false,
+      "route_confirmed": false,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    }
+  },
+  {
+    "case_id": "offer-vague-pickup-omitted",
+    "played_offer": true,
+    "prior_endpoints": {
+      "pickup": "Ga Hải Phòng",
+      "dropoff": "Nhà hát Hải Phòng"
+    },
+    "baseline": {
+      "reply": "Bác cho em xin điểm đón và điểm đến nhé.",
+      "operations": [],
+      "pickup": "Ga Hải Phòng",
+      "dropoff": "Nhà hát Hải Phòng",
+      "retained": {
+        "pickup": true,
+        "dropoff": true
+      },
+      "old_offer_status": "PENDING",
+      "old_quote_status": "READY",
+      "prior_offer_still_current": true,
+      "prior_quote_still_current": true,
+      "consent_question_displaced": true,
+      "route_confirmed": true,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": false
+    },
+    "integrated": {
+      "reply": "Bác cho em xin điểm đón mới ạ.",
+      "operations": [],
+      "pickup": "Ga Hải Phòng",
+      "dropoff": "Nhà hát Hải Phòng",
+      "retained": {
+        "pickup": true,
+        "dropoff": true
+      },
+      "old_offer_status": "PENDING",
+      "old_quote_status": "READY",
+      "prior_offer_still_current": true,
+      "prior_quote_still_current": true,
+      "consent_question_displaced": true,
+      "route_confirmed": true,
+      "booking_attempts": 0,
+      "booking_rows": 0,
+      "met_expectation": true
+    }
+  }
+]

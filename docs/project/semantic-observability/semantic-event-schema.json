@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GSM-08 QA voice semantic record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "event",
+    "producer",
+    "producer_instance",
+    "seq",
+    "time_ms",
+    "release_sha",
+    "environment",
+    "traffic",
+    "payload"
+  ],
+  "properties": {
+    "schema": {
+      "const": 2
+    },
+    "event": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.]*$"
+    },
+    "producer": {
+      "enum": [
+        "api",
+        "worker"
+      ]
+    },
+    "producer_instance": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "time_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "release_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "environment": {
+      "const": "qa"
+    },
+    "traffic": {
+      "const": "synthetic"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "audio_epoch": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "generation": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "call_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "rtc_session_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uuid"
+    },
+    "turn_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "response_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "session_ref": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "turn_ref": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "response_ref": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "trace_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "span_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "trace_sampled": {
+      "type": "boolean"
+    },
+    "logging.googleapis.com/trace": {
+      "type": "string"
+    },
+    "logging.googleapis.com/spanId": {
+      "type": "string"
+    },
+    "logging.googleapis.com/trace_sampled": {
+      "type": "boolean"
+    },
+    "truncated": {
+      "type": "array",
+      "maxItems": 16,
+      "items": {
+        "type": "string"
+      }
+    },
+    "redacted": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cut": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+metric,value,unit,model,dataset,sample_size,measurement_boundary,source_artifact,notes
+SyER,7.41,%,Chirp 3,400 tiếng nói thật,400,Transcript → tham chiếu chuẩn hóa,benchmark/consolidated/REAL-SPEECH-PAIRED-FINAL.vi.md,
+CER,5.36,%,Chirp 3,400 tiếng nói thật,400,Transcript → tham chiếu chuẩn hóa,benchmark/consolidated/REAL-SPEECH-PAIRED-FINAL.vi.md,
+SyER,9.7,%,VietNote FP32,400 tiếng nói thật,400,Transcript → tham chiếu chuẩn hóa,benchmark/consolidated/REAL-SPEECH-PAIRED-FINAL.vi.md,
+CER,6.29,%,VietNote FP32,400 tiếng nói thật,400,Transcript → tham chiếu chuẩn hóa,benchmark/consolidated/REAL-SPEECH-PAIRED-FINAL.vi.md,
+SyER,11.61,%,ChunkFormer,400 tiếng nói thật,400,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+CER,7.97,%,ChunkFormer,400 tiếng nói thật,400,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+SyER,6.48,%,Chirp 3,85 tổng hợp có cặp,85,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+CER,3.08,%,Chirp 3,85 tổng hợp có cặp,85,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+SyER,13.37,%,VietNote FP32,85 tổng hợp có cặp,85,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+CER,6.56,%,VietNote FP32,85 tổng hợp có cặp,85,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+SyER,9.48,%,ChunkFormer,85 tổng hợp có cặp,85,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+CER,5.83,%,ChunkFormer,85 tổng hợp có cặp,85,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,
+SyER,9.12,%,Chirp 2,585 mở rộng,585,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+CER,6.35,%,Chirp 2,585 mở rộng,585,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+SyER,7.72,%,Chirp 3,585 mở rộng,585,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+CER,5.57,%,Chirp 3,585 mở rộng,585,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+SyER,10.07,%,VietNote FP32,585 mở rộng,585,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+CER,6.33,%,VietNote FP32,585 mở rộng,585,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+SyER,9.68,%,Chirp 3,100 GigaSpeech2 lịch sử,100,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+CER,7.5,%,Chirp 3,100 GigaSpeech2 lịch sử,100,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER,10.71,%,VietNote FP32,100 GigaSpeech2 lịch sử,100,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+CER,6.42,%,VietNote FP32,100 GigaSpeech2 lịch sử,100,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER,11.77,%,VietNote INT8,100 GigaSpeech2 lịch sử,100,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+CER,7.47,%,VietNote INT8,100 GigaSpeech2 lịch sử,100,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER,9.3,%,Chirp 2,50 LiveKit đã chỉnh finalization,50,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,"Chirp 2 là baseline lịch sử, cùng input, pipeline khác"
+CER,6.05,%,Chirp 2,50 LiveKit đã chỉnh finalization,50,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,"Chirp 2 là baseline lịch sử, cùng input, pipeline khác"
+SyER,9.7,%,VietNote FP32,50 LiveKit đã chỉnh finalization,50,Transcript → tham chiếu chuẩn hóa,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+CER,6.18,%,VietNote FP32,50 LiveKit đã chỉnh finalization,50,Transcript → tham chiếu chuẩn hóa,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+SyER,10.73,%,VietNote INT8,50 LiveKit đã chỉnh finalization,50,Transcript → tham chiếu chuẩn hóa,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+CER,7.21,%,VietNote INT8,50 LiveKit đã chỉnh finalization,50,Transcript → tham chiếu chuẩn hóa,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Chênh SyER,2.29,đpt,VietNote FP32 − Chirp 3,400 tiếng nói thật,400,Ghép cặp; bootstrap theo cụm,benchmark/consolidated/REAL-SPEECH-PAIRED-FINAL.vi.md,CI95% [1.47;3.09]
+Chênh SyER,6.89,đpt,VietNote FP32 − Chirp 3,85 tổng hợp,85,Ghép cặp; bootstrap theo cụm,benchmark/final-acceptance/REPORT-FINAL.vi.md,CI95% [4.54;9.44]
+Chênh SyER,0.4,đpt,VietNote FP32 − Chirp 2,50 panel,50,Ghép cặp; bootstrap theo cụm,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,CI95% [-1.12;1.94]
+Chênh SyER,1.44,đpt,VietNote INT8 − Chirp 2,50 panel,50,Ghép cặp; bootstrap theo cụm,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,CI95% [-0.36;3.32]
+Address Exact Match,23,đúng,Chirp 2,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,"Chirp 2 là lượt MỚI; Chirp 3 28/34, FP32 17/34 là lượt lịch sử khác pacing/finalization"
+Address Exact Match,28,đúng,Chirp 3,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,"Chirp 2 là lượt MỚI; Chirp 3 28/34, FP32 17/34 là lượt lịch sử khác pacing/finalization"
+Address Exact Match,17,đúng,VietNote FP32,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,"Chirp 2 là lượt MỚI; Chirp 3 28/34, FP32 17/34 là lượt lịch sử khác pacing/finalization"
+Address Exact Match,20,đúng,ChunkFormer,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Decode offline
+Address Exact Match,4,đúng,Chirp 2,50 panel,7 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,
+Address Exact Match,3,đúng,VietNote FP32,50 panel,7 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Address Exact Match,3,đúng,VietNote INT8,50 panel,7 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+SyER,6.42,%,Chirp 3,85 tổng hợp · sạch,50,Theo điều kiện input,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER,6.57,%,Chirp 3,85 tổng hợp · nhiễu,35,Theo điều kiện input,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER,11.2,%,VietNote FP32,85 tổng hợp · sạch,50,Theo điều kiện input,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER,16.53,%,VietNote FP32,85 tổng hợp · nhiễu,35,Theo điều kiện input,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+Finalization p50,168,ms,VietNote FP32,50 LiveKit,51 finals,Flush → decode final,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Finalization p95,331,ms,VietNote FP32,50 LiveKit,51 finals,Flush → decode final,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Finalization p50,156,ms,VietNote INT8,50 LiveKit,51 finals,Flush → decode final,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Finalization p95,306,ms,VietNote INT8,50 LiveKit,51 finals,Flush → decode final,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Finalization p95,1250,ms,VietNote FP32,85 tổng hợp,81 cặp đủ timing,Mốc cuối lời theo VAD → stream drain,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+Finalization p95,1728,ms,Chirp 3,85 tổng hợp,81 cặp đủ timing,Mốc cuối lời theo VAD → stream drain,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+Peak RSS,789,MB,VietNote FP32,50 LiveKit,50,Toàn tiến trình Python,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/SUMMARY.md,
+Peak RSS,611,MB,VietNote INT8,50 LiveKit,50,Toàn tiến trình Python,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/SUMMARY.md,
+VAD EOS,570,ms,Chirp 2 · 200/200,Đà Nẵng,1,Cuối lời RMS → END_OF_SPEECH,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+STT final,1640,ms,Chirp 2 · 200/200,Đà Nẵng,1,Cuối lời RMS → Google final,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+Turn commit,1648,ms,Chirp 2 · 200/200,Đà Nẵng,1,Cuối lời RMS → AgentSession commit,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+VAD EOS,785,ms,Chirp 2 · 300/300,Đà Nẵng,1,Cuối lời RMS → END_OF_SPEECH,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+STT final,1946,ms,Chirp 2 · 300/300,Đà Nẵng,1,Cuối lời RMS → Google final,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+Turn commit,1972,ms,Chirp 2 · 300/300,Đà Nẵng,1,Cuối lời RMS → AgentSession commit,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+VAD EOS,932,ms,Chirp 2 · 500/500,Đà Nẵng,1,Cuối lời RMS → END_OF_SPEECH,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+STT final,1752,ms,Chirp 2 · 500/500,Đà Nẵng,1,Cuối lời RMS → Google final,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+Turn commit,1783,ms,Chirp 2 · 500/500,Đà Nẵng,1,Cuối lời RMS → AgentSession commit,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,
+Turn commit baseline,2176,ms,Chirp 2 · 1000 ms,Đà Nẵng,1,Cuối lời RMS → AgentSession commit,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,"Lượt trước, đối chiếu quan sát"
+Turn commit delta,528,ms,Chirp 2 · 1000→200 ms,Đà Nẵng,1 lượt/cấu hình,Cuối lời RMS → AgentSession commit,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,"24,3% giảm quan sát, khác lượt"
+Turn commit p50,1503,ms,Chirp 2,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Interim đầu p50,6229,ms,Chirp 2,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Frame có lời đầu → interim,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+VAD EOS p50,418,ms,Chirp 2,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Cuối lời RMS → VAD EOS,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+VAD đến STT final p50,1081,ms,Chirp 2,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,VAD EOS → STT final,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Turn commit p50,493,ms,VietNote FP32,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Interim đầu p50,894,ms,VietNote FP32,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Frame có lời đầu → interim,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+VAD EOS p50,406,ms,VietNote FP32,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Cuối lời RMS → VAD EOS,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+VAD đến STT final p50,75,ms,VietNote FP32,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,VAD EOS → STT final,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Turn commit p50,514,ms,VietNote INT8,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Interim đầu p50,873,ms,VietNote INT8,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Frame có lời đầu → interim,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+VAD EOS p50,454,ms,VietNote INT8,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,Cuối lời RMS → VAD EOS,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+VAD đến STT final p50,57,ms,VietNote INT8,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV,VAD EOS → STT final,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Turn commit giảm so với Chirp 2,1010,ms,VietNote FP32,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV mỗi arm,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Turn commit giảm so với Chirp 2,989,ms,VietNote INT8,Đà Nẵng · 200/200/1000,3 lần lặp cùng 1 WAV mỗi arm,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Tăng thời gian khi thêm padding,42.4,ms,VietNote FP32,Đà Nẵng,1,Chèn PCM → transcript final; chênh 640 so với 0 ms,benchmark/rapid-product-eval/WS1/voice-input-one/vietnote-truncation/trailing-context/PAD.json,
+First playable PCM,1812.33,ms,Aoede unary,Một câu báo giá,1,Adapter; khung PCM 20 ms đầu,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+Tổng tổng hợp do adapter báo,1741.81,ms,Aoede unary,Một câu báo giá,1,Adapter; metric nguồn,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+CER qua ASR,0,%,Aoede unary,Một câu báo giá,1,Adapter; metric nguồn,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+SyER qua ASR,0,%,Aoede unary,Một câu báo giá,1,Adapter; metric nguồn,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+First playable PCM,194.62,ms,Aoede streaming,Một câu báo giá,1,Adapter; khung PCM 20 ms đầu,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+Tổng tổng hợp do adapter báo,829.14,ms,Aoede streaming,Một câu báo giá,1,Adapter; metric nguồn,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+CER qua ASR,0,%,Aoede streaming,Một câu báo giá,1,Adapter; metric nguồn,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+SyER qua ASR,0,%,Aoede streaming,Một câu báo giá,1,Adapter; metric nguồn,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+First playable PCM,710,ms,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+Synthesis Latency (tổng do adapter/runner báo),15492,ms,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+Thời lượng audio,24.92,s,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+RTF,0.622,x,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+RAM đỉnh tiến trình,1493,MiB,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+CPU time tiến trình,116.6,s,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+Số chunk,35,chunk,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Tổng do runner báo, khác mốc PCM đầu"
+First playable PCM,291,ms,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+Synthesis Latency (tổng do adapter/runner báo),3710,ms,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+Thời lượng audio,30.72,s,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+RTF,0.121,x,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+RAM đỉnh tiến trình,117,MiB,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+CPU time tiến trình,0.31,s,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+Số chunk,131,chunk,Aoede,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz; chạy lần lượt,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Aoede CPU/RAM chỉ là tiến trình client (dịch vụ cloud không đo); không so trực tiếp với VieNeu
+First playable PCM,179.3,ms,Aoede + LiveKit,Một câu 447 ký tự,1,TTS request → PCM đầu,benchmark/rapid-product-eval/WS3/task-g/resumed-raw.json,Cùng đồng hồ perf_counter_ns; không có DAC
+Publish onset,369.0,ms,Aoede + LiveKit,Một câu 447 ký tự,1,TTS request → frame send có tín hiệu,benchmark/rapid-product-eval/WS3/task-g/resumed-raw.json,Cùng đồng hồ perf_counter_ns; không có DAC
+First signal at receiver,554.9,ms,Aoede + LiveKit,Một câu 447 ký tự,1,TTS request → PCM client RMS ≥104,benchmark/rapid-product-eval/WS3/task-g/resumed-raw.json,Cùng đồng hồ perf_counter_ns; không có DAC
+Publish-to-receive,186,ms,Aoede + LiveKit,Một câu 447 ký tự,1,Audio publish → audio receive vượt ngưỡng,benchmark/rapid-product-eval/WS3/task-g/resumed-raw.json,"Cùng đồng hồ perf_counter_ns; không có DAC; Audio Delivery Latency; đường vận chuyển/jitter, chưa tách riêng hàng đợi"
+Client first signal lượt 1,18.997,s,QA WebSocket,Một fixture tích hợp,1,PCM cuối có lời gửi → PCM phản hồi có tín hiệu nhận,repo/eval/results/qa-audio-journey-2026-11-30/nominal/measurement.json,Lịch sử QA 30/11: đường đầy đủ gồm STT + xử lý agent + TTS + truyền về client; không tách riêng agent; không đo DAC
+Client first signal lượt 2,4.062,s,QA WebSocket,Một fixture tích hợp,1,PCM cuối có lời gửi → PCM phản hồi có tín hiệu nhận,repo/eval/results/qa-audio-journey-2026-11-30/nominal/measurement.json,Lịch sử QA 30/11: đường đầy đủ gồm STT + xử lý agent + TTS + truyền về client; không tách riêng agent; không đo DAC
+Client first signal lượt 3,8.852,s,QA WebSocket,Một fixture tích hợp,1,PCM cuối có lời gửi → PCM phản hồi có tín hiệu nhận,repo/eval/results/qa-audio-journey-2026-11-30/nominal/measurement.json,Lịch sử QA 30/11: đường đầy đủ gồm STT + xử lý agent + TTS + truyền về client; không tách riêng agent; không đo DAC
+Client first signal lượt 4,5.473,s,QA WebSocket,Một fixture tích hợp,1,PCM cuối có lời gửi → PCM phản hồi có tín hiệu nhận,repo/eval/results/qa-audio-journey-2026-11-30/nominal/measurement.json,Lịch sử QA 30/11: đường đầy đủ gồm STT + xử lý agent + TTS + truyền về client; không tách riêng agent; không đo DAC
+Client first signal lượt 5,7.503,s,QA WebSocket,Một fixture tích hợp,1,PCM cuối có lời gửi → PCM phản hồi có tín hiệu nhận,repo/eval/results/qa-audio-journey-2026-11-30/nominal/measurement.json,Lịch sử QA 30/11: đường đầy đủ gồm STT + xử lý agent + TTS + truyền về client; không tách riêng agent; không đo DAC
+Thiết bị bắt đầu phát,N/A,ms,Aoede + LiveKit,Replay TTS đầu ra,0,Đầu ra thiết bị phát,benchmark/rapid-product-eval/WS3/task-g/RESUMED-REPORT.md,Không có timestamp thiết bị
+Thiết bị bắt đầu phát,N/A,ms,QA WebSocket,Một fixture tích hợp,0,Đầu ra thiết bị phát,repo/eval/results/report.md,Không có timestamp thiết bị
+SyER trên lát sạch/nhiễu ghép,11.55,%,VietNote FP32,35 cặp tổng hợp cùng lời gốc · sạch,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER trên lát sạch/nhiễu ghép,16.53,%,VietNote FP32,35 cặp tổng hợp cùng lời gốc · nhiễu,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER trên lát sạch/nhiễu ghép,7.57,%,Chirp 3,35 cặp tổng hợp cùng lời gốc · sạch,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+SyER trên lát sạch/nhiễu ghép,6.57,%,Chirp 3,35 cặp tổng hợp cùng lời gốc · nhiễu,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+Giảm đến PCM đầu,89.26,%,Aoede streaming so với unary,Một câu báo giá,1,Cùng chỉ số gốc giữa hai arm,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+Giảm tổng thời gian tổng hợp,52.4,%,Aoede streaming so với unary,Một câu báo giá,1,Cùng chỉ số gốc giữa hai arm,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+Giảm turn commit so với Chirp 2,67.2,%,VietNote FP32,"Đà Nẵng, cùng WebRTC và endpointing",3 lần lặp mỗi arm,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Giảm turn commit so với Chirp 2,65.8,%,VietNote INT8,"Đà Nẵng, cùng WebRTC và endpointing",3 lần lặp mỗi arm,Cuối lời RMS → commit,benchmark/rapid-product-eval/WS1/voice-input-one/stt-three-way/SUMMARY.md,
+Giảm p95 finalization,27.69,%,VietNote FP32 so với Chirp 3,85 tổng hợp,81 cặp đủ timing,Cuối lời VAD → drain,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+Queue publish,100,ms,LiveKit,Replay Aoede,1,Capacity cấu hình,benchmark/rapid-product-eval/WS3/task-g/RESUMED-REPORT.md,
+Khoảng hở frame nhận >40 ms,0,lần,LiveKit,Replay Aoede,1,AudioStream phía nhận,benchmark/rapid-product-eval/WS3/task-g/RESUMED-REPORT.md,
+Address Exact Match,67.6,%,Chirp 2,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,Tỉ lệ = số đúng / 34
+Address Exact Match,82.4,%,Chirp 3,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Tỉ lệ = số đúng / 34
+Address Exact Match,50.0,%,VietNote FP32,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Tỉ lệ = số đúng / 34
+Address Exact Match,58.8,%,ChunkFormer,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Tỉ lệ = số đúng / 34
+Chênh Address EM,-32.4,đpt,VietNote FP32 − Chirp 3,85 tổng hợp,34 clip có nhãn,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,17/34 − 28/34
+Chênh CER,0.93,đpt,VietNote FP32 − Chirp 3 · 400 thật,theo mô hình,400/85,Hiệu hai giá trị đã công bố,benchmark/consolidated/REAL-SPEECH-PAIRED-FINAL.vi.md,Tính từ CER hiển thị
+Chênh CER,3.48,đpt,VietNote FP32 − Chirp 3 · 85 tổng hợp,theo mô hình,400/85,Hiệu hai giá trị đã công bố,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Tính từ CER hiển thị
+Chênh SyER nhiễu,9.96,đpt,VietNote FP32 − Chirp 3,85 tổng hợp · 35 cặp nhiễu,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,"16,53 − 6,57"
+Độ nhạy nhiễu (nhiễu − sạch),4.98,đpt,VietNote FP32,35 cặp tổng hợp cùng lời gốc,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,Một lát tổng hợp; không có CI
+Độ nhạy nhiễu (nhiễu − sạch),-1.0,đpt,Chirp 3,35 cặp tổng hợp cùng lời gốc,35,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,Một lát tổng hợp; không có CI
+Giảm Peak RSS INT8 so với FP32,22.56,%,VietNote INT8,50 LiveKit,50,Toàn tiến trình Python,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/SUMMARY.md,789 → 611 MB
+Giảm Peak RSS INT8 so với FP32,178,MB,VietNote INT8,50 LiveKit,50,Toàn tiến trình Python,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/SUMMARY.md,
+Giảm finalization p95,478,ms,VietNote FP32 so với Chirp 3,85 tổng hợp,81 cặp đủ timing,Cuối lời VAD → drain,benchmark/final-acceptance/REPORT-FINAL.vi.md,
+Giảm turn commit endpointing 1000→200 ms,24.26,%,Chirp 2,Đà Nẵng,1 lượt/cấu hình,Cuối lời RMS → AgentSession commit,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,Khác lượt; không phải A/B lặp
+Chênh finalization p50 INT8 − FP32,-12,ms,VietNote INT8,50 LiveKit,51 finals,Flush → decode final,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Chênh finalization p95 INT8 − FP32,-25,ms,VietNote INT8,50 LiveKit,51 finals,Flush → decode final,benchmark/rapid-product-eval/WS1/voice-input-one/accuracy-corrected/run2/analysis.json,
+Giảm đến PCM đầu (ms),1617.7,ms,Aoede streaming so với unary,Một câu báo giá,1,Cùng chỉ số gốc giữa hai arm,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+Giảm tổng thời gian tổng hợp (ms),912.7,ms,Aoede streaming so với unary,Một câu báo giá,1,Cùng chỉ số gốc giữa hai arm,benchmark/rapid-product-eval/WS3/adapter-ab-20261206-191611/metrics.json,
+Chênh PCM đầu VieNeuTTS − Aoede,419,ms,Aoede streaming,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,"Hai nhà cung cấp chạy lần lượt (VieNeu rồi Aoede), tiến trình riêng, không phải trước/sau"
+Giảm PCM đầu Aoede so với VieNeuTTS,59.01,%,Aoede streaming,Một câu 447 ký tự,1,Synthesis trên cùng VM; PCM 16 kHz,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,
+Client first signal QA · trung vị 5 lượt,7.503,s,QA WebSocket,Một fixture tích hợp,5,PCM cuối có lời gửi → PCM phản hồi có tín hiệu nhận,repo/eval/results/qa-audio-journey-2026-11-30/nominal/measurement.json,"Đường đầy đủ lịch sử: STT + xử lý agent + TTS + truyền về; KHÁC 554,9 ms (chỉ từ yêu cầu TTS); khoảng 4,062–18,997 s"
+Address EM,N/A,N/A,VietNote INT8,85 tổng hợp,0,Thực thể địa chỉ trong transcript,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Not Evaluated: chưa chấm INT8 trên 34 clip
+SyER 400 thật,N/A,N/A,Chirp 2,400 thật,0,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,"Số tổng 400 clip không được công bố; báo cáo Chirp 2 tách riêng 500 tiếng thật (9,05%) và 85 tổng hợp (10,37%)"
+SyER 400 thật / 85 tổng hợp,N/A,N/A,VietNote INT8,400 thật và 85 tổng hợp,0,Transcript → tham chiếu chuẩn hóa,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Not Evaluated
+SyER sạch/nhiễu ghép,N/A,N/A,"Chirp 2, VietNote INT8, ChunkFormer",35 cặp tổng hợp,0,Transcript → tham chiếu chuẩn hóa,benchmark/final-acceptance/REPORT-FINAL.vi.md,Not Evaluated
+Streaming latency,N/A,N/A,ChunkFormer,85 tổng hợp,0,Cuối lời → commit,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Not Evaluated: độ chính xác dùng decode offline; chưa có số streaming so sánh được
+Streaming trên QA WebSocket cùng mốc,N/A,N/A,Aoede streaming,Một fixture tích hợp,0,PCM cuối có lời → PCM phản hồi có tín hiệu,repo/eval/results/report.md,Not Evaluated: chưa có lượt QA streaming cùng mốc với baseline unary
+Chất lượng nghe / phát âm TTS,N/A,N/A,"Aoede, VieNeuTTS",Một câu,0,Đánh giá nghe độc lập,benchmark/rapid-product-eval/WS3/task-e/REPORT.md,Not Evaluated
+Cuối lời → loa phát,N/A,N/A,Pipeline tối ưu,Một lượt,0,Cuối lời → thiết bị phát,benchmark/rapid-product-eval/WS3/task-g/RESUMED-REPORT.md,Not Verified: không có timestamp thiết bị; PCM tại client không được dùng thay thế
+Syllable Error Rate (SyER),10.37,%,Chirp 2 (lượt mới),85 tổng hợp,85,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,Có trong báo cáo Chirp 2 mục 4; khác pacing/finalization với Chirp 3 và FP32 lịch sử
+Character Error Rate (CER),4.52,%,Chirp 2 (lượt mới),85 tổng hợp,85,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,Cùng nguồn; so sánh với số lịch sử chỉ mang tính tham chiếu
+Syllable Error Rate (SyER),9.05,%,Chirp 2 (lượt mới),500 tiếng thật,500,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,"Phạm vi riêng 500 clip thật (không phải 400); Chirp 3 lịch sử 7,80%, VietNote 9,87% cùng bảng"
+Character Error Rate (CER),6.47,%,Chirp 2 (lượt mới),500 tiếng thật,500,Transcript → tham chiếu chuẩn hóa,benchmark/chirp2-production-baseline/CHIRP2-PRODUCTION-BENCHMARK.vi.md,Phạm vi riêng 500 clip thật
+Endpointing Latency,570,ms,Chirp 2 · 200/200 ms,Đà Nẵng,1,Cuối lời (ước lượng RMS) → VAD báo hết lời,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,"Một lượt mỗi cấu hình, cùng WAV; tách khỏi Speech-to-Commit"
+Endpointing Latency,932,ms,Chirp 2 · 500/500 ms,Đà Nẵng,1,Cuối lời (ước lượng RMS) → VAD báo hết lời,benchmark/rapid-product-eval/WS1/voice-input-one/endpointing-opt/corrected/SUMMARY.md,"Một lượt mỗi cấu hình, cùng WAV; commit cùng lượt 1.783 ms"
+Audio Delivery Latency,186.0,ms,Aoede + LiveKit,Một câu 447 ký tự,1,Publish → receiver,benchmark/rapid-product-eval/WS3/task-g/resumed-raw.json,"Một replay; đường vận chuyển/jitter, chưa tách riêng hàng đợi"
+Synthesis Latency (tổng do adapter/runner báo),15492,ms,VieNeuTTS,Một câu 447 ký tự,1,Synthesis trên VM,benchmark/rapid-product-eval/WS3/task-e/gcp/results/vieneu.json,Chạy lần lượt; khác mốc First playable audio
+Synthesis Latency (tổng do adapter/runner báo),3710,ms,Aoede streaming,Một câu 447 ký tự,1,Synthesis trên VM,benchmark/rapid-product-eval/WS3/task-e/gcp/results/aoede.json,Chạy lần lượt; client-side; khác mốc First playable audio
+Agent Processing Latency,N/A,N/A,AI Agent,Pipeline voice,0,Transcript → câu trả lời,repo/eval/results/report.md,"Not Evaluated: chưa đo riêng; 7,503 s của QA đã gồm cả agent nhưng không tách"
+Streaming latency có thể so sánh,N/A,N/A,ChunkFormer,85 tổng hợp,0,Cuối lời → commit,benchmark/hardware-scaling/HARDWARE-SCALING-REPORT.vi.md,Not Evaluated: độ chính xác dùng decode offline
+Buffered LiveKit functional smoke,5,fixture đạt,ChunkFormer,WS2 functional smoke,5,Một lần giải mã sau khi đủ audio của lượt,benchmark/rapid-product-eval/WS2/README.md,"5/5 trong lượt 05, kèm disconnect control, không phải latency streaming"

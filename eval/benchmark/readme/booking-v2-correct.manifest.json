@@ -1,0 +1,434 @@
+{
+  "benchmark": "booking-v2-correct",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/booking-v2.manifest.json",
+      "sha256": "ad45058b483ce02626f98aff3ecf035222ecd865e686af1963fb0431f9d34f44"
+    }
+  ],
+  "scope": "Booking duration on correct trials. Cost numerator includes all 30 trials.",
+  "case_count": 24,
+  "cases": [
+    {
+      "trial_id": "sps-01-01e992e53fbe",
+      "prompt_file_sha256": "4eea1991f8214d3301d2f568314682415c4b9a55f1cdd0a71168b8edbfd4013a",
+      "opening_sha256": "18276d9ed5d349e57830f64b5300addab147d4b1ddc16d9c1285b4884037fe11",
+      "kind": "pilot",
+      "scenario": "sto-01-c6312ee18035",
+      "ground_truth_sha256": "f08383ee4a66cecdf2d6fa6c3c8165db760adfb7b023db43879e813c15e4a93f",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-02-e14cec6ef304",
+      "prompt_file_sha256": "f3bd45f757ec2b0591905aed5329fe433b62fff1f28838bd81fe8846bda68961",
+      "opening_sha256": "4268ba19ea0d976db0af8ab34f1672f8788e6750f90785269303ebe1f497e63d",
+      "kind": "pilot",
+      "scenario": "sto-02-1a405ce7f24e",
+      "ground_truth_sha256": "a0cde38acc5dfb147264fec7da2edb04c0dd80a34e616d3d7026668fcc6f5c35",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-03-41bd827cf11e",
+      "prompt_file_sha256": "9aed0c0e0af01ae2886606b5fb8f440c8c351e62ddeb176d2c8cda8c7c1b8275",
+      "opening_sha256": "fd1feeb4da0d58baad1d29424e36515d0a760647bc86ce0f21e01f9265f1449a",
+      "kind": "pilot",
+      "scenario": "sto-03-27d13c7eb1db",
+      "ground_truth_sha256": "175580c0ddfdb7c08f4c9220cb759886d0b251f51425e58b2bd5654846a108d1",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-04-35dca6d702da",
+      "prompt_file_sha256": "04e748dd136c3843559dd3faf0619fd031e6eb988f5bd3f31cb1604488e4fe3f",
+      "opening_sha256": "ed84c17d010b5f794877ac585669361c8db28324d0f65459f791aadc8e7b8c8d",
+      "kind": "pilot",
+      "scenario": "sto-04-fd2cd8bbe26b",
+      "ground_truth_sha256": "fa6c9c3cc6f8ab2a4d457a5f526952eeca5b26654c21213d6f2c703f4904da15",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258",
+          "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-05-3ed6815c274d",
+      "prompt_file_sha256": "c1da2306438da9ee311161f205dc40a3970b512e7b259aa298d879222c4ce32b",
+      "opening_sha256": "0e6ce6ae24623f8af294d9aa6affd799d27e0a093b411a96eb29a120011ab2e0",
+      "kind": "pilot",
+      "scenario": "sto-05-61dd783aa41d",
+      "ground_truth_sha256": "bda3fc7c98b6aa21a12a675bc341700c6025d051c8bdb27a7c0ab279e08c64b0",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-06-7badce88b269",
+      "prompt_file_sha256": "55bd1e000b4490c25d57ff2755ffba221fad29d31b0377b0fe199268ac3c12d7",
+      "opening_sha256": "8f52f90a6f8f881d30f6439759c285129d8b5b243d18884a8bfac24153324c16",
+      "kind": "pilot",
+      "scenario": "sto-06-2c1117f472e1",
+      "ground_truth_sha256": "f55f23b5beb1960a483a30aa8ae9459fb49501f3acf0a7c055f3790bdc914c76",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:ced1e84e66554a9b991c4dfde2624dd55523bfc921cb6969f5be044f24352007",
+          "vietmap:sha256:eb1975b0277897b1542da5d03a390519c624a7a22a024c925349f6bdafc24f86"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:c5549caed5dacc1078ac9ce4d5ded05973351b745170ae0367b0615e07d5a680"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-09-39746cb406de",
+      "prompt_file_sha256": "3a75e905387b5879640b1f355189578b676cc4770f54fe9bab3880fa23f6910c",
+      "opening_sha256": "196387c3fdd7ad229890b12fc78ee8cd756bf0385600585fba1001a194b32bdb",
+      "kind": "pilot",
+      "scenario": "sto-09-19c88d407322",
+      "ground_truth_sha256": "15235e11c6c444676d1b9c8561389eb29b8998d1f88066593a5149ea94782174",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-10-5c77284d8563",
+      "prompt_file_sha256": "1d2380e44d048419e2ba13b1613c9f1a769137fe1ff27ce1cecd27ec1e1fc3e4",
+      "opening_sha256": "62b339e1e77baa8aeb2598afee1367e6d3c7e3d8f540d7dd60961ed4cb1ed3dc",
+      "kind": "pilot",
+      "scenario": "sto-10-f36203c61a1a",
+      "ground_truth_sha256": "3dcec8efe07190cbbf904ccff6e68251f425dbcafcde3838ca922fe3a59da8d3",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-11-b6b89a337eb0",
+      "prompt_file_sha256": "55bd1e000b4490c25d57ff2755ffba221fad29d31b0377b0fe199268ac3c12d7",
+      "opening_sha256": "8f52f90a6f8f881d30f6439759c285129d8b5b243d18884a8bfac24153324c16",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-06-2c1117f472e1",
+      "ground_truth_sha256": "f55f23b5beb1960a483a30aa8ae9459fb49501f3acf0a7c055f3790bdc914c76",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:ced1e84e66554a9b991c4dfde2624dd55523bfc921cb6969f5be044f24352007",
+          "vietmap:sha256:eb1975b0277897b1542da5d03a390519c624a7a22a024c925349f6bdafc24f86"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:c5549caed5dacc1078ac9ce4d5ded05973351b745170ae0367b0615e07d5a680"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-12-d7770be78057",
+      "prompt_file_sha256": "4eea1991f8214d3301d2f568314682415c4b9a55f1cdd0a71168b8edbfd4013a",
+      "opening_sha256": "18276d9ed5d349e57830f64b5300addab147d4b1ddc16d9c1285b4884037fe11",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-01-c6312ee18035",
+      "ground_truth_sha256": "f08383ee4a66cecdf2d6fa6c3c8165db760adfb7b023db43879e813c15e4a93f",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-13-396013a1c07c",
+      "prompt_file_sha256": "3b0a7101763b6f41b88c48461656767d595fc8054cb7540b02a440fa09b99c90",
+      "opening_sha256": "a69090ad5cb0dc1b15a20eb4d3733252f67dbdfb53320360f78fa6eca895fe0c",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-08-cfd5866c96b7",
+      "ground_truth_sha256": "b5babf8c78b5e1bbbea801f49e7e1dc8d688dfb7bbb70bb9513a40bc5fed824c",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:b9f217ac17a301398c412800ea73cc060ad811b30bb02936ab3942311018a666"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-15-40162b9d83d4",
+      "prompt_file_sha256": "04e748dd136c3843559dd3faf0619fd031e6eb988f5bd3f31cb1604488e4fe3f",
+      "opening_sha256": "ed84c17d010b5f794877ac585669361c8db28324d0f65459f791aadc8e7b8c8d",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-04-fd2cd8bbe26b",
+      "ground_truth_sha256": "fa6c9c3cc6f8ab2a4d457a5f526952eeca5b26654c21213d6f2c703f4904da15",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258",
+          "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-16-b6dc4a014638",
+      "prompt_file_sha256": "3a75e905387b5879640b1f355189578b676cc4770f54fe9bab3880fa23f6910c",
+      "opening_sha256": "196387c3fdd7ad229890b12fc78ee8cd756bf0385600585fba1001a194b32bdb",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-09-19c88d407322",
+      "ground_truth_sha256": "15235e11c6c444676d1b9c8561389eb29b8998d1f88066593a5149ea94782174",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-18-f90bf377a3ab",
+      "prompt_file_sha256": "c1da2306438da9ee311161f205dc40a3970b512e7b259aa298d879222c4ce32b",
+      "opening_sha256": "0e6ce6ae24623f8af294d9aa6affd799d27e0a093b411a96eb29a120011ab2e0",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-05-61dd783aa41d",
+      "ground_truth_sha256": "bda3fc7c98b6aa21a12a675bc341700c6025d051c8bdb27a7c0ab279e08c64b0",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-19-1bf1caa99607",
+      "prompt_file_sha256": "f3bd45f757ec2b0591905aed5329fe433b62fff1f28838bd81fe8846bda68961",
+      "opening_sha256": "4268ba19ea0d976db0af8ab34f1672f8788e6750f90785269303ebe1f497e63d",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-02-1a405ce7f24e",
+      "ground_truth_sha256": "a0cde38acc5dfb147264fec7da2edb04c0dd80a34e616d3d7026668fcc6f5c35",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-20-dc24f409caaf",
+      "prompt_file_sha256": "9aed0c0e0af01ae2886606b5fb8f440c8c351e62ddeb176d2c8cda8c7c1b8275",
+      "opening_sha256": "fd1feeb4da0d58baad1d29424e36515d0a760647bc86ce0f21e01f9265f1449a",
+      "kind": "prefrozen_repeat_cycle1",
+      "scenario": "sto-03-27d13c7eb1db",
+      "ground_truth_sha256": "175580c0ddfdb7c08f4c9220cb759886d0b251f51425e58b2bd5654846a108d1",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-21-6978533ef9bf",
+      "prompt_file_sha256": "f3bd45f757ec2b0591905aed5329fe433b62fff1f28838bd81fe8846bda68961",
+      "opening_sha256": "4268ba19ea0d976db0af8ab34f1672f8788e6750f90785269303ebe1f497e63d",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-02-1a405ce7f24e",
+      "ground_truth_sha256": "a0cde38acc5dfb147264fec7da2edb04c0dd80a34e616d3d7026668fcc6f5c35",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-23-345a8375fe04",
+      "prompt_file_sha256": "c1da2306438da9ee311161f205dc40a3970b512e7b259aa298d879222c4ce32b",
+      "opening_sha256": "0e6ce6ae24623f8af294d9aa6affd799d27e0a093b411a96eb29a120011ab2e0",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-05-61dd783aa41d",
+      "ground_truth_sha256": "bda3fc7c98b6aa21a12a675bc341700c6025d051c8bdb27a7c0ab279e08c64b0",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:8d8e5d56ec7663d1ea941f34cae8a590e97e0ff8b77a66f8d8942c75c0c2081d"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-24-9fe3f98853cf",
+      "prompt_file_sha256": "1d2380e44d048419e2ba13b1613c9f1a769137fe1ff27ce1cecd27ec1e1fc3e4",
+      "opening_sha256": "62b339e1e77baa8aeb2598afee1367e6d3c7e3d8f540d7dd60961ed4cb1ed3dc",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-10-f36203c61a1a",
+      "ground_truth_sha256": "3dcec8efe07190cbbf904ccff6e68251f425dbcafcde3838ca922fe3a59da8d3",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:065e897f0ea13cca98d26f081ebc5fad274fc9a4def48217192ced27db98c84d"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:2da3910e1fecbee82c2f72074db904af831689af7600354b831ebd1cbb015327"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-25-82339ccd4a26",
+      "prompt_file_sha256": "55bd1e000b4490c25d57ff2755ffba221fad29d31b0377b0fe199268ac3c12d7",
+      "opening_sha256": "8f52f90a6f8f881d30f6439759c285129d8b5b243d18884a8bfac24153324c16",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-06-2c1117f472e1",
+      "ground_truth_sha256": "f55f23b5beb1960a483a30aa8ae9459fb49501f3acf0a7c055f3790bdc914c76",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:ced1e84e66554a9b991c4dfde2624dd55523bfc921cb6969f5be044f24352007",
+          "vietmap:sha256:eb1975b0277897b1542da5d03a390519c624a7a22a024c925349f6bdafc24f86"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:c5549caed5dacc1078ac9ce4d5ded05973351b745170ae0367b0615e07d5a680"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-26-bb8997daf46a",
+      "prompt_file_sha256": "3b0a7101763b6f41b88c48461656767d595fc8054cb7540b02a440fa09b99c90",
+      "opening_sha256": "a69090ad5cb0dc1b15a20eb4d3733252f67dbdfb53320360f78fa6eca895fe0c",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-08-cfd5866c96b7",
+      "ground_truth_sha256": "b5babf8c78b5e1bbbea801f49e7e1dc8d688dfb7bbb70bb9513a40bc5fed824c",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:b9f217ac17a301398c412800ea73cc060ad811b30bb02936ab3942311018a666"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-28-95f158e17119",
+      "prompt_file_sha256": "04e748dd136c3843559dd3faf0619fd031e6eb988f5bd3f31cb1604488e4fe3f",
+      "opening_sha256": "ed84c17d010b5f794877ac585669361c8db28324d0f65459f791aadc8e7b8c8d",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-04-fd2cd8bbe26b",
+      "ground_truth_sha256": "fa6c9c3cc6f8ab2a4d457a5f526952eeca5b26654c21213d6f2c703f4904da15",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258",
+          "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:d9b284cb036ccec3dbaa3ecb0e4d9a8b1d3fcbc919535fa8f5ca23641aeac24b"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-29-d5af25ba7130",
+      "prompt_file_sha256": "4eea1991f8214d3301d2f568314682415c4b9a55f1cdd0a71168b8edbfd4013a",
+      "opening_sha256": "18276d9ed5d349e57830f64b5300addab147d4b1ddc16d9c1285b4884037fe11",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-01-c6312ee18035",
+      "ground_truth_sha256": "f08383ee4a66cecdf2d6fa6c3c8165db760adfb7b023db43879e813c15e4a93f",
+      "ground_truth": {
+        "vehicle": "MOTORBIKE",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:505757bdbef15d2acd2813ddd023801006075ad25151c07996cc11196aedcd41"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      }
+    },
+    {
+      "trial_id": "sps-30-59ba13615593",
+      "prompt_file_sha256": "3a75e905387b5879640b1f355189578b676cc4770f54fe9bab3880fa23f6910c",
+      "opening_sha256": "196387c3fdd7ad229890b12fc78ee8cd756bf0385600585fba1001a194b32bdb",
+      "kind": "prefrozen_repeat_cycle2",
+      "scenario": "sto-09-19c88d407322",
+      "ground_truth_sha256": "15235e11c6c444676d1b9c8561389eb29b8998d1f88066593a5149ea94782174",
+      "ground_truth": {
+        "vehicle": "CAR",
+        "accepted_pickup_refs": [
+          "vietmap:sha256:7aa777aea12099010464734033295c507069093cd4ba4ffc2de695a3a97ac313",
+          "vietmap:sha256:97088c04b0e482c92c073ed977ed7c72e1c45b7dd4fa098b7b1b391ab2e83afd"
+        ],
+        "accepted_dropoff_refs": [
+          "vietmap:sha256:e946176b63af8a1147d3d52aca865914dc5091e43e1e0961fea5c60c033aed74"
+        ]
+      }
+    }
+  ],
+  "eligible": 24,
+  "parent_planned": 30
+}

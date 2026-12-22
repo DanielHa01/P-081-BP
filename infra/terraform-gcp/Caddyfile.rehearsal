@@ -1,0 +1,17 @@
+{
+	auto_https disable_redirects
+}
+
+https://g08va.duckdns.org {
+	bind 127.0.0.1
+	tls internal
+	@backend path /api/v1 /api/v1/* /ready /openapi.json
+	handle @backend {
+		reverse_proxy 127.0.0.1:8000
+	}
+	handle {
+		root * /srv/gsm08-rehearsal
+		try_files {path} /index.html
+		file_server
+	}
+}

@@ -1,0 +1,84 @@
+{
+  "artifact_type": "gsm08_release_trace",
+  "attempt_id": "a000002",
+  "build_verified": true,
+  "case_id": "stt-street",
+  "execution_status": "error",
+  "failure_kind": "provider",
+  "gold": {
+    "audio_ref": "audio/silence.wav",
+    "audio_sha256": "78f82cd49af869013e8ec414a15d71f5f4f2ec8d006b6a0c50527c91eaa7a85f",
+    "case_id": "stt-street",
+    "conditions": {
+      "noise": "ambient",
+      "region": "south"
+    },
+    "description": "Cho tôi xe từ bến xe đến sảnh khách sạn",
+    "expected": {
+      "intent": "BOOK",
+      "slots": {
+        "destination_id": "khach-san",
+        "pickup_id": "ben-xe"
+      }
+    },
+    "metrics": [
+      "turn_detection",
+      "wer",
+      "intent_accuracy",
+      "slot_accuracy",
+      "address_accuracy",
+      "stt_latency_ms"
+    ],
+    "primary_group": "noisy",
+    "reference_text": "Cho tôi xe từ bến xe đến sảnh khách sạn",
+    "source": "Synthetic viewer seed",
+    "speech_segments_ms": [
+      [
+        100,
+        1540
+      ]
+    ]
+  },
+  "mode": "audio",
+  "observation": {
+    "cost": 0.002,
+    "provider_observed": true
+  },
+  "partition": "main",
+  "reason": "Provider timeout giả lập",
+  "run_id": "c836180b1ea1c6011b87b4d7",
+  "runtime": {
+    "provider_profile": {
+      "llm_provider": "Groq",
+      "map_provider": "VietMap",
+      "stt_model": "Chirp 3",
+      "stt_provider": "Google",
+      "tts_provider": "Google"
+    },
+    "runtime": {
+      "backend": {
+        "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "git_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "frontend": {
+        "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "git_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "spans": [
+    {
+      "at_ms": 1700,
+      "data": {
+        "retryable": true
+      },
+      "span_id": "provider-timeout",
+      "stage": "provider.timeout",
+      "status": "simulated",
+      "turn_id": "speech"
+    }
+  ],
+  "treatment": "fixture",
+  "usage": {}
+}

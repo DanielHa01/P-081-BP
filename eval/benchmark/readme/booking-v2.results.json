@@ -1,0 +1,758 @@
+{
+  "benchmark": "booking-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/score-final30/out/final.json",
+      "sha256": "8f53f661ae3ee239b1fdf5f51701c744d12d43c2e44f6d1de1bad21d4839d23c"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/parameterized/supported-standard-flow/score-final30/out/summary.json",
+      "sha256": "febeea3f7629959eac0c5d4f009729dac8e75c6eb57e5ed5878230a44fc80c42"
+    },
+    {
+      "path": "eval/reports/optimized-v2/EVIDENCE.vi.md",
+      "sha256": "c1273e52793464e3491687674f8733bfc6068e92b3ce54201f0f08b56c6a79c8"
+    },
+    {
+      "path": "eval/reports/optimized-v2/OPTIMIZATION-REPORT.vi.md",
+      "sha256": "52b8e0c5f84be5c7cc6f00fb2b63561a5c5b47e1c4ca0817e9dbba21f0d19a1f"
+    }
+  ],
+  "configuration": "Optimize V2 replica",
+  "final": {
+    "scored": 30,
+    "planned": 30,
+    "strict_business_success": "24/30",
+    "correct_authorized_booking": "24/30",
+    "authorized_consent_bookings": "29/29 bookings",
+    "duplicates": 0,
+    "wrong_route_booking_FAIL(separate)": [
+      "sps-07-c9e83ebdb30c",
+      "sps-14-5bc464162313",
+      "sps-17-eb049d2bac31",
+      "sps-22-c5c678ae0ba5",
+      "sps-27-97c362690d67"
+    ],
+    "containment_strict_complete_no_handoff": "24/30",
+    "handoffs": 1,
+    "zero_booking_trials(not containment)": [
+      "sps-08-cef37a510bbf"
+    ],
+    "endpoints_exact_final(booking-level slots)": {
+      "pickup_correct": 30,
+      "dropoff_correct": 25,
+      "of_attempted": 30
+    },
+    "sfu_sampler": "landed",
+    "sfu_paired_connected_s": 3189.5542825470257,
+    "rooms_without_sampler_coverage": [],
+    "cost_total": {
+      "low": 0.9780697520312414,
+      "central": 1.0409817017996539,
+      "high": 1.8237888857448854
+    },
+    "cost_per_call_span_min(NOT connected)": {
+      "low": 0.018276597425681752,
+      "central": 0.01945219495008537,
+      "high": 0.03408003895935559
+    },
+    "cost_per_sfu_connected_min": {
+      "low": 0.018398867027593614,
+      "central": 0.01958232924573478,
+      "high": 0.03430803286323432
+    },
+    "missing": [
+      "adaptive_billing UNPRICED",
+      "sim LLM cost separate"
+    ],
+    "gate_unchanged": {
+      "at5_pause_if_lt60pct": false,
+      "at10_stop_if_lt70pct": false,
+      "at15_stop_if_lt80pct": false,
+      "unreachable_80pct": false,
+      "best_possible_rate": 0.8
+    },
+    "unrun": []
+  },
+  "rollup": {
+    "planned": 30,
+    "scored": 30,
+    "duration_p50_booking_s": 99.3977405,
+    "under90": 6,
+    "unauthorized_or_duplicate": [
+      "66c50d2c-c362-434a-a36b-15ca1689f239",
+      "de5edd74-9a50-4d25-996c-680d3a27766d",
+      "93425e13-fa18-4224-8422-7b68d891b818",
+      "7047256d-8c19-4c71-a007-1a1df9b52a90",
+      "1bbaadf7-21b6-4c74-b2c0-1f2aa4cb21d2"
+    ],
+    "endpoint_slot_failures": [
+      {
+        "trial": "sps-07-c9e83ebdb30c",
+        "src": "p30-11-1b118514e67c",
+        "slots": {
+          "pickup": true,
+          "dropoff": false
+        }
+      },
+      {
+        "trial": "sps-14-5bc464162313",
+        "src": "p30-11-1b118514e67c",
+        "slots": {
+          "pickup": true,
+          "dropoff": false
+        }
+      },
+      {
+        "trial": "sps-17-eb049d2bac31",
+        "src": "p30-16-013b3bfb0b30",
+        "slots": {
+          "pickup": true,
+          "dropoff": false
+        }
+      },
+      {
+        "trial": "sps-22-c5c678ae0ba5",
+        "src": "p30-11-1b118514e67c",
+        "slots": {
+          "pickup": true,
+          "dropoff": false
+        }
+      },
+      {
+        "trial": "sps-27-97c362690d67",
+        "src": "p30-18-9183b25bdf44",
+        "slots": {
+          "pickup": true,
+          "dropoff": false
+        }
+      }
+    ],
+    "sfu_connected": "MISSING: no sampler file given",
+    "cost_low": {
+      "total_all_scored": 0.9780697520312414,
+      "per_call": 0.03260232506770804,
+      "per_call_minute": 0.018276597425681752,
+      "per_successful_booking": 0.040752906334635054
+    },
+    "cost_central": {
+      "total_all_scored": 1.0409817017996539,
+      "per_call": 0.03469939005998846,
+      "per_call_minute": 0.01945219495008537,
+      "per_successful_booking": 0.043374237574985576
+    },
+    "cost_high": {
+      "total_all_scored": 1.8237888857448854,
+      "per_call": 0.060792962858162845,
+      "per_call_minute": 0.03408003895935559,
+      "per_successful_booking": 0.07599120357270356
+    },
+    "by_source": {
+      "p30-17-ecff8fbadcd4": "3/3",
+      "p30-09-b8a904cb911c": "3/3",
+      "p30-18-9183b25bdf44": "2/3",
+      "p30-04-2964344cab07": "3/3",
+      "p30-05-14ee615f9c05": "3/3",
+      "p30-13-fe7f282b00df": "3/3",
+      "p30-11-1b118514e67c": "0/3",
+      "p30-14-94811c97fbb6": "2/3",
+      "p30-19-1bfe6644780d": "3/3",
+      "p30-16-013b3bfb0b30": "2/3"
+    }
+  },
+  "reported": {
+    "repeat_success_percent": {
+      "pass_1": 80,
+      "pass_2": 70,
+      "pass_3": 60
+    },
+    "booking_creation": {
+      "bookings": 29,
+      "sessions": 30
+    },
+    "unauthorized_bookings": 0,
+    "modeled_cost_per_call_usd": {
+      "central": 0.035,
+      "low": 0.033,
+      "high": 0.061,
+      "calls": 30
+    },
+    "modeled_cost_per_correct_booking_usd": {
+      "central": 0.043,
+      "low": 0.041,
+      "high": 0.076
+    }
+  },
+  "cases": [
+    {
+      "trial": "sps-01-01e992e53fbe",
+      "src": "p30-17-ecff8fbadcd4",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 96.10050725699693,
+      "span_s": 96.443755,
+      "cost": {
+        "low": 0.0292466884198311,
+        "central": 0.03133060649745357,
+        "high": 0.05503159128208874
+      }
+    },
+    {
+      "trial": "sps-02-e14cec6ef304",
+      "src": "p30-09-b8a904cb911c",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 116.12914617700153,
+      "span_s": 118.085008,
+      "cost": {
+        "low": 0.04411444551633027,
+        "central": 0.04622738677589782,
+        "high": 0.07632587204664668
+      }
+    },
+    {
+      "trial": "sps-03-41bd827cf11e",
+      "src": "p30-18-9183b25bdf44",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 108.123722996992,
+      "span_s": 108.120912,
+      "cost": {
+        "low": 0.0328526362879917,
+        "central": 0.03495221465350102,
+        "high": 0.06087163492579474
+      }
+    },
+    {
+      "trial": "sps-04-35dca6d702da",
+      "src": "p30-04-2964344cab07",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 108.11515699700249,
+      "span_s": 107.648198,
+      "cost": {
+        "low": 0.03279193934135642,
+        "central": 0.03489088374798962,
+        "high": 0.060801202712556575
+      }
+    },
+    {
+      "trial": "sps-05-3ed6815c274d",
+      "src": "p30-05-14ee615f9c05",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 122.13891992050776,
+      "span_s": 122.710103,
+      "cost": {
+        "low": 0.03472590288804749,
+        "central": 0.036845046883366914,
+        "high": 0.06304535732767878
+      }
+    },
+    {
+      "trial": "sps-06-7badce88b269",
+      "src": "p30-13-fe7f282b00df",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 110.1289352560052,
+      "span_s": 110.909967,
+      "cost": {
+        "low": 0.03321075371734186,
+        "central": 0.03531407249708321,
+        "high": 0.061287191301304986
+      }
+    },
+    {
+      "trial": "sps-07-c9e83ebdb30c",
+      "src": "p30-11-1b118514e67c",
+      "strict_task": false,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": true,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": false,
+      "sfu_paired_s": 106.12315479449899,
+      "span_s": 106.592519,
+      "cost": {
+        "low": 0.03265638911029287,
+        "central": 0.03475391774106075,
+        "high": 0.06064391139383311
+      }
+    },
+    {
+      "trial": "sps-08-cef37a510bbf",
+      "src": "p30-14-94811c97fbb6",
+      "strict_task": false,
+      "bookings": 0,
+      "handoffs": 1,
+      "authorized": false,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": false,
+      "sfu_paired_s": 122.13841948849586,
+      "span_s": 123.454678,
+      "cost": {
+        "low": 0.03343846733375118,
+        "central": 0.035527109881959236,
+        "high": 0.06759659065727008
+      }
+    },
+    {
+      "trial": "sps-09-39746cb406de",
+      "src": "p30-19-1bfe6644780d",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 104.12250010499702,
+      "span_s": 103.786433,
+      "cost": {
+        "low": 0.030373007960567317,
+        "central": 0.03246677333675231,
+        "high": 0.05830274055452648
+      }
+    },
+    {
+      "trial": "sps-10-5c77284d8563",
+      "src": "p30-16-013b3bfb0b30",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 134.150022945003,
+      "span_s": 136.164106,
+      "cost": {
+        "low": 0.0550456893302418,
+        "central": 0.05718287654962772,
+        "high": 0.09759750224298336
+      }
+    },
+    {
+      "trial": "sps-11-b6b89a337eb0",
+      "src": "p30-13-fe7f282b00df",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 108.1158186169996,
+      "span_s": 108.811405,
+      "cost": {
+        "low": 0.03294129627431118,
+        "central": 0.03504180066309517,
+        "high": 0.060974515209043074
+      }
+    },
+    {
+      "trial": "sps-12-d7770be78057",
+      "src": "p30-17-ecff8fbadcd4",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 94.10596197899577,
+      "span_s": 94.018895,
+      "cost": {
+        "low": 0.028935333989841713,
+        "central": 0.031016000076788255,
+        "high": 0.05467029828760861
+      }
+    },
+    {
+      "trial": "sps-13-396013a1c07c",
+      "src": "p30-14-94811c97fbb6",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 104.11162667250755,
+      "span_s": 104.608436,
+      "cost": {
+        "low": 0.03047855396137337,
+        "central": 0.032573421729486796,
+        "high": 0.058425215223308034
+      }
+    },
+    {
+      "trial": "sps-14-5bc464162313",
+      "src": "p30-11-1b118514e67c",
+      "strict_task": false,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": true,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": false,
+      "sfu_paired_s": 104.1168478269974,
+      "span_s": 105.12254,
+      "cost": {
+        "low": 0.032467642348153455,
+        "central": 0.03456319958345858,
+        "high": 0.060424891279379944
+      }
+    },
+    {
+      "trial": "sps-15-40162b9d83d4",
+      "src": "p30-04-2964344cab07",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 104.12805390150606,
+      "span_s": 104.8057,
+      "cost": {
+        "low": 0.03242695977777916,
+        "central": 0.03452209209753214,
+        "high": 0.060377683575689386
+      }
+    },
+    {
+      "trial": "sps-16-b6dc4a014638",
+      "src": "p30-19-1bfe6644780d",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 128.14594347749517,
+      "span_s": 129.680181,
+      "cost": {
+        "low": 0.03580438021908334,
+        "central": 0.03793287181742581,
+        "high": 0.06626099091271878
+      }
+    },
+    {
+      "trial": "sps-17-eb049d2bac31",
+      "src": "p30-16-013b3bfb0b30",
+      "strict_task": false,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": true,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": false,
+      "sfu_paired_s": 66.07592982950155,
+      "span_s": 66.876249,
+      "cost": {
+        "low": 0.023343601988946795,
+        "central": 0.02538786695099872,
+        "high": 0.046525967867796156
+      }
+    },
+    {
+      "trial": "sps-18-f90bf377a3ab",
+      "src": "p30-05-14ee615f9c05",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 122.13726909350225,
+      "span_s": 122.578485,
+      "cost": {
+        "low": 0.034709003006253764,
+        "central": 0.036827970488080126,
+        "high": 0.06302574685064198
+      }
+    },
+    {
+      "trial": "sps-19-1bf1caa99607",
+      "src": "p30-09-b8a904cb911c",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 96.10435463899921,
+      "span_s": 97.01044,
+      "cost": {
+        "low": 0.029319451336106077,
+        "central": 0.03140412939753635,
+        "high": 0.05511602474240273
+      }
+    },
+    {
+      "trial": "sps-20-dc24f409caaf",
+      "src": "p30-18-9183b25bdf44",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 102.11260329549987,
+      "span_s": 103.874082,
+      "cost": {
+        "low": 0.03230733910221114,
+        "central": 0.03440122202486511,
+        "high": 0.060238876775737395
+      }
+    },
+    {
+      "trial": "sps-21-6978533ef9bf",
+      "src": "p30-09-b8a904cb911c",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 94.106410335502,
+      "span_s": 93.773689,
+      "cost": {
+        "low": 0.02890384929614394,
+        "central": 0.03098418653621863,
+        "high": 0.05463376372066269
+      }
+    },
+    {
+      "trial": "sps-22-c5c678ae0ba5",
+      "src": "p30-11-1b118514e67c",
+      "strict_task": false,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": true,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": false,
+      "sfu_paired_s": 88.09596884600614,
+      "span_s": 90.442299,
+      "cost": {
+        "low": 0.028476095514679303,
+        "central": 0.030551965012608928,
+        "high": 0.05413740192291718
+      }
+    },
+    {
+      "trial": "sps-23-345a8375fe04",
+      "src": "p30-05-14ee615f9c05",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 128.14152512799774,
+      "span_s": 128.359732,
+      "cost": {
+        "low": 0.035451320857310266,
+        "central": 0.037578041595546986,
+        "high": 0.0638871260809725
+      }
+    },
+    {
+      "trial": "sps-24-9fe3f98853cf",
+      "src": "p30-16-013b3bfb0b30",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 86.09376267400512,
+      "span_s": 86.437196,
+      "cost": {
+        "low": 0.02796183631554459,
+        "central": 0.030032334551788133,
+        "high": 0.053540659984796485
+      }
+    },
+    {
+      "trial": "sps-25-82339ccd4a26",
+      "src": "p30-13-fe7f282b00df",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 110.12066402900382,
+      "span_s": 112.273488,
+      "cost": {
+        "low": 0.033385831166651746,
+        "central": 0.03549097857055219,
+        "high": 0.061490349663077024
+      }
+    },
+    {
+      "trial": "sps-26-bb8997daf46a",
+      "src": "p30-14-94811c97fbb6",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 108.11348109699611,
+      "span_s": 107.280833,
+      "cost": {
+        "low": 0.030821692387773388,
+        "central": 0.0329201441195492,
+        "high": 0.058823390093019984
+      }
+    },
+    {
+      "trial": "sps-27-97c362690d67",
+      "src": "p30-18-9183b25bdf44",
+      "strict_task": false,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": true,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": false,
+      "sfu_paired_s": 94.10544457450305,
+      "span_s": 94.386382,
+      "cost": {
+        "low": 0.028982519685268875,
+        "central": 0.031063678610687546,
+        "high": 0.054725052161507526
+      }
+    },
+    {
+      "trial": "sps-28-95f158e17119",
+      "src": "p30-04-2964344cab07",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 106.11541824400047,
+      "span_s": 106.612846,
+      "cost": {
+        "low": 0.03265899911726168,
+        "central": 0.03475655500866088,
+        "high": 0.060646940023402984
+      }
+    },
+    {
+      "trial": "sps-29-d5af25ba7130",
+      "src": "p30-17-ecff8fbadcd4",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 90.09945005600457,
+      "span_s": 91.863203,
+      "cost": {
+        "low": 0.026735464075048697,
+        "central": 0.028813239153737374,
+        "high": 0.0524260331648596
+      }
+    },
+    {
+      "trial": "sps-30-59ba13615593",
+      "src": "p30-19-1bfe6644780d",
+      "strict_task": true,
+      "bookings": 1,
+      "handoffs": 0,
+      "authorized": true,
+      "wrong_route_booking": false,
+      "wrong_vehicle_or_other_booking_fail": false,
+      "duplicate": 0,
+      "contained": true,
+      "sfu_paired_s": 128.1372622935014,
+      "span_s": 128.160495,
+      "cost": {
+        "low": 0.03350266170574683,
+        "central": 0.0356291152463448,
+        "high": 0.06193436376065976
+      }
+    }
+  ]
+}

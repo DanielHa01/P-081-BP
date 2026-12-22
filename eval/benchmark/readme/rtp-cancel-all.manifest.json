@@ -1,0 +1,62 @@
+{
+  "benchmark": "rtp-cancel-all",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/rtp-cancel.manifest.json",
+      "sha256": "fd9336258b7304274dd679a0ae67cb241c4eb82ac9784671760f853e1ae50a92"
+    },
+    {
+      "path": "eval/benchmark/readme/rtp-integrated-smoke.manifest.json",
+      "sha256": "7c7b8ecc99dbde650e500bf367edbfbb42218153d186bc135a3fac81c43c1479"
+    }
+  ],
+  "cohorts": {
+    "focused_comparison": {
+      "scope": "One pilot per arm on replica; same motorbike WAV overlap over ANSWER reply",
+      "case_count": 2,
+      "cases": [
+        {
+          "config": "Frozen V4",
+          "run": "rtp-control/r2-book-03-2026-12-13T17-45-51-595Z"
+        },
+        {
+          "config": "RTP cancel overlay",
+          "run": "rtp-cancel/r2-book-03-2026-12-13T17-49-26-702Z"
+        }
+      ],
+      "planned_per_config": 1,
+      "scored_per_config": 1,
+      "oracle": "STT final and ASK_BOOKING/AWAITING_CONFIRMATION; worker sink-stop marker",
+      "original_sources": [
+        {
+          "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/LIVE-RTP-VALIDATION.md",
+          "sha256": "c56079ce460a7186cf16eda35b64cb140c65bbe73385dd40e30fd1eb9def5175"
+        }
+      ]
+    },
+    "integration_smoke": {
+      "scope": "Separate replica smoke on integrated PCM/RTP worker, outside the two focused RTP arms",
+      "case_count": 1,
+      "cases": [
+        {
+          "config": "Integrated PCM/RTP worker 907d279e",
+          "run": "rtp-integrated2/r2-book-03-2026-12-13T18-08-26-429Z",
+          "turn": 5,
+          "fixture": "r2-book-03"
+        }
+      ],
+      "observed": 1,
+      "oracle": "worker sink-stop marker at turn 5; raw WAV bytes are not included",
+      "original_sources": [
+        {
+          "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/v5/C/verify.out",
+          "sha256": "e76ad27df92bbb6ba6cb12f7387f06926be61c2402fb13eb508d5142ce09a3f6"
+        },
+        {
+          "path": "archive:GSM-08-runs/optimization-next/reliability-candidate/expanded-v5/voice/PREPARED.md",
+          "sha256": "4e1d7b3c6563c64873c98406a5b1a4312582e354dd81ffb57b09eddde7b7be62"
+        }
+      ]
+    }
+  }
+}

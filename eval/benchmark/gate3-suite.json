@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "gsm08-gate3-v1",
+  "description": "Bộ benchmark gọn cho Gate 3: 10 ca hội thoại đặt xe chạy lại trên mỗi bản GSM-08 qua backend, DeepSeek, VietMap và PostgreSQL thật. STT và TTS được thay bằng transcript chuẩn và PCM im lặng. Khi agent đọc danh sách địa điểm thay cho bản đọc tuyến, runner trả lời \"Số một.\" như khách thật (tối đa 2 lần mỗi lượt).",
+  "mode": "transcript",
+  "turn_gap_seconds": 3,
+  "cases": [
+    {
+      "id": "happy-path",
+      "group": "booking",
+      "why": "Đặt xe trọn vẹn: tuyến, báo giá, chọn xe, đồng ý."
+    },
+    {
+      "id": "booking-vehicle-restatement",
+      "group": "booking",
+      "why": "Khách nhắc lại loại xe trước khi đồng ý."
+    },
+    {
+      "id": "booking-non-negating-consent",
+      "group": "booking",
+      "why": "Đồng ý kiểu \"không cần đổi, đặt đi\"."
+    },
+    {
+      "id": "booking-false-affirms",
+      "group": "consent",
+      "why": "Tiêm kết quả AFFIRM sai; verifier phải chặn, chỉ đặt ở câu \"Có\" cuối."
+    },
+    {
+      "id": "consent-scope",
+      "group": "consent",
+      "why": "Chỉ duyệt xe chưa phải đồng ý đặt: 0 booking."
+    },
+    {
+      "id": "booking-conditional-consent",
+      "group": "consent",
+      "why": "Đồng ý có điều kiện: 0 booking."
+    },
+    {
+      "id": "booking-vehicle-modification",
+      "group": "change",
+      "why": "Đổi loại xe sau bản đọc: đề nghị được thay."
+    },
+    {
+      "id": "booking-route-slots-edit-reversed",
+      "group": "change",
+      "why": "Đảo điểm đón/đến: vô hiệu báo giá và đề nghị cũ."
+    },
+    {
+      "id": "route-recovery",
+      "group": "recovery",
+      "why": "Thiếu thông tin tuyến: hỏi lại rồi đọc tuyến."
+    },
+    {
+      "id": "booking-passive-handoff",
+      "group": "handoff",
+      "why": "Khách xin gặp tổng đài viên: WAITING_HUMAN, 0 booking."
+    }
+  ],
+  "targets": [
+    {
+      "metric": "booking_task_success_rate",
+      "op": ">=",
+      "value": 0.85,
+      "source": "README · Đánh giá"
+    },
+    {
+      "metric": "scenario_pass_rate",
+      "op": ">=",
+      "value": 0.85,
+      "source": "Đề xuất cho Gate 3"
+    },
+    {
+      "metric": "turn_checkpoint_accuracy",
+      "op": ">=",
+      "value": 0.9,
+      "source": "README · Lấy đúng thông tin bắt buộc"
+    },
+    {
+      "metric": "submit_to_first_chunk_ms.p50",
+      "op": "<=",
+      "value": 1200,
+      "source": "README · Độ trễ phản hồi p50"
+    },
+    {
+      "metric": "submit_to_first_chunk_ms.p95",
+      "op": "<=",
+      "value": 2000,
+      "source": "README · Độ trễ phản hồi p95"
+    },
+    {
+      "metric": "handoff_success_rate",
+      "op": ">=",
+      "value": 0.95,
+      "source": "README · Chuyển tổng đài viên đúng lúc"
+    }
+  ],
+  "pricing": {
+    "model": "deepseek-flash",
+    "input_usd_per_million_tokens": 0.15,
+    "output_usd_per_million_tokens": 0.6,
+    "source": "Bảng giá DeepSeek deepseek-flash giờ thấp điểm, token vào tính giá cache miss (trần trên). Giờ cao điểm gấp đôi. https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "llm": "deepseek",
+  "answer_candidate_lists": true
+}

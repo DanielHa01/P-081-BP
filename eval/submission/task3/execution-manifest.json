@@ -1,0 +1,131 @@
+{
+  "product_commit": "9972d194c0a7451a5bbe0881e4f424c4c502ab60",
+  "owner_selected_ref": "origin/main",
+  "product_tree": "508a6ae71cd5145a13d0347843f27cf178c2f46c",
+  "dataset": {
+    "path": "../golden/golden-dataset-v2.1.jsonl",
+    "sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381",
+    "size": 50
+  },
+  "production_observed": {
+    "release_sha": "e0bbc23151751619e8ee2889b865e23f573752aa",
+    "instance_id": "6647724631173669040",
+    "vm": "gsm08-production-migration",
+    "logged_utc": "2026-12-09T08:57:32.098336810Z",
+    "public_hostname_check": "NXDOMAIN"
+  },
+  "model": {
+    "alias": "deepseek-flash",
+    "provider_immutable_snapshot": null,
+    "inference": "Pinned application defaults and prompt schemas; no per-round override",
+    "credential": "Owner-approved QA DEEPSEEK_API_KEY reference via Phase 3C4, key redacted",
+    "per_round_request_cap": 150
+  },
+  "runtime_versions": {
+    "python": "3.13.5",
+    "langgraph": "1.2.25",
+    "requests": "2.34.2",
+    "pydantic": "2.14.4",
+    "psycopg": "3.3.10"
+  },
+  "source_and_prompt_checksums": [
+    {
+      "path": "eval/release/transcript_eval.py",
+      "both_rounds_execution_bytes_sha256": "5c8332ded35dc66bc223c306ed68c6c29bf08d044928816db7540ca3ca905ffe",
+      "git_blob_bytes_sha256": "7340f85cd317cd2c5b95a0cdb08c5a7c5fe5eddf31df106b78b9a03422468e1d"
+    },
+    {
+      "path": "eval/release/transcript_driver.py",
+      "both_rounds_execution_bytes_sha256": "3f366cc5461f7aa703e95465d3f80ec3af65710e8f1d84e3ed0cc353a7ef2a34",
+      "git_blob_bytes_sha256": "24a00169238d5fdcd140ee9c8e43caa3ac81276a8fd507a3ea9cce0e88056827"
+    },
+    {
+      "path": "eval/release/qa_journey.py",
+      "both_rounds_execution_bytes_sha256": "b24346c6b5c632b01bf5489a8ef4e738e0b71dc0166de9b6acdecedb3b3341f4",
+      "git_blob_bytes_sha256": "8c0b033b5bca12bbbcca36f178b06f983d8d8f5d6f6b002ca6e5dc4e856d06ca"
+    },
+    {
+      "path": "eval/release/journey_path.py",
+      "both_rounds_execution_bytes_sha256": "e6ccbf0bf6447c6e9e86fc36f6abee9bc4fc54491186671076af60e3fd042580",
+      "git_blob_bytes_sha256": "e1d17d08bf89c6a475c049e969ccb5e6ed8abd370dd4021066278d162e83ecfe"
+    },
+    {
+      "path": "eval/datasets/vn-transcript-v1/cases.jsonl",
+      "both_rounds_execution_bytes_sha256": "d5be6b7df6fc0fe618e5031be9d23c84bfd70df998154221636bc82949a85567",
+      "git_blob_bytes_sha256": "d5be6b7df6fc0fe618e5031be9d23c84bfd70df998154221636bc82949a85567"
+    },
+    {
+      "path": "src/agents/gsm_voice_understanding.py",
+      "both_rounds_execution_bytes_sha256": "06fcdf039849299939bcea9e455d838e077cd4fa8a4f62155a2e2e0231e09ca9",
+      "git_blob_bytes_sha256": "7942185ed168245befab22bb30f48b48aed7afc85d997eb7db0253ae7b82d293"
+    },
+    {
+      "path": "src/services/voice_booking/deepseek.py",
+      "both_rounds_execution_bytes_sha256": "41c9bd78b27ce14d3b7b374b060cfb0803c55c2417e6ee0c70b134e6074f2491",
+      "git_blob_bytes_sha256": "9a828eb6a3fd9198df884827e9d8135e43d5ea75e8c85cd56b158f177263155c"
+    },
+    {
+      "path": "src/agents/voice_booking_graph.py",
+      "both_rounds_execution_bytes_sha256": "169ac45e3e529d0823187f2307f2fc57502a509e7cd1a99eccd5c299474dbf8d",
+      "git_blob_bytes_sha256": "f14535768ea234c4b70488e36a69661f781d48f2b2b1a3a97615a9a075ea5e4f"
+    },
+    {
+      "path": "src/agents/gsm_voice_prompt.md",
+      "both_rounds_execution_bytes_sha256": "22f099269bb69870625602befcbf61a25434937bcdad4d3c91ef587e04549809",
+      "git_blob_bytes_sha256": "e59d5073e265f1397d7a40039a62939f455454af13a039ea8680d6605234d039"
+    },
+    {
+      "path": "src/agents/voice_address_judge_prompt.md",
+      "both_rounds_execution_bytes_sha256": "d4ce8374bd5e9b3fb698be8d9dd0ad3b20c1276fff5f2df81b328007aeb3f268",
+      "git_blob_bytes_sha256": "1a07f1c5d234e29a6fef808a94744e3295c88644588a61a955fcc27bf1bfffc9"
+    },
+    {
+      "path": "src/agents/voice_booking_prompt.md",
+      "both_rounds_execution_bytes_sha256": "e6d57ec3e245a99b359169d7316dfd1eca1dd1f2224692450d4b795a0dec6af3",
+      "git_blob_bytes_sha256": "c828f8816ccfe07a0a39fa9a728fe059118d4a1404475746246c0d781fcb609a"
+    }
+  ],
+  "source_limit": "CRLF archive transforms normalized only for comparison with git; the two executed exports match byte for byte on the listed files.",
+  "evaluator": {
+    "adapter_sha256": "7013a14fdd9e202df2fba8b0a7e9601b81fea567742a2b85361609e6e64b4e26",
+    "metrics_calculator_sha256": "7a7a549d60dd5f0fe757685456592b2da700a67a2b8359880a0ac0e0b9ea0d2e",
+    "rubric_sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381",
+    "scoring": "Codex and Claude reviewed frozen semantic criteria against observations; adjudication documented separately."
+  },
+  "execution": {
+    "case_records_per_round": 50,
+    "round_count": 2,
+    "selected_ids": [
+      "ON-08",
+      "ON-15",
+      "ON-16",
+      "ON-18",
+      "ON-19",
+      "ON-21",
+      "ON-22",
+      "ON-27",
+      "ON-28",
+      "ON-29",
+      "ON-30",
+      "OFF-01",
+      "OFF-02",
+      "OFF-03",
+      "OFF-04",
+      "OFF-05",
+      "OFF-06",
+      "OFF-07",
+      "OFF-10",
+      "OFF-11",
+      "OFF-12",
+      "OFF-13",
+      "OFF-14",
+      "EDGE-05"
+    ],
+    "isolation": "Separate git archive roots + processes; fresh graph/customer/call/mock backend per case. Database credentials removed from runner.",
+    "coverage_level": "Real NLU with transcript and mock business backend; local graph map failure only. No voice transport score, no real map or booking, no Golden retries."
+  },
+  "raw_sha256": {
+    "round_1": "41a686993a951afa808e02728a70eb67ee11f68594d106d2b6e38cb1c8c6d653",
+    "round_2": "17440ae2d4110f900991fb86bdd1c48e8497eb264a5d951ecba6521b5a94285e"
+  }
+}

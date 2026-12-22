@@ -1,0 +1,83 @@
+/* The ornament owns its clipping. The host keeps its normal layout and scroll. */
+@media (min-width: 961px) {
+  .urban-map-surface { position: relative; isolation: isolate; }
+}
+@media (max-width: 960px) {
+  .urban-map-art { display: none; }
+}
+
+.urban-map-art {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+  container-type: inline-size; border-radius: inherit; color: white;
+  --street-opacity: .26; --route-opacity: .66; --rim: #ffffff52; --glow: #ffffff14;
+}
+[data-theme=dark] .urban-map-art {
+  color: #2dd4bf; --street-opacity: .16; --route-opacity: .45; --rim: #2dd4bf29; --glow: #2dd4bf0d;
+}
+.urban-map-art::before {
+  content: ''; position: absolute; bottom: -60px; left: -40px; width: min(224px,65%); aspect-ratio: 1;
+  border-radius: 50%; background: var(--glow); filter: blur(36px);
+}
+.urban-map-art::after {
+  content: ''; position: absolute; inset: 11px; border: 1px solid var(--rim); border-radius: 20px;
+}
+.urban-streets {
+  position: absolute; inset: 0; width: 100%; height: 100%; opacity: var(--street-opacity);
+}
+.urban-streets :is(path,circle), .urban-corner-route :is(path,circle) { vector-effect: non-scaling-stroke; }
+.topographic-contours, .contour-hero-route { display: none; }
+[data-theme='dark'] .urban-map-art .urban-streets { display: none; }
+[data-theme='dark'] .topographic-contours {
+  display: block; position: absolute; inset: 0; overflow: hidden; border-radius: inherit;
+  pointer-events: none; color: #2dd4bf; opacity: .22;
+}
+.topographic-contours svg { position: absolute; height: auto; }
+.topographic-contours path, .contour-hero-route path { vector-effect: non-scaling-stroke; }
+.contour-north { left: 0; top: 0; width: var(--contour-north-width, min(90%, 350px)); }
+.contour-south { right: 0; bottom: 0; width: var(--contour-south-width, min(96%, 420px)); }
+[data-theme='dark'] .urban-map-art::after { border-style: dashed; }
+[data-theme='dark'] .urban-corner-route circle, .contour-hero-route circle {
+  fill: #0b262d; stroke: currentColor; stroke-width: 1.6;
+}
+.urban-corner-route { position: absolute; right: 23px; bottom: 25px; width: min(40%,160px); opacity: var(--route-opacity); }
+@container (max-width: 360px) { .urban-minor-streets { display: none; } }
+
+[data-theme='light'] .urban-map-art[data-surface='neutral'] {
+  color: #0f766e;
+  --street-opacity: .15;
+  --route-opacity: .42;
+  --rim: #0f766e24;
+  --glow: #14b8a615;
+}
+
+.urban-map-card {
+  position: relative;
+  isolation: isolate;
+  --urban-map-card-fill: linear-gradient(180deg, rgb(153 246 228 / 70%), #e6f7f5 55%, #f0fdfa);
+  background: var(--urban-map-card-fill);
+  border: 1px solid var(--call-line);
+  border-radius: 22px;
+}
+[data-theme='dark'] .urban-map-card {
+  --urban-map-card-fill: linear-gradient(180deg, #0d2b33, #081c22);
+  --urban-map-card-end-border: rgb(45 212 191 / 20%);
+  border-inline-end-color: var(--urban-map-card-end-border);
+}
+.urban-map-card-contours {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  border-radius: inherit;
+}
+[data-theme='light'] .urban-map-card-contours .topographic-contours {
+  display: block;
+  position: absolute;
+  inset: 0;
+  color: #0f766e;
+  opacity: .07;
+}
+[data-theme='light'] .urban-map-card-contours .contour-north { width: 100%; }
+[data-theme='light'] .urban-map-card-contours .contour-south { width: 95%; }
+[data-theme='dark'] .urban-map-card-contours { display: none; }

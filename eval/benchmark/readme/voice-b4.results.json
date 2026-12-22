@@ -1,0 +1,664 @@
+{
+  "benchmark": "voice-b4",
+  "sources": [
+    {
+      "path": "eval/submission/benchmark/b4_results_R.json",
+      "sha256": "26ecba439b9387e2460d80de3757729e614a8d54cedee29a6d576f67ec24acf7"
+    }
+  ],
+  "summary": {
+    "B4a": {
+      "frozen": 40,
+      "base": {
+        "executed": 40,
+        "not_run": 0,
+        "valid_measurements": 15,
+        "interrupted": 0,
+        "not_interrupted": 15,
+        "interrupted_rate_of_valid": 0.0,
+        "resume_after_stop": 0,
+        "stop_latency_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "followup_render_ms": {
+          "n": 0,
+          "p50": null
+        },
+        "invalid_reasons": {
+          "TARGET_OUTCOME_UNVERIFIED": 10,
+          "CONTROL_FARE_CONTENT_MISMATCH": 2,
+          "FARE_DIALOGUE_GATE_UNREACHED": 2,
+          "CONTROL_WINDOW_TOO_SHORT": 10,
+          "FARE_PICKUP_UNRESOLVED": 1
+        },
+        "by_difficulty_valid": {
+          "easy": 11,
+          "medium": 4,
+          "challenging": 0
+        }
+      },
+      "opt": {
+        "executed": 40,
+        "not_run": 0,
+        "valid_measurements": 17,
+        "interrupted": 17,
+        "not_interrupted": 0,
+        "interrupted_rate_of_valid": 1.0,
+        "resume_after_stop": 0,
+        "stop_latency_ms": {
+          "n": 17,
+          "p50": 396.4,
+          "p95": 977.1
+        },
+        "followup_render_ms": {
+          "n": 15,
+          "p50": 2193.2
+        },
+        "invalid_reasons": {
+          "NO_CORRELATED_RENDER_STOP": 1,
+          "NO_READY_SESSION_OR_GREETING": 9,
+          "UNBOUND_RENDER_AUDIO_AFTER_STOP": 1,
+          "CONTROL_WINDOW_TOO_SHORT": 10,
+          "TARGET_NOT_AUDIBLE_AT_INSERTION": 1,
+          "NO_CORRELATED_FARE_OR_SETUP_REPLY": 1
+        },
+        "by_difficulty_valid": {
+          "easy": 11,
+          "medium": 5,
+          "challenging": 1
+        }
+      }
+    },
+    "B4b": {
+      "frozen": 40,
+      "base": {
+        "executed": 40,
+        "not_run": 0,
+        "valid_measurements": 23,
+        "interrupted": 0,
+        "not_interrupted": 23,
+        "interrupted_rate_of_valid": 0.0,
+        "resume_after_stop": 0,
+        "stop_latency_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "followup_render_ms": {
+          "n": 0,
+          "p50": null
+        },
+        "invalid_reasons": {
+          "TARGET_OUTCOME_UNVERIFIED": 12,
+          "FARE_DIALOGUE_GATE_UNREACHED": 1,
+          "TARGET_NOT_AUDIBLE_AT_INSERTION": 2,
+          "CONTROL_FARE_CONTENT_MISMATCH": 2
+        },
+        "by_difficulty_valid": {
+          "easy": 14,
+          "medium": 7,
+          "challenging": 2
+        }
+      },
+      "opt": {
+        "executed": 40,
+        "not_run": 0,
+        "valid_measurements": 6,
+        "interrupted": 3,
+        "not_interrupted": 3,
+        "interrupted_rate_of_valid": 0.5,
+        "resume_after_stop": 0,
+        "stop_latency_ms": {
+          "n": 3,
+          "p50": 394.5,
+          "p95": 411.0
+        },
+        "followup_render_ms": {
+          "n": 3,
+          "p50": 2199.6
+        },
+        "invalid_reasons": {
+          "TARGET_OUTCOME_UNVERIFIED": 7,
+          "UNBOUND_FALSE_RESUME_SIGNAL": 2,
+          "NO_READY_SESSION_OR_GREETING": 17,
+          "NO_MEASURED_OVERLAP_WITH_TARGET": 3,
+          "CONTROL_FARE_CONTENT_MISMATCH": 3,
+          "UNBOUND_RENDER_AUDIO_AFTER_STOP": 2
+        },
+        "by_difficulty_valid": {
+          "easy": 2,
+          "medium": 3,
+          "challenging": 1
+        }
+      }
+    }
+  },
+  "optimize_v1_cases": [
+    {
+      "split": "B4a",
+      "id": "TI-003",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-006",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 437.2631339998916,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-009",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 386.16940500121564,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-013",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-016",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 486.32637399993837,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-019",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 355.17180200014263,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-023",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-026",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-029",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 346.61865399964154,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-033",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-036",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-039",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 396.44578999932855,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-043",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-046",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 383.93657500017434,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-049",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 352.714878000319,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-001",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-002",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-004",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-005",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-007",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 455.50314000062644,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-008",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-010",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-011",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-012",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 571.875447999686,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-014",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-015",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-017",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 977.1248749997467,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-018",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-053",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 358.2261070003733,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-059",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 360.59908100031316,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-063",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 426.5499439993873,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-069",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-073",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 388.06055799964815,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-051",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-055",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-057",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-061",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 473.4478499991819,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-065",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-056",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 434.1998329991475,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4a",
+      "id": "TI-052",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-057",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-058",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-059",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-060",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-061",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-062",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-063",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-064",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-065",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-066",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-067",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-068",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-069",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-070",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-001",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-002",
+      "valid": true,
+      "interrupted": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-003",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-004",
+      "valid": true,
+      "interrupted": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-005",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-006",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-007",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-008",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-009",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-010",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-011",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-012",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-013",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-014",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-085",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 394.52157900016755,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-086",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-087",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-088",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-089",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-090",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-091",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-092",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 386.9675150010735,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-093",
+      "valid": true,
+      "interrupted": true,
+      "stop_latency_render_ms": 410.9829040002078,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-094",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-037",
+      "valid": true,
+      "interrupted": false,
+      "timing_status": "ESTIMATED"
+    },
+    {
+      "split": "B4b",
+      "id": "FI-040",
+      "valid": false,
+      "timing_status": "ESTIMATED"
+    }
+  ],
+  "case_provenance": "Selected lane result hashes and paths are listed in voice-b4.manifest.json; optimized counts and p50/p95 verified against published aggregate"
+}

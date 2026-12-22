@@ -1,0 +1,557 @@
+{
+  "schema_version": "3.1",
+  "project": "GSM-08 - AI Agent tổng đài giọng nói đặt xe",
+  "purpose": "Bằng chứng và metric STT/NLU rút gọn từ 5 lượt chạy E2E",
+  "reference_source": "Người dùng xác nhận audio thực tế khớp script; chưa có audio để kiểm chứng độc lập.",
+  "model": {
+    "provider": "google",
+    "name": "chirp_2"
+  },
+  "sample": {
+    "scenarios": 5,
+    "stt_turns": 13,
+    "audio_total_s": 27.459187,
+    "vad_enabled": false,
+    "planned_dialect_turns": {
+      "north": 7,
+      "south": 3,
+      "central": 3
+    },
+    "dialect_noise_verified": false
+  },
+  "metrics": {
+    "wer": {
+      "value": 0.142857,
+      "errors": 15,
+      "reference_tokens": 105,
+      "method": "Micro WER, Unicode NFC + lowercase + bỏ dấu câu; token tiếng Việt chia theo khoảng trắng."
+    },
+    "cer": {
+      "value": 0.055046,
+      "errors": 24,
+      "reference_characters": 436,
+      "method": "Micro CER, Unicode NFC + lowercase + bỏ dấu câu; giữ khoảng trắng."
+    },
+    "stt_call_latency_ms": {
+      "mean": 1186.46,
+      "median": 1178,
+      "min": 929,
+      "max": 1548,
+      "p95_nearest_rank": 1548,
+      "sample_size": 13,
+      "scope": "Thời gian thực thi lời gọi STT theo log; chưa phải thời gian từ hết lời nói đến transcript cuối."
+    },
+    "intent_accuracy": {
+      "value": 0.923077,
+      "correct": 12,
+      "total": 13,
+      "threshold": 0.9,
+      "pass": true,
+      "method": "Cả 13 lượt đều có gold intent=booking; so với NLU intent sau STT."
+    },
+    "present_slot_accuracy": {
+      "value": 0.823529,
+      "correct": 14,
+      "total": 17,
+      "threshold": 0.85,
+      "pass": false,
+      "method": "Đúng giá trị của các slot có xuất hiện trong lời nói; không tính slot vắng mặt."
+    },
+    "address_exact_match": {
+      "value": 0.833333,
+      "correct": 10,
+      "total": 12,
+      "threshold": 0.8,
+      "pass": true,
+      "method": "So khớp text slot pickup/destination sau chuẩn hóa; không phải canonical location ID."
+    },
+    "component_chain_latency_estimate_ms": {
+      "mean": 3044.38,
+      "max": 3518,
+      "sample_size": 13,
+      "formula": "STT call + workflow (đã bao gồm LLM) + TTS call.",
+      "scope": "Chỉ là tổng thời gian thành phần ước tính, chưa bao gồm network/UI overhead và không đủ để chấm ngưỡng End-to-end Latency <=6 giây."
+    }
+  },
+  "supporting": {
+    "real_time_factor": 0.5617,
+    "critical_information_turn_accuracy": {
+      "correct": 6,
+      "total": 9,
+      "value": 0.666667
+    },
+    "critical_errors": [
+      {
+        "case": "E2E-002",
+        "turn": 3,
+        "expected": "Vincom Thảo Điền",
+        "stt": "Viên cơm Thảo Hiền Ha",
+        "effect": "Không chọn được pickup"
+      },
+      {
+        "case": "E2E-003",
+        "turn": 4,
+        "expected": "xe bốn chỗ",
+        "stt": "Xe buôn chở",
+        "effect": "vehicle_seats=null"
+      },
+      {
+        "case": "E2E-005",
+        "turn": 4,
+        "expected": "Vincom Thảo Điền",
+        "stt": "viên con thỏ điên",
+        "effect": "destination sai, resolver=0 candidate"
+      }
+    ],
+    "functional_cases_pass": 2,
+    "cases_blocked": 3
+  },
+  "cases": [
+    {
+      "id": "E2E-001",
+      "title": "Đặt yêu cầu thử nghiệm thành công sau xác nhận",
+      "planned_voice": {
+        "dialect": "north",
+        "noise": "quiet_room"
+      },
+      "result": "functional_pass_pending_evidence",
+      "note": "Đã lưu booking; chưa có request ID hoặc DB record để đối chiếu.",
+      "turns": [
+        {
+          "turn": 2,
+          "reference_text": "Tôi muốn đặt xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm.",
+          "stt_text": "Tôi muốn đặt xe bốn chỗ từ chợ Bến Thành đến bưu điện trung tâm.",
+          "audio_s": 3.108625,
+          "stt_call_ms": 1137,
+          "expected_slots": {
+            "pickup": "chợ Bến Thành",
+            "destination": "bưu điện trung tâm",
+            "vehicle_seats": 4
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "provide",
+            "slots": {
+              "pickup": "chợ Bến Thành",
+              "destination": "bưu điện trung tâm",
+              "vehicle_seats": 4
+            }
+          },
+          "resolver": {
+            "slot": "pickup",
+            "query": "chợ Bến Thành",
+            "candidates": 1
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "pickup"
+          },
+          "workflow_ms": 787,
+          "tts_ms": 1138,
+          "save_called": false
+        },
+        {
+          "turn": 3,
+          "reference_text": "Đúng rồi.",
+          "stt_text": "Đúng rồi.",
+          "audio_s": 0.7836875,
+          "stt_call_ms": 968,
+          "expected_slots": {},
+          "nlu": {
+            "intent": "booking",
+            "act": "confirm",
+            "slots": {
+              "pickup": null,
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": {
+            "slot": "destination",
+            "query": "bưu điện trung tâm",
+            "candidates": 1
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "destination"
+          },
+          "workflow_ms": 612,
+          "tts_ms": 1147,
+          "save_called": false
+        },
+        {
+          "turn": 4,
+          "reference_text": "Đúng rồi.",
+          "stt_text": "Đúng rồi.",
+          "audio_s": 0.7836875,
+          "stt_call_ms": 1090,
+          "expected_slots": {},
+          "nlu": {
+            "intent": "booking",
+            "act": "confirm",
+            "slots": {
+              "pickup": null,
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": null,
+          "workflow": {
+            "phase": "confirm",
+            "waiting_for": "confirmation"
+          },
+          "workflow_ms": 848,
+          "tts_ms": 1580,
+          "save_called": false
+        },
+        {
+          "turn": 5,
+          "reference_text": "Đúng rồi, tôi đồng ý.",
+          "stt_text": "Đúng rồi, tôi đồng ý.",
+          "audio_s": 1.43675,
+          "stt_call_ms": 1164,
+          "expected_slots": {},
+          "nlu": {
+            "intent": "booking",
+            "act": "confirm",
+            "slots": {
+              "pickup": null,
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": null,
+          "workflow": {
+            "phase": "done",
+            "waiting_for": "confirmation"
+          },
+          "workflow_ms": 659,
+          "tts_ms": 1295,
+          "save_called": true
+        }
+      ]
+    },
+    {
+      "id": "E2E-002",
+      "title": "Vincom chưa rõ chi nhánh: chọn candidate trước khi lưu",
+      "planned_voice": {
+        "dialect": "south",
+        "noise": "light_background_conversation"
+      },
+      "result": "fail_stt_candidate_selection",
+      "note": "Sai STT ở tên chi nhánh Vincom Thảo Điền; workflow bị chặn.",
+      "turns": [
+        {
+          "turn": 2,
+          "reference_text": "Cho tui đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.",
+          "stt_text": "Cho tôi đặt xe bốn chỗ từ Vincom đến nhà thờ Đức Bà.",
+          "audio_s": 3.2914375,
+          "stt_call_ms": 1178,
+          "expected_slots": {
+            "pickup": "Vincom",
+            "destination": "nhà thờ Đức Bà",
+            "vehicle_seats": 4
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "provide",
+            "slots": {
+              "pickup": "Vincom",
+              "destination": "nhà thờ Đức Bà",
+              "vehicle_seats": 4
+            }
+          },
+          "resolver": {
+            "slot": "pickup",
+            "query": "Vincom",
+            "candidates": 2
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "pickup"
+          },
+          "workflow_ms": 654,
+          "tts_ms": 1460,
+          "save_called": false
+        },
+        {
+          "turn": 3,
+          "reference_text": "Vincom Thảo Điền nha.",
+          "stt_text": "Viên cơm Thảo Hiền Ha.",
+          "audio_s": 1.489,
+          "stt_call_ms": 1180,
+          "expected_slots": {
+            "pickup": "Vincom Thảo Điền"
+          },
+          "nlu": {
+            "intent": "out_of_scope",
+            "act": "unclear",
+            "slots": {
+              "pickup": null,
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": null,
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "pickup"
+          },
+          "workflow_ms": 600,
+          "tts_ms": 1145,
+          "save_called": false
+        }
+      ]
+    },
+    {
+      "id": "E2E-003",
+      "title": "Thiếu thông tin: hỏi bổ sung qua nhiều lượt thoại",
+      "planned_voice": {
+        "dialect": "central",
+        "noise": "cafe_background_conversation"
+      },
+      "result": "fail_stt_vehicle_seats",
+      "note": "Sai STT ở xe bốn chỗ; workflow tiếp tục hỏi vehicle_seats.",
+      "turns": [
+        {
+          "turn": 2,
+          "reference_text": "Tui muốn đặt xe, đón ở công viên bến Bạch Đằng.",
+          "stt_text": "Tôi muốn đặt xe đón ở công viên Bến Bạch Đằng.",
+          "audio_s": 2.8735,
+          "stt_call_ms": 1548,
+          "expected_slots": {
+            "pickup": "công viên bến Bạch Đằng"
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "provide",
+            "slots": {
+              "pickup": "công viên Bến Bạch Đằng",
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": null,
+          "workflow": {
+            "phase": "collect",
+            "waiting_for": "destination"
+          },
+          "workflow_ms": 839,
+          "tts_ms": 527,
+          "save_called": false
+        },
+        {
+          "turn": 3,
+          "reference_text": "Đi bưu điện thành phố.",
+          "stt_text": "Đi bưu điện thành phố.",
+          "audio_s": 1.3845,
+          "stt_call_ms": 1294,
+          "expected_slots": {
+            "destination": "bưu điện thành phố"
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "provide",
+            "slots": {
+              "pickup": null,
+              "destination": "bưu điện thành phố",
+              "vehicle_seats": null
+            }
+          },
+          "resolver": null,
+          "workflow": {
+            "phase": "collect",
+            "waiting_for": "vehicle_seats"
+          },
+          "workflow_ms": 526,
+          "tts_ms": 871,
+          "save_called": false
+        },
+        {
+          "turn": 4,
+          "reference_text": "Xe bốn chỗ.",
+          "stt_text": "Xe buôn chở.",
+          "audio_s": 1.0449375,
+          "stt_call_ms": 1288,
+          "expected_slots": {
+            "vehicle_seats": 4
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "unclear",
+            "slots": {
+              "pickup": null,
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": null,
+          "workflow": {
+            "phase": "collect",
+            "waiting_for": "vehicle_seats"
+          },
+          "workflow_ms": 1059,
+          "tts_ms": 792,
+          "save_called": false
+        }
+      ]
+    },
+    {
+      "id": "E2E-004",
+      "title": "Địa chỉ ngoài catalog: resolver không tìm thấy",
+      "planned_voice": {
+        "dialect": "south",
+        "noise": "street_traffic"
+      },
+      "result": "functional_pass_pending_evidence",
+      "note": "Địa điểm ngoài catalog có candidate_count=0; không lưu booking (đúng negative path).",
+      "turns": [
+        {
+          "turn": 2,
+          "reference_text": "Cho tui đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành.",
+          "stt_text": "Cho tôi đặt xe bốn chỗ từ sân bay Tân Sơn Nhất đến chợ Bến Thành.",
+          "audio_s": 3.6310625,
+          "stt_call_ms": 1295,
+          "expected_slots": {
+            "pickup": "sân bay Tân Sơn Nhất",
+            "destination": "chợ Bến Thành",
+            "vehicle_seats": 4
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "provide",
+            "slots": {
+              "pickup": "sân bay Tân Sơn Nhất",
+              "destination": "chợ Bến Thành",
+              "vehicle_seats": 4
+            }
+          },
+          "resolver": {
+            "slot": "pickup",
+            "query": "sân bay Tân Sơn Nhất",
+            "candidates": 0
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "pickup"
+          },
+          "workflow_ms": 841,
+          "tts_ms": 1051,
+          "save_called": false
+        }
+      ]
+    },
+    {
+      "id": "E2E-005",
+      "title": "Khách từ chối ở bước xác nhận và sửa điểm đến",
+      "planned_voice": {
+        "dialect": "north",
+        "noise": "light_background_noise"
+      },
+      "result": "fail_stt_destination_correction",
+      "note": "Sai STT ở Vincom Thảo Điền; sửa địa điểm tại phase resolve, chưa tới final confirm như kịch bản gốc.",
+      "turns": [
+        {
+          "turn": 2,
+          "reference_text": "Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.",
+          "stt_text": "Đặt giúp tôi xe bốn chỗ từ nhà thờ Đức Bà đến Vincom Đồng Khởi.",
+          "audio_s": 3.78,
+          "stt_call_ms": 929,
+          "expected_slots": {
+            "pickup": "nhà thờ Đức Bà",
+            "destination": "Vincom Đồng Khởi",
+            "vehicle_seats": 4
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "provide",
+            "slots": {
+              "pickup": "nhà thờ Đức Bà",
+              "destination": "Vincom Đồng Khởi",
+              "vehicle_seats": 4
+            }
+          },
+          "resolver": {
+            "slot": "pickup",
+            "query": "nhà thờ Đức Bà",
+            "candidates": 1
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "pickup"
+          },
+          "workflow_ms": 929,
+          "tts_ms": 1068,
+          "save_called": false
+        },
+        {
+          "turn": 3,
+          "reference_text": "Đúng rồi.",
+          "stt_text": "Đúng rồi.",
+          "audio_s": 1.044,
+          "stt_call_ms": 1077,
+          "expected_slots": {},
+          "nlu": {
+            "intent": "booking",
+            "act": "confirm",
+            "slots": {
+              "pickup": null,
+              "destination": null,
+              "vehicle_seats": null
+            }
+          },
+          "resolver": {
+            "slot": "destination",
+            "query": "Vincom Đồng Khởi",
+            "candidates": 1
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "destination"
+          },
+          "workflow_ms": 678,
+          "tts_ms": 1090,
+          "save_called": false
+        },
+        {
+          "turn": 4,
+          "reference_text": "Không đồng ý. Tôi muốn đổi điểm đến thành Vincom Thảo Điền.",
+          "stt_text": "Không, tôi muốn đổi điểm đến thành viên con thỏ điên.",
+          "audio_s": 2.808,
+          "stt_call_ms": 1276,
+          "expected_slots": {
+            "destination": "Vincom Thảo Điền"
+          },
+          "nlu": {
+            "intent": "booking",
+            "act": "correct",
+            "slots": {
+              "pickup": null,
+              "destination": "thành viên con thỏ điên",
+              "vehicle_seats": null
+            }
+          },
+          "resolver": {
+            "slot": "destination",
+            "query": "thành viên con thỏ điên",
+            "candidates": 0
+          },
+          "workflow": {
+            "phase": "resolve",
+            "waiting_for": "destination"
+          },
+          "workflow_ms": 927,
+          "tts_ms": 1030,
+          "save_called": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "13 câu nói từ 5 kịch bản là mẫu nhỏ; chưa thể suy rộng cho từng giọng miền và độ nhiễu.",
+    "Dialect/noise trong dữ liệu là nhãn kế hoạch, chưa đo trực tiếp trên audio.",
+    "STT call latency không tương đương speech-end-to-transcript latency.",
+    "Address Exact Match đang tính trên text slot; chưa có canonical location ID để đối chiếu.",
+    "WER/CER sử dụng script đã được người dùng xác nhận; chưa tự nghe audio để kiểm chứng."
+  ]
+}

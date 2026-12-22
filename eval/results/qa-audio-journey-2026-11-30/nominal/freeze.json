@@ -1,0 +1,76 @@
+{
+  "scope": "Single ordinary theatre to lake, self, ready MOTORBIKE on simulated fleet. Never vary the route. Only verified general venue pins in the frozen SHA allowsets and full label sets. Choose the first currently spoken verified equivalent. Exclude gated/sibling/tenant alternatives. Zero setup provider calls.",
+  "transitions": "Opening -> route -> at most one bound numbered/general presentation per role -> both exact endpoints read aloud and ACK -> route assent -> named ready motorbike + exact fare -> acknowledged current offer, same revision/epoch/quote/option/amount -> explicit booking assent once -> one confirmed database booking and matching success caption + active digital PCM and host ACK. Stop on unresolved identity or missing scoped evidence.",
+  "endpoints": {
+    "pickup": {
+      "refs": [
+        "vietmap:sha256:76490f6a1e3f544bf2ce5a0d1a01fe5c5bb5f9d48a0f4c8ad266923608f5d207",
+        "vietmap:sha256:1d485fb52cd310516907e054f956d0718a49a5a49c5cc2fbaa9c47e23f454258"
+      ],
+      "labels": [
+        "Nhà Hát Lớn Hà Nội, Phường Cửa Nam, Thành phố Hà Nội",
+        "Nhà Hát Lớn Hà Nội Tràng Tiền, Phường Cửa Nam, Thành phố Hà Nội",
+        "Nhà Hát Lớn Hà Nội Phố Tràng Tiền, Phường Cửa Nam, Thành phố Hà Nội",
+        "Nhà Hát Lớn Hà Nội Đường Tràng Tiền, Phường Cửa Nam, Thành phố Hà Nội"
+      ]
+    },
+    "dropoff": {
+      "refs": [
+        "vietmap:sha256:57a5e4ee52cde6fb00a973e00d6a368a36c299a61f59e05804fa7bfeeacf5b75"
+      ],
+      "labels": [
+        "Hồ Hoàn Kiếm, Phường Hoàn Kiếm, Thành phố Hà Nội"
+      ]
+    }
+  },
+  "mode": "Native microphone WS, paced synthetic 20ms PCM, threshold RMS>=160; same monotonic client timestamps. Digital playback only.",
+  "graph_git_blob": "2462908224be8acd806116fca72a7c98d7148b01",
+  "commit": "5430b1dca2e71918539a3c5149ec53881be981d5",
+  "source_tree": "c33b921b44722ffadcc9abe1a83924a974f3ce2b88168d44c11c85244fae9612",
+  "graph_sha256": "41c4f181e509c64679a5b3eee0b1ac1033c1d7a0f866a30da9bdb435526aeec3",
+  "runner": {
+    "client.py": "c1efeee8a45dbd7fd7ac8c8f64ba3b875a73ed9a2b560120bc5b3004b9b7ec1c",
+    "common.py": "62ddcf6e241cbc04a93811ba6d7ccbb4ed8a55aba92ae4ff459c5ddaf9db9990",
+    "fixture.py": "63033729e362862e03d365da9436727318afb8ed1dc59079b2b2b1d99218407f",
+    "local_choose.py": "f64efd10b95e6845edd73e0a11fe76c59e5a0460f58d44a379c1fedba40f423c",
+    "manage.py": "1fd8cc755968a6491d3f64edd3a8c9496e7735a47e164ede2bce2d9d8ec79382",
+    "meter.py": "2cc4f9cd25c7e718cdc8a3a950431d6d2c4d373a532264fc8af0d7c6329611f3",
+    "server.py": "835c3f67711d8ec865c1715d1baadccd286a253c02d928c22f8f771757864f68"
+  },
+  "clips": {
+    "book_explicit": {
+      "sha256": "b1f2a38df3d88f9001c135dcf96e7f7e823e694b09d8ffa2b06e9dca56f85882",
+      "seconds": 2.31
+    },
+    "choose": {
+      "sha256": "7adb2cd5563fdb0f3ab6f503eb83a6b47a078fd7286921d19c99ffc7337db37c",
+      "seconds": 1.05
+    },
+    "first": {
+      "sha256": "e7db098028272b4a5d8c8f4a48d429ef3133c28ccd5e331a90ca9e2232041328",
+      "seconds": 1.06
+    },
+    "motorbike": {
+      "sha256": "264e18f12438a93f028af91f9d89ca7f137ce3c6bd4a2b8337b6d30a7dfa3459",
+      "seconds": 1.17
+    },
+    "route": {
+      "sha256": "fa906a0a5845d6f89de8e18ddaf42c55e4e2c643a184010a4456052debeca42e",
+      "seconds": 3.98
+    },
+    "second": {
+      "sha256": "88a7289ac8a6cd980733bef199afbe38c07b6c1945ca34878389325fa953d33d",
+      "seconds": 1.05
+    },
+    "third": {
+      "sha256": "a58ab88d47bc35d22dab2e6a1d169bb551f76928c0bae7b193f65e6109b75c0d",
+      "seconds": 1.07
+    },
+    "yes": {
+      "sha256": "eced8d196d97e4a20fa049c29d43b0f5ea71a53bf12b60c1a27a37c487297765",
+      "seconds": 1.52
+    }
+  },
+  "cost": "no paid prep; max 40 rounded STT seconds, 1700 TTS characters, 90000 model input/24576 model output charged at peak; max 16 one-transaction maps; reserve before each provider, stop on failure; one released live session only. Maximum USD 0.1181578667 plus VND 800.",
+  "previous_spend": "two audio attempts and their prep USD 0.0316131147 + 950 VND; one later non-audio diagnostic USD up to 0.000677304 + 250 VND. No new paid reservation in rehearsal."
+}

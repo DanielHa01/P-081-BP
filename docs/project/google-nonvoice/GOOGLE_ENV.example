@@ -1,0 +1,4 @@
+# Historical reference only. This file is not loaded by FastAPI, Vite or Compose.
+# Backend and Compose template: ../../../.env.example -> ../../../.env
+# Browser template: ../../../frontend/.env.example -> ../../../frontend/.env.local
+# Setup and field inventory: ../backend-catalog/INTEGRATION.md

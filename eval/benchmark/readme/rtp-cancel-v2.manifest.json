@@ -1,0 +1,18 @@
+{
+  "benchmark": "rtp-cancel-v2",
+  "sources": [
+    {
+      "path": "eval/benchmark/readme/rtp-cancel.manifest.json",
+      "sha256": "fd9336258b7304274dd679a0ae67cb241c4eb82ac9784671760f853e1ae50a92"
+    }
+  ],
+  "scope": "Optimize V2 replica, RTP cancel overlay arm",
+  "case_count": 1,
+  "cases": [
+    {
+      "config": "RTP cancel overlay",
+      "run": "rtp-cancel/r2-book-03-2026-12-13T17-49-26-702Z"
+    }
+  ],
+  "oracle": "STT final and ASK_BOOKING/AWAITING_CONFIRMATION; worker sink-stop marker"
+}

@@ -1,0 +1,63 @@
+# Apply after the isolated staging bundle's compose.yml. Use a fresh Compose project.
+x-rc: &rc
+  image: ${GSM_LIVEKIT_RC_IMAGE:?set the candidate image tag}
+  build:
+    context: ${GSM_LIVEKIT_RC_CONTEXT:?set the absolute candidate worktree path}
+    dockerfile: Dockerfile
+    args:
+      GSM_INCLUDE_LIVEKIT_WORKER: "1"
+      GSM_RELEASE_SHA: ${GSM_RELEASE_SHA:?set the candidate commit SHA}
+      GSM_RELEASE_BUILT_AT: ${GSM_RELEASE_BUILT_AT:-}
+
+x-api-environment: &api-environment
+  APP_ENV: test
+  GSM_ENABLE_MOCK: "false"
+  GSM_WEB_SESSION_ORIGINS: https://${GSM_LIVEKIT_ACCEPTANCE_HOST:?set the isolated acceptance hostname without scheme or port}
+  CORS_ORIGINS: https://${GSM_LIVEKIT_ACCEPTANCE_HOST:?set the isolated acceptance hostname without scheme or port}
+  GSM_WEB_SESSION_ALLOW_HTTP_LOOPBACK: "false"
+  GSM_LIVEKIT_ENABLED: "true"
+  GSM_LIVEKIT_URL: wss://${GSM_LIVEKIT_ACCEPTANCE_HOST:?set the isolated acceptance hostname without scheme or port}/
+  GSM_LIVEKIT_API_URL: http://livekit:7880
+  GSM_LIVEKIT_PIPELINE_QA: "true"
+  GSM_LIVEKIT_NATIVE_GRAPH_QA: "true"
+  GSM_LIVEKIT_CONSENT_QA: "true"
+  GSM_LIVEKIT_BASELINE_MODE: vietnote
+  GSM_LIVEKIT_BASELINE_WAV: /fixtures/baseline.wav
+  GSM_STRUCTURED_DIALOGUE: "1"
+  GSM_LIVEKIT_PIPECAT_SHADOW: "0"
+  GSM_B3_SHADOW_RECOVERY: "0"
+
+services:
+  migrate:
+    <<: *rc
+    environment: *api-environment
+  backend:
+    <<: *rc
+    environment: *api-environment
+  worker:
+    <<: *rc
+    # The authority client only permits local backend URLs on this QA runtime.
+    network_mode: service:backend
+    networks: !reset []
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:17891/', timeout=4)"]
+      interval: 5s
+      timeout: 6s
+      retries: 20
+    environment:
+      GSM_LIVEKIT_WORKER_QA: isolated-voice
+      GSM_LIVEKIT_BACKEND_URL: http://127.0.0.1:8000
+      LIVEKIT_URL: ws://livekit:7880
+      GSM_LIVEKIT_NATIVE_GRAPH_QA: "1"
+      GSM_LIVEKIT_CONSENT_QA: "true"
+      GSM_LIVEKIT_BASELINE_MODE: vietnote
+      GSM_LIVEKIT_BASELINE_WAV: /fixtures/baseline.wav
+      GSM_LIVEKIT_BARGE_FAST_VAD: "1"
+      GSM_LIVEKIT_VIETNOTE_MODEL_DIR: /model
+      GSM_LIVEKIT_VIETNOTE_TRACE: /qa/vietnote-trace.jsonl
+      GSM_LIVEKIT_AOEDE_QA: "1"
+      GOOGLE_TTS_STREAMING: "1"
+      GOOGLE_TTS_DISABLE_LOCAL_CAP: "0"
+      GOOGLE_STT_DISABLE_LOCAL_CAP: "0"
+      GSM_LIVEKIT_PIPECAT_SHADOW: "0"
+      GSM_B3_SHADOW_RECOVERY: "0"

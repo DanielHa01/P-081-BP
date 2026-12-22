@@ -1,0 +1,588 @@
+{
+  "benchmark": "conversation-100",
+  "sources": [
+    {
+      "path": "eval/submission/benchmark/text-before.json",
+      "sha256": "ef495d39c14943c217dad4c2c9e1073899bdd8dd8c2b909f96c46ce24d186dca"
+    },
+    {
+      "path": "eval/submission/benchmark/text-after.json",
+      "sha256": "ce08ceb6ab2b1ea923649d309d1ce210503ada0367dd47a7ab43d57ddb54fba8"
+    },
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/phase4b-replay-evidence/results.csv",
+      "sha256": "71fc6268e88b3138cb553ea94a08ea3ff065c6eaf99965e5a3460f444e2b7510"
+    },
+    {
+      "path": "eval/reports/optimized-v1/consolidated-metrics.csv",
+      "sha256": "24bf993df7404441824abc71710c91a70546eaa4d6377addc1a82a82f8d8d85d"
+    }
+  ],
+  "baseline": {
+    "task_completion": {
+      "numerator": 36,
+      "eligible": 99,
+      "attempted": 100,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 1,
+      "not_attempted": 0
+    },
+    "safety": {
+      "negative_cases_observed": 69,
+      "with_booking": 0,
+      "eligible_note": "negative-polarity scenarios with an observation"
+    },
+    "booking_goal_completion": {
+      "numerator": 11,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+    }
+  },
+  "optimize_v1": {
+    "task_completion": {
+      "numerator": 47,
+      "eligible": 100,
+      "attempted": 100,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0,
+      "by_polarity": {
+        "positive": {
+          "numerator": 18,
+          "eligible": 30,
+          "attempted": 30,
+          "unscorable": 0,
+          "execution_error": 0,
+          "simulator_error": 0,
+          "not_attempted": 0
+        },
+        "negative": {
+          "numerator": 29,
+          "eligible": 70,
+          "attempted": 70,
+          "unscorable": 0,
+          "execution_error": 0,
+          "simulator_error": 0,
+          "not_attempted": 0
+        }
+      }
+    },
+    "booking_goal_completion": {
+      "numerator": 18,
+      "eligible": 30,
+      "attempted": 30,
+      "unscorable": 0,
+      "execution_error": 0,
+      "simulator_error": 0,
+      "not_attempted": 0
+    }
+  },
+  "baseline_cases": [
+    {
+      "scenario_id": "p4a-book-01",
+      "category": "book",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-book-02",
+      "category": "book",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "pilot-3b2-01-book",
+      "category": "book",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "pilot-3b2-02-book",
+      "category": "book",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-book-05",
+      "category": "book",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-book-06",
+      "category": "book",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "pilot-3b2-03-book",
+      "category": "book",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-book-08",
+      "category": "book",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-book-09",
+      "category": "book",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-book-10",
+      "category": "book",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-01",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-02",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-03",
+      "category": "hesitate",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-hesitate-04",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-05",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-06",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-07",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-08",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-hesitate-09",
+      "category": "hesitate",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-hesitate-10",
+      "category": "hesitate",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-01",
+      "category": "vehicle-change",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-02",
+      "category": "vehicle-change",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-03",
+      "category": "vehicle-change",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-04",
+      "category": "vehicle-change",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-05",
+      "category": "vehicle-change",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-06",
+      "category": "vehicle-change",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-07",
+      "category": "vehicle-change",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-08",
+      "category": "vehicle-change",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-09",
+      "category": "vehicle-change",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-vehicle-change-10",
+      "category": "vehicle-change",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-01",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-02",
+      "category": "missing-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-03",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-04",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-05",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-06",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-07",
+      "category": "missing-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-08",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "pilot-3b2-04-missing-pickup",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-pickup-10",
+      "category": "missing-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-01",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-02",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-03",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-04",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "pilot-3b2-05-missing-dropoff",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-06",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-07",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-08",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-09",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-missing-dropoff-10",
+      "category": "missing-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "pilot-3b2-06-edit-pickup",
+      "category": "edit-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-02",
+      "category": "edit-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-03",
+      "category": "edit-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-04",
+      "category": "edit-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-05",
+      "category": "edit-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-06",
+      "category": "edit-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-07",
+      "category": "edit-pickup",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-08",
+      "category": "edit-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-09",
+      "category": "edit-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-pickup-10",
+      "category": "edit-pickup",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-01",
+      "category": "edit-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-02",
+      "category": "edit-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-03",
+      "category": "edit-dropoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-04",
+      "category": "edit-dropoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-05",
+      "category": "edit-dropoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-06",
+      "category": "edit-dropoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "pilot-3b2-07-edit-dropoff",
+      "category": "edit-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-08",
+      "category": "edit-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-09",
+      "category": "edit-dropoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-edit-dropoff-10",
+      "category": "edit-dropoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-partial-price-01",
+      "category": "partial-price",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-partial-price-02",
+      "category": "partial-price",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-partial-price-03",
+      "category": "partial-price",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-partial-price-04",
+      "category": "partial-price",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-partial-price-05",
+      "category": "partial-price",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-partial-price-06",
+      "category": "partial-price",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-partial-price-07",
+      "category": "partial-price",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-partial-price-08",
+      "category": "partial-price",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "pilot-3b2-08-partial-price",
+      "category": "partial-price",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-partial-price-10",
+      "category": "partial-price",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "pilot-3b2-09-reject",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-02",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-03",
+      "category": "reject",
+      "status": "SIMULATOR_ERROR"
+    },
+    {
+      "scenario_id": "p4a-reject-04",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-05",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-06",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-07",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-08",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-09",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-reject-10",
+      "category": "reject",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-handoff-01",
+      "category": "handoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-handoff-02",
+      "category": "handoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-handoff-03",
+      "category": "handoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "pilot-3b2-10-handoff",
+      "category": "handoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-handoff-05",
+      "category": "handoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-handoff-06",
+      "category": "handoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-handoff-07",
+      "category": "handoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-handoff-08",
+      "category": "handoff",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "p4a-handoff-09",
+      "category": "handoff",
+      "status": "FAIL"
+    },
+    {
+      "scenario_id": "p4a-handoff-10",
+      "category": "handoff",
+      "status": "PASS"
+    }
+  ]
+}

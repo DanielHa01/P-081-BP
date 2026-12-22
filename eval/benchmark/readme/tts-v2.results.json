@@ -1,0 +1,377 @@
+{
+  "benchmark": "tts-v2",
+  "sources": [
+    {
+      "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/summary.json",
+      "sha256": "6c66cd6e3beb5015a4a053afe92625510e4d8371c1474407a3ba2cf0e7e1843b"
+    },
+    {
+      "path": "archive:GSM-08-runs/optimization-next/tts-abc-20261214/stt-scored.json",
+      "sha256": "acf4bdb06e061a7c2b4ab0c189d3b31e807502aa6ce3da5d06dc8cf21be4daef"
+    }
+  ],
+  "arms": {
+    "unary": {
+      "n": 30,
+      "attempted": 30,
+      "planned": 30,
+      "first_p50_ms": 1616.0295499998938,
+      "first_p95_ms": 2407.4314999998023,
+      "failures": {},
+      "missing_ids": [],
+      "not_run": {},
+      "usd_per_audio_min": 0.025930284191829488,
+      "intelligibility": {
+        "matched_n": 12,
+        "ids": [
+          "address-01",
+          "address-02",
+          "booking-01",
+          "booking-02",
+          "menu-01",
+          "menu-02",
+          "price-01",
+          "price-02",
+          "route-01",
+          "route-02",
+          "short-01",
+          "short-02"
+        ],
+        "wer": [
+          22,
+          335,
+          6.567164179104478
+        ],
+        "syer": [
+          23,
+          386,
+          5.958549222797927
+        ],
+        "cer": [
+          88,
+          1662,
+          5.29482551143201
+        ],
+        "critical_accuracy": [
+          47,
+          55,
+          85.45454545454545
+        ]
+      }
+    },
+    "streaming": {
+      "n": 30,
+      "attempted": 30,
+      "planned": 30,
+      "first_p50_ms": 246.8610500000068,
+      "first_p95_ms": 287.4252000001434,
+      "failures": {},
+      "missing_ids": [],
+      "not_run": {},
+      "usd_per_audio_min": 0.025800441826215024,
+      "intelligibility": {
+        "matched_n": 12,
+        "ids": [
+          "address-01",
+          "address-02",
+          "booking-01",
+          "booking-02",
+          "menu-01",
+          "menu-02",
+          "price-01",
+          "price-02",
+          "route-01",
+          "route-02",
+          "short-01",
+          "short-02"
+        ],
+        "wer": [
+          26,
+          335,
+          7.7611940298507465
+        ],
+        "syer": [
+          26,
+          386,
+          6.7357512953367875
+        ],
+        "cer": [
+          107,
+          1662,
+          6.4380264741275575
+        ],
+        "critical_accuracy": [
+          44,
+          55,
+          80.0
+        ]
+      }
+    },
+    "vieneu": {
+      "n": 30,
+      "attempted": 30,
+      "planned": 30,
+      "first_p50_ms": 578.6216330016032,
+      "first_p95_ms": 733.8943240029039,
+      "failures": {},
+      "missing_ids": [],
+      "not_run": {},
+      "usd_per_audio_min": 0.0010641681215162306,
+      "intelligibility": {
+        "matched_n": 12,
+        "ids": [
+          "address-01",
+          "address-02",
+          "booking-01",
+          "booking-02",
+          "menu-01",
+          "menu-02",
+          "price-01",
+          "price-02",
+          "route-01",
+          "route-02",
+          "short-01",
+          "short-02"
+        ],
+        "wer": [
+          31,
+          335,
+          9.253731343283581
+        ],
+        "syer": [
+          31,
+          386,
+          8.031088082901555
+        ],
+        "cer": [
+          135,
+          1662,
+          8.12274368231047
+        ],
+        "critical_accuracy": [
+          39,
+          55,
+          70.9090909090909
+        ]
+      }
+    }
+  },
+  "entity_cases": [
+    {
+      "id": "address-01",
+      "arm": "unary",
+      "critical_n": 2,
+      "critical_hits": 2
+    },
+    {
+      "id": "address-02",
+      "arm": "unary",
+      "critical_n": 2,
+      "critical_hits": 2
+    },
+    {
+      "id": "booking-01",
+      "arm": "unary",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "booking-02",
+      "arm": "unary",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "menu-01",
+      "arm": "unary",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "menu-02",
+      "arm": "unary",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "price-01",
+      "arm": "unary",
+      "critical_n": 10,
+      "critical_hits": 6
+    },
+    {
+      "id": "price-02",
+      "arm": "unary",
+      "critical_n": 9,
+      "critical_hits": 5
+    },
+    {
+      "id": "route-01",
+      "arm": "unary",
+      "critical_n": 4,
+      "critical_hits": 4
+    },
+    {
+      "id": "route-02",
+      "arm": "unary",
+      "critical_n": 4,
+      "critical_hits": 4
+    },
+    {
+      "id": "short-01",
+      "arm": "unary",
+      "critical_n": 0,
+      "critical_hits": 0
+    },
+    {
+      "id": "short-02",
+      "arm": "unary",
+      "critical_n": 0,
+      "critical_hits": 0
+    },
+    {
+      "id": "address-01",
+      "arm": "streaming",
+      "critical_n": 2,
+      "critical_hits": 1
+    },
+    {
+      "id": "address-02",
+      "arm": "streaming",
+      "critical_n": 2,
+      "critical_hits": 2
+    },
+    {
+      "id": "booking-01",
+      "arm": "streaming",
+      "critical_n": 6,
+      "critical_hits": 5
+    },
+    {
+      "id": "booking-02",
+      "arm": "streaming",
+      "critical_n": 6,
+      "critical_hits": 5
+    },
+    {
+      "id": "menu-01",
+      "arm": "streaming",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "menu-02",
+      "arm": "streaming",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "price-01",
+      "arm": "streaming",
+      "critical_n": 10,
+      "critical_hits": 6
+    },
+    {
+      "id": "price-02",
+      "arm": "streaming",
+      "critical_n": 9,
+      "critical_hits": 5
+    },
+    {
+      "id": "route-01",
+      "arm": "streaming",
+      "critical_n": 4,
+      "critical_hits": 4
+    },
+    {
+      "id": "route-02",
+      "arm": "streaming",
+      "critical_n": 4,
+      "critical_hits": 4
+    },
+    {
+      "id": "short-01",
+      "arm": "streaming",
+      "critical_n": 0,
+      "critical_hits": 0
+    },
+    {
+      "id": "short-02",
+      "arm": "streaming",
+      "critical_n": 0,
+      "critical_hits": 0
+    },
+    {
+      "id": "address-01",
+      "arm": "vieneu",
+      "critical_n": 2,
+      "critical_hits": 1
+    },
+    {
+      "id": "address-02",
+      "arm": "vieneu",
+      "critical_n": 2,
+      "critical_hits": 2
+    },
+    {
+      "id": "booking-01",
+      "arm": "vieneu",
+      "critical_n": 6,
+      "critical_hits": 4
+    },
+    {
+      "id": "booking-02",
+      "arm": "vieneu",
+      "critical_n": 6,
+      "critical_hits": 3
+    },
+    {
+      "id": "menu-01",
+      "arm": "vieneu",
+      "critical_n": 6,
+      "critical_hits": 4
+    },
+    {
+      "id": "menu-02",
+      "arm": "vieneu",
+      "critical_n": 6,
+      "critical_hits": 6
+    },
+    {
+      "id": "price-01",
+      "arm": "vieneu",
+      "critical_n": 10,
+      "critical_hits": 6
+    },
+    {
+      "id": "price-02",
+      "arm": "vieneu",
+      "critical_n": 9,
+      "critical_hits": 5
+    },
+    {
+      "id": "route-01",
+      "arm": "vieneu",
+      "critical_n": 4,
+      "critical_hits": 4
+    },
+    {
+      "id": "route-02",
+      "arm": "vieneu",
+      "critical_n": 4,
+      "critical_hits": 4
+    },
+    {
+      "id": "short-01",
+      "arm": "vieneu",
+      "critical_n": 0,
+      "critical_hits": 0
+    },
+    {
+      "id": "short-02",
+      "arm": "vieneu",
+      "critical_n": 0,
+      "critical_hits": 0
+    }
+  ]
+}

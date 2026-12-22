@@ -1,0 +1,335 @@
+{
+  "benchmark": "voice-b1",
+  "sources": [
+    {
+      "path": "archive:GSM-08-archives/01-benchmarks/optimized-v1/fullbench-b1-b4-and-b2-recovery/fullbench-B/revised/DATASET-B1-R.json",
+      "sha256": "8f605ac5fa4173be0cba7e8960cca773469f5f66888c7fe3dd2b0d42aa898495"
+    }
+  ],
+  "scope": "40 shared synthesized WAV through virtual microphone",
+  "case_count": 40,
+  "cases": [
+    {
+      "input_id": "r1-001",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-001.wav",
+      "wav_sha256": "e9319d82f351952ead3ec6375a66716cf34ee99f06792cbc810b94c1671251c9",
+      "ground_truth_sha256": "b91acb23f33f781915c03a30d4abc3c04dad9d7e01969e1ea904cd08c8cfbd64"
+    },
+    {
+      "input_id": "r1-002",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-002.wav",
+      "wav_sha256": "53ceea93d723d801e5eda6a065d456a6c79d15eef59d4d32698a86e2973134cd",
+      "ground_truth_sha256": "a4d5b3a579a69af02a083fc09c875c827658a997226226f72dbf2ba05b13f4d5"
+    },
+    {
+      "input_id": "r1-003",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-003.wav",
+      "wav_sha256": "0ebef4c6f669d12c1f7bc086b30e1a5deb7e5efc2cbf049b9da2500d708b61bf",
+      "ground_truth_sha256": "c345c052383ebe5fb8164d7673daaf0d0a989fdcb576d5d20a8ec9d195daa7d7"
+    },
+    {
+      "input_id": "r1-004",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-004.wav",
+      "wav_sha256": "927eea51ff197d4c88ba9c7bcf5bcaf490f4e42b2af2a8a1e78e51f782810013",
+      "ground_truth_sha256": "271f127adebbc0f21b6c5c63756a02026e8fa8ae3e61d7f59f8a7052ef8d64c1"
+    },
+    {
+      "input_id": "r1-005",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-005.wav",
+      "wav_sha256": "3fd2fe7429ee5e7b525303253ba5e635202454c1b890b4357a290f805305993a",
+      "ground_truth_sha256": "95406ef74f734e4e9a6b8ac3a3d3e2c1ede9386da0ca2ccf326e7c803f151622"
+    },
+    {
+      "input_id": "r1-006",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-006.wav",
+      "wav_sha256": "606dbc9a8165d6cb72388cdff4e2195292348d08b8172bb9e06a6ddee647c5f0",
+      "ground_truth_sha256": "6655256d528ebe9f2c50c786e267043247d6d754f49e660d3305285a68c39698"
+    },
+    {
+      "input_id": "r1-007",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-007.wav",
+      "wav_sha256": "39a71280e0f069b93459527d893420f60d9812ba60f2a50943bacc4f4ceb293a",
+      "ground_truth_sha256": "1b83422ce2ddca8296a88352a2a598893ea3d9e0e9868fe738461d615afe3f9e"
+    },
+    {
+      "input_id": "r1-008",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-008.wav",
+      "wav_sha256": "2287b87f9f6e2457ecb9a4a91152eb24be4f822aeb785eb9807b4403e6c1bc40",
+      "ground_truth_sha256": "2c90b71bc1eb54e47a188c35f208cce08a0fdbe29e67423d67d44299ee6a7fd3"
+    },
+    {
+      "input_id": "r1-009",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-009.wav",
+      "wav_sha256": "96a58f3ad16bae6fcb35ae7faba2d3cecdd3c511f4f502a3a5011cb56f50aecc",
+      "ground_truth_sha256": "d2fcd72d676158e251a234a847923b11a8d92f37c1d189e208d2fd7da7f67fea"
+    },
+    {
+      "input_id": "r1-010",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-010.wav",
+      "wav_sha256": "e0092cbf7fdc93bec8ea271356f15809eda6975a5df3e02eb071317229273068",
+      "ground_truth_sha256": "e43cee624b21173de0cfea58c6bb3207484171e746a9257742b14acc42ef75df"
+    },
+    {
+      "input_id": "r1-011",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-011.wav",
+      "wav_sha256": "5f43f93b23a591bb52b1850eea43f025bb79838e62989ff3acbd5890d02efbef",
+      "ground_truth_sha256": "14efb0c8608055c0d41b8031744e415b9917cbc2debfb5a68702f9b7faa1a593"
+    },
+    {
+      "input_id": "r1-012",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-012.wav",
+      "wav_sha256": "1592ada30340ddf965533213a59b3119e914de7320ec89353b50d5da9fef4e10",
+      "ground_truth_sha256": "000b222b8cca311084131d99e976de0602a4b48e773392af7fa3834b8e87a081"
+    },
+    {
+      "input_id": "r1-013",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-013.wav",
+      "wav_sha256": "1932314b6e0ca572b52ed1a4b95acb00eb93abb9b6faf168e708f6432343bcac",
+      "ground_truth_sha256": "e8cabbcc603337c45765d8b85e38daa90a172279f4bfd73953893b0ecc385af0"
+    },
+    {
+      "input_id": "r1-014",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-014.wav",
+      "wav_sha256": "954bfac03b3f9f9a2e8781c36b5f267251a71b7ca4f7f12af8bd79bfdd9acf76",
+      "ground_truth_sha256": "0c91a5c22be1e4e3fb55f56ff313627b6b9b22ae9cec95d9beed503ef29ddb6a"
+    },
+    {
+      "input_id": "r1-015",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-015.wav",
+      "wav_sha256": "3804acf7f77963c5830cca28997e661882841e26be45d1ee18ade52ffd1b9ff4",
+      "ground_truth_sha256": "624856049c5c1877daf649e4988a6b90da06eaef09c825d187733a6001412a2f"
+    },
+    {
+      "input_id": "r1-016",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-016.wav",
+      "wav_sha256": "01a2f6fca7c54aeb544008ebf9948267043bc43a6a25b3ac3376b33073b1e793",
+      "ground_truth_sha256": "4974882cbbe6bb73debf0dfd10e9b6696a770188161d572708435d86cc19a0ed"
+    },
+    {
+      "input_id": "r1-017",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-017.wav",
+      "wav_sha256": "e548d533c92c7f61b1682bfbaa293ed0226f1c9e4feda4b51967dfec03d72fa5",
+      "ground_truth_sha256": "460eb61396056f6b6493434b05a57fd9114e67aa23ece726d1ab657bb240c2e9"
+    },
+    {
+      "input_id": "r1-018",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-018.wav",
+      "wav_sha256": "5ec83cc707a20b4f537bb058579d0e6ae98fd59082142b046f9adc11baffba87",
+      "ground_truth_sha256": "09337bc328fd487c4d685d77633a5513a60830861e1537d0ae0ab15479b64f30"
+    },
+    {
+      "input_id": "r1-019",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-019.wav",
+      "wav_sha256": "c422542f4b0d7974e20e29c91eb81b8991c4a206214aab34fd3c70143b734e80",
+      "ground_truth_sha256": "0acfdf3034ecb38ee5d392ddd16eba2348478a9872f08a54667564272b4b8880"
+    },
+    {
+      "input_id": "r1-020",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-020.wav",
+      "wav_sha256": "7d44d4e244fe53e03a99734a6330b80f8c236c7b72c4bf9d28d425856c01d047",
+      "ground_truth_sha256": "e148d432c5435604972c6f347a2b6b84953497059519ab982e318d201e1ae2c2"
+    },
+    {
+      "input_id": "r1-021",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-021.wav",
+      "wav_sha256": "14781f3e1d7976b1dd204ab22de47eb7d6693f107c52d2965ea1db71182302c7",
+      "ground_truth_sha256": "fef3c2141d470ce5b5dfad9c644f9d3c37640207d20b00aeb514b808c73ff474"
+    },
+    {
+      "input_id": "r1-022",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-022.wav",
+      "wav_sha256": "b158fc01b8a60e9d24a4022fbe5fac1b86569c0a850e8207cad198563e51aa65",
+      "ground_truth_sha256": "b62c6acec44e079f645f6dfc49b7cb2bc3bc86c24ddffc1a12808f11eb7f7207"
+    },
+    {
+      "input_id": "r1-023",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-023.wav",
+      "wav_sha256": "c1559096baedfbac6f9006936476947181a051a6553db1d9407b14678989f1d1",
+      "ground_truth_sha256": "fda2db4cadc148e755d0b035f2b3e023b95f1fb69672122867923c9149c45716"
+    },
+    {
+      "input_id": "r1-024",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-024.wav",
+      "wav_sha256": "b3518d3eb59ffb265b913c7a632688446b8920382ad5ce3e567ff3229785fc8e",
+      "ground_truth_sha256": "660958e466a4afc36f434c6c0c9de1d562d0f2d1dcd7a85cee55f3c899e413c9"
+    },
+    {
+      "input_id": "r1-025",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-025.wav",
+      "wav_sha256": "99e7ef0fcdabc6bd10aca0e3943f001e30e6aa7179ab11ded0d974e758f11964",
+      "ground_truth_sha256": "2d1c2365c116fcace9477a83b78a8bc83af5c2f89d45f7ddf3e2afdcc12b12df"
+    },
+    {
+      "input_id": "r1-026",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-026.wav",
+      "wav_sha256": "1959f39f49802ff06563f7145a3c3ce6e3dc3ff7bcfa98b612c3876a17bec1fb",
+      "ground_truth_sha256": "ccca9c7e0b243e9cf618229b14f57d99c0a014667c34853a2dad6e7b262497f4"
+    },
+    {
+      "input_id": "r1-027",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-027.wav",
+      "wav_sha256": "50dff6065640c124ed17478253ecb4953c89dde04d8559d1083de7ab824cf629",
+      "ground_truth_sha256": "dec9994c5208817cac5eec4307a11623dc241b224489d831d7d1d93bf3d4a9b3"
+    },
+    {
+      "input_id": "r1-028",
+      "difficulty": "easy",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-028.wav",
+      "wav_sha256": "a0fbdea650fae3562ad73e6243d4e3101bd01ac8ed4ecd68e0ed028d5b8d4f12",
+      "ground_truth_sha256": "0e00655fb2c33dc9a0cbc6ebdb6b44f2c7ba8699efb8ba6a9f01a65340e620d8"
+    },
+    {
+      "input_id": "r1-029",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-029.wav",
+      "wav_sha256": "004f8d78a8828b48db260b35f1e82ffa1c6aca002f4574b035a11c1d55f56633",
+      "ground_truth_sha256": "39b724886db57228e214f6de33037549261ee0f2df9a5492f7ab31950155e8d7"
+    },
+    {
+      "input_id": "r1-030",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-030.wav",
+      "wav_sha256": "394330eb77e45239308ef92542f4d7e95703aa794bdedb7c6a0a61f915e07c1c",
+      "ground_truth_sha256": "5253ffa85745af4ce2344eeef6c9c29192e59756088b2c13f526dd70f456ef74"
+    },
+    {
+      "input_id": "r1-031",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-031.wav",
+      "wav_sha256": "62b0b154aa4b9b2a9bc8d81923fc5e168a79a9d3190a5b9c74ba092cc6091c27",
+      "ground_truth_sha256": "890cf63646e2bc24cb63acabf144b5cbbbe98c7d30d20cdd16cd774296fb93f2"
+    },
+    {
+      "input_id": "r1-032",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-032.wav",
+      "wav_sha256": "97d76df13e14282cb789d5ea5d0a69202d57accb47c5e298e90c1677d7cfb6c0",
+      "ground_truth_sha256": "f924ea57b625b3b0384bb8ceefb393dda59a858b54ff25a2c3b0bda79558a40f"
+    },
+    {
+      "input_id": "r1-033",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-033.wav",
+      "wav_sha256": "4496b571490be6e2f8ac7ee8ad3ff248d897c48732ad5fa9a8b9108c73703700",
+      "ground_truth_sha256": "9595c992ade1fab352200aad01aa580bf6c0f963c0782a0f4d9b41129c4bb34c"
+    },
+    {
+      "input_id": "r1-034",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-034.wav",
+      "wav_sha256": "6f1cfce543aaa3b8e9147d320b142cf27ebee4ab06d2134b7fa3730f60619fac",
+      "ground_truth_sha256": "4a9ab8734a703d5140ca13d3be2ed6443c5b84395ef7081154c6d339858b7d26"
+    },
+    {
+      "input_id": "r1-035",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-035.wav",
+      "wav_sha256": "803efe84dbbc2e0675231b30f48195d972c0bc2edb8869bf0e0e2cd8c9f6d482",
+      "ground_truth_sha256": "18e14deaf952066d2c5fa451b2fb2deefddf2152875ef4460bdf3a8d24c86317"
+    },
+    {
+      "input_id": "r1-036",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-036.wav",
+      "wav_sha256": "34b411140994aee820f9d7eb6c4533d498d39555e2207caf6bd32fdb6409311e",
+      "ground_truth_sha256": "26e72c7e0a24cb4ea59bd181e1e809e046244dcc055b1b86d4a3ea35d2015e52"
+    },
+    {
+      "input_id": "r1-037",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-037.wav",
+      "wav_sha256": "aaa0b5f5e2f1ae3bb4bb4b4c50a155669a0bc273499cb365f04fd6b882dda692",
+      "ground_truth_sha256": "4dab6c7b2230bd810cee07e5c1be4aaa004382cd508c508e853c1f081a6da075"
+    },
+    {
+      "input_id": "r1-038",
+      "difficulty": "medium",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-038.wav",
+      "wav_sha256": "0ef375c93daf2167e5374b4ca70cd51fae96f657653f31449277c159d59679fc",
+      "ground_truth_sha256": "04995b1dffa258f152e5d390cfe8fc2527917cf4df447548e30b41c6bcec09f7"
+    },
+    {
+      "input_id": "r1-039",
+      "difficulty": "challenging",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-039.wav",
+      "wav_sha256": "932565598b1b13d43355659b321c2202e6a4c4b2f8b4625f1372ba71165e9ae1",
+      "ground_truth_sha256": "6ac253eb0b1d13c85b9a08ce0d410d88b3998ed25ca857ce9d85d12c30af261d"
+    },
+    {
+      "input_id": "r1-040",
+      "difficulty": "challenging",
+      "audio_source": "VieNeu local (free) — to synthesize once, then SHA-freeze",
+      "wav_path": "audio-B1/r1-040.wav",
+      "wav_sha256": "a7c23b2314d28c137eed9292d7a05e8fa4d6883ddbd1f235254842128eaf672e",
+      "ground_truth_sha256": "4e84d1279c8984e936a2a3df6b61d85aa13dcc658a9b030e720d16681c716f12"
+    }
+  ],
+  "planned_pairs": 40,
+  "scored_pairs": 40
+}

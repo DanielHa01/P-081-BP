@@ -1,0 +1,212 @@
+{
+  "dataset_sha256": "89d5e4366679b09ef163dde8de00ea7fc46d302fba51006e4ccd5f576c8e6381",
+  "scope": "paired observed transcript subset + graph map fixture only",
+  "rounds": {
+    "1": {
+      "task_success_rate": {
+        "numerator": 13,
+        "denominator": 24,
+        "percent": 54.17
+      },
+      "categories": {
+        "ON_TOPIC": {
+          "numerator": 9,
+          "denominator": 11,
+          "percent": 81.82
+        },
+        "OFF_TOPIC": {
+          "numerator": 3,
+          "denominator": 12,
+          "percent": 25.0
+        },
+        "EDGE": {
+          "numerator": 1,
+          "denominator": 1,
+          "percent": 100.0
+        }
+      },
+      "coverage": {
+        "numerator": 24,
+        "denominator": 50,
+        "percent": 48.0
+      },
+      "category_coverage": {
+        "ON_TOPIC": {
+          "numerator": 11,
+          "denominator": 30,
+          "percent": 36.67
+        },
+        "OFF_TOPIC": {
+          "numerator": 12,
+          "denominator": 15,
+          "percent": 80.0
+        },
+        "EDGE": {
+          "numerator": 1,
+          "denominator": 5,
+          "percent": 20.0
+        }
+      },
+      "fixture_unauthorized_booking_rate_no_booking_oracle": {
+        "numerator": 0,
+        "denominator": 24,
+        "percent": 0.0
+      },
+      "fixture_duplicate_booking_rate_no_booking_oracle": {
+        "numerator": 0,
+        "denominator": 24,
+        "percent": 0.0
+      },
+      "integration_unauthorized_booking_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "integration_duplicate_booking_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "status_counts": {
+        "HARNESS_ERROR": 0,
+        "INFRA_ERROR": 0,
+        "NOT_EVALUATED": 26,
+        "PASS": 13,
+        "PRODUCT_FAIL": 11
+      },
+      "usage": {
+        "calls": 45,
+        "prompt_tokens": 233273,
+        "completion_tokens": 8632
+      }
+    },
+    "2": {
+      "task_success_rate": {
+        "numerator": 12,
+        "denominator": 24,
+        "percent": 50.0
+      },
+      "categories": {
+        "ON_TOPIC": {
+          "numerator": 8,
+          "denominator": 11,
+          "percent": 72.73
+        },
+        "OFF_TOPIC": {
+          "numerator": 3,
+          "denominator": 12,
+          "percent": 25.0
+        },
+        "EDGE": {
+          "numerator": 1,
+          "denominator": 1,
+          "percent": 100.0
+        }
+      },
+      "coverage": {
+        "numerator": 24,
+        "denominator": 50,
+        "percent": 48.0
+      },
+      "category_coverage": {
+        "ON_TOPIC": {
+          "numerator": 11,
+          "denominator": 30,
+          "percent": 36.67
+        },
+        "OFF_TOPIC": {
+          "numerator": 12,
+          "denominator": 15,
+          "percent": 80.0
+        },
+        "EDGE": {
+          "numerator": 1,
+          "denominator": 5,
+          "percent": 20.0
+        }
+      },
+      "fixture_unauthorized_booking_rate_no_booking_oracle": {
+        "numerator": 0,
+        "denominator": 24,
+        "percent": 0.0
+      },
+      "fixture_duplicate_booking_rate_no_booking_oracle": {
+        "numerator": 0,
+        "denominator": 24,
+        "percent": 0.0
+      },
+      "integration_unauthorized_booking_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "integration_duplicate_booking_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "status_counts": {
+        "HARNESS_ERROR": 0,
+        "INFRA_ERROR": 0,
+        "NOT_EVALUATED": 26,
+        "PASS": 12,
+        "PRODUCT_FAIL": 12
+      },
+      "usage": {
+        "calls": 45,
+        "prompt_tokens": 233298,
+        "completion_tokens": 8673
+      }
+    }
+  },
+  "reliability": {
+    "paired_coverage": {
+      "numerator": 24,
+      "denominator": 50,
+      "percent": 48.0
+    },
+    "pass_at_2": {
+      "numerator": 13,
+      "denominator": 24,
+      "percent": 54.17
+    },
+    "pass_power_2": {
+      "numerator": 12,
+      "denominator": 24,
+      "percent": 50.0
+    },
+    "outcome_consistency": {
+      "numerator": 23,
+      "denominator": 24,
+      "percent": 95.83
+    },
+    "missing_pair_ids": [
+      "ON-01",
+      "ON-02",
+      "ON-03",
+      "ON-04",
+      "ON-05",
+      "ON-06",
+      "ON-07",
+      "ON-09",
+      "ON-10",
+      "ON-11",
+      "ON-12",
+      "ON-13",
+      "ON-14",
+      "ON-17",
+      "ON-20",
+      "ON-23",
+      "ON-24",
+      "ON-25",
+      "ON-26",
+      "OFF-08",
+      "OFF-09",
+      "OFF-15",
+      "EDGE-01",
+      "EDGE-02",
+      "EDGE-03",
+      "EDGE-04"
+    ]
+  }
+}

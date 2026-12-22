@@ -1,0 +1,3 @@
+# Preserve the audited checksums for these verbatim notes with mixed line endings.
+/task4/claude-coverage-notes.md -text
+/task4/claude-feature-spotcheck.md -text

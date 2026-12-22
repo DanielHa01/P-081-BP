@@ -1,0 +1,75 @@
+{
+  "original_1": {
+    "adapter_ttfa_ms": {
+      "n": 5,
+      "p50": 1686.008,
+      "p95": 2737.3142
+    },
+    "rtf": {
+      "n": 5,
+      "p50": 0.13362426314362144,
+      "p95": 0.1641156425105219
+    },
+    "host_tts_success": 5,
+    "host_tts_attempts": 5,
+    "google_rpc_attempts": 5,
+    "google_rpc_usable_audio": 5,
+    "ledger_success": 5,
+    "client_first_audio": 5,
+    "source_sha256": {
+      "load/raw/traces.json": "aaca9b5fe168283dba92a03ceedf2cce2892b5ce92af68378d637ff0c709f78a",
+      "load/raw/run1/usage/google-usage.jsonl": "c10cacb5d4fd22b6ce02659ddbf3d70f54c62318e54129ac1e26691913b03a9b",
+      "load/raw/run1/qa-wire.jsonl": "9151fd24ba3260309ec1962a2a9b9737b7d8601800e5ddb0c0191c41726b9d6f"
+    }
+  },
+  "replay_1": {
+    "adapter_ttfa_ms": {
+      "n": 5,
+      "p50": 1628.211,
+      "p95": 2658.5786
+    },
+    "rtf": {
+      "n": 5,
+      "p50": 0.13739778082540882,
+      "p95": 0.17768915050497305
+    },
+    "host_tts_success": 5,
+    "host_tts_attempts": 5,
+    "google_rpc_attempts": 5,
+    "google_rpc_usable_audio": 5,
+    "ledger_success": 5,
+    "client_first_audio": 5,
+    "source_sha256": {
+      "stage5-spans/traces.json": "9035c60875ee13e5689367e89755fe61df38fe815eb69f18381f4536184f5abc",
+      "stage1-replay/qa1-singlesession-replay-20261207-dirname-qa5-20261207/usage/google-usage.jsonl": "f68e6eaca75f0c99689665d0174d5dab5afb2752de8cb459c03c10466aa11573",
+      "stage1-replay/qa1-singlesession-replay-20261207-dirname-qa5-20261207/s1-qa-wire.jsonl": "6f114512cfc22bd11dd3a5d2a1ac8594c5ddb60058c672d4eac3d1f6cc3dd41c"
+    }
+  },
+  "stage_5": {
+    "adapter_ttfa_ms": {
+      "n": 20,
+      "p50": 1400.42,
+      "p95": 2945.850499999999
+    },
+    "rtf": {
+      "n": 19,
+      "p50": 0.13937090669303612,
+      "p95": 0.1728375024338332
+    },
+    "host_tts_success": 20,
+    "host_tts_attempts": 21,
+    "google_rpc_attempts": 20,
+    "google_rpc_usable_audio": 20,
+    "ledger_success": 19,
+    "client_first_audio": 20,
+    "source_sha256": {
+      "stage5-spans/traces.json": "9035c60875ee13e5689367e89755fe61df38fe815eb69f18381f4536184f5abc",
+      "stage5/qa5b-20261207/usage/google-usage.jsonl": "29c1562a87f3e9d7004195b88d8629ab63d4108e8157376ca92f522e52e54827",
+      "stage5/qa5b-20261207/s1-qa-wire.jsonl": "8f511b5469eea51a758d0ee90d7d1e6eb1118deaa9b6c91a25c473cd2683663c",
+      "stage5/qa5b-20261207/s2-qa-wire.jsonl": "11210c059fcf4e822100e2b950ef07817dad2b529218faa9e71a42fb9c679709",
+      "stage5/qa5b-20261207/s3-qa-wire.jsonl": "3ade8a8dbad67f99d948572999f876ed74b71640f94c2daf186aad255cd6918e",
+      "stage5/qa5b-20261207/s4-qa-wire.jsonl": "6c0d98b409c9d1d61ac443283bb63a0196ed49d29ca31125a37303efb929dcd8",
+      "stage5/qa5b-20261207/s5-qa-wire.jsonl": "6facb638b61c01567e769dc0514d7a81f1dc40a961e45830302db427c791b2ee"
+    }
+  }
+}

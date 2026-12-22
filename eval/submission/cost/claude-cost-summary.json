@@ -1,0 +1,270 @@
+{
+ "summary": {
+  "P3_before": {
+   "attempts": 40,
+   "conversations": 40,
+   "elapsed_min_all_attempts": 150.87439033333334,
+   "elapsed_min_conversations_only": 150.87439033333334,
+   "booking_raw": 11,
+   "booking_correct": 6,
+   "book_cases": 17,
+   "task_pass": 8,
+   "cost": {
+    "deepseek_product": 0.5922381,
+    "tts": 2.04285,
+    "stt": 0.23013333333333333,
+    "vietmap": 0.632,
+    "jev": 0.00011578710044616637,
+    "product_direct": 3.4973372204337796,
+    "simulator_deepseek": 0.15590676544401544,
+    "vm_compute": 1.0434883795888106,
+    "inclusive": 4.696732365466605
+   },
+   "cost_vm_active_window": 4.437295596387032,
+   "per_min": {
+    "product_direct": 0.0231804563564894,
+    "inclusive": 0.031130083475995565,
+    "inclusive_active": 0.029410528762260593
+   },
+   "per_conv": {
+    "product_direct": 0.08743343051084448,
+    "inclusive": 0.11741830913666514
+   },
+   "per_correct_booking": {
+    "product_direct": 0.5828895367389633,
+    "inclusive": 0.7827887275777675
+   },
+   "per_raw_booking": {
+    "product_direct": 0.3179397473121618,
+    "inclusive": 0.4269756695878732
+   },
+   "units": {
+    "tts_chars": 68095,
+    "stt_s": 863,
+    "vietmap_req": 316,
+    "ds_product_in": 1713959,
+    "ds_product_out": 65042,
+    "ds_product_reqs": 377,
+    "ds_unfinished": 0
+   }
+  },
+  "P3_after": {
+   "attempts": 49,
+   "conversations": 33,
+   "elapsed_min_all_attempts": 110.73620713333334,
+   "elapsed_min_conversations_only": 102.03620713333333,
+   "booking_raw": 5,
+   "booking_correct": 3,
+   "book_cases": 12,
+   "task_pass": 7,
+   "cost": {
+    "deepseek_product": 0.5254629,
+    "tts": 1.93818,
+    "stt": 0.0,
+    "vietmap": 0.778,
+    "jev": 8.404889955383364e-05,
+    "product_direct": 3.241726948899554,
+    "simulator_deepseek": 0.13353743455598455,
+    "vm_compute": 0.7529888426334123,
+    "inclusive": 4.128253226088951
+   },
+   "cost_vm_active_window": 3.951539995168524,
+   "per_min": {
+    "product_direct": 0.02927431806469867,
+    "inclusive": 0.0372800670436389,
+    "inclusive_active": 0.03568426350751405
+   },
+   "per_conv": {
+    "product_direct": 0.09823414996665315,
+    "inclusive": 0.1250985826087561
+   },
+   "per_correct_booking": {
+    "product_direct": 1.0805756496331846,
+    "inclusive": 1.376084408696317
+   },
+   "per_raw_booking": {
+    "product_direct": 0.6483453897799107,
+    "inclusive": 0.8256506452177902
+   },
+   "units": {
+    "tts_chars": 64606,
+    "stt_s": 0,
+    "vietmap_req": 389,
+    "ds_product_in": 1506991,
+    "ds_product_out": 61138,
+    "ds_product_reqs": 383,
+    "ds_unfinished": 4
+   }
+  },
+  "after_post_recovery": {
+   "attempts": 54,
+   "conversations": 38,
+   "elapsed_min_all_attempts": 126.2264644,
+   "elapsed_min_conversations_only": 117.5264644,
+   "booking_raw": 9,
+   "booking_correct": 6,
+   "book_cases": 17,
+   "task_pass": 10,
+   "cost": {
+    "deepseek_product": 0.6093122999999999,
+    "tts": 2.2316700000000003,
+    "stt": 0.0,
+    "vietmap": 0.882,
+    "jev": 0.00024196889955383364,
+    "product_direct": 3.723224268899554,
+    "simulator_deepseek": 0.15591803455598455,
+    "vm_compute": 0.9481043981889676,
+    "inclusive": 4.827246701644507
+   },
+   "cost_vm_active_window": 4.6505334707240795,
+   "per_min": {
+    "product_direct": 0.029496384031648074,
+    "inclusive": 0.03824274667432186,
+    "inclusive_active": 0.03684277693136495
+   },
+   "per_conv": {
+    "product_direct": 0.09797958602367247,
+    "inclusive": 0.12703280793801333
+   },
+   "per_correct_booking": {
+    "product_direct": 0.6205373781499256,
+    "inclusive": 0.8045411169407511
+   },
+   "per_raw_booking": {
+    "product_direct": 0.41369158543328377,
+    "inclusive": 0.5363607446271674
+   },
+   "units": {
+    "tts_chars": 74389,
+    "stt_s": 0,
+    "vietmap_req": 441,
+    "ds_product_in": 1748373,
+    "ds_product_out": 70667,
+    "ds_product_reqs": 445,
+    "ds_unfinished": 4
+   }
+  },
+  "P4_after": {
+   "attempts": 5,
+   "conversations": 5,
+   "elapsed_min_all_attempts": 15.490257266666667,
+   "elapsed_min_conversations_only": 15.490257266666667,
+   "booking_raw": 4,
+   "booking_correct": 3,
+   "book_cases": 5,
+   "task_pass": 3,
+   "cost": {
+    "deepseek_product": 0.0838494,
+    "tts": 0.29349000000000003,
+    "stt": 0.0,
+    "vietmap": 0.10400000000000001,
+    "jev": 0.00015792,
+    "product_direct": 0.48149732000000006,
+    "simulator_deepseek": 0.0223806,
+    "vm_compute": 0.19511555555555543,
+    "inclusive": 0.6989934755555556
+   },
+   "cost_vm_active_window": 0.6989934755555556,
+   "per_min": {
+    "product_direct": 0.031083881417265383,
+    "inclusive": 0.04512471700903979,
+    "inclusive_active": 0.04512471700903979
+   },
+   "per_conv": {
+    "product_direct": 0.09629946400000002,
+    "inclusive": 0.13979869511111112
+   },
+   "per_correct_booking": {
+    "product_direct": 0.1604991066666667,
+    "inclusive": 0.2329978251851852
+   },
+   "per_raw_booking": {
+    "product_direct": 0.12037433000000002,
+    "inclusive": 0.1747483688888889
+   },
+   "units": {
+    "tts_chars": 9783,
+    "stt_s": 0,
+    "vietmap_req": 52,
+    "ds_product_in": 241382,
+    "ds_product_out": 9529,
+    "ds_product_reqs": 62,
+    "ds_unfinished": 0
+   }
+  }
+ },
+ "meta": {
+  "vm_hours": {
+   "H_report_end": 4.00277777777778,
+   "H_last_evidence_end": 2.477777777777778,
+   "I": 2.278611111111111,
+   "P4": 0.6822222222222218
+  },
+  "last_result_mtime": {
+   "H": "21:34:30Z",
+   "I": "21:16:55Z"
+  },
+  "sim_rows_alloc": {
+   "P3_before": 292.2123552123552,
+   "P3_after": 249.7876447876448,
+   "P4_after": 40
+  },
+  "bk": {
+   "P3_before": {
+    "raw": 11,
+    "book_cases": 17,
+    "correct": 6
+   },
+   "P3_after": {
+    "book_cases": 12,
+    "raw": 5,
+    "correct": 3
+   },
+   "P4_after": {
+    "raw": 4,
+    "correct": 3,
+    "book_cases": 5
+   }
+  },
+  "share_seconds": {
+   "H/base": 4947.202142,
+   "H/opt": 3369.7462299999997,
+   "I/base": 4105.261278,
+   "I/opt": 3274.426198,
+   "P4/opt": 929.415436
+  },
+  "simcalls": {
+   "H/base": 150,
+   "H/opt": 109,
+   "I/base": 131,
+   "I/opt": 131,
+   "P4/opt": 40
+  },
+  "vm_win": {
+   "P3_H": {
+    "start": 19.09722222222222,
+    "end_report": 23.1,
+    "src": "end = report claim only (VM self-delete 23:06Z); no local delete log"
+   },
+   "P3_I": {
+    "start": 19.09722222222222,
+    "end": 21.375833333333333,
+    "src": "phase3/vm_created_utc.txt, vmI_deleted_utc.txt"
+   },
+   "P4": {
+    "start": 2.8486111111111114,
+    "end": 3.5308333333333333,
+    "src": "phase4/vm_created_utc.txt, vm_deleted_utc.txt"
+   }
+  }
+ },
+ "price": {
+  "deepseek_in_per_mtok": 0.3,
+  "deepseek_out_per_mtok": 1.2,
+  "jev_in_per_mtok": 0.042,
+  "tts_per_mchar": 30.0,
+  "stt_per_min": 0.016,
+  "vietmap_per_req": 0.002,
+  "vm_per_hr": 0.286
+ }
+}

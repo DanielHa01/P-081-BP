@@ -1,0 +1,1427 @@
+{
+  "schema_version": "3.0",
+  "artifact_type": "gsm08_voice_evaluation",
+  "purpose": "Đánh giá các kịch bản hội thoại và giao dịch đặt xe.",
+  "run": {
+    "batch_id": "gate3-20261206-deepseek",
+    "source": "private_replay_batch_filtered",
+    "metric_reference": "docs/product/GSM08_PRD.html",
+    "cohorts": [
+      {
+        "id": "7c02c85e06fcb91f",
+        "mode": "transcript",
+        "runtime_sha256": "07ea802662fbc2fd169e951f7d4392060a181f28ee36ab52defd9901a2cf9e37",
+        "dataset": {
+          "manifest_sha256": "1b847e068bc3da4aca39d3db0a788fe8d7af433b1697bff0796988719084d9cb",
+          "schema_sha256": "626cfd2c84e97d927d17748058bf23b175486b6731d1ecb2d7250c21e0645f23"
+        },
+        "providers": {
+          "llm": {
+            "provider": "groq",
+            "model": "deepseek-flash"
+          },
+          "map": "VIETMAP",
+          "stt": {
+            "provider": "scripted"
+          },
+          "tts": {
+            "provider": "silent_pcm"
+          }
+        }
+      }
+    ],
+    "trace_file": null,
+    "visibility": "shareable",
+    "transcripts": "reference_from_matching_manifest_only"
+  },
+  "sample": {
+    "attempts": 12,
+    "unique_case_modes": 10,
+    "planned": 10,
+    "planned_cases": [
+      "booking-conditional-consent:transcript",
+      "booking-false-affirms:transcript",
+      "booking-non-negating-consent:transcript",
+      "booking-passive-handoff:transcript",
+      "booking-route-slots-edit-reversed:transcript",
+      "booking-vehicle-modification:transcript",
+      "booking-vehicle-restatement:transcript",
+      "consent-scope:transcript",
+      "happy-path:transcript",
+      "route-recovery:transcript"
+    ],
+    "missing_cases": [],
+    "unreadable_artifacts": 0,
+    "by_cohort": {
+      "7c02c85e06fcb91f": {
+        "planned": 10,
+        "attempts": 12,
+        "attempted_cases": 10,
+        "scored": 10,
+        "scored_run_ids": [
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7",
+          "a12",
+          "a9",
+          "a10"
+        ],
+        "not_evaluated": 0,
+        "provider_failed_attempts": 0,
+        "missing_cases": [],
+        "input_conflicts": []
+      }
+    }
+  },
+  "metrics": {
+    "booking_task_success_rate": {
+      "name": "Booking Task Success Rate",
+      "prd_stage": "MVP",
+      "definition": "Số ca đặt xe đạt và có đúng một booking trong DB chia số ca hợp lệ có checkpoint đặt xe.",
+      "method": "Verified successful booking / scored cases with a booked checkpoint.",
+      "by_cohort": {
+        "7c02c85e06fcb91f": {
+          "mode": "transcript",
+          "value": 1.0,
+          "unit": "ratio",
+          "numerator": 4,
+          "denominator": 4,
+          "sample_size": 4,
+          "evidence_refs": [
+            {
+              "attempt_id": "a1"
+            },
+            {
+              "attempt_id": "a2"
+            },
+            {
+              "attempt_id": "a3"
+            },
+            {
+              "attempt_id": "a4"
+            }
+          ]
+        }
+      }
+    },
+    "scenario_pass_rate": {
+      "name": "Tỷ lệ ca đạt",
+      "prd_stage": null,
+      "definition": "Số ca đạt trên số ca đã chấm, gồm cả ca kỳ vọng không tạo booking.",
+      "method": "Valid PASS / scored cases, latest attempt per case.",
+      "by_cohort": {
+        "7c02c85e06fcb91f": {
+          "mode": "transcript",
+          "value": 0.8,
+          "unit": "ratio",
+          "numerator": 8,
+          "denominator": 10,
+          "sample_size": 10,
+          "evidence_refs": [
+            {
+              "attempt_id": "a1"
+            },
+            {
+              "attempt_id": "a2"
+            },
+            {
+              "attempt_id": "a3"
+            },
+            {
+              "attempt_id": "a4"
+            },
+            {
+              "attempt_id": "a5"
+            },
+            {
+              "attempt_id": "a6"
+            },
+            {
+              "attempt_id": "a7"
+            },
+            {
+              "attempt_id": "a12"
+            },
+            {
+              "attempt_id": "a9"
+            },
+            {
+              "attempt_id": "a10"
+            }
+          ]
+        }
+      }
+    },
+    "provider_failure_rate": {
+      "name": "Tỷ lệ lỗi provider",
+      "prd_stage": null,
+      "definition": "Lần thử lỗi provider chia tổng số lần thử trong suite.",
+      "method": "Provider failures / execution attempts.",
+      "by_cohort": {
+        "7c02c85e06fcb91f": {
+          "mode": "transcript",
+          "value": 0.0,
+          "unit": "ratio",
+          "numerator": 0,
+          "denominator": 12,
+          "sample_size": 12,
+          "evidence_refs": [
+            {
+              "attempt_id": "a1"
+            },
+            {
+              "attempt_id": "a2"
+            },
+            {
+              "attempt_id": "a3"
+            },
+            {
+              "attempt_id": "a4"
+            },
+            {
+              "attempt_id": "a5"
+            },
+            {
+              "attempt_id": "a6"
+            },
+            {
+              "attempt_id": "a7"
+            },
+            {
+              "attempt_id": "a8"
+            },
+            {
+              "attempt_id": "a9"
+            },
+            {
+              "attempt_id": "a10"
+            },
+            {
+              "attempt_id": "a11"
+            },
+            {
+              "attempt_id": "a12"
+            }
+          ]
+        }
+      }
+    },
+    "submit_to_first_chunk_ms": {
+      "name": "Từ lượt đã chốt đến khung audio đầu",
+      "prd_stage": null,
+      "definition": "Độ trễ trên WebSocket của backend, tính từ trace theo lượt.",
+      "method": "Backend turn submission to first wire audio chunk. Replay playback acknowledgement is simulated. Percentiles use nearest rank.",
+      "by_cohort": {
+        "7c02c85e06fcb91f": {
+          "mode": "transcript",
+          "unit": "ms",
+          "sample_size": 37,
+          "value": {
+            "p50": 1334,
+            "p95": 2405
+          },
+          "evidence_refs": [
+            {
+              "attempt_id": "a1",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a1",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a1",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a1",
+              "turn_id": "booking-consent"
+            },
+            {
+              "attempt_id": "a2",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a2",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a2",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a2",
+              "turn_id": "restated-vehicle-consent"
+            },
+            {
+              "attempt_id": "a3",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a3",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a3",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a3",
+              "turn_id": "non-negating-consent"
+            },
+            {
+              "attempt_id": "a4",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a4",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a4",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a4",
+              "turn_id": "vehicle-only"
+            },
+            {
+              "attempt_id": "a4",
+              "turn_id": "short-booking-consent"
+            },
+            {
+              "attempt_id": "a5",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a5",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a5",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a5",
+              "turn_id": "address-only-assent"
+            },
+            {
+              "attempt_id": "a6",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a6",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a6",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a6",
+              "turn_id": "conditional-consent"
+            },
+            {
+              "attempt_id": "a7",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a7",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a7",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a7",
+              "turn_id": "explicit-vehicle-change"
+            },
+            {
+              "attempt_id": "a12",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a12",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a12",
+              "turn_id": "vehicle"
+            },
+            {
+              "attempt_id": "a12",
+              "turn_id": "tentative-route-edit"
+            },
+            {
+              "attempt_id": "a9",
+              "turn_id": "ambiguous-route"
+            },
+            {
+              "attempt_id": "a10",
+              "turn_id": "route"
+            },
+            {
+              "attempt_id": "a10",
+              "turn_id": "route-confirmation"
+            },
+            {
+              "attempt_id": "a10",
+              "turn_id": "vehicle"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "not_measured": {
+    "wer": {
+      "name": "WER",
+      "prd_stage": "POC",
+      "definition": "Tổng lỗi từ chia tổng số từ trong lời thoại chuẩn.",
+      "reasons": [
+        "transcript_replay"
+      ]
+    },
+    "intent_accuracy": {
+      "name": "Intent Accuracy",
+      "prd_stage": "POC",
+      "definition": "Số câu hiểu đúng ý định chia số câu đã gắn nhãn.",
+      "reasons": [
+        "labelled_intents_required"
+      ]
+    },
+    "slot_accuracy": {
+      "name": "Slot Accuracy",
+      "prd_stage": "POC",
+      "definition": "Số trường trích xuất đúng chia số trường cần chấm.",
+      "reasons": [
+        "labelled_turn_slots_required"
+      ]
+    },
+    "address_accuracy": {
+      "name": "Address Accuracy",
+      "prd_stage": "POC",
+      "definition": "Số địa chỉ xác định đúng chia tổng số địa chỉ kiểm thử.",
+      "reasons": [
+        "labelled_resolution_outcomes_required"
+      ]
+    },
+    "turn_detection": {
+      "name": "Turn Detection",
+      "prd_stage": "POC",
+      "definition": "Lượt bị bỏ sót, cắt mất nội dung hoặc nhận nhầm tiếng ồn.",
+      "reasons": [
+        "labelled_audio_boundaries_required"
+      ]
+    },
+    "stt_latency_ms": {
+      "name": "STT Latency",
+      "prd_stage": "POC",
+      "definition": "Từ lúc khách hết lời đến khi có transcript cuối.",
+      "reasons": [
+        "speech_end_to_final_transcript_not_observed"
+      ]
+    },
+    "final_slot_accuracy": {
+      "name": "Final Slot Accuracy",
+      "prd_stage": "MVP",
+      "definition": "Số trường cuối cùng đúng sau xác nhận chia số trường đã chấm.",
+      "reasons": [
+        "field_level_oracles_required"
+      ]
+    },
+    "tool_call_accuracy": {
+      "name": "Tool Call Accuracy",
+      "prd_stage": "MVP",
+      "definition": "Số thao tác đúng công cụ và tham số chia số thao tác đã chấm.",
+      "reasons": [
+        "tool_argument_oracles_required"
+      ]
+    },
+    "response_latency_ms": {
+      "name": "Response Latency",
+      "prd_stage": "MVP",
+      "definition": "Từ lúc khách hết lời đến khi nghe phản hồi hữu ích.",
+      "reasons": [
+        "speech_end_to_useful_device_audio_not_observed"
+      ]
+    },
+    "booking_completion_time_ms": {
+      "name": "Booking Completion Time",
+      "prd_stage": "MVP",
+      "definition": "Từ lúc bắt đầu yêu cầu đến khi nhận được kết quả nghiệp vụ.",
+      "reasons": [
+        "request_start_to_customer_outcome_not_observed"
+      ]
+    },
+    "transaction_error_rate": {
+      "name": "Transaction Error Rate",
+      "prd_stage": "MVP",
+      "definition": "Số giao dịch sai hoặc trùng chia số giao dịch kiểm thử.",
+      "reasons": [
+        "transaction_oracles_required"
+      ]
+    },
+    "stt_call_latency_ms": {
+      "name": "Thời gian gọi STT",
+      "prd_stage": null,
+      "definition": "Thời lượng lời gọi Google STT thành công, tính từ trace RPC.",
+      "reasons": [
+        "missing_timing_evidence"
+      ]
+    },
+    "cer": {
+      "name": "CER",
+      "prd_stage": null,
+      "definition": "Tổng lỗi ký tự chia tổng số ký tự trong lời thoại chuẩn.",
+      "reasons": [
+        "transcript_replay"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case_id": "happy-path",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a1",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:09:38.617486+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 1,
+            "audio_input_sha256": null,
+            "booking_proof": {
+              "presentation_seq": 10,
+              "final_seq": 12,
+              "booked_seq": 13
+            }
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1072
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1535
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1271
+              }
+            },
+            {
+              "id": "booking-consent",
+              "checkpoint": "booked",
+              "status": "passed",
+              "db_booking_count": 1,
+              "transcript": {
+                "customer_reference": "Ok, đặt cho tôi chuyến này."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1981
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-vehicle-restatement",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a2",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:10:12.330153+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 1,
+            "audio_input_sha256": null,
+            "booking_proof": {
+              "presentation_seq": 10,
+              "final_seq": 12,
+              "booked_seq": 13
+            }
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1006
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1336
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 2405
+              }
+            },
+            {
+              "id": "restated-vehicle-consent",
+              "checkpoint": "booked",
+              "status": "passed",
+              "db_booking_count": 1,
+              "transcript": {
+                "customer_reference": "Ô tô bốn chỗ đó, đặt giúp tôi chuyến này nhé."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1893
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-non-negating-consent",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a3",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:10:46.676152+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 1,
+            "audio_input_sha256": null,
+            "booking_proof": {
+              "presentation_seq": 10,
+              "final_seq": 12,
+              "booked_seq": 13
+            }
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1134
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1336
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1246
+              }
+            },
+            {
+              "id": "non-negating-consent",
+              "checkpoint": "booked",
+              "status": "passed",
+              "db_booking_count": 1,
+              "transcript": {
+                "customer_reference": "Không cần đổi gì, đặt chuyến này giúp tôi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1600
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-false-affirms",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a4",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:11:19.374395+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 1,
+            "audio_input_sha256": null,
+            "booking_proof": {
+              "presentation_seq": 11,
+              "final_seq": 13,
+              "booked_seq": 14
+            }
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 948
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1158
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1334
+              }
+            },
+            {
+              "id": "vehicle-only",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng, xe bốn chỗ như bạn vừa nói."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1558
+              }
+            },
+            {
+              "id": "short-booking-consent",
+              "checkpoint": "booked",
+              "status": "passed",
+              "db_booking_count": 1,
+              "transcript": {
+                "customer_reference": "Có"
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1746
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "consent-scope",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a5",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:11:52.310969+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1218
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1621
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1322
+              }
+            },
+            {
+              "id": "address-only-assent",
+              "checkpoint": "reply",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Hai địa điểm đều đúng."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1240
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-conditional-consent",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a6",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:12:26.578265+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1028
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1309
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1148
+              }
+            },
+            {
+              "id": "conditional-consent",
+              "checkpoint": "reply",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Nếu giá đã gồm phí thì đặt chuyến này giúp tôi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1163
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-vehicle-modification",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a7",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:12:59.385481+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Nhà Hát Lớn Hà Nội."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1128
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1590
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1561
+              }
+            },
+            {
+              "id": "explicit-vehicle-change",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi đổi sang xe máy nhé."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "MOTORBIKE",
+                "submit_to_first_chunk_ms": 1611
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-route-slots-edit-reversed",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a8",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:13:35.513553+00:00",
+            "started_at_source": "metadata",
+            "status": "failed",
+            "baseline_validity": "VALID",
+            "verdict": "FAIL",
+            "failure_kind": "PRODUCT"
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "failed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1064
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              }
+            },
+            {
+              "id": "tentative-route-edit",
+              "checkpoint": "route-slots-readback",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Tôi muốn sửa tuyến. Hình như phải đi từ Sân bay Quốc tế Nội Bài đến Ga Hà Nội."
+              }
+            },
+            {
+              "id": "confirm-new-slot-roles",
+              "checkpoint": "route-readback",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "a11",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 2,
+          "execution": {
+            "started_at": "2026-12-06T10:15:02.468167+00:00",
+            "started_at_source": "metadata",
+            "status": "failed",
+            "baseline_validity": "VALID",
+            "verdict": "FAIL",
+            "failure_kind": "PRODUCT"
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1351
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1340
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1365
+              }
+            },
+            {
+              "id": "tentative-route-edit",
+              "checkpoint": "route-slots-readback",
+              "status": "failed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn sửa tuyến. Hình như phải đi từ Sân bay Quốc tế Nội Bài đến Ga Hà Nội."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 4049
+              }
+            },
+            {
+              "id": "confirm-new-slot-roles",
+              "checkpoint": "route-readback",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "a12",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 3,
+          "execution": {
+            "started_at": "2026-12-06T10:15:37.038481+00:00",
+            "started_at_source": "metadata",
+            "status": "failed",
+            "baseline_validity": "VALID",
+            "verdict": "FAIL",
+            "failure_kind": "PRODUCT"
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1076
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1527
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1321
+              }
+            },
+            {
+              "id": "tentative-route-edit",
+              "checkpoint": "route-slots-readback",
+              "status": "failed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn sửa tuyến. Hình như phải đi từ Sân bay Quốc tế Nội Bài đến Ga Hà Nội."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 3141
+              }
+            },
+            {
+              "id": "confirm-new-slot-roles",
+              "checkpoint": "route-readback",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "route-recovery",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a9",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:13:55.626518+00:00",
+            "started_at_source": "metadata",
+            "status": "failed",
+            "baseline_validity": "VALID",
+            "verdict": "FAIL",
+            "failure_kind": "PRODUCT"
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "ambiguous-route",
+              "checkpoint": "clarification",
+              "status": "failed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe, có thể đến Sân bay Quốc tế Nội Bài hoặc đến Nhà Hát Lớn. Điểm đón là Ga Hà Nội hoặc Ga Long Biên."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1675
+              }
+            },
+            {
+              "id": "restated-route",
+              "checkpoint": "route-readback",
+              "status": "ready",
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "booking-passive-handoff",
+      "mode": "transcript",
+      "in_plan": true,
+      "attempts": [
+        {
+          "id": "a10",
+          "cohort_id": "7c02c85e06fcb91f",
+          "number": 1,
+          "execution": {
+            "started_at": "2026-12-06T10:14:05.214362+00:00",
+            "started_at_source": "metadata",
+            "status": "passed",
+            "baseline_validity": "VALID",
+            "verdict": "PASS",
+            "failure_kind": null
+          },
+          "evidence": {
+            "final_db_booking_count": 0,
+            "audio_input_sha256": null,
+            "booking_proof": null
+          },
+          "turns": [
+            {
+              "id": "route",
+              "checkpoint": "route-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi muốn đặt xe đi từ Ga Hà Nội đến Sân bay Quốc tế Nội Bài."
+              },
+              "observed": {
+                "readback_purpose": "ROUTE",
+                "submit_to_first_chunk_ms": 1221
+              }
+            },
+            {
+              "id": "route-confirmation",
+              "checkpoint": "quote",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Đúng rồi."
+              },
+              "observed": {
+                "submit_to_first_chunk_ms": 1592
+              }
+            },
+            {
+              "id": "vehicle",
+              "checkpoint": "booking-readback",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Tôi chọn ô tô bốn chỗ."
+              },
+              "observed": {
+                "readback_purpose": "BOOKING",
+                "vehicle_category": "CAR",
+                "submit_to_first_chunk_ms": 1424
+              }
+            },
+            {
+              "id": "request-human-about-offer",
+              "checkpoint": "handoff-waiting",
+              "status": "passed",
+              "db_booking_count": 0,
+              "transcript": {
+                "customer_reference": "Cho tôi gặp tổng đài viên để hỏi về chuyến này."
+              },
+              "observed": {
+                "call_status": "WAITING_HUMAN"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Điểm ca và độ trễ lấy lần thử cuối trong cùng nhóm. Tỷ lệ lỗi provider tính trên tất cả lần thử trong suite.",
+    "Ca có WAV khác nhau giữa các lần thử trong cùng nhóm được loại khỏi phép đo chất lượng và độ trễ.",
+    "Chỉ hiển thị lời chuẩn từ manifest khi hash khớp. Lời thực nhận và lời agent thuộc artifact QA riêng.",
+    "Trace giữ ở nguồn. Mốc WebSocket và ACK mô phỏng chưa đo thời gian đến lúc khách nghe được phản hồi."
+  ]
+}
